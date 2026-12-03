@@ -5,6 +5,7 @@ P1 で拾えなかった未収録投稿（全 30k 超の残りの大部分）を
 出力: data/yuragi_works_candidates_p4.json
 """
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -14,7 +15,8 @@ import extract_yuragi_allusions as ex
 
 W = Path(ex.__file__).resolve().parent.parent
 SITE = W.parent / "YuragiWiki" / "content"
-OUT = W / "data" / "yuragi_works_candidates_p4.json"
+MIN = int(os.environ.get("YJ_MIN2", "2"))
+OUT = Path(os.environ.get("YJ_OUT2", str(W / "data" / "yuragi_works_candidates_p4.json")))
 
 
 def jl(p: Path):
@@ -94,7 +96,7 @@ def main():
             body = str(r.get("body", ""))
             n_posts += 1
             sc = score2(body)
-            if sc >= 2:
+            if sc >= MIN:
                 cands.append({"ref": ref, "uid": uid, "pno": r.get("post_no"),
                               "score": sc, "head": body[:220]})
     cands.sort(key=lambda x: -x["score"])
