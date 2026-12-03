@@ -1049,13 +1049,13 @@ def main() -> int:
             if not _tops:
                 continue
             _sec2 = "\n\n## 関連対象名（同一篇への共起）\n\n" + "".join(
-                f"- [[allusion_entities/{_k_slug[o]}|{o}]]（共起 {c} 篇）\n")
+                f"- [[allusion_entities/{_k_slug[o]}|{o}]]（共起 {c} 篇）\n" for o, c in _tops)
             _pz = ae / f"{_sp}.md"
             _tz = _pz.read_text(encoding="utf-8", errors="replace")
             if "## 関連対象名" not in _tz:
                 _pz.write_text(_tz.rstrip() + _sec2 + "\n", encoding="utf-8")
                 _y2n += 1
-        counts["laneY2_ae_cooc"] = _y2n
+        _Y2N = _y2n
         # Lane W（旧 B6）: 篇横断対象名セクションを AE 実体ページへのリンク付きで全篇へ決定論付与
         import unicodedata as _ww
         ae_by_title = {}
@@ -1164,6 +1164,7 @@ run: publish
         "linked_refs": len(ref_url),
         "laneW_terms_linked": _n_w,
     }
+    counts["laneY2_ae_cooc"] = _Y2N
 
     # ---- flicker 層（Hatena Flicker 日記・LLM 解析記事＋原文逐語・permalink 付き） ----
     FL = RAW_BBS / "hatena_flicker"
