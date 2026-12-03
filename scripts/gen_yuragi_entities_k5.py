@@ -7,6 +7,7 @@
 publish 側が entities ページ冒頭に「## 概要」として決定論付与する。
 """
 import json
+import os
 import re
 import sys
 import time
@@ -21,8 +22,8 @@ SITE = Path(r"C:\Users\d5dx\Downloads\Code\YuragiWiki\content\entities")
 RUN_ID = time.strftime("%Y%m%dT%H%M", time.localtime()) + "_l1k5"
 OUT = W / "work" / "yuragi" / "L1" / "runs" / RUN_ID / "summaries"
 OUT.mkdir(parents=True, exist_ok=True)
-PROG = W / "data" / "yuragi_k5_progress.txt"
-MIN_COUNT = 4
+PROG = W / "data" / (os.environ.get("YJ_K5_PROG") or "yuragi_k5_progress.txt")
+MIN_COUNT = int(os.environ.get("YJ_K5_MIN", "4"))
 
 PROMPT = """あなたは同人解析 wiki「ゆらぎの神話」の編集者です。
 以下は作中実体「{TERM}」について、原文の逐語引用と出典 ref 付きで使用状況を記録したページです。
@@ -57,6 +58,9 @@ def main():
     done = set()
     if PROG.is_file():
         done = {l.strip() for l in PROG.read_text(encoding="utf-8").splitlines() if l.strip()}
+    # 既存概要 JSON（旧 run 含む）は再生成対象から恒久除外（LLM 消費の重複防止）
+    for _fp in (W / "work" / "yuragi" / "L1" / "runs").glob("*_l1k5/summaries/*.json"):
+        done.add(_fp.stem)
     targets = []
     for p in sorted(SITE.glob("*.md")):
         if p.stem == "index":

@@ -495,7 +495,7 @@ def main() -> int:
             emit_slugs[p.stem] = term
             # Lane K5（品質層）: 高密度上位实体の概要精密版を冒頭に付与（供給 run *_l1k5・決定論）
             _k5dir = L1 / "runs"
-            for _kr in sorted(_k5dir.glob("*_l1k5")):
+            for _kr in sorted(_k5dir.glob("*_l1k5"), reverse=True):
                 _kj = _kr / "summaries" / (p.stem + ".json")
                 if _kj.is_file():
                     try:
