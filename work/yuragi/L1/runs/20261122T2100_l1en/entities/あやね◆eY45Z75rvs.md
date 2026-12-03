@@ -27,8 +27,3 @@ http://flicker.g.hatena.ne.jp/keyword/%e3%81%82%e3%82%84%e3%81%ad%e2%97%86eY45Z7
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
-
-## 関連実体（同一篇への共起）
-
-- [[entities/アルセス|アルセス]]（共起 2 篇）
-

@@ -90,6 +90,7 @@ def main():
         units_ok = {}
         for uid, entries in m["units"].items():
             keep = []
+            _seen_u, _seen_q = set(), set()
             for usage, qs in entries:
                 hits, _ = find_cn(usage)
                 qhits = sum(len(find_cn(q)[0]) for _, q in qs)
@@ -111,7 +112,18 @@ def main():
                 if hits or qhits or not qs_ok:
                     cn_drop.append((term, uid))
                     continue
-                keep.append((usage, qs_ok))
+                # 密度ゲート（決定論）: 同一篇内の同一 usage 重複・引用完全重複を統合
+                def _kn(s):
+                    s = _ud0.normalize("NFKC", str(s))
+                    return re.sub(r"[\s\u3000]+", "", s)
+                ku = _kn(usage)
+                qs_ded = [(r, q) for r, q in qs_ok if _kn(q) not in _seen_q]
+                if ku in _seen_u or not qs_ded:
+                    continue
+                _seen_u.add(ku)
+                for _r, _q in qs_ded:
+                    _seen_q.add(_kn(_q))
+                keep.append((usage, qs_ded))
             if keep:
                 units_ok[uid] = keep
         if not units_ok:

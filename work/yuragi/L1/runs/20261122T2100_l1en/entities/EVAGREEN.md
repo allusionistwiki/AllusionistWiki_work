@@ -16,9 +16,6 @@ link_audit: "20261122T2100_l1en_deterministic"
 緑化船の命名候補の一つ。英語表記の案。
 > 「EVA GREEN」 [[full/YJ-T173#post-47|YJ-001:47]]
 
-緑化船の命名候補の一つ。英語表記。
-> 「EVA GREEN」 [[full/YJ-T173#post-47|YJ-001:47]]
-
 ---
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。

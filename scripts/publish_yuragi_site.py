@@ -1025,6 +1025,7 @@ def main() -> int:
                       "→ [[allusion_entities/|実世界参照 実体索引]] ／ [[allusions_index|実世界参照 索引]]", ""]
             (ae / f"{slug7}.md").write_text("\n".join(body7), encoding="utf-8")
         # Lane Y2: AE 対象名⇄対象名 共起クロリンク（同一篇 2 篇以上・決定論）
+        _ZN = 0
         import collections as _y2
         _u_terms = _y2.defaultdict(set)
         for _k2, _v2 in ents_q.items():
@@ -1056,6 +1057,31 @@ def main() -> int:
                 _pz.write_text(_tz.rstrip() + _sec2 + "\n", encoding="utf-8")
                 _y2n += 1
         _Y2N = _y2n
+        # Lane Z: AE ⇄ 作中実体 同一名クロリンク（二系統の構造接続・決定論）
+        _z_ents = {}
+        for _epz in (CONTENT / "entities").glob("*.md"):
+            _tmz = _re.search(r'title: "([^"]+)"', _epz.read_text(encoding="utf-8", errors="replace"))
+            if _tmz:
+                _z_ents[_tmz.group(1)] = _epz.stem
+        _zn = 0
+        for _k2, _sp in _k_slug.items():
+            if _k2 not in _z_ents:
+                continue
+            _pz = ae / f"{_sp}.md"
+            _tz = _pz.read_text(encoding="utf-8", errors="replace")
+            if "## 対応する作中実体" not in _tz:
+                _pz.write_text(_tz.rstrip() + f"\n\n## 対応する作中実体\n\n- [[entities/{_z_ents[_k2]}|{_k2}]]（同義の作中実体ページ）\n\n", encoding="utf-8")
+                _zn += 1
+        _zn2 = 0
+        for _k2, _se in _z_ents.items():
+            if _k2 not in _k_slug:
+                continue
+            _pz = CONTENT / "entities" / f"{_se}.md"
+            _tz = _pz.read_text(encoding="utf-8", errors="replace")
+            if "## 対応する実世界参照" not in _tz:
+                _pz.write_text(_tz.rstrip() + f"\n\n## 対応する実世界参照（allusion 側）\n\n- [[allusion_entities/{_k_slug[_k2]}|{_k2}]]（同義の実世界参照ページ）\n\n", encoding="utf-8")
+                _zn2 += 1
+        _ZN = _zn + _zn2
         # Lane W（旧 B6）: 篇横断対象名セクションを AE 実体ページへのリンク付きで全篇へ決定論付与
         import unicodedata as _ww
         ae_by_title = {}
@@ -1165,6 +1191,7 @@ run: publish
         "laneW_terms_linked": _n_w,
     }
     counts["laneY2_ae_cooc"] = _Y2N
+    counts["laneZ_cross"] = _ZN
 
     # ---- flicker 層（Hatena Flicker 日記・LLM 解析記事＋原文逐語・permalink 付き） ----
     FL = RAW_BBS / "hatena_flicker"

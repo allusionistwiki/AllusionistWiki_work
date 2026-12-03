@@ -16,9 +16,6 @@ link_audit: "20261122T2100_l1en_deterministic"
 NScripter版として公開された作品名。黄金週間の暇つぶしとして推奨されている。
 > 「『PTA信徒に捧ぐ。』NScripter版公開」 [[full/YJ-T160|YJ-T160]]
 
-NScripter版として公開された作品名。黄金週間の暇つぶしとして推奨されている。
-> 「『PTA信徒に捧ぐ。』NScripter版公開」 [[full/YJ-T160|YJ-T160]]
-
 ---
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
