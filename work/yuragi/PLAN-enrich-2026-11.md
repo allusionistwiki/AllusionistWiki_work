@@ -155,3 +155,9 @@ python scripts/extract_yuragi_allusions.py --uids <uids...> --run-dir <run_dir> 
 - v0.13/v0.14 基準適合実証: 豆腐=時計定義語・納豆ポニー・スイス納豆新料理・三位一体・上散・ハンアルト哲学 等、一般名詞の特殊コンテキスト記事化が正しく作動。
 - 精度監査累積: entities 400 + AE 100 + topics 100 + works 100 + M3 100 + **Q 統合 100 = 900 件 100%**。
 - site c6b94e8cb（entities 5,744 / works 9,127 / 生成面 壊リンク 0 / 自死 ref 0 / CN 0）— CI 監視中。
+
+## 2026-11-23 23:30 Lane Z 二系統構造接続 + Q 密度ゲート
+- **CI 286 success（c6b94e8cb）**: Q 三台帳統合版 本番反映（entities 5,744 / works 9,127 / 生成面 壊 0）。
+- **Lane Z（publish 恒久）**: AE⇄作中実体 同一名クロリンク 502 接続 — allusion 侧/作中侧 二系統の構造接続。
+- **Q 密度ゲート（決定論）**: 同一篇内の同一 usage 重複・引用完全重複（entry 内含む）統合。実測 intra-unit 重複 30 頁→収束対象。
+- **linkfix topics 表記ゆれ remap 恒久**: 台帳側表記ゆれ（オリカフ⇄オリカブフ 型）を部分逐次一致（差分≤3・一意限定）で remap、複数/皆無は textify。壊 1 件 恒久収束。
