@@ -1024,6 +1024,38 @@ def main() -> int:
             body7 += ["", "---", "",
                       "→ [[allusion_entities/|実世界参照 実体索引]] ／ [[allusions_index|実世界参照 索引]]", ""]
             (ae / f"{slug7}.md").write_text("\n".join(body7), encoding="utf-8")
+        # Lane Y2: AE 対象名⇄対象名 共起クロリンク（同一篇 2 篇以上・決定論）
+        import collections as _y2
+        _u_terms = _y2.defaultdict(set)
+        for _k2, _v2 in ents_q.items():
+            for _u2 in _v2["units"]:
+                _u_terms[_u2].add(_k2)
+        _co2 = _y2.defaultdict(_y2.Counter)
+        for _ts in _u_terms.values():
+            _ts = sorted(_ts)
+            for _a in range(len(_ts)):
+                for _b in range(_a + 1, len(_ts)):
+                    _co2[_ts[_a]][_ts[_b]] += 1
+                    _co2[_ts[_b]][_ts[_a]] += 1
+        _k_slug = {}
+        for _apz in ae.glob("*.md"):
+            _tmz = _re.search(r'title: "([^"]+)"', _apz.read_text(encoding="utf-8", errors="replace"))
+            if _tmz:
+                _k_slug[_tmz.group(1)] = _apz.stem
+        _y2n = 0
+        for _k2, _sp in _k_slug.items():
+            _tops = [(o, c) for o, c in _co2.get(_k2, _y2.Counter()).most_common(8)
+                     if o != _k2 and o in _k_slug and c >= 2]
+            if not _tops:
+                continue
+            _sec2 = "\n\n## 関連対象名（同一篇への共起）\n\n" + "".join(
+                f"- [[allusion_entities/{_k_slug[o]}|{o}]]（共起 {c} 篇）\n")
+            _pz = ae / f"{_sp}.md"
+            _tz = _pz.read_text(encoding="utf-8", errors="replace")
+            if "## 関連対象名" not in _tz:
+                _pz.write_text(_tz.rstrip() + _sec2 + "\n", encoding="utf-8")
+                _y2n += 1
+        counts["laneY2_ae_cooc"] = _y2n
         # Lane W（旧 B6）: 篇横断対象名セクションを AE 実体ページへのリンク付きで全篇へ決定論付与
         import unicodedata as _ww
         ae_by_title = {}
