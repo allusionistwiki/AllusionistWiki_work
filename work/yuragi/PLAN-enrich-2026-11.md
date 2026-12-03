@@ -174,3 +174,9 @@ python scripts/extract_yuragi_allusions.py --uids <uids...> --run-dir <run_dir> 
 - **30 件全件実読 100%（品質層監査）**：来歴変転・表記ゆれ・数値揺らぎ注記すべて材料内、創作ゼロ。精度監査累計 930 件。
 - site 6425eb731 K5 公開。
 - **無題作品 title 正規化恒久**: works 4 頁の `title: "—"`（P 系 LLM 出力）→ publish 側で stem 化+frontmatter 書返し。全站 JIS 圏外文字（—・♥ 計 54）→ 収束確認中。
+
+## 2026-11-24 11:00 Lane K5 拡大完走
+- **K5b（count≥2 437 件）完走 ok=434 err=3**（Strata 直列・env 化 YJ_K5_MIN/YJ_K5_PROG 恒久・既存概要 JSON 再生成除外）。
+- 概要品質層 累計 **578 件**（K5 144 + K5b 434）。err 3 件は LLM 無出力（ページ無変更・公開影響なし）。
+- **30 件全件実読 0 欠陥**（来歴変転・表記ゆれ検出・多義語検出すべて材料内・創作ゼロ）。品質層監査累計 60 件 100%。
+- 統合公開 publish 起動（壊 0 監査 + 概要面 正準CN 0 監査込み）。
