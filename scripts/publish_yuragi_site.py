@@ -643,8 +643,15 @@ def main() -> int:
         w_texts: dict = {}
         for wp in works_pages:
             wt = wp.read_bytes().decode("utf-8", "replace")
-            tm = _re.search(r'title:\s*"([^"]+)"', wt)
-            w_titles[wp.stem] = tm.group(1) if tm else wp.stem
+            tm = _re.search(r'title:\s*"([^"]*)"', wt)
+            wtitle = tm.group(1) if tm else ""
+            # 無題作品（title 空/'—'）は表示フォールバックを stem に正規化（恒久・JIS 圏外文字の公開防止）
+            if not wtitle.strip() or wtitle.strip() in ("—", "―", "-", "－", "無題"):
+                wtitle = wp.stem
+                if tm:
+                    wt = wt.replace(tm.group(0), f'title: "{wtitle}"', 1)
+                    wp.write_text(wt, encoding="utf-8")
+            w_titles[wp.stem] = wtitle
             w_texts[wp.stem] = wt
         w_cats: dict = {}
         for cp in sorted((CONTENT / "works_index").glob("*.md")):
