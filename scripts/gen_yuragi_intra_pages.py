@@ -53,7 +53,7 @@ def main():
         if not _sd.is_dir():
             continue
         for jf in sorted(_sd.glob("*.jsonl")):
-            u = jf.stem.split("_")[0] if jf.stem.count("_") >= 2 else jf.stem
+            u = jf.stem.rsplit("_", 1)[0] if (jf.stem.count("_") >= 1 and jf.stem.rsplit("_", 1)[1].isdigit()) else jf.stem
             if u not in uids:
                 uids.append(u)
     for uid in uids:
@@ -72,7 +72,7 @@ def main():
      if not _sdir.is_dir():
         continue
      for jf in sorted(_sdir.glob("*.jsonl")):
-        uid = jf.stem.split("_")[0] if jf.stem.count("_") >= 2 else jf.stem
+        uid = jf.stem.rsplit("_", 1)[0] if (jf.stem.count("_") >= 1 and jf.stem.rsplit("_", 1)[1].isdigit()) else jf.stem
         for it in jl(jf):
             t = str(it.get("term", "")).strip()
             if not t:
