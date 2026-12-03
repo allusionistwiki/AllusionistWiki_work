@@ -192,6 +192,9 @@ def main() -> int:
         body = re.sub(r"\[\[([^\]\n|]+?)\|([^\]\n|]*?)\]\(\(([^)\n]+)\)\)", r"[\2](\3)", body)
         body = re.sub(r"\[\[([^\]\n|]+?)\]\(([^\n]+?)\)\]", r"[\1](\2)", body)
         body = re.sub(r"\[\[([^\]\n|]+?)\]\(\(([^)(\n]+)\)\)\]", r"[\1](\2)", body)
+        body = re.sub(r"\), ([0-9, \-]+)\]", ")", body)
+        body = re.sub(r"\]\, ([0-9, \-]+)\]", "]", body)
+        body = re.sub(r"\[\[([^\]\n|]+?)\]\(([^\n]+)\)", r"[\1](\2)", body)
         # 原文の $ ペアは LaTeX math と誤認されるためエスケープ（Katex unicode 化防止）
         body = re.sub(r"(?<!\\)\$", r"\\\$", body)
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -1606,6 +1609,7 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
         _f1 = re.sub(r"\), ([0-9, \-]+)\]", ")", _f1)
         _f1 = re.sub(r"\]\, ([0-9, \-]+)\]", "]", _f1)
         _f1 = re.sub(r"\[\[([^\]\n|]+?)\]\(([^\n]+?)\)\]", r"[\1](\2)", _f1)
+        _f1 = re.sub(r"\[\[([^\]\n|]+?)\]\(([^\n]+)\)", r"[\1](\2)", _f1)
         if _f1 != _ft:
             _fp.write_text(_f1, encoding="utf-8")
             _mdfix += 1

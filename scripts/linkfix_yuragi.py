@@ -8,7 +8,9 @@ import unicodedata as ud
 from pathlib import Path
 
 CONTENT = Path("C:/Users/d5dx/Downloads/Code/YuragiWiki/content")
-SCAN_DIRS = ("entities", "entities_map", "allusion_entities")
+SCAN_DIRS = ("entities", "entities_map", "allusion_entities",
+             "allusions", "flicker", "authors", "topics",
+             "works_index", "widx_units", "widx_authors")
 
 def build():
     folders = {}
@@ -49,10 +51,18 @@ def build():
             s = s.replace(ch, "")
         return s.lower()
     idx = {f: {nk(k): k for k in d} for f, d in folders.items()}
-    return folders, idx, nk
+    topics_term = {}
+    for tp in (CONTENT / "topics").glob("*.md"):
+        if tp.name == "index.md":
+            continue
+        tt = tp.read_text(encoding="utf-8", errors="replace")
+        mt = re.search(r'term:\s*"?([^"\n]+?)"?\s*$', tt, re.M)
+        if mt:
+            topics_term[nk(mt.group(1).strip())] = tp.stem
+    return folders, idx, nk, topics_term
 
 def main():
-    folders, idx, nk = build()
+    folders, idx, nk, topics_term = build()
     fixed = textified = 0
     targets = []
     for d in SCAN_DIRS:
@@ -91,6 +101,13 @@ def main():
                 fixed += 1
                 pfx = "" if fld == "." else fld + "/"
                 return f"{mo.group(1)}{pfx}{ik}{pipe}]]"
+            if fld == ".":
+                tk = topics_term.get(lk)
+                if tk:
+                    fixed += 1
+                    return f"{mo.group(1)}topics/{tk}{pipe}]]" if pipe else f"{mo.group(1)}topics/{tk}|{base}]]"
+                textified += 1
+                return pipe[1:] if pipe else base
             if fld != ".":
                 lk2 = lk
                 for f2, d2 in idx.items():

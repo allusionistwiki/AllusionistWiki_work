@@ -141,3 +141,4 @@ python scripts/extract_yuragi_allusions.py --uids <uids...> --run-dir <run_dir> 
 - 2026-11-22 Lane P4 完走: 残存未収録 29,064 投稿 → 緩和スクリーニング 2,330 候補 → LLM 判定 creative 1,278（設定文 452・小説 336・伝承文 182・短編 130 他）→ works ページ 1,270 生成（run 20261122T2400_l1works）。works 面 8,172 へ。
 - 2026-11-22 精度監査累計 700 件: entities 400 ＋ AE 100 ＋ topics 100 ＋ works 100（ランダム全件実読）= **すべて 100% 一致**（引用逐語・ref・permalink・構造）。works 100 件は P4 統合後のサイト実ページで確認。
 - 2026-11-22 L1 供給の自殺 ref 形式 `[[ref](url)` 恒久修復: publish emit 内正規化（4 ルール）＋公開直前 full 面正規化。観測 251→149 件→再走で収束中。topics 面 term 空/記号語除外ゲート＋全面掃除追加（ada39a3ee 型欠陥根絶）。
+- 2026-11-23 P4 統合 publish 収束: works **8,172**（P4 +1,270 含む）、topics 全面掃除（429・記号語/空語ゲート）、自死 ref `[[ref](url)` 全サイト **0**（post_page ref_url 補完＋md_linkfix＋emit 正規化＋topics term→slug 全語 linkify の多重安全網）。生成面 壊リンク **0**（原文面 full/works/flicker のリテラル表記は対象外と明文化）。site `fe27dbdb3` push、CI 監視起動。
