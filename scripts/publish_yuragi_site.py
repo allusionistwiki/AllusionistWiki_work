@@ -1232,6 +1232,30 @@ run: publish
 """
     (CONTENT / "license.md").write_bytes(lic.encode("utf-8"))
 
+    # Lane K6（品質層・AE 侧）: 実世界参照 AE ページへ概要精密版を決定論付与（供給 run *_l1k6・新 run 優先）
+    _K6N = 0
+    _k6dir = L1 / "runs"
+    for _kr in sorted(_k6dir.glob("*_l1k6"), reverse=True):
+        for _kj in sorted((_kr / "summaries").glob("*.json")):
+            _aep = CONTENT / "allusion_entities" / (_kj.stem + ".md")
+            if not _aep.is_file():
+                continue
+            try:
+                _kd = json.loads(_kj.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            _ks = str(_kd.get("summary", "")).strip()
+            if not _ks or len(_ks) < 120:
+                continue
+            _kt = _aep.read_text(encoding="utf-8")
+            if "## 概要" in _kt:
+                continue
+            _h1 = _kt.find("\n## ")
+            if _h1 > 0:
+                _kt = _kt[:_h1] + "\n## 概要\n\n" + _ks + "\n" + _kt[_h1:]
+                _aep.write_text(_kt, encoding="utf-8")
+                _K6N += 1
+
     counts = {
         "units": len(list((CONTENT / "units").glob("*.md"))),
         "full": len(list((CONTENT / "full").glob("*.md"))),
@@ -1244,6 +1268,7 @@ run: publish
     counts["laneZ_cross"] = _ZN
     counts["laneZ2_qdup"] = _QDUP
     counts["laneK5_summaries"] = _K5N
+    counts["laneK6_summaries"] = _K6N
 
     # ---- flicker 層（Hatena Flicker 日記・LLM 解析記事＋原文逐語・permalink 付き） ----
     FL = RAW_BBS / "hatena_flicker"
