@@ -503,7 +503,7 @@ def main() -> int:
                     except Exception:
                         continue
                     _ks = str(_kd.get("summary", "")).strip()
-                    if _ks and "「" not in _ks:
+                    if _ks and len(_ks) >= 120:
                         _kp = CONTENT / "entities" / p.name
                         _kt = _kp.read_text(encoding="utf-8")
                         if "## 概要" not in _kt:

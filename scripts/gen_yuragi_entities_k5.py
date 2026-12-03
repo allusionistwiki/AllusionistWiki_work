@@ -92,7 +92,7 @@ def main():
         if isinstance(data, dict):
             s = str(data.get("summary", "")).strip()
             hits, _ = find_cn(s)
-            if s and not hits and "「" not in s:
+            if s and not hits and len(s) >= 120:
                 summary = s
         if summary:
             (OUT / f"{p.stem}.json").write_text(
