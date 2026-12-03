@@ -48,7 +48,14 @@ def main():
     # 原文 body 全集（引用逐語検証ゲート）
     bodies: dict = {}
     SD_CACHE: dict = {}
-    uids = [jf.stem for _sd in SRC if _sd.is_dir() for jf in sorted(_sd.glob("*.jsonl"))]
+    uids = []
+    for _sd in SRC:
+        if not _sd.is_dir():
+            continue
+        for jf in sorted(_sd.glob("*.jsonl")):
+            u = jf.stem.split("_")[0] if jf.stem.count("_") >= 2 else jf.stem
+            if u not in uids:
+                uids.append(u)
     for uid in uids:
         try:
             sd, meta = ex.unit_dir(uid)
@@ -65,7 +72,7 @@ def main():
      if not _sdir.is_dir():
         continue
      for jf in sorted(_sdir.glob("*.jsonl")):
-        uid = jf.stem
+        uid = jf.stem.split("_")[0] if jf.stem.count("_") >= 2 else jf.stem
         for it in jl(jf):
             t = str(it.get("term", "")).strip()
             if not t:
