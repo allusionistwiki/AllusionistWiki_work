@@ -114,6 +114,15 @@ def main():
                     if tk0:
                         fixed += 1
                         return f"{mo.group(1)}topics/{tk0}{pipe}]]"
+                    # topics 表記ゆれゲート: lk が stem の部分逐次（グリフ変異許容）で一意一致なら remap
+                    def _is_sub(a, b):
+                        it = iter(b)
+                        return all(c in it for c in a)
+                    _tsl = [k for k in folders.get("topics", set())
+                            if len(k) >= len(lk) and len(k) - len(lk) <= 3 and _is_sub(lk, k)]
+                    if len(_tsl) == 1:
+                        fixed += 1
+                        return f"{mo.group(1)}topics/{_tsl[0]}{pipe}]]"
                     textified += 1
                     return pipe[1:] if pipe else base
                 lk2 = lk

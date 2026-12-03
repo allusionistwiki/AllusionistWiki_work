@@ -117,7 +117,14 @@ def main():
                     s = _ud0.normalize("NFKC", str(s))
                     return re.sub(r"[\s\u3000]+", "", s)
                 ku = _kn(usage)
-                qs_ded = [(r, q) for r, q in qs_ok if _kn(q) not in _seen_q]
+                _seen_in = set()
+                qs_ded = []
+                for r, q in qs_ok:
+                    _kq = _kn(q)
+                    if _kq in _seen_q or _kq in _seen_in:
+                        continue
+                    _seen_in.add(_kq)
+                    qs_ded.append((r, q))
                 if ku in _seen_u or not qs_ded:
                     continue
                 _seen_u.add(ku)
