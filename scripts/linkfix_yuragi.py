@@ -109,6 +109,13 @@ def main():
                 textified += 1
                 return pipe[1:] if pipe else base
             if fld != ".":
+                if fld == "topics":
+                    tk0 = topics_term.get(lk)
+                    if tk0:
+                        fixed += 1
+                        return f"{mo.group(1)}topics/{tk0}{pipe}]]"
+                    textified += 1
+                    return pipe[1:] if pipe else base
                 lk2 = lk
                 for f2, d2 in idx.items():
                     if f2 == fld:

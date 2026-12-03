@@ -1,0 +1,24 @@
+[laneP3] written=1043 skip=0
+[laneQ] merged=5378 written[laneQ] merged=5378 written=5285 gate_drop(usage/引用不合格)=245 laneY_rel=103
+ index_pages=34
+[laneS] works=8171 authors=1553 author_pages=1542 unit_pages=148
+laneT topics-cross: 166
+laneT cross-links: 116
+[linkfix] remapped=4351 dropped=1017
+[nlfix] crlf_comment_normalized=11049
+{"units": 185, "full": 186, "topics": 429, "authors": 96, "linked_refs": 48891, "laneW_terms_linked": 162, "laneY2_ae_cooc": 266, "allusions": 180, "flicker": 19, "flicker_posts": 387, "laneV_crosslink": 113, "md_linkfix": 4}
+i_work\scripts\publish_yuragi_site.py", line 466, in main
+    _p.unlink()
+    ~~~~~~~~~^^
+  File "C:\Users\d5dx\AppData\Local\hermes\tools\python-3.14.7+20260901-win32-x64\Lib\pathlib\__init__.py", line 1042, in unlink
+    os.unlink(self)
+    ~~~~~~~~~^^^^^^
+PermissionError: [WinError 32] プロセスはファイルにアクセスできません。別のプロセスが使用中です。: 'C:\\Users\\d5dx\\Downloads\\Code\\YuragiWiki\\content\\entities\\幻想再帰のアリュージョニスト.md'
+[linkfix-standalone] remapped=2442 textified=3780
+[nlfix-standalone] crlf_normalized=13437
+[linkfix-standalone] remapped=7102 textified=915
+[nlfix-standalone] crlf_normalized=0
+[linkfix-standalone] remapped=4 textified=64
+[nlfix-standalone] crlf_normalized=0
+[linkfix-standalone] remapped=2 textified=0
+[nlfix-standalone] crlf_normalized=0
