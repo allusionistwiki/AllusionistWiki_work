@@ -461,6 +461,7 @@ def main() -> int:
         ent_inherit.append(ENTITIES_RUN)
     ent_slugs = {}
     _QDUP = 0
+    _K5N = 0
     # 恒久: entities 面は全面掃除→供給 run 一元再生成（残留ファイルによる幽霊公開を根絶）
     for _p in (CONTENT / "entities").glob("*.md"):
         if _p.stem != "index":
@@ -492,6 +493,27 @@ def main() -> int:
                 continue
             emit(p, CONTENT / "entities" / p.name, term, {"link_audit": ENTITIES_AUDIT})
             emit_slugs[p.stem] = term
+            # Lane K5（品質層）: 高密度上位实体の概要精密版を冒頭に付与（供給 run *_l1k5・決定論）
+            _k5dir = L1 / "runs"
+            for _kr in sorted(_k5dir.glob("*_l1k5")):
+                _kj = _kr / "summaries" / (p.stem + ".json")
+                if _kj.is_file():
+                    try:
+                        _kd = json.loads(_kj.read_text(encoding="utf-8"))
+                    except Exception:
+                        continue
+                    _ks = str(_kd.get("summary", "")).strip()
+                    if _ks and "「" not in _ks:
+                        _kp = CONTENT / "entities" / p.name
+                        _kt = _kp.read_text(encoding="utf-8")
+                        if "## 概要" not in _kt:
+                            _h1 = _kt.find("\n## ")
+                            if _h1 > 0:
+                                _kt = _kt[:_h1] + "\n## 概要\n\n" + _ks + _kt[_h1:]
+                            else:
+                                _kt = _kt.rstrip() + "\n\n## 概要\n\n" + _ks + "\n"
+                            _kp.write_text(_kt, encoding="utf-8")
+                        _K5N = _K5N + 1
         for stem, p in sorted(inherited.items()):
             if stem in emit_slugs:
                 continue
@@ -1214,6 +1236,7 @@ run: publish
     counts["laneY2_ae_cooc"] = _Y2N
     counts["laneZ_cross"] = _ZN
     counts["laneZ2_qdup"] = _QDUP
+    counts["laneK5_summaries"] = _K5N
 
     # ---- flicker 層（Hatena Flicker 日記・LLM 解析記事＋原文逐語・permalink 付き） ----
     FL = RAW_BBS / "hatena_flicker"
