@@ -460,6 +460,7 @@ def main() -> int:
     if ent_run and ENTITIES_RUN and ENTITIES_RUN not in cands:
         ent_inherit.append(ENTITIES_RUN)
     ent_slugs = {}
+    _QDUP = 0
     # 恒久: entities 面は全面掃除→供給 run 一元再生成（残留ファイルによる幽霊公開を根絶）
     for _p in (CONTENT / "entities").glob("*.md"):
         if _p.stem != "index":
@@ -507,6 +508,26 @@ def main() -> int:
             tnorm = _slugify_norm(term)
             if tnorm not in ent_slugs:
                 ent_slugs[tnorm] = stem
+        # 密度ゲート（篇横断・決定論）: 同一逐語引用が複数ページに重複出現する場合は最大ページ（主ページ）のみ保持
+        def _qkz(s):
+            s = unicodedata.normalize("NFKC", s)
+            return _re.sub(r"[\s\u3000]+", "", s)
+        _seen_qz = set()
+        for p in sorted((CONTENT / "entities").glob("*.md"), key=lambda x: x.stat().st_size, reverse=True):
+            t = p.read_bytes().decode("utf-8", "replace")
+            if "> 「" not in t:
+                continue
+            kept_lines = []
+            for ln in t.splitlines():
+                if ln.startswith("> 「"):
+                    _kq = _qkz(ln)
+                    if _kq in _seen_qz:
+                        _QDUP += 1
+                        continue
+                    _seen_qz.add(_kq)
+                kept_lines.append(ln)
+            if len(kept_lines) != len(t.splitlines()):
+                p.write_text("\n".join(kept_lines) + "\n", encoding="utf-8")
         # 関連する実体欄 → entity 相互リンク（長い語優先で置換）
         terms_sorted = sorted(ent_slugs, key=len, reverse=True)
         for p in sorted((CONTENT / "entities").glob("*.md")):
@@ -1192,6 +1213,7 @@ run: publish
     }
     counts["laneY2_ae_cooc"] = _Y2N
     counts["laneZ_cross"] = _ZN
+    counts["laneZ2_qdup"] = _QDUP
 
     # ---- flicker 層（Hatena Flicker 日記・LLM 解析記事＋原文逐語・permalink 付き） ----
     FL = RAW_BBS / "hatena_flicker"

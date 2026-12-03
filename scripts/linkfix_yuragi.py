@@ -91,12 +91,12 @@ def main():
             if ik is None and lk:
                 cand = [k for k in idx.get(fld, {}) if lk in k]
                 if len(cand) == 1:
-                    ik = cand[0]
+                    ik = idx[fld][cand[0]]
                 elif not cand and len(lk) >= 4:
                     pref = lk[: len(lk) - 1]
                     cand = [k for k in idx.get(fld, {}) if k.startswith(pref)]
                     if len(cand) == 1:
-                        ik = cand[0]
+                        ik = idx[fld][cand[0]]
             if ik:
                 fixed += 1
                 pfx = "" if fld == "." else fld + "/"
