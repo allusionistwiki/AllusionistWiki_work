@@ -50,7 +50,7 @@ def main():
         if p.stem == "index":
             continue
         t = p.read_text(encoding="utf-8", errors="replace")
-        m = re.search(r"出現: (\d+) 篇", t[:900])
+        m = re.search(r"(?:篇横断|出現): (\d+) 篇", t[:900])
         n = int(m.group(1)) if m else 1
         if n >= MIN_UNITS and p.stem not in done:
             targets.append((n, p, t))
