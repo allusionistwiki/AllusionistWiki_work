@@ -18,7 +18,8 @@ import extract_yuragi_allusions as ex
 from cn_gate import find_cn
 
 W = Path(ex.__file__).resolve().parent.parent
-SRC = [W / "work/yuragi/L1/runs/20261122T1700_l1intra2/extract",
+SRC = [W / "work/yuragi/L1/runs/20261123T1200_l1intra3/extract",
+       W / "work/yuragi/L1/runs/20261122T1700_l1intra2/extract",
        W / "work/yuragi/L1/runs/20261122T1600_l1intra/extract"]
 OUT = W / "work/yuragi/L1/runs/20261122T2100_l1en"
 
