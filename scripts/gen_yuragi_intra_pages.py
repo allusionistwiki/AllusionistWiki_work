@@ -144,7 +144,38 @@ def main():
                   "→ [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]", ""]
         (OUT / "entities" / f"{slug}.md").write_text("\n".join(lines), encoding="utf-8")
         n += 1
-    print(f"[laneQ] merged={len(merged)} written={n} gate_drop(usage/引用不合格)={len(cn_drop)}")
+    # Lane Y: 関連実体欄（同一篇共起 count の決定論クロリンク・生成済ページ間のみ）
+    import collections as _cy
+    term_units = {t: set(m2all["units"].keys()) for t, m2all in merged.items()}
+    unit_terms = _cy.defaultdict(set)
+    for t, us in term_units.items():
+        for u in us:
+            unit_terms[u].add(t)
+    cooc = _cy.defaultdict(_cy.Counter)
+    for u, ts in unit_terms.items():
+        ts = sorted(ts)
+        for a in range(len(ts)):
+            for b in range(a + 1, len(ts)):
+                cooc[ts[a]][ts[b]] += 1
+                cooc[ts[b]][ts[a]] += 1
+    written_terms: dict = {}
+    for tp in (OUT / "entities").glob("*.md"):
+        tm = re.search(r'term: "([^"]+)"', tp.read_text(encoding="utf-8", errors="replace"))
+        if tm:
+            written_terms[tm.group(1)] = tp
+    _y_linked = 0
+    for t, p in written_terms.items():
+        tops = [(o, c) for o, c in cooc.get(t, _cy.Counter()).most_common(8)
+                if o != t and o in written_terms and c >= 2]
+        if not tops:
+            continue
+        sec = "\n\n## 関連実体（同一篇への共起）\n\n" + "".join(
+            f"- [[entities/{written_terms[o].stem}|{o}]]（共起 {c} 篇）\n" for o, c in tops)
+        txt = p.read_text(encoding="utf-8", errors="replace")
+        if "## 関連実体" not in txt:
+            p.write_text(txt.rstrip() + sec + "\n", encoding="utf-8")
+            _y_linked += 1
+    print(f"[laneQ] merged={len(merged)} written={n} gate_drop(usage/引用不合格)={len(cn_drop)} laneY_rel={_y_linked}")
     return 0
 
 
