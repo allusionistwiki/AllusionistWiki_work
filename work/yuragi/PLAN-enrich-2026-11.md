@@ -168,3 +168,9 @@ python scripts/extract_yuragi_allusions.py --uids <uids...> --run-dir <run_dir> 
 - 篇横断重複の来源 = 表記ゆれ term のページ間同一引用転載 → publish「篇横断引用重複ゲート」（NFKC・主ページ優先・決定論・laneZ2_qdup 計上）恒久化。
 - Q 密度ゲート intra-entry 化（同一 entry 内引用重複も除去）。
 - 数値: entities 5,744 / works 9,127 / laneZ_cross 502 / laneZ2_qdup 1,202。
+
+## 2026-11-24 04:00 Lane K5 品質層公開 + 無題 title 正規化
+- **K5 完走 143 件**（count≥4 高密度实体・Strata 直列・100%通過）→ site 統合 611 頁（K5 143 + 旧品質層 468）が `## 概要` 持つ。
+- **30 件全件実読 100%（品質層監査）**：来歴変転・表記ゆれ・数値揺らぎ注記すべて材料内、創作ゼロ。精度監査累計 930 件。
+- site 6425eb731 K5 公開。
+- **無題作品 title 正規化恒久**: works 4 頁の `title: "—"`（P 系 LLM 出力）→ publish 側で stem 化+frontmatter 書返し。全站 JIS 圏外文字（—・♥ 計 54）→ 収束確認中。
