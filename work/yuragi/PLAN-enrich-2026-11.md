@@ -161,3 +161,10 @@ python scripts/extract_yuragi_allusions.py --uids <uids...> --run-dir <run_dir> 
 - **Lane Z（publish 恒久）**: AE⇄作中実体 同一名クロリンク 502 接続 — allusion 侧/作中侧 二系統の構造接続。
 - **Q 密度ゲート（決定論）**: 同一篇内の同一 usage 重複・引用完全重複（entry 内含む）統合。実測 intra-unit 重複 30 頁→収束対象。
 - **linkfix topics 表記ゆれ remap 恒久**: 台帳側表記ゆれ（オリカフ⇄オリカブフ 型）を部分逐次一致（差分≤3・一意限定）で remap、複数/皆無は textify。壊 1 件 恒久収束。
+
+## 2026-11-24 00:30 引用重複の全収束（篇横断密度ゲート）
+- **site 8536832d9**: 壊リンク 0 / intra-unit 引用重複ページ **0**（篇横断同一逐語引用 1,202 行を主ページのみ保持で除去）。
+- 原因究明: linkfix の部分一致/prefix 候補が idx キー（term normkey）を slug として返し自己 remap していた → `idx[fld][cand[0]]` 参照へ修正（恒久）。
+- 篇横断重複の来源 = 表記ゆれ term のページ間同一引用転載 → publish「篇横断引用重複ゲート」（NFKC・主ページ優先・決定論・laneZ2_qdup 計上）恒久化。
+- Q 密度ゲート intra-entry 化（同一 entry 内引用重複も除去）。
+- 数値: entities 5,744 / works 9,127 / laneZ_cross 502 / laneZ2_qdup 1,202。
