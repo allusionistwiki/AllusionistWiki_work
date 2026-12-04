@@ -1,0 +1,41 @@
+{
+ "scanned_files": 21997,
+ "cn_total": 0,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 0,
+ "char_counts": {},
+ "top_files": [],
+ "files_with_hits": 0,
+ "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded; ad-hoc ki(U+6C14) list 6 箇所（prose 4 実違反＝再オープン・blockquote 2 原文逐語は非混入）",
+ "scanned_at": "2026-12-04 20:39:10",
+ "ki_list_adhoc": {
+  "site_hits_total": 6,
+  "prose_violations": [
+   {
+    "file": "content/entities/カーズガン.md",
+    "lines": [
+     16,
+     51,
+     55,
+     64
+    ],
+    "term": "气人",
+    "supply": [
+     "L1/runs/20261204T0403_l1k5/summaries/カーズガン.json",
+     "L1/runs/20261122T2100_l1en/entities/カーズガン.md"
+    ]
+   }
+  ],
+  "quote_verbatim_nonviolations": [
+   {
+    "file": "content/works/カーズガンの種類と基人のカーズガン.md",
+    "line": 32
+   },
+   {
+    "file": "content/works/紀神設定_2.md",
+    "line": 60
+   }
+  ],
+  "note": "20:03 監査の 気人0化クローズは気(U+6C17)側 grep のみ＝false closure。実違反 气(U+6C14) 4 箇所は無変更存続（site ファイルは 04:30 以降無更新・18:26 publish で再生成されず）。閉判定は常に U+6C14 grep を使用すること。"
+ }
+}
