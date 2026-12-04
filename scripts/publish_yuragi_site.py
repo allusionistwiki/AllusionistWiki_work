@@ -611,6 +611,8 @@ def main() -> int:
         idx += [
             f"実体ページ **{n_ent}** 件（作中実体＝引用逐語検証・CN_CHAR 監査通過分のみ）＋実世界参照実体 [[allusion_entities/|{_ae_n} 名]]。",
             "",
+            f"概要品質層: 作中実体 {sum(1 for _q in (CONTENT / 'entities').glob('*.md') if '## 概要' in _q.read_text(encoding='utf-8', errors='replace'))} 件・実世界参照 {sum(1 for _q in (CONTENT / 'allusion_entities').glob('*.md') if '## 概要' in _q.read_text(encoding='utf-8', errors='replace'))} 件に篇横断概要付き（高密度対象・全件実読監査済）。",
+            "",
             "生成方式: ①LLM 精密版（高密度上位実体・監査済）②決定論組立（台帳逐語引用＋ref・原文実在検証通過分）。",
             "抽出は二系統（allusion 側＝実世界参照／作中側＝創作物）で漏れを防ぐ。統合は候補提示まで、実統合は全話使用状況確認を要する。",
             "",
@@ -1269,6 +1271,27 @@ run: publish
     counts["laneZ2_qdup"] = _QDUP
     counts["laneK5_summaries"] = _K5N
     counts["laneK6_summaries"] = _K6N
+
+    # ---- Gate: 概要品質層 一覧（決定論・概要保有ページを面別に列挙する導線ページ） ----
+    _ql = ["---", 'title: "概要品質層 一覧"', "run: publish", "---", "", "# 概要品質層 一覧", ""]
+    _ql += [
+        "篇横断の来歴変転・表記ゆれ・多義性を統合した概要ページの一覧です（高密度対象のみ・全件実読監査済）。",
+        "作中実体の概要は各ページ冒頭、実世界参照の概要は対応ページ冒頭に読み込みます。",
+        "",
+    ]
+    for _face, _dirn in (("作中実体", "entities"), ("実世界参照", "allusion_entities")):
+        _qpages = []
+        for _qp in sorted((CONTENT / _dirn).glob("*.md")):
+            if _qp.stem == "index":
+                continue
+            _qt = _qp.read_text(encoding="utf-8", errors="replace")
+            if "## 概要" in _qt:
+                _qpages.append(_qp.stem)
+        _ql += [f"## {_face}（{len(_qpages)} 件）", ""]
+        for i in range(0, len(_qpages), 8):
+            _row = " ／ ".join(f"[[{_dirn}/{_s}|{_s}]]" for _s in _qpages[i:i + 8])
+            _ql += [_row, ""]
+    (CONTENT / "quality_layer.md").write_bytes(("\n".join(_ql) + "\n").encode("utf-8"))
 
     # ---- flicker 層（Hatena Flicker 日記・LLM 解析記事＋原文逐語・permalink 付き） ----
     FL = RAW_BBS / "hatena_flicker"
