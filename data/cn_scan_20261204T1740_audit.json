@@ -1,0 +1,30 @@
+{
+ "audit_at": "2026-12-04 17:40",
+ "type": "yuragi 常時監査",
+ "cn_rescan": {
+  "files": 21996,
+  "cn_total": 0,
+  "cn_strict_total": 0,
+  "non_jis_rare_total": 0,
+  "files_with_hits": 0,
+  "method": "scan_yuragi_site_cn.py（cn_gate._CN_STRICT+cp932・引用「」nested/frontmatter/code/html/URL/wikilink/md-link-target 除去・JP_SHARED 除外）",
+  "site_ledger": "cn_scan_latest.json 17:40 更新・site 6ec56d520 commit push"
+ },
+ "processes": {
+  "awiki2_processes_json": "空＝稼働 job 0",
+  "tasklist_python": "hermes dashboard 26520 / Strata server 12724+27728 / garubase 25000 / vba_mcp 27168 / hermes bin 13240+3088＝常駐のみ・publish/k6 プロセスなし"
+ },
+ "strata": "稼働（127.0.0.1:8080 health 200・/v1/models 401 auth・server.py 12724/27728 12-03 23:28 起動）",
+ "git": {
+  "site": "porcelain 0 HEAD=origin(6ec56d520 本監査証跡) 0/0・content 公開コミット最終 06:42(eb4cc43e3)",
+  "work": "porcelain 1（publish_yuragi_site.py 概要品質層導線 +23 行・06:53 起）HEAD=origin(4c039549c) 0/0、本監査台帳のみ commit push"
+ },
+ "anomalies": [
+  "publish 統合公開フロー停滞 継続（16:34/17:08 再提出未実行）: publish_yuragi_site.py 概要品質層変更 06:53 起 10.9h 未コミット・publish 未起動（プロセスなし）・quality_layer.md 未生成・site content 公開 06:42 以降なし・chain 稼働痕跡 12:04 以後なし（k6 progress 最終 06:32）",
+  "气 list 継続: entities/カーズガン.md L16/L51/L55/L64 prose 气人 実違反 4 箇所（正規ゲート 0＝cp932 圏内、ad-hoc 追跡、増減なし）"
+ ],
+ "resubmit_to_chain": [
+  "①publish_yuragi_site.py 概要品質層変更のレビュー→コミット→統合公開実行（壊 0・概要面 CN 0 監査込）",
+  "②气 list: entities/カーズガン.md prose 气人 4 箇所の施変（原文逐語引用側は保全）"
+ ]
+}
