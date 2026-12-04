@@ -1,0 +1,44 @@
+{
+ "audit": "yuragi 常時監査",
+ "ts": "2026-12-05T01:06",
+ "scan": {
+  "gate": "scan_yuragi_site_cn.py (cn_gate._CN_STRICT + cp932) 併走 yuragi_cn_scan.py (Unihan kSimplifiedVariant − JP_SHARED)",
+  "scanned_files": 21997,
+  "cn_total": 0,
+  "cn_strict_total": 0,
+  "non_jis_rare_total": 0,
+  "char_counts": {},
+  "files_with_hits": 0,
+  "scanned_at": "2026-12-05 01:04:48 / Unihan 01:06 一致 0"
+ },
+ "processes": {
+  "awiki2": "空（稼働 job 0＝停滞なし）",
+  "background_notify_chain": "未稼働（チャット側起動が恒久方針）",
+  "allusionist_wiki_stale": "pid 18672 monitor レコードは 10/24 起工の完走残存（tasklist で消滅確認済・既知系列）"
+ },
+ "strata": "稼働（127.0.0.1:8080 health 200・/v1/models 401 auth＝起動中）",
+ "cron": {
+  "yuragi-longjob-check": "last_run 00:30 ok",
+  "enrichment 現状確認": "last_run 00:41 ok",
+  "delivery_error": null
+ },
+ "git": {
+  "site": "porcelain 0 HEAD=0a9c7e40 origin 0/0；本 scan 証跡 cn_scan_latest.json をコミット push",
+  "work": "porcelain 0 origin 0/0（本監査台帳コミット後 push）"
+ },
+ "qi_list_U6C14": {
+  "site_hits": 6,
+  "site_files": [
+   "entities/カーズガン.md (L16/L51/L55/L64 prose 実違反)",
+   "works/カーズガンの種類と基人のカーズガン.md (blockquote 原文逐語)",
+   "works/紀神設定_2.md (blockquote 原文逐語)"
+  ],
+  "supply_side": {
+   "L1/runs/20261204T0403_l1k5/summaries/カーズガン.json": "气人 1（無変更・mtime 12-04 04:06）",
+   "L1/runs/20261122T2100_l1en/entities/カーズガン.md": "气人 3（L40/L44/L53、無変更・mtime 12-04 03:26）"
+  },
+  "status": "6 巡回目・増減なし・chain 起動痕跡なし＝再提出未実行",
+  "closed_by_U6C14_grep_only": true
+ },
+ "entities_audit": "477/479（judged.jsonl 477・flagged 0・mtime 11-20 08:20 のまま＝台帳静的、変化なし）"
+}
