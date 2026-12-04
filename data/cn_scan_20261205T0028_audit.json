@@ -1,0 +1,40 @@
+{
+ "audit": "yuragi 常時監査",
+ "ts": "2026-12-05T00:28",
+ "scan": {
+  "gate": "yuragi_cn_scan.py (Unihan kSimplifiedVariant Unicode16 − JP_SHARED; 引用的 frontmatter/code/html/URL/wikilink/md-link-target 除去)",
+  "scanned_files": 21997,
+  "cn_total": 0,
+  "char_counts": {},
+  "files_with_hits": 0,
+  "scanned_at": "2026-12-05 00:28:19"
+ },
+ "processes": {
+  "awiki2": "空（稼働 job 0）"
+ },
+ "strata": "稼働（127.0.0.1:8080 /v1models 401 auth＝起動中）",
+ "cron": {
+  "yuragi-longjob-check": "last_run 23:56 ok",
+  "enrichment 現状確認": "last_run 00:10 ok",
+  "delivery_error": null
+ },
+ "git": {
+  "site": "HEAD 6940bc877 origin 0/0；porcelain 1＝cn_scan_latest.json（本 scan 証跡）→コミット push 済",
+  "work": "porcelain 0 origin 0/0（本監査台帳コミット後 push）"
+ },
+ "qi_list_U6C14": {
+  "site_hits": 6,
+  "site_files": [
+   "entities/カーズガン.md (L16/L51/L55/L64 prose 実違反)",
+   "works/カーズガンの種類と基人のカーズガン.md (blockquote 原文逐語)",
+   "works/紀神設定_2.md (blockquote 原文逐語)"
+  ],
+  "supply_side": {
+   "L1/runs/20261204T0403_l1k5/summaries/カーズガン.json": "气人 1（無変更）",
+   "L1/runs/20261122T2100_l1en/entities/カーズガン.md": "气人 3（L40/L44/L53、無変更）"
+  },
+  "status": "5 巡回目・増減なし・chain 起動痕跡なし＝再提出未実行",
+  "closed_by_U6C14_grep_only": true
+ },
+ "entities_audit": "477/479（judged 全一致・run スコープ 2 件未判定は台帳静的、12-04 から変化なし）"
+}
