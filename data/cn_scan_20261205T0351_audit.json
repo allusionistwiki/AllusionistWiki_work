@@ -1,0 +1,22 @@
+{
+ "scanned_at": "2026-12-05 03:51",
+ "gate": "scan_yuragi_site_cn.py (cn_gate._CN_STRICT + cp932)",
+ "parallel": "yuragi_cn_scan.py (Unihan set) 03:50:56 一致 0（cn_scan_latest.json 更新）",
+ "result": {
+  "scanned_files": 21997,
+  "cn_total": 0,
+  "cn_strict_total": 0,
+  "non_jis_rare_total": 0,
+  "files_with_hits": 0
+ },
+ "parallel_result": {
+  "scanned_files": 21997,
+  "cn_total": 0
+ },
+ "ki_u6c14_site_files": 3,
+ "ki_list": "entities/カーズガン.md L16/L51/L55/L64 prose4 + works 2篇 blockquote 原文逐語（非混入）＝増減なし",
+ "supply_side": "20261204T0403_l1k5/summaries/カーズガン.json mtime 12-04 04:06 气×1 / 20261122T2100_l1en/entities/カーズガン.md mtime 12-04 03:26 气×3 = 無変更継続（10 巡回目）",
+ "processes": "awiki2 processes.json 空（稼働 job 0）",
+ "strata": "127.0.0.1:8080 health 200・/v1/models 401 auth＝起動中",
+ "git": "site porcelain 0 HEAD=origin(0a9d0a503) 0/0・work porcelain 0 HEAD=origin(6b5eeea33) 0/0（本監査台帳コミット後 push）"
+}
