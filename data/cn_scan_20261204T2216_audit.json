@@ -1,0 +1,41 @@
+{
+ "scanned_files": 21997,
+ "cn_total": 0,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 0,
+ "char_counts": {},
+ "top_files": [],
+ "files_with_hits": 0,
+ "method": "yuragi_cn_scan.py = Unihan kSimplifiedVariant(Unicode 16.0.0) minus JP_SHARED(的/了/叶/马/乌/风/飞/书/东/车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; ad-hoc ki(U+6C14) list 6 箇所（prose 4 実違反＝存続・blockquote 2 原文逐語は非混入）",
+ "scanned_at": "2026-12-04 22:16:56",
+ "ki_list_adhoc": {
+  "site_hits_total": 6,
+  "prose_violations": [
+   {
+    "file": "content/entities/カーズガン.md",
+    "lines": [
+     16,
+     51,
+     55,
+     64
+    ],
+    "term": "气人",
+    "supply": [
+     "L1/runs/20261204T0403_l1k5/summaries/カーズガン.json",
+     "L1/runs/20261122T2100_l1en/entities/カーズガン.md"
+    ]
+   }
+  ],
+  "quote_verbatim_nonviolations": [
+   {
+    "file": "content/works/カーズガンの種類と基人のカーズガン.md",
+    "line": 32
+   },
+   {
+    "file": "content/works/紀神設定_2.md",
+    "line": 60
+   }
+  ],
+  "note": "20:39 の供給側正規化再提出に対し 22:16 時点で供給側ファイル無変更（气人 1/3 件残存）・chain job 0＝再提出未実行 2 巡回目。閉判定は 気(U+6C17) 側 grep を使わず必ず U+6C14 を照合。"
+ }
+}
