@@ -430,7 +430,7 @@ def main() -> int:
             # 作者・篇収容索引は完全再生成（旧ページ全掃除後に最新供給源のみ）
             for _d in ("widx_authors", "widx_units"):
                 for _old in (CONTENT / _d).glob("*.md"):
-                    _old.unlink()
+                    _old.unlink(missing_ok=True)  # 並列 publish 競合対策
             for p in sorted((L1 / "runs" / irun / "author_index").glob("*.md")):
                 if p.stem == "index":
                     continue
