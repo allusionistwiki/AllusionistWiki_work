@@ -93,6 +93,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=10**9)
     ap.add_argument("--workers", type=int, default=1)
+    ap.add_argument("--map-file", default="",
+                    help="l1map run の mapped.jsonl。lane=llm の slug のみ対象化")
     args = ap.parse_args()
 
     ts = dt.datetime.now().strftime("%Y%m%dT%H%M")
@@ -108,6 +110,16 @@ def main():
             except Exception:
                 pass
     works = [w for w in load_works(args.limit) if w["slug"] not in done]
+    if args.map_file:
+        want = set()
+        for l in open(args.map_file, encoding="utf-8"):
+            try:
+                r = json.loads(l)
+                if r.get("layer") == "works" and r.get("lane") == "llm":
+                    want.add(r["slug"])
+            except Exception:
+                pass
+        works = [w for w in works if w["slug"] in want]
     print(f"target={len(works)} already_done={len(done)} run={run_dir.name}", flush=True)
     if not works:
         return
