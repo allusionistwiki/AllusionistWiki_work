@@ -643,7 +643,8 @@ def main() -> int:
                                  if d.is_dir() and (d.name.endswith("_l1map")
                                                    or d.name.endswith("_l1rc")
                                                    or d.name.endswith("_l1rcw")
-                                                   or d.name.endswith("_l1rca"))])
+                                                   or d.name.endswith("_l1rca")
+                                                   or d.name.endswith("_l1rct"))])
             _ms_runs0 = sorted([d for d in (L1 / "runs").iterdir()
                                 if d.is_dir() and d.name.endswith("_l1ms")])
             _map_tab, _rc_tab = {}, {}  # slug 単位 / term 単位（entities LLM）
@@ -667,7 +668,8 @@ def main() -> int:
                     if fp0.is_file():
                         for r0 in jl(fp0):
                             lay0 = "works" if d.name.endswith("_l1rcw") else (
-                                "allusion_entities" if d.name.endswith("_l1rca") else "entities")
+                                "allusion_entities" if d.name.endswith("_l1rca") else (
+                                    "topics" if d.name.endswith("_l1rct") else "entities"))
                             # 台帳行は slug（works/allusion）または term（entities）でページに紐付ける
                             _key0 = r0.get("slug") or r0.get("term", "")
                             _rc_tab[(lay0, _key0)] = {
@@ -707,7 +709,8 @@ def main() -> int:
                         n_ap0 += 1
                 return n_ap0
 
-            _ov_n = {"entities": _overlay_layer("entities"), "works": _overlay_layer("works")}
+            _ov_n = {"entities": _overlay_layer("entities"), "works": _overlay_layer("works"),
+                     "topics": _overlay_layer("topics")}
             print("tax overlay applied:", _ov_n, "runs:", len(_tax_runs0))
 
             def _gen_widx_top():
@@ -810,6 +813,42 @@ def main() -> int:
             _gen_widx_top()
         except Exception as _gw_e:
             print("works_index gen skip:", type(_gw_e).__name__, _gw_e)
+
+        def _gen_topicix():
+            # ── topics 二階級索引（topics/index.md を大分類→小分類ツリーへ置換、オーバーレイ後）
+            _tix: dict = {}
+            for _tp2 in (CONTENT / "topics").glob("*.md"):
+                if _tp2.stem == "index":
+                    continue
+                _t2 = _tp2.read_text(encoding="utf-8", errors="replace")
+                _tt = re.search(r'title:\s*"([^"]+)"', _t2)
+                _yt = re.search(r'type:\s*"([^"]+)"', _t2)
+                _st = re.search(r'subtype:\s*"([^"]*)"', _t2)
+                _tix.setdefault(_yt.group(1) if _yt else "未分類", []).append(
+                    ((_st.group(1).strip() if _st else ""),
+                     _tt.group(1) if _tt else _tp2.stem, _tp2.stem))
+            _lines4 = ["---", 'title: "topics 索引（体系版）"', "run: publish", "---", "",
+                       "# 話題索引（topics）", "",
+                       "話題・語句の横断記事（出現 3 以上）の体系索引。大分類→小分類の二階級（TAXONOMY 準拠）。", ""]
+            for _tt4 in sorted(_tix, key=lambda x: (-len(_tix[x]), x)):
+                _its4 = sorted(_tix[_tt4], key=lambda x: (x[0] == "", x[0], x[1]))
+                _subs4: dict = {}
+                for _s4, _t4, _s5 in _its4:
+                    _subs4[_s4 or "未判定"] = _subs4.get(_s4 or "未判定", 0) + 1
+                _nav4 = " ／ ".join(f"{k}（{v}）" for k, v in sorted(_subs4.items(), key=lambda x: (-x[1], x[0])))
+                _lines4.append(f"## {_tt4}（{len(_its4)} 件）")
+                _cur4 = None
+                for _s4, _t4, _s5 in _its4:
+                    if _s4 != _cur4:
+                        _lines4 += [f"### {_s4 or '未判定'}", ""]
+                        _cur4 = _s4
+                    _lines4.append(f"- [[topics/{_s5}|{_t4}]]")
+                _lines4 += [""]
+            (CONTENT / "topics" / "index.md").write_text("\n".join(_lines4), encoding="utf-8")
+        try:
+            _gen_topicix()
+        except Exception as _gt_e:
+            print("topics_index gen skip:", type(_gt_e).__name__, _gt_e)
         for cp in sorted((CONTENT / "works_index").glob("*.md")):
             ct = cp.read_bytes().decode("utf-8", "replace")
             for mo in _re.finditer(r"\[\[works/([^\]|]+)", ct):
