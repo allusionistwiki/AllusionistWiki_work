@@ -93,6 +93,8 @@ def main():
         WM.W_AVLONO: ["言霊","言語魔術","アヴロニア","言理","妖精語","sage","神跡","言海","語霊","魔術","契約"],
         WM.W_MODERN: ["ゆらぎ市","高天原","学園","学校","部活","店","会社","駅","市役所","スーパー","漫画","アニメ","特撮","魔法少女","現実","現代"],
     }
+    # v0.5: TCG/セッション要素マーカー（R8 逆規則用）
+    TCG_MARKERS = ["デッキ","要素","召喚","効果","ダイス","レベル","LV.","シナリオ","実況","ユニット","マスター","手札","捨て札","スキル","カード","戦闘機","TCG","戦術","必殺"]
     def _content_world(seg):
         score = {}
         for w, keys in CONTENT_KEYS.items():
@@ -116,6 +118,16 @@ def main():
                     seg = txt[max(0, i - 200): i + len(t) + 200] if i >= 0 else ""
                     if any(k in seg for k in CONTENT_KEYS):
                         uw = _content_world(seg)
+                # aspect 層 v0.5（逆方向）: 内容系単位の文中で TCG/セッション要素語として
+                # 出現する語（デッキ・要素・召喚・効果・ダイス等）はメタ票に寄せる（R8 逆規則）。
+                # 直近に作中内容語彙がある場合は内容側を維持する。
+                elif uw in (WM.W_KYUTOS, WM.W_AVLONO, WM.W_MODERN):
+                    txt = unit_text_map.get(uid, "")
+                    i = txt.find(t)
+                    seg = txt[max(0, i - 200): i + len(t) + 200] if i >= 0 else ""
+                    near = [k for ks in CONTENT_KEYS.values() for k in ks if k in seg]
+                    if any(k in seg for k in TCG_MARKERS) and len(near) < 2:
+                        uw = WM.W_META
                 wv[uw] += c
             if not wv:
                 continue
