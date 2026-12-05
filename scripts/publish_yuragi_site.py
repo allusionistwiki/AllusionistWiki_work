@@ -392,7 +392,10 @@ def main() -> int:
                 s = s.replace(ch, "")
             return s
         for _ow in (CONTENT / "works").glob("*.md"):
-            _ow.unlink()
+            try:
+                _ow.unlink()
+            except PermissionError:
+                pass
         _wpick: dict = {}
         for _wr in cands:
             for p in sorted((L1 / "runs" / _wr / "works").glob("*.md")):
@@ -666,7 +669,9 @@ def main() -> int:
                     w0 = r0.get("world", "")
                     if d.name.endswith("_l1wl"):
                         if w0 in _wdmod.WORLDS:
-                            _wd_tab[t0] = {"world": w0, "wrun": d.name}
+                            # 新規 run 優先: 古い run の verdict を上書きしない
+                            if t0 not in _wd_tab:
+                                _wd_tab[t0] = {"world": w0, "wrun": d.name}
                     else:
                         if w0 in _wdmod.WORLDS:
                             _wd_tab.setdefault(t0, {"world": w0, "wrun": d.name})

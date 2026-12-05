@@ -55,12 +55,15 @@ def unit_texts(udirs):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--terms-file", default="")
     args = ap.parse_args()
 
     ts = dt.datetime.now().strftime("%Y%m%dT%H%M")
     run_dir = RUNS / f"{ts}_l1wd"
     run_dir.mkdir(parents=True, exist_ok=False)
     terms = entity_terms()
+    if args.terms_file:
+        terms = [l.strip() for l in open(args.terms_file, encoding="utf-8") if l.strip()]
     if args.limit:
         terms = terms[: args.limit]
     print(f"terms={len(terms)} run={run_dir.name}", flush=True)

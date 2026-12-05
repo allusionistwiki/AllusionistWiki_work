@@ -42,23 +42,31 @@ PROMPT = (
     "規則: R1 複数の世界に現れる語は『主目的の』世界へ（設定記述が中心ならその世界、"
     "BBS 行事なら W4）。R2 実在参照は W4。R3 71姉妹・神群・大陸・国家は必ず W1。\n"
     "R4 一般語・記号のみは 判定不能。\n"
+    "R5 高天原学園・高志・綾音・ゆらぎ市機関・特撮パロ（魔法少女きゆら系）は W3。"
+    "言理語りの高天原都市物語（探偵・犯罪係・ニュース）は W2。\n"
+    "R6 語が複数世界で使われる場合、定義・設定記述が存在する側を主目的として選ぶ。\n"
+    "R7 形式（言理の妖精語り・sage・ログ引用）は世界の証拠ではない。内容がゆらぎ市・高天原・学園・現代都市生活なら W3、BBS 行事・実況なら W4 を優先。\n"
+    "R8: TCG・チャット・実況セッション内の語でも、内容が作中世界の固有名詞（登場人物・国家・種族・場所・武具・神格・魔法）なら内容側の世界（キュトス世界/言語魔術世界/現代系）を優先。メタ・コミュニティは創作活動そのもの・セッション概念・参加者・作者側言及のみ。\n"
+    "R8: TCG・チャット・実況セッション内の語でも、内容が作中世界の固有名詞（登場人物・国家・種族・場所・武具・神格・魔法）なら内容側の世界（キュトス世界/言語魔術世界/現代系）を優先。メタ・コミュニティは創作活動そのもの・セッション概念・参加者・作者側言及のみ。\n"
     "出力形式: 1 語 1 行で『語: 世界名 理由15字以内』。世界名は上記 5 択の正確な表記。\n"
 )
 
 
 def parse_line(line):
     line = line.strip().lstrip("0123456789. 、)（(「")
-    if ":" not in line and "：" not in line:
+    # 行内の世界名を位置順で取り、その手前を term とする（「term: 世界名」形式の揺れ対策）
+    hits = [(src_pos, cand) for cand in WORLDS for src_pos in [line.find(cand)] if src_pos >= 0]
+    if not hits:
         return None
-    sep = "：" if "：" in line else ":"
-    term, rest = line.split(sep, 1)
+    pos, w = min(hits)
+    term = line[:pos].rstrip(" :：「」『』\"'")
+    rest = line[pos:]
+    if not term:
+        return None
     term = term.strip().strip("「」『』\"'")
     rest = rest.strip()
-    w = ""
-    for cand in WORLDS:
-        if cand in rest:
-            w = cand
-            break
+    if not term:
+        return None
     return term, w, rest[:80]
 
 
