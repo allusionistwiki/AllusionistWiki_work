@@ -665,7 +665,19 @@ def main() -> int:
                 for _t0, _w0 in _json0.loads(_waudit0.read_text(encoding="utf-8")).items():
                     if _w0 in _wdmod.WORLDS:
                         _wd_tab[_t0] = {"world": _w0, "wrun": "audit"}
-            for d in _wd_runs0:
+            # 二段マージ: (1) LLM 審判 run のみ new-first 先着、(2) 決定論 run で残り補完。
+            for d in [x for x in _wd_runs0 if x.name.endswith("_l1wl")]:
+                fp0 = d / "world.jsonl"
+                if not fp0.is_file():
+                    continue
+                for r0 in jl(fp0):
+                    t0 = r0.get("term", "")
+                    w0 = r0.get("world", "")
+                    if t0 and w0 in _wdmod.WORLDS:
+                        # runs は reverse 済み: 先着=最新 verdict を尊重
+                        if t0 not in _wd_tab:
+                            _wd_tab[t0] = {"world": w0, "wrun": d.name}
+            for d in [x for x in _wd_runs0 if x.name.endswith("_l1wd")]:
                 fp0 = d / "world.jsonl"
                 if not fp0.is_file():
                     continue
@@ -674,21 +686,15 @@ def main() -> int:
                     if not t0:
                         continue
                     w0 = r0.get("world", "")
-                    if d.name.endswith("_l1wl"):
-                        if w0 in _wdmod.WORLDS:
-                            # 新規 run 優先（runs は reverse 済み）: 先着=最新を尊重し古い verdict で上書きしない
-                            if t0 not in _wd_tab:
-                                _wd_tab[t0] = {"world": w0, "wrun": d.name}
-                    elif d.name.endswith("_l1wd"):
-                        if w0 in _wdmod.WORLDS:
-                            _wd_tab.setdefault(t0, {"world": w0, "wrun": d.name})
-                        elif r0.get("lane") == "llm":
-                            for wv0, c0 in sorted(r0.get("world_votes", {}).items(),
-                                                  key=lambda x: -x[1]):
-                                if wv0 in _wdmod.WORLDS and c0 >= 2 and wv0 != _wdmod.W_META:
-                                    _wd_tab.setdefault(
-                                        t0, {"world": wv0, "wrun": d.name})
-                                    break
+                    if w0 in _wdmod.WORLDS:
+                        _wd_tab.setdefault(t0, {"world": w0, "wrun": d.name})
+                    elif r0.get("lane") == "llm":
+                        for wv0, c0 in sorted(r0.get("world_votes", {}).items(),
+                                              key=lambda x: -x[1]):
+                            if wv0 in _wdmod.WORLDS and c0 >= 2 and wv0 != _wdmod.W_META:
+                                _wd_tab.setdefault(
+                                    t0, {"world": wv0, "wrun": d.name})
+                                break
                     else:
                         if w0 in _wdmod.WORLDS:
                             _wd_tab.setdefault(t0, {"world": w0, "wrun": d.name})

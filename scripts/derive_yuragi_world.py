@@ -86,6 +86,19 @@ def main():
 
     out = run_dir / "world.jsonl"
     stamp = dt.datetime.now(dt.timezone.utc).isoformat()
+    # メタ系単位の内容語彙判定用: 単位テキスト（aspect 層 v0.3）
+    unit_text_map = {uid: txt for uid, txt in unit_texts(udirs)}
+    CONTENT_KEYS = {
+        WM.W_KYUTOS: ["パンゲオン","二大祖国","西側","北方","帝国","七十一姉妹","71姉妹","飛来","魔路","神群","ラナ","竜神","ルザナイ","大航海","マレタ","精霊","要素","ケルデラン","天流星","巫女","竜","槍","王国","神殿","神々","紀の","魔剣","召喚","大陸","異界"],
+        WM.W_AVLONO: ["言霊","言語魔術","アヴロニア","言理","妖精語","sage","神跡","言海","語霊","魔術","契約"],
+        WM.W_MODERN: ["ゆらぎ市","高天原","学園","学校","部活","店","会社","駅","市役所","スーパー","漫画","アニメ","特撮","魔法少女","現実","現代"],
+    }
+    def _content_world(seg):
+        score = {}
+        for w, keys in CONTENT_KEYS.items():
+            score[w] = sum(seg.count(k) for k in keys)
+        ws = sorted(score.items(), key=lambda x: -x[1])
+        return ws[0][0] if ws and ws[0][1] >= 2 and ws[0][1] >= 2 * max(ws[1][1], 1) else WM.W_META
     n_map = n_llm = 0
     with out.open("w", encoding="utf-8") as f:
         for t in tl:
@@ -94,7 +107,16 @@ def main():
                 m = WM.UNIT_MAP.get(uid)
                 if not m:
                     continue
-                wv[m[0]] += c
+                uw = m[0]
+                # aspect 層 v0.3: メタ系単位の作中内容票は内容語彙で判定（R8 規則の決定論化）。
+                # 単位内で当該語の前後テキストに内容語彙があれば作中世界側、メタ概念語のみならメタ維持。
+                if uw == WM.W_META:
+                    txt = unit_text_map.get(uid, "")
+                    i = txt.find(t)
+                    seg = txt[max(0, i - 200): i + len(t) + 200] if i >= 0 else ""
+                    if any(k in seg for k in CONTENT_KEYS):
+                        uw = _content_world(seg)
+                wv[uw] += c
             if not wv:
                 continue
             ws = sorted(wv.items(), key=lambda x: -x[1])
