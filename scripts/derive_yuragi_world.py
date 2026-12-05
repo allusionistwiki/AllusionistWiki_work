@@ -101,9 +101,30 @@ def main():
             score[w] = sum(seg.count(k) for k in keys)
         ws = sorted(score.items(), key=lambda x: -x[1])
         return ws[0][0] if ws and ws[0][1] >= 2 and ws[0][1] >= 2 * max(ws[1][1], 1) else WM.W_META
-    n_map = n_llm = 0
+    SENT_ENDS = ["である", "ました", "します", "でした", "です", "した。", "する。", "です。"]
+    def _is_table_line(ln):
+        # 表式行 = TCG 要素/デッキ表の行。長い叙述文（文末形あり）は表式ではない。
+        if len(ln) > 100 and any(se in ln for se in SENT_ENDS):
+            return False
+        return any(k in ln for k in TCG_MARKERS)
+    n_map = n_llm = n_form = 0
     with out.open("w", encoding="utf-8") as f:
         for t in tl:
+            # R12 形態層: 当該語の引用行がすべて表式（要素表行）なら メタ 確定。
+            q_lines = [ln for txt in unit_text_map.values() for ln in txt.splitlines() if t in ln]
+            if q_lines and all(_is_table_line(ln) for ln in q_lines):
+                row = {
+                    "term": t,
+                    "world": WM.W_META,
+                    "world_votes": {},
+                    "lane": "form",
+                    "model": "deterministic-form-r12",
+                    "ts": stamp,
+                }
+                f.write(json.dumps(row, ensure_ascii=False) + "\n")
+                n_form += 1
+                n_map += 1
+                continue
             wv = defaultdict(int)
             for uid, c in votes[t].items():
                 m = WM.UNIT_MAP.get(uid)
