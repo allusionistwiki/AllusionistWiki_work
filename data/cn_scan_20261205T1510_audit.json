@@ -1,0 +1,18 @@
+{
+ "scanned_files": 22031,
+ "cn_total": 0,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 0,
+ "char_counts": {},
+ "top_files": [],
+ "files_with_hits": 0,
+ "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
+ "scanned_at": "2026-12-05 15:07:32",
+ "ts": "2026-12-05 15:11",
+ "method_extra": "yuragi_cn_scan.py（Unihan kSimplifiedVariant minus JP_SHARED 的了叶马乌风飞书东车、引用「」nested/frontmatter/fenced/inline code/HTML/URL/wiki/md-link 除去）",
+ "jobs": "processes.json=[]；全システム python 起動リスト=dashboard/Strata server/garubase/vba_mcp のみ；chain pid31544・publish pid24916 は Win32_Process 不在（OpenProcess 生存は PID 再利用の偽陽性）＝chain/publish 終了",
+ "strata": "127.0.0.1:8080 /health 200・/props 401 auth＝生存（serve/server.py pid12724/27728 稼働）",
+ "git": "site HEAD e061ee623(14:34) 未コミット 15,301（M15,055/D102/??145: works9,092/entities5,523/topics422/entities_map226/works_index34+索引面）、content 最終書込 14:45:38、以後 25 分無書込・無コミット・プロセス無。work HEAD 3189112de、run 1430_l1rcw/1433_l1rca/1434_l1rct/1436_l1rc 全 run.json 完走済（最終 14:36:32）、成果物未コミット温存",
+ "ki_18": "気 18 巡回目: entities/カーズガン.md prose 4（L18/53/57/66＝17 巡回目と同一）、works/紀神設定_2.md:61 原文逐語＝非混入踏襲、供給側 20261204T0403_l1k5/summaries/カーズガン.json 气人 1＝未正規化、増減なし",
+ "verdict": "異常 1 件＝chain 終了後に site publish 出力 15,301 が未コミットで 25 分無進展（final commit 未実行）。CN 混入 0・Strata 正常。background+notify チェーン側へ再提出: site publish 出力の linkfix 2-pass→commit→CI 確認、work run 成果の L1 commit"
+}
