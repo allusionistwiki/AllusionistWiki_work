@@ -739,6 +739,10 @@ def main() -> int:
                     rec2 = _rc_tab.get((layer0, p0.stem))
                     if rec2 is None and mt0:
                         rec2 = _rc_tab.get((layer0, mt0.group(1)))
+                    if rec2 is None:
+                        mt1 = re.search(r'title:\s*"([^"]+)"', a0)
+                        if mt1:
+                            rec2 = _rc_tab.get((layer0, mt1.group(1)))
                     if rec2:
                         rec0 = rec2
                     if not rec0.get("type"):
@@ -765,7 +769,8 @@ def main() -> int:
                 return n_ap0
 
             _ov_n = {"entities": _overlay_layer("entities"), "works": _overlay_layer("works"),
-                     "topics": _overlay_layer("topics")}
+                     "topics": _overlay_layer("topics"),
+                     "allusion_entities": _overlay_layer("allusion_entities")}
             print("tax overlay applied:", _ov_n, "runs:", len(_tax_runs0))
 
             def _gen_widx_top():
@@ -1362,6 +1367,17 @@ def main() -> int:
         # 恒久: AE 面も全面掃除→台帳一元再生成（残留幽霊ページを根絶）
         for _ap in ae.glob("*.md"):
             _ap.unlink()
+        # reclass 台帳（_l1rca run）を生成段階で读み、type は決定論 kind より優先
+        _ae_ledger: dict = {}
+        for _ard in sorted([_d for _d in (L1 / "runs").iterdir()
+                            if _d.is_dir() and _d.name.endswith("_l1rca")]):
+            _arf = _ard / "reclass_v2.jsonl"
+            if _arf.is_file():
+                for _ar in jl(_arf):
+                    _ak = (_ar.get("slug") or _ar.get("term") or "").strip()
+                    _at = (_ar.get("type") or "").strip()
+                    if _ak and _at and _at not in ("未判定", "llm", "解析不能", "非实体"):
+                        _ae_ledger[_ak] = {"type": _at, "subtype": (_ar.get("subtype") or "").strip()}
         used_slugs: dict = {}
         d_multi = {k7: v7 for k7, v7 in ents_q.items() if len(v7["units"]) >= 2}
         d_single = {k7: v7 for k7, v7 in ents_q.items() if len(v7["units"]) == 1}
@@ -1373,6 +1389,9 @@ def main() -> int:
             us7 = sorted(v7["units"].items())
             disp7 = v7["disp"]
             slug7 = _slug7(disp7)
+            _rec7 = _ae_ledger.get(slug7)
+            if _rec7:
+                _new7 = _rec7["type"]
             used_slugs[slug7] = used_slugs.get(slug7, 0) + 1
             if used_slugs[slug7] > 1:
                 slug7 = f"{slug7}_{used_slugs[slug7]}"
@@ -1401,6 +1420,9 @@ def main() -> int:
             us7 = sorted(v7["units"].items())
             disp7 = v7["disp"]
             slug7 = _slug7(disp7)
+            _rec7 = _ae_ledger.get(slug7)
+            if _rec7:
+                _new7 = _rec7["type"]
             used_slugs[slug7] = used_slugs.get(slug7, 0) + 1
             if used_slugs[slug7] > 1:
                 slug7 = f"{slug7}_{used_slugs[slug7]}"
