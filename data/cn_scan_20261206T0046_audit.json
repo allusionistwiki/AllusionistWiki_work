@@ -82,5 +82,11 @@
   "③生成 prose の CN 混入（掲載文脈 記述投稿 line 10 件・allusion_entities 创作 3 件・万事変身 处于・マグドール他 别名 3 件）を供給側正規化。jp_fix は 创→(除去) で意味欠落を作るため生成側プロンプト側で抑制",
   "④气(U+6C14) 供給側 气人→気人 正規化（15 巡回未実行）→ publish 再生成 → site 全面 U+6C14 grep 0 で閉判定（判定は必ず U+6C14 を照合）",
   "⑤audit 系コミットは毎回 push まで（本巡回で実施）"
- ]
+ ],
+ "supply_root_identified": {
+  "path": "work/yuragi/L1/runs/20261121T0743_l1works/works/",
+  "files_with_lei": 6453,
+  "lei_hits": 6456,
+  "note": "works meta 行『／ 类型: 設定文 ／』のラベル字が供給側に恒久保存。publish は写すだけで、CN 安全網は publish 終端のみ＝後続生成ステップが安全網後に同じ供給を再通過させる。恒久解＝publish 側の works meta 生成（ラベル字）を 類型 に、または全生成ステップの最終段に jp_fix を再適用"
+ }
 }
