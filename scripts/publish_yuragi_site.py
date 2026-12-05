@@ -193,8 +193,7 @@ def main() -> int:
                     _cand.setdefault(nm, (fld, slug))
         for nm in sorted(_cand, key=len, reverse=True):
             fld, slug = _cand[nm]
-            _pat = _re.compile(r"(?<!\[\[[^\]]{0,300}?)\b" + _re.escape(nm) + r"\b")
-            # 直前が wikilink 途中でない = プレーン地の文の出現のみ
+            # 直前が wikilink 途中でない = プレーン地の文の出現のみ（手続判定・可変長 lookbehind 不使用）
             pos = out.find(nm)
             while pos != -1:
                 pre = out[max(0, pos - 300):pos]
