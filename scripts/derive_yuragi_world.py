@@ -112,7 +112,9 @@ def main():
         for t in tl:
             # R12 形態層: 当該語の引用行がすべて表式（要素表行）なら メタ 確定。
             q_lines = [ln for txt in unit_text_map.values() for ln in txt.splitlines() if t in ln]
-            if q_lines and all(_is_table_line(ln) for ln in q_lines):
+            # R12.1: 表式行内作中 content key がある場合は作中語の表引用 → form 発火させない
+            _all_keys = [k for ks in CONTENT_KEYS.values() for k in ks]
+            if q_lines and all(_is_table_line(ln) and not any(k in ln for k in _all_keys) for ln in q_lines):
                 row = {
                     "term": t,
                     "world": WM.W_META,
