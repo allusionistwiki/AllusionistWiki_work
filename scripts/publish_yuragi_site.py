@@ -644,7 +644,17 @@ def main() -> int:
                                                    or d.name.endswith("_l1rc")
                                                    or d.name.endswith("_l1rcw")
                                                    or d.name.endswith("_l1rca"))])
+            _ms_runs0 = sorted([d for d in (L1 / "runs").iterdir()
+                                if d.is_dir() and d.name.endswith("_l1ms")])
             _map_tab, _rc_tab = {}, {}  # slug 単位 / term 単位（entities LLM）
+            _ms_tab = {}  # term → merge_candidate 提案（表記ゆれ機械検出）
+            for d in _ms_runs0:
+                fp0 = d / "candidates.jsonl"
+                if fp0.is_file():
+                    for r0 in jl(fp0):
+                        cands0 = [c for c in r0.get("candidates", []) if c]
+                        if cands0:
+                            _ms_tab[r0["term"]] = "、".join(cands0[:3])
             for d in _tax_runs0:
                 fp0 = d / "mapped.jsonl"
                 if fp0.is_file():
@@ -662,7 +672,9 @@ def main() -> int:
                             _key0 = r0.get("slug") or r0.get("term", "")
                             _rc_tab[(lay0, _key0)] = {
                                 "type": r0.get("type", ""), "subtype": r0.get("subtype", ""),
-                                "aspect_of": r0.get("aspect_of", ""), "tax_run": d.name}
+                                "aspect_of": r0.get("aspect_of", ""),
+                                "merge_candidate": r0.get("merge_candidate", ""),
+                                "tax_run": d.name}
 
             def _overlay_layer(layer0: str):
                 n_ap0 = 0
