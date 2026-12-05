@@ -651,6 +651,7 @@ def main() -> int:
             _wd_runs0 = sorted([d for d in (L1 / "runs").iterdir()
                                 if d.is_dir() and (d.name.endswith("_l1wd")
                                                   or d.name.endswith("_l1wl"))])
+            _wd_runs0.reverse()  # 新規 run 優先（v0.2 台修正の再派生が旧を駆逐）
             _map_tab, _rc_tab = {}, {}  # slug 単位 / term 単位（entities LLM）
             _ms_tab = {}  # term → merge_candidate 提案（表記ゆれ機械検出）
             _wd_tab = {}  # term → 世界観（第二軸: 決定論票 → LLM → 票多数フォールバック）
@@ -939,17 +940,21 @@ def main() -> int:
                     if _cur0:
                         _pages0.append(_cur0)
                     _pp = len(_pages0)
+                    _purls = []
                     for _i0, _blk in enumerate(_pages0):
                         _fn0 = _slug0 if _pp == 1 else f"{_slug0}_{_i0 + 1}"
-                        _hdr0 = ["---", f'title: "世界観 { _w0 }（{_i0 + 1}/{_pp}）"' if _pp > 1
+                        _hdr0 = ["---", f'title: "{ _w0 }（{_i0 + 1}/{_pp}）"' if _pp > 1
                                  else f'title: "世界観 {_w0}"', "run: publish", "---", "",
                                  f"# 世界観: {_w0}（{len(_its)} 件）", "",
                                  _wdmod.WORLD_DESC.get(_w0, ""), ""]
                         if _pp > 1:
                             _hdr0.append(f"- 索引: [[worlds/index|世界観索引]]")
                         (_wd_dir / f"{_fn0}.md").write_text("\n".join(_hdr0 + _blk), encoding="utf-8")
-                    _L.append(f"- 一覧ページ: [[worlds/{_slug0}|{_w0} 一覧]]" +
-                              (f"（{_pp} ページ）" if _pp > 1 else ""))
+                        _purls.append(f"[[worlds/{_fn0}|{_w0} {_i0 + 1}/{_pp}]]")
+                    if _pp == 1:
+                        _L.append(f"- 一覧ページ: [[worlds/{_slug0}|{_w0} 一覧]]")
+                    else:
+                        _L.append(f"- 一覧ページ（{_pp} 分割）: " + " ／ ".join(_purls))
                 _L.append("")
             (_wd_dir / "index.md").write_text("\n".join(_L), encoding="utf-8")
         try:
