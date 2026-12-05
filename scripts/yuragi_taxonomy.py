@@ -81,6 +81,14 @@ AL_MAP = {
 }
 
 
+# topics 層（§4）— classify_yuragi_topics_v2.py と同一の正
+TOPIC_MAJORS = {
+    "出来事": ["戦争・争い", "事件", "儀式・祭り"],
+    "仕組み": ["技術・魔法", "制度", "社会", "経済"],
+    "人物・存在": ["個人", "集団", "種族"],
+    "世界観": ["宇宙・世界構造", "概念・思想"],
+    "企画・活動": ["活動", "祭・催し"],
+}
 def normalize_label(layer: str, major: str, sub: str):
     """非正規ラベルの機械修復: 省略形を正式ラベルへ（完全一致でなければ prefix 解決）。"""
     majors = {"entities": ENT_MAJORS, "works": WORK_MAJORS, "allusion_entities": AL_MAJORS,
