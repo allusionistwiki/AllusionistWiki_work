@@ -37,6 +37,8 @@ def taxonomy_prompt():
         "- 脚本=台本・劇形式。劇中作品文=物語世界の中に存在する創作物の文面（劇中 T カード文・劇中書物・劇中歌）。\n"
         "- メタ・議論=企画提案・システム考察・運営告知・販促募集・FAQ・随筆（作品世界の外の記述）。\n"
         "- 混合型は本文主体の形で。迷うなら内容に最も近い小分類、不可なら小分類=未判定。\n"
+        "R9 実在の作品・ネット企画（実在ゲーム/実在放送/実在イベント参照）は メタ・議論。作中世界内の創作物のみ 劇中作品文・伝承・記録。\n"
+        "type・小分類は提示済み列挙と逐語一致（区切り省略・略称禁止）。\n"
         "出力規定: 1 行 1 作品、`slug: 大分類/小分類|短メモ` 形式。余文・番号禁止。"
     )
     return "\n".join(lines)
@@ -95,6 +97,7 @@ def main():
     ap.add_argument("--workers", type=int, default=1)
     ap.add_argument("--map-file", default="",
                     help="l1map run の mapped.jsonl。lane=llm の slug のみ対象化")
+    ap.add_argument("--slug-file", default="", help="1スラグ1行。指定時はその slug のみ対象（repair レーン）")
     args = ap.parse_args()
 
     ts = dt.datetime.now().strftime("%Y%m%dT%H%M")
@@ -120,6 +123,9 @@ def main():
             except Exception:
                 pass
         works = [w for w in works if w["slug"] in want]
+    if args.slug_file:
+        want2 = {l.strip() for l in open(args.slug_file, encoding="utf-8") if l.strip()}
+        works = [w for w in works if w["slug"] in want2]
     print(f"target={len(works)} already_done={len(done)} run={run_dir.name}", flush=True)
     if not works:
         return
@@ -138,7 +144,7 @@ def main():
                     if rec is None:
                         rec = {"slug": w["slug"], "type": "解析不能", "subtype": "", "note": "no-line"}
                     rec.update({"model": CFG["model"], "ts": dt.datetime.now().isoformat(),
-                                "spec": "TAXONOMY.md v0.1"})
+                                "spec": "TAXONOMY.md v0.4"})
                     f.write(json.dumps(rec, ensure_ascii=False) + "\n")
                     n_ok += 1
             print(f"batch {b[0]['slug']}..{b[-1]['slug']} ok={len(res)}/{len(b)}", flush=True)
@@ -149,7 +155,7 @@ def main():
     (run_dir / "reclass_v2.jsonl").write_text(prog.read_text(encoding="utf-8"), encoding="utf-8")
     (run_dir / "run.json").write_text(json.dumps({
         "run_id": run_dir.name, "kind": "reclass-works-v2",
-        "spec": "work/yuragi/TAXONOMY.md v0.1",
+        "spec": "work/yuragi/TAXONOMY.md v0.4",
         "derived_from": "content/works frontmatter（publish 供給の写し・原文逐語欄使用）",
         "model": CFG["model"], "params": {"limit": args.limit, "batch": 8, "workers": args.workers},
         "items": n_ok, "started": ts,

@@ -13,11 +13,11 @@ ENT_MAJORS = {
     "場所": ["宇宙・世界・次元", "地域・領土", "集落・都市", "建造物・施設", "天体"],
     "物品": ["武器", "武具・衣装・装飾", "魔道具・遺物・機器", "消耗品・食物", "通貨・証", "乗り物"],
     "技・能力・方法": ["魔法・呪文", "武術・剣技", "能力・性質", "スキル・ゲーム機構", "技術・工法"],
-    "現象・出来事": ["事件", "戦争・動乱", "災害・怪異", "儀礼・祭事"],
+    "現象・出来事": ["事件", "戦争・動乱", "災害・怪異", "儀礼・祭事", "時代"],
     "概念・思想": ["世界構造", "法則・原理", "価値・情念", "固有名詞化用語"],
-    "言語": ["言語・文字", "造語体系"],
+    "言語": ["言語・文字", "造語体系", "比喩表現"],
     "作中作品": ["書物・文献", "遊戯・カード", "音楽・歌", "映像・記録媒体"],
-    "メタ・外界": ["第四wall 存在", "参加者活動", "系そのもの"],
+    "メタ・外界": ["第四wall 存在", "参加者活動", "系そのもの", "実作・現実参照"],
 }
 
 # works 層（§2）
@@ -81,9 +81,37 @@ AL_MAP = {
 }
 
 
+def normalize_label(layer: str, major: str, sub: str):
+    """非正規ラベルの機械修復: 省略形を正式ラベルへ（完全一致でなければ prefix 解決）。"""
+    majors = {"entities": ENT_MAJORS, "works": WORK_MAJORS, "allusion_entities": AL_MAJORS,
+              "topics": TOPIC_MAJORS}.get(layer, {})
+    for m in majors:
+        if major == m:
+            mj = m
+            break
+    else:
+        cands0 = [m for m in majors if m.startswith(major) or major.startswith(m)]
+        if len(cands0) == 1:
+            mj = cands0[0]
+        elif major == "技・能力":
+            mj = "技・能力・方法"
+        elif major == "メタ":
+            mj = "メタ・議論" if layer == "works" else "メタ・外界"
+        else:
+            return major, sub, "major"
+    subs = majors[mj]
+    if sub in subs:
+        return mj, sub, None
+    cands = [s for s in subs if s.startswith(sub) or sub.startswith(s)]
+    if len(cands) == 1:
+        return mj, cands[0], None
+    if not sub:
+        return mj, "", None
+    return mj, sub, "sub"
+
 def validate(layer: str, major: str, sub: str) -> tuple[bool, str]:
     """層別妥当性検査。(ok, reason)。major='' は llm 行（要再判定）。"""
-    majors = {"entities": ENT_MAJORS, "works": WORK_MAJORS, "allusion_entities": AL_MAJORS}[layer]
+    majors = {"entities": ENT_MAJORS, "works": WORK_MAJORS, "allusion_entities": AL_MAJORS, "topics": TOPIC_MAJORS}[layer]
     if major in ("非实体", "解析不能"):
         return True, ""
     if major not in majors:

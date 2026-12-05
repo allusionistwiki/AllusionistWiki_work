@@ -56,6 +56,11 @@ def taxonomy_prompt():
         "R6 表記ゆれ（長音・中点・カナ差異）で同一実体の別名義があれば統合候補に必須記録。\n"
         "R7 果実・植物・菌の記述は 種族・生物/動植物・微生物。\n"
         "R8 騎士団・組合・教団など組織として結成された集団は 組織・勢力 の対応小分類（集団愛称は神群・姉妹・一族・民等の系内存在の呼称群に限定）。\n"
+        "R9 実在の作品・組織・賞・時代・実在人物（BBS 参加者・ネット名義を含む）は メタ・外界（小分類 実作・現実参照／参加者活動）。作中世界で制作された創作物のみ 作中作品。\n"
+        "R10 語が一般名詞としてのみ使われている場合は 未判定（非实体）とし無理に分類しない。多義語は注記と同一の物を分類結果にも反映する（表記ゆれ・別名がある場合は merge_candidate に列挙）。\n"
+        "R11 時代・期・時代区分は 現象・出来事 の小分類（時代）。場所ではない。\n"
+        "R12 国・王国・帝国・連邦は 組織・勢力/国家・王朝・政府。領域・地理として語られる場合のみ 場所。メタファー表現・詩的フレーズは 言語/比喩表現。\n"
+        "type と subtype は提示済み列挙リストの文字列と逐語一致で出力（区切り・略称禁止）。\n"
         "- 人物の愛剣・固有技・称号は aspect_of に親の語。\n"
         "- 一般名詞で記述内容が世界固有化されていない語・実在のみの語は 大分類=非实体。\n"
         "- 小分類は上記リストから 1 つ。迷うなら最も狭い方、どうしても不可なら小分類=未判定。\n"
@@ -65,13 +70,13 @@ def taxonomy_prompt():
     return "\n".join(lines)
 
 
-def load_unclassified(limit, min_count):
+def load_unclassified(limit, min_count, all_mode=False):
     terms = []
     for p in CONTENT.glob("entities/*.md"):
         if p.stem == "index":
             continue
         head = p.read_bytes()[:1200].decode("utf-8", "replace")
-        if 'type: "作中実体"' not in head:
+        if not all_mode and 'type: "作中実体"' not in head:
             continue
         import re
         tm = re.search(r'term: "([^"]+)"', head)
@@ -132,6 +137,7 @@ def main():
     ap.add_argument("--limit", type=int, default=100)
     ap.add_argument("--terms-file", default="", help="1語1行の語リスト（指定時は対象選択を置き換え）")
     ap.add_argument("--min-count", type=int, default=1)
+    ap.add_argument("--all", action="store_true", help="現 type によらず対象化（再判定レーン）")
     ap.add_argument("--workers", type=int, default=1)
     args = ap.parse_args()
 
@@ -149,7 +155,7 @@ def main():
             except Exception:
                 pass
 
-    terms = [t for t in load_unclassified(args.limit, args.min_count) if t["term"] not in done]
+    terms = [t for t in load_unclassified(args.limit, args.min_count, args.all) if t["term"] not in done]
     if args.terms_file:
         ft = [l.strip() for l in open(args.terms_file, encoding="utf-8") if l.strip()]
         terms = [t for t in terms if t["term"] in ft]
@@ -176,7 +182,7 @@ def main():
                                 "note": "no-line"}
                     rec.update({"count": t["count"], "model": CFG["model"],
                                 "ts": dt.datetime.now().isoformat(),
-                                "spec": "TAXONOMY.md v0.2"})
+                                "spec": "TAXONOMY.md v0.4"})
                     f.write(json.dumps(rec, ensure_ascii=False) + "\n")
                     n_ok += 1
             print(f"batch {b[0]['term']}..{b[-1]['term']} ok={len(res)}/{len(b)}", flush=True)

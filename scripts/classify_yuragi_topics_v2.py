@@ -26,6 +26,8 @@ def prompt_batch(items):
              "小分類の参考: 出来事=[戦争・争い, 事件, 儀式・祭り] 仕組み=[技術・魔法, 制度, 社会, 経済] "
              "人物・存在=[個人, 集団, 種族] 世界観=[宇宙・世界構造, 概念・思想] 企画・活動=[活動, 祭・催し]",
              "判定: 話題の中心が『起こったこと』=出来事、『その仕組み・技術・制度』=仕組み、"
+             "R11 時代・時代区分の話題は 出来事（時代）。雑談・指示語・一般語のみの語は 未判定（分類対象外）で構わない。\n",
+             "大分類・小分類は提示済み列挙と逐語一致（略称禁止）。",
              "『特定の人物・集団そのもの』=人物・存在、『世界の作り・根本概念』=世界観、"
              "『作中内外の営み（運動・コンテスト）』=企画・活動。不可なら 大分類=未判定。\n",
              "出力規定: 1 行 1 対象、`slug: 大分類/小分類|短メモ` 形式。余文禁止。",
@@ -35,7 +37,7 @@ def prompt_batch(items):
     return "\n".join(lines)
 
 
-def load_topics(limit):
+def load_topics(limit, all_mode=False):
     out = []
     for p in sorted((CONTENT / "topics").glob("*.md")):
         if p.stem == "index":
@@ -43,7 +45,7 @@ def load_topics(limit):
         t = p.read_text(encoding="utf-8", errors="replace")
         tm = re.search(r'title:\s*"([^"]+)"', t)
         ty = re.search(r'type:\s*"([^"]+)"', t)
-        if ty and ty.group(1) in TOPIC_MAJORS:
+        if not all_mode and ty and ty.group(1) in TOPIC_MAJORS:
             continue
         body = t[t.rfind("#"):] if "#" in t else t
         out.append({"slug": p.stem, "title": tm.group(1) if tm else p.stem,
@@ -57,6 +59,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=500)
     ap.add_argument("--batch", type=int, default=6)
+    ap.add_argument("--slug-file", default="", help="1スラグ1行（repair レーン）")
+    ap.add_argument("--all", action="store_true", help="新体系済みも再対象化")
     args = ap.parse_args()
     ts = dt.datetime.now().strftime("%Y%m%dT%H%M")
     run = L1 / "runs" / f"{ts}_l1rct"
@@ -70,7 +74,10 @@ def main():
                 done.add(json.loads(l)["slug"])
             except Exception:
                 pass
-    targets = [t for t in load_topics(args.limit) if t["slug"] not in done]
+    targets = [t for t in load_topics(args.limit, args.all) if t["slug"] not in done]
+    if args.slug_file:
+        want2 = {l.strip() for l in open(args.slug_file, encoding="utf-8") if l.strip()}
+        targets = [t for t in load_topics(args.limit, True) if t["slug"] in want2]
     print(f"target={len(targets)} already_done={len(done)} run={run.name}", flush=True)
     batches = [targets[i:i + args.batch] for i in range(0, len(targets), args.batch)]
     for bi, b in enumerate(batches):
@@ -102,7 +109,7 @@ def main():
         for it in b:
             typ, sub, note = got.get(it["slug"], ("未判定", "", "no-line"))
             rec = {"slug": it["slug"], "type": typ, "subtype": sub, "note": note,
-                   "model": CFG["model"], "ts": stamp, "spec": "TAXONOMY.md v0.2 §4"}
+                   "model": CFG["model"], "ts": stamp, "spec": "TAXONOMY.md v0.4 §4"}
             with out_file.open("a", encoding="utf-8") as f:
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
             with prog.open("a", encoding="utf-8") as f:
