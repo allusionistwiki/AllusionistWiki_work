@@ -59,6 +59,10 @@ python scripts/extract_yuragi_allusions.py --uids <uids...> --run-dir <run_dir> 
   決定論 map run 20261205T1121_l1map（18,402 行・mapped 11,204/llm 7,198）・publish 二階級索引オーバーレイ実装。
   entities pilot v0.1 run 20261205T1132_l1rc（100 語）全件実読監査: 大分類誤 3/100・小分類誤 17・
   表記ゆれ候補漏 3・多義注記漏 約10 → 規則 R1-R7 改修（TAXONOMY §1.1 v0.2）。v0.2 re-pilot 起動中。
+  - 2026-12-05（続）: v0.2 pilot 100 語全件実読 → 大分類誤 0（100%）、小分類 5 微差（四十四騎士→組織系、言語魔術師→集団愛称系、紀納豆→物品食品系 等）→ R8 追加。
+  publish に allusion AL_MAP 適用・deterministic map 拡張（works 8,399 mapped / allusion 2,404 mapped、run 20261205T1250_l1mapa）・merge_scan（表記ゆれ 26 組機械検出 run 20261205T1158_l1ms）追加。
+  publish 実行（tax overlay entities 489/works 8,398 適用・二階級索引生成）→ YuragiWiki content+site commit 7f5675475 push 済み。
+  - 2026-12-05 13:00: 体系分類直列チェーン起動（entities 全件 5,175 → works 曖昧 728 → allusion 約1,130 → topics 429、推定 10-13h、run_chain スクリプト）。publish 側は topics オーバーレイ＋二階級 topics 索引生成まで実装済み。チェーン完了後に publish 再実行 → 全層二階級で公開 → 400 件サンプリング監査（99% 閾値）。
 - 2026-11-22 22:00 台帳生成・b1 起動・ウォッチ cron 登録。
 - 2026-11-22 b1 完了（20 篇 44 件・fails 0）・全件実読監査: keep 42・drop 2（T117 バッファロー/桃太郎＝usage 自白穴）。gate 過剰抑制 1（T044 魔法少女＝ジャンル名）→ EXPLICIT に「ジャンル」追加＋自白検出 `原文に明示…ない` 正则追加（v0.7）。b2 起動（20261123T0100・510 投稿）。
 - 2026-11-23 b2 完了（78 件）全件実読: 裁定 drop 9（自白 TRPG×3・ノア解釈・Iカップ・職業分類・ライオン・イスラム語捏造・中南亜）。gate 過剰抑制 4（共産主義/ディラックの海/ポジトロン/バハムート＝FICTION が EXPLICIT 語で回収）→ FICTION ゲートに EXPLICIT 例外追加・gate_drops 記録を全文化（v0.8）。b3 起動（926 投稿）。回収: b3 完了後に YJ-T036 単篇再生成（同一 run_dir 上書き・約 20 分）。
