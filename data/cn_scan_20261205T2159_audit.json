@@ -1,0 +1,26 @@
+{
+ "audit": "yuragi 常時監査",
+ "ts": "2026-12-05T21:59:45",
+ "cn_scan": {
+  "scanned_files": 22045,
+  "cn_total": 0,
+  "cn_strict_total": 0,
+  "non_jis_rare_total": 0,
+  "files_with_hits": 0,
+  "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
+  "scanned_at": "2026-12-05 21:59:12"
+ },
+ "prev_anomalies_resolution": {
+  "21:15 works 类型再混入 6,458": "解消（正規ゲート 0/22,045、chain が pub_v07d〜v10 全経路完走・site HEAD=origin 19319a7c6）",
+  "21:15 site 未コミット 17,681": "解消（porcelain 0・push 済 0/0）",
+  "21:15 run 20261205T2109 dir 空": "解消（l1wl 2139・l1rca 2152 が progress 更新継続＝稼働正常）"
+ },
+ "processes": "awiki2 5 件＝稼働チェーン（world_llm_r8/topics_v04fix ポーラ 2 件 Alive・classify world/allusion 直列 2 件 Alive・site commit 1 件）。progress.jsonl 21:58:14/21:58:21 更新＝停滞なし",
+ "strata": "health 200（127.0.0.1:8080 稼働）",
+ "git": {
+  "site": "porcelain 0 HEAD=origin/main 19319a7c6 0/0",
+  "work": "porcelain 4＝稼働 run の progress/world/reclass（追加専用・正規）HEAD=origin/main 393d094bc 0/0"
+ },
+ "ki_list": "U+6C14 6 箇所＝entities/カーズガン.md prose 4（L19/L54/L58/L67・再生成で行数移動、実違反存続）+ works 2 篇 blockquote（原文逐語＝非混入）。増減なし。正規ゲート 0（cp932 圏内）",
+ "verdict": "サイト側 CN・git clean。稼働チェーン進行中＝異常なし。气 供給側正規化は継続追跡（chain 稼働中のため割愛）"
+}
