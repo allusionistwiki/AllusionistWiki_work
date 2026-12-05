@@ -1,0 +1,24 @@
+{
+ "run_id": "20261205T1121_l1map",
+ "kind": "reclass-map-deterministic",
+ "spec": "work/yuragi/TAXONOMY.md v0.1 §6",
+ "source": "content/ frontmatter・本文分類ラベル（読み取りのみ・無改変）",
+ "params": {
+  "tables": "ENT_MAP/WORK_MAP/AL_MAP"
+ },
+ "stats": {
+  "entities": {
+   "mapped": 388,
+   "llm": 5355
+  },
+  "works": {
+   "mapped": 8398,
+   "llm": 728
+  },
+  "allusion_entities": {
+   "mapped": 2418,
+   "llm": 1115
+  }
+ },
+ "next": "llm 行を classify_yuragi_entities_v2 系レーンで消化（pilot 収束後）"
+}
