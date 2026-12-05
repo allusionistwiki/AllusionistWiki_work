@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_yuragi_l1_gen import call_llm, jl, unit_dirs, term_context, CFG  # noqa: E402
+from build_yuragi_l1_gen import call_llm, jl, l0_paths, unit_dirs, term_context, CFG  # noqa: E402
 
 CONTENT = Path(r"C:/Users/d5dx/Downloads/Code/YuragiWiki/content")
 L1 = Path(r"C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi/L1")
@@ -144,7 +144,8 @@ def main():
     print(f"target={len(terms)} already_done={len(done)} run={run_dir.name}", flush=True)
     if not terms:
         return
-    udirs = unit_dirs()
+    latest, _sdir = l0_paths()
+    udirs = unit_dirs(latest)
     prompt_head = taxonomy_prompt()
     batches = [terms[i:i + 8] for i in range(0, len(terms), 8)]
     lock = threading.Lock()

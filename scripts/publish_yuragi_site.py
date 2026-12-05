@@ -12,6 +12,9 @@ import sys
 from pathlib import Path
 import unicodedata as _udx
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import yuragi_taxonomy as _txmod  # 分類表の単一の正（TAXONOMY.md v0.1）
+
 WORK = Path(__file__).resolve().parents[1]
 L1 = WORK / "work" / "yuragi" / "L1"
 L0 = WORK / "work" / "yuragi" / "L0"
@@ -170,6 +173,36 @@ def main() -> int:
                 return f"[投稿{n}]({pl})" if pl else mo.group(0)
             body = re.sub(r"投稿(\d+)", rep3, body)
         return body
+
+    def _linkify_summary(text: str, page_text: str) -> str:
+        out = text
+        # ① 篇参照 linkify（units ページ実在確認必須）
+        def _rep_unit(m):
+            uid = m.group(0)
+            if (CONTENT / "units" / (uid + ".md")).is_file():
+                return f"[[units/{uid}|{uid}]]"
+            return uid
+        out = _re.sub(r"YJ-[A-Z]?\d{3,}", _rep_unit, out)
+        # ② ページ本文（概要以外）の wikilink 対象名を集め、概要地の文の初出 1 回を linkify
+        _cand: dict = {}
+        body_wo = page_text.replace(out, "", 1)
+        for m in _re.finditer(r"\[\[(entities|allusion_entities)/([^\]|]+)(?:\|([^\]]+))?\]\]", body_wo):
+            fld, slug, disp = m.group(1), m.group(2), m.group(3)
+            for nm in {slug, (disp or "").strip()}:
+                if nm and len(nm) >= 2 and (CONTENT / fld / (slug + ".md")).is_file():
+                    _cand.setdefault(nm, (fld, slug))
+        for nm in sorted(_cand, key=len, reverse=True):
+            fld, slug = _cand[nm]
+            _pat = _re.compile(r"(?<!\[\[[^\]]{0,300}?)\b" + _re.escape(nm) + r"\b")
+            # 直前が wikilink 途中でない = プレーン地の文の出現のみ
+            pos = out.find(nm)
+            while pos != -1:
+                pre = out[max(0, pos - 300):pos]
+                if not _re.search(r"\[\[[^\]]*$", pre):
+                    out = out[:pos] + f"[[{fld}/{slug}|{nm}]]" + out[pos + len(nm):]
+                    break
+                pos = out.find(nm, pos + 1)
+        return out
 
     def emit(md: Path, dest: Path, title: str, extra_fm: dict, uid: str | None = None):
         txt = md.read_bytes().decode("utf-8", "replace")
@@ -378,35 +411,9 @@ def main() -> int:
             wentries.append((tm.group(1) if tm else p.stem,
                               am.group(1) if am else "",
                               ym.group(1) if ym else ""))
-        # 索引は完全再生成: site 全件走査の最新 index 供給 run のみ採用（旧ページ全掃除）
-        for _oldix in (CONTENT / "works_index").glob("*.md"):
-            _oldix.unlink()
-        for _ix_run in reversed(cands):
-            _id = L1 / "runs" / _ix_run / "index"
-            if not _id.is_dir():
-                continue
-            for p in sorted(_id.glob("*.md")):
-                tm = re.search(r'title:\s*"([^"]+)"', p.read_bytes().decode("utf-8", "replace"))
-                emit(p, CONTENT / "works_index" / p.name, tm.group(1) if tm else p.stem,
-                     {"link_audit": _ix_run})
-            break
+        # works_index/works_top の二階級索引は Taxonomy オーバーレイ適用後に publish 内で生成する
+        # （→ 下部 "tax overlay" セクション。供給 run 方式は退役、works ページ frontmatter が正）
         top = CONTENT / "works_top.md"
-        idx_lines = ["---", 'title: "創作索引（トップ）"', "run: publish", "---", "",
-                     "# 創作記述索引", "",
-                     "BBS 各スレッドに散在する創作的記述（詩・短編・設定文・劇中作品文等）の横断索引。",
-                     "各作品ページには収録投稿の原文全文と投稿単位 permalink が付いています。", ""]
-        seen_t = []
-        for p in sorted((CONTENT / "works_index").glob("*.md")):
-            tm = re.search(r'title:\s*"([^"]+)"', p.read_bytes().decode("utf-8", "replace"))
-            if tm and tm.group(1) not in seen_t:
-                seen_t.append(tm.group(1))
-                idx_lines.append(f"- [[works_index/{p.stem}|{tm.group(1)}]]")
-        idx_lines.append(
-            "- [[widx_authors|作者索引]] — 掲載作品数順の作者別創作索引\n"
-            "- [[widx_units|篇収容索引]] — 篇別の掲載創作一覧")
-        idx_lines.append("")
-        idx_lines.append(f"（作品ページ {len(wentries)}・収録創作群 7,621）")
-        top.write_bytes("\n".join(idx_lines).encode("utf-8"))
         # works/ フォルダノート
         (CONTENT / "works" / "index.md").write_bytes(("\n".join(
             ["---", 'title: "作品ページ（トップ）"', "run: publish", "---", "",
@@ -507,6 +514,7 @@ def main() -> int:
                         _kp = CONTENT / "entities" / p.name
                         _kt = _kp.read_text(encoding="utf-8")
                         if "## 概要" not in _kt:
+                            _ks = _linkify_summary(_ks, _kt)
                             _h1 = _kt.find("\n## ")
                             if _h1 > 0:
                                 _kt = _kt[:_h1] + "\n## 概要\n\n" + _ks + _kt[_h1:]
@@ -617,6 +625,134 @@ def main() -> int:
             "抽出は二系統（allusion 側＝実世界参照／作中側＝創作物）で漏れを防ぐ。統合は候補提示まで、実統合は全話使用状況確認を要する。",
             "",
         ]
+        # ── Taxonomy v2 オーバーレイ（TAXONOMY.md §5）: frontmatter type/subtype/aspect_of/tax_run を
+        #    台帳 run（*_l1map 決定論 + *_l1rc LLM 判定、後の run が優先）から決定論で適用。
+        #    ページは publish 毎に供給 run から再生成されるためオーバーレイも毎 publish で再適用（冪等）。
+        try:
+            def _fm_set(txt0: str, key0: str, val0: str) -> str:
+                val0 = str(val0).replace('"', "'")
+                pat0 = re.compile(rf'^{key0}:.*$', re.M)
+                head0 = txt0[:2500]
+                if pat0.search(head0):
+                    return pat0.sub(f'{key0}: "{val0}"', txt0, count=1)
+                mm0 = re.match("^---" + chr(92) + "r?" + chr(92) + "n", txt0)
+                if not mm0:
+                    return txt0
+                return txt0[:mm0.end()] + f'{key0}: "{val0}"\n' + txt0[mm0.end():]
+
+            _tax_runs0 = sorted([d for d in (L1 / "runs").iterdir()
+                                 if d.is_dir() and (d.name.endswith("_l1map")
+                                                   or d.name.endswith("_l1rc")
+                                                   or d.name.endswith("_l1rcw")
+                                                   or d.name.endswith("_l1rca"))])
+            _map_tab, _rc_tab = {}, {}  # slug 単位 / term 単位（entities LLM）
+            for d in _tax_runs0:
+                fp0 = d / "mapped.jsonl"
+                if fp0.is_file():
+                    for r0 in jl(fp0):
+                        if r0.get("lane") == "mapped" and r0.get("type"):
+                            _map_tab[(r0["layer"], r0["slug"])] = {
+                                "type": r0["type"], "subtype": "", "aspect_of": "", "tax_run": d.name}
+                for fn0 in ("reclass_v2.jsonl",):
+                    fp0 = d / fn0
+                    if fp0.is_file():
+                        for r0 in jl(fp0):
+                            lay0 = "works" if d.name.endswith("_l1rcw") else (
+                                "allusion_entities" if d.name.endswith("_l1rca") else "entities")
+                            # 台帳行は slug（works/allusion）または term（entities）でページに紐付ける
+                            _key0 = r0.get("slug") or r0.get("term", "")
+                            _rc_tab[(lay0, _key0)] = {
+                                "type": r0.get("type", ""), "subtype": r0.get("subtype", ""),
+                                "aspect_of": r0.get("aspect_of", ""), "tax_run": d.name}
+
+            def _overlay_layer(layer0: str):
+                n_ap0 = 0
+                for p0 in sorted((CONTENT / layer0).glob("*.md")):
+                    if p0.stem == "index":
+                        continue
+                    a0 = p0.read_text(encoding="utf-8", errors="replace")
+                    mt0 = re.search(r'term:\s*"([^"]+)"', a0)
+                    rec0 = dict(_map_tab.get((layer0, p0.stem), {}))
+                    rec2 = _rc_tab.get((layer0, p0.stem))
+                    if rec2 is None and mt0:
+                        rec2 = _rc_tab.get((layer0, mt0.group(1)))
+                    if rec2:
+                        rec0 = rec2
+                    if not rec0.get("type"):
+                        continue
+                    if rec0["type"] in ("非实体", "解析不能", "llm"):
+                        continue
+                    ok0, _why0 = _txmod.validate(layer0, rec0["type"], rec0.get("subtype", ""))
+                    if not ok0:
+                        continue
+                    a1 = _fm_set(a0, "type", rec0["type"])
+                    if rec0.get("subtype"):
+                        a1 = _fm_set(a1, "subtype", rec0["subtype"])
+                    if rec0.get("aspect_of"):
+                        a1 = _fm_set(a1, "aspect_of", rec0["aspect_of"])
+                    a1 = _fm_set(a1, "tax_run", rec0["tax_run"])
+                    if a1 != a0:
+                        p0.write_text(a1, encoding="utf-8")
+                        n_ap0 += 1
+                return n_ap0
+
+            _ov_n = {"entities": _overlay_layer("entities"), "works": _overlay_layer("works")}
+            print("tax overlay applied:", _ov_n, "runs:", len(_tax_runs0))
+
+            def _gen_widx_top():
+                # ── works_index / works_top 二階級索引の生成（オーバーレイ後・works ページ frontmatter が正）
+                for _oldix in (CONTENT / "works_index").glob("*.md"):
+                    _oldix.unlink()
+                _wix: dict = {}
+                for _wp2 in (CONTENT / "works").glob("*.md"):
+                    if _wp2.stem == "index":
+                        continue
+                    _t2 = _wp2.read_text(encoding="utf-8", errors="replace")
+                    _tt = re.search(r'title:\s*"([^"]+)"', _t2)
+                    _yt = re.search(r'type:\s*"([^"]+)"', _t2)
+                    _st = re.search(r'subtype:\s*"([^"]*)"', _t2)
+                    _wix.setdefault(_yt.group(1) if _yt else "その他創作", []).append(
+                        ((_st.group(1).strip() if _st else ""),
+                         _tt.group(1) if _tt else _wp2.stem, _wp2.stem))
+                for _wt in sorted(_wix, key=lambda x: (-len(_wix[x]), x)):
+                    _items2 = sorted(_wix[_wt], key=lambda x: (x[0] == "", x[0], x[1]))
+                    _pages2 = [_items2[i:i + 400] for i in range(0, len(_items2), 400)]
+                    for _pi2, _grp2 in enumerate(_pages2, 1):
+                        _sfx2 = "" if len(_pages2) == 1 else f"_{_pi2}"
+                        _slug2 = re.sub(r'[\\/:*?"<>|&#+%]', "_", _wt)[:80] + _sfx2
+                        _lines2 = ["---", f'title: "{_wt}{_sfx2}"', "run: publish", "---", "",
+                                   f"# 創作索引 — {_wt}{_sfx2}", "",
+                                   f"（{_wt} 全 {len(_items2)} 件）・本頁 {len(_grp2)} 件・全作品は [[works_top|創作索引トップ]]", ""]
+                        _cur2 = None
+                        for _s2, _tt2, _sl2 in _grp2:
+                            if _s2 != _cur2:
+                                _lines2 += [f"### {_s2 or '未判定'}", ""]
+                                _cur2 = _s2
+                            _lines2.append(f"- [[works/{_sl2}|{_tt2}]]")
+                        _lines2.append("")
+                        (CONTENT / "works_index" / f"{_slug2}.md").write_text("\n".join(_lines2), encoding="utf-8")
+                idx_lines = ["---", 'title: "創作索引（トップ）"', "run: publish", "---", "",
+                             "# 創作記述索引", "",
+                             "BBS 各スレッドに散在する創作的記述（詩・短編・設定文・劇中作品文等）の横断索引。大分類→小分類の二階級（TAXONOMY 準拠）。",
+                             "各作品ページには収録投稿の原文全文と投稿単位 permalink が付いています。", ""]
+                for _wt in sorted(_wix, key=lambda x: (-len(_wix[x]), x)):
+                    _subs3: dict = {}
+                    for _s3, _t3, _s4 in _wix[_wt]:
+                        _subs3[_s3 or "未判定"] = _subs3.get(_s3 or "未判定", 0) + 1
+                    _nav3 = " ／ ".join(f"{k}（{v}）" for k, v in sorted(_subs3.items(), key=lambda x: (-x[1], x[0])))
+                    _base3 = re.sub(r'[\\/:*?"<>|&#+%]', "_", _wt)[:80]
+                    _first3 = _base3 if (len(_wix[_wt]) + 399) // 400 <= 1 else f"{_base3}_1"
+                    idx_lines.append(f"- [[works_index/{_first3}|{_wt}]]（{len(_wix[_wt])} 件）")
+                    idx_lines.append(f"  - 内訳: {_nav3}")
+                idx_lines.append("")
+                idx_lines.append("- [[widx_authors|作者索引]] — 掲載作品数順の作者別創作索引\n"
+                                 "- [[widx_units|篇収容索引]] — 篇別の掲載創作一覧")
+                idx_lines.append("")
+                idx_lines.append(f"（作品ページ {len(wentries)}）")
+                top.write_bytes("\n".join(idx_lines).encode("utf-8"))
+        except Exception as _ov_e:
+            print("tax overlay skip:", type(_ov_e).__name__, _ov_e)
+
         by_type = {}
         for p in sorted((CONTENT / "entities").glob("*.md")):
             if p.stem == "index":
@@ -624,12 +760,14 @@ def main() -> int:
             a = p.read_bytes().decode("utf-8", "replace")
             tm = _re.search(r'term:\s*"([^"]+)"', a)
             ty = _re.search(r'type:\s*"([^"]+)"', a)
-            by_type.setdefault(ty.group(1) if ty else "その他", []).append((tm.group(1) if tm else p.stem, p.stem))
+            stm = _re.search(r'subtype:\s*"([^"]*)"', a)
+            by_type.setdefault(ty.group(1) if ty else "その他", []).append(
+                (tm.group(1) if tm else p.stem, p.stem, (stm.group(1).strip() if stm else "")))
         for tname in sorted(by_type):
             idx.append(f"## {tname}")
             idx.append("")
-            for term, sl in sorted(by_type[tname]):
-                idx.append(f"- [[entities/{sl}|{term}]]")
+            for term, sl, _s0 in sorted(by_type[tname], key=lambda x: (x[2] == "", x[2], x[0])):
+                idx.append(f"- [[entities/{sl}|{term}]]" + (f"（{ _s0}）" if _s0 else ""))
             idx.append("")
         (CONTENT / "entities_index.md").write_bytes("\n".join(idx).encode("utf-8"))
 
@@ -656,6 +794,11 @@ def main() -> int:
             w_titles[wp.stem] = wtitle
             w_texts[wp.stem] = wt
         w_cats: dict = {}
+        # 二階級 works_index/works_top をここで生成（taxonomy オーバーレイ適用済み・ページ frontmatter が正）
+        try:
+            _gen_widx_top()
+        except Exception as _gw_e:
+            print("works_index gen skip:", type(_gw_e).__name__, _gw_e)
         for cp in sorted((CONTENT / "works_index").glob("*.md")):
             ct = cp.read_bytes().decode("utf-8", "replace")
             for mo in _re.finditer(r"\[\[works/([^\]|]+)", ct):
@@ -695,13 +838,21 @@ def main() -> int:
                     "# 実体索引 体系版（類型別細分）", "",
                     "実体を類型別に細分し、各実体の関連創作（作品ページ）への被リンク数を併記。", ""]
         for tname in sorted(by_type):
-            slugs0 = [(t, s) for t, s in by_type[tname]]
+            slugs0 = sorted(by_type[tname], key=lambda x: (x[2] == "", x[2], x[0]))
+            subs_count: dict = {}
+            for _t0, _s0x, st0 in slugs0:
+                subs_count[st0 or "未判定"] = subs_count.get(st0 or "未判定", 0) + 1
             pages = [slugs0[i:i + 60] for i in range(0, len(slugs0), 60)]
             for pi, grp in enumerate(pages, 1):
                 fn = f"{_slugN(tname)}_{pi}.md" if len(pages) > 1 else f"{_slugN(tname)}.md"
                 body = ["---", f'title: "実体索引 体系版 {tname}"', "run: publish", "---", "",
                         f"# 類型: {tname}（{len(slugs0)} 件・{pi}/{len(pages)} ページ）", ""]
-                for term, sl0 in grp:
+                cur_sub = None
+                for term, sl0, st0 in grp:
+                    if st0 != cur_sub:
+                        body.append(f"### {st0 or '未判定'}")
+                        body.append("")
+                        cur_sub = st0
                     nw = len(by_ent_works.get(sl0, []))
                     body.append(f"- [[entities/{sl0}|{term}]]" + (f" — 創作 {nw} 本" if nw else ""))
                 nav = ["", "---", ""]
@@ -710,7 +861,8 @@ def main() -> int:
                     nav.append(f"[[entities_map/{f2}|{q}]]" if q != pi else f"**{q}**")
                 body += [" ".join(nav), "", "[[entities_map/index|体系版 トップ]] ／ [[entities_index|実体索引]]", ""]
                 (emap / fn).write_text("\n".join(body), encoding="utf-8")
-            emap_idx.append(f"- [[entities_map/{_slugN(tname)}|{tname}]]（{len(by_type[tname])} 件）")
+            sub_nav = " ／ ".join(f"{k}（{v}）" for k, v in sorted(subs_count.items(), key=lambda x: (-x[1], x[0])))
+            emap_idx.append(f"- [[entities_map/{_slugN(tname)}|{tname}]]（{len(slugs0)} 件）\n  - 内訳: {sub_nav}")
         # 創作 cross-ref（全 6453 作品を被リンク有無に関わらず全列挙・類型群）
         emap_idx += ["", "## 創作 全作品 cross-ref（漏れなき収録保証）", ""]
         unlinked = sorted(k for k, v in wlinks.items() if not v)
@@ -1031,15 +1183,17 @@ def main() -> int:
         for k7, v7 in sorted(d_multi.items(), key=lambda x: (-len(x[1]["units"]), x[0])):
             kinds7 = v7["kinds"]
             best7 = max(kinds7.items(), key=lambda x: x[1])[0] if kinds7 else "その他"
+            _new7 = _txmod.AL_MAP.get(best7, "")
+            _new7 = "" if _new7 == "llm" else _new7
             us7 = sorted(v7["units"].items())
             disp7 = v7["disp"]
             slug7 = _slug7(disp7)
             used_slugs[slug7] = used_slugs.get(slug7, 0) + 1
             if used_slugs[slug7] > 1:
                 slug7 = f"{slug7}_{used_slugs[slug7]}"
-            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n---', "",
+            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + '---', "",
                      f"# {disp7}（実世界参照 実体）", "",
-                     f"分類: {best7} ／ 篇横断: {len(us7)} 篇", ""]
+                     f"分類: {_new7 if _new7 else best7} ／ 篇横断: {len(us7)} 篇", ""]
             if v7["usage"]:
                 body7 += [v7["usage"], ""]
             body7 += ["## 使用状況（引用逐語・ref 付き）", ""]
@@ -1057,6 +1211,8 @@ def main() -> int:
         for k7, v7 in sorted(d_single.items()):
             kinds7 = v7["kinds"]
             best7 = max(kinds7.items(), key=lambda x: x[1])[0] if kinds7 else "その他"
+            _new7 = _txmod.AL_MAP.get(best7, "")
+            _new7 = "" if _new7 == "llm" else _new7
             us7 = sorted(v7["units"].items())
             disp7 = v7["disp"]
             slug7 = _slug7(disp7)
@@ -1064,9 +1220,9 @@ def main() -> int:
             if used_slugs[slug7] > 1:
                 slug7 = f"{slug7}_{used_slugs[slug7]}"
             u7, ql7 = us7[0]
-            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n---', "",
+            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + '---', "",
                      f"# {disp7}（実世界参照 実体）", "",
-                     f"分類: {best7} ／ 出現: 1 篇（{u7}）", ""]
+                     f"分類: {_new7 if _new7 else best7} ／ 出現: 1 篇（{u7}）", ""]
             if v7["usage"]:
                 body7 += [v7["usage"], ""]
             body7 += ["## 使用状況（引用逐語・ref 付き）", ""]
@@ -1191,7 +1347,9 @@ def main() -> int:
         for k7, v7 in ents_q.items():
             kinds7 = v7["kinds"]
             best7 = max(kinds7.items(), key=lambda x: x[1])[0] if kinds7 else "その他"
-            byk.setdefault(best7, []).append((v7["disp"], len(v7["units"])))
+            _new7 = _txmod.AL_MAP.get(best7, "")
+            _new7 = "" if _new7 == "llm" else _new7
+            byk.setdefault(_new7 if _new7 else best7, []).append((v7["disp"], len(v7["units"])))
         ix7 = [f'---\ntitle: "実世界参照 実体索引"\nrun: publish\n---', "",
                "# 実世界参照 実体索引（全対象名 実体化）", "",
                f"作中に持ち込まれた**実世界の対象名**の実体化: **{len(ents_q)} 名（全対象名を記事化）** — 2 篇以上 {len(d_multi)} 名／単篇のみ {len(d_single)} 名。各ページは使用状況の逐語引用＋ref 出典付き（決定論生成・drop 反映済）。", "",
@@ -1252,6 +1410,7 @@ run: publish
             _kt = _aep.read_text(encoding="utf-8")
             if "## 概要" in _kt:
                 continue
+            _ks = _linkify_summary(_ks, _kt)
             _h1 = _kt.find("\n## ")
             if _h1 > 0:
                 _kt = _kt[:_h1] + "\n## 概要\n\n" + _ks + "\n" + _kt[_h1:]
@@ -1272,25 +1431,38 @@ run: publish
     counts["laneK5_summaries"] = _K5N
     counts["laneK6_summaries"] = _K6N
 
-    # ---- Gate: 概要品質層 一覧（決定論・概要保有ページを面別に列挙する導線ページ） ----
+    # ---- 概要本文リンク化（Lane K7・決定論・恒久）----
+    # 概要地の文の ①篇参照（YJ-xxx）→ units 該当スレッドページ ②ページ本文（台帳側）に実在する
+    # 共起/関連エンティティ名 → 該当实体ページ へリンク化。「探さずにたどれる」ための安全網
+    # （対象は当該ページ本文に現れる語のみ＝原文由来語に限定・初出 1 回のみ・既存リンク内は触らない）。
+    # ---- Gate: 概要品質層 一覧（体系分類・面別→類型別・count 降順）----
     _ql = ["---", 'title: "概要品質層 一覧"', "run: publish", "---", "", "# 概要品質層 一覧", ""]
     _ql += [
         "篇横断の来歴変転・表記ゆれ・多義性を統合した概要ページの一覧です（高密度対象のみ・全件実読監査済）。",
-        "作中実体の概要は各ページ冒頭、実世界参照の概要は対応ページ冒頭に読み込みます。",
+        "各概要は対象ページ冒頭に読み込みます。概要内の語は实体ページ・スレッド原文該当箇所へ直接たどれます。",
         "",
     ]
     for _face, _dirn in (("作中実体", "entities"), ("実世界参照", "allusion_entities")):
-        _qpages = []
+        _bycat: dict = {}
         for _qp in sorted((CONTENT / _dirn).glob("*.md")):
             if _qp.stem == "index":
                 continue
             _qt = _qp.read_text(encoding="utf-8", errors="replace")
-            if "## 概要" in _qt:
-                _qpages.append(_qp.stem)
-        _ql += [f"## {_face}（{len(_qpages)} 件）", ""]
-        for i in range(0, len(_qpages), 8):
-            _row = " ／ ".join(f"[[{_dirn}/{_s}|{_s}]]" for _s in _qpages[i:i + 8])
-            _ql += [_row, ""]
+            if "## 概要" not in _qt:
+                continue
+            _ty = _re.search(r'type:\s*"([^"]+)"', _qt[:600])
+            _cl = _re.search(r"分類:\s*([^／\n]+)", _qt)
+            _cn = _re.search(r"count:\s*(\d+)", _qt[:600])
+            _un = _re.search(r"篇横断:\s*(\d+)", _qt[:900])
+            cat = (_ty.group(1).strip() if _ty else (_cl.group(1).strip() if _cl else "その他"))
+            _bycat.setdefault(cat, []).append((int(_cn.group(1)) if _cn else (int(_un.group(1)) if _un else 0), _qp.stem))
+        _tot = sum(len(v) for v in _bycat.values())
+        _ql += [f"## {_face}（{_tot} 件・類型別）", ""]
+        for cat in sorted(_bycat, key=lambda c: -len(_bycat[c])):
+            _ql += [f"### {cat}（{len(_bycat[cat])} 件）", ""]
+            for _, sl in sorted(_bycat[cat], key=lambda x: (-x[0], x[1])):
+                _ql += [f"- [[{_dirn}/{sl}|{sl}]]"]
+            _ql += [""]
     (CONTENT / "quality_layer.md").write_bytes(("\n".join(_ql) + "\n").encode("utf-8"))
 
     # ---- flicker 層（Hatena Flicker 日記・LLM 解析記事＋原文逐語・permalink 付き） ----
@@ -1448,8 +1620,12 @@ run: publish
         s = u.get("source", "?")
         srcc[s] += 1
         srcposts[s] += u.get("n_posts", 0)
-    ent_types = _Counter(_fm_get(p, "type") for p in (CONTENT / "entities").glob("*.md") if p.stem != "index")
-    work_types = _Counter(_fm_get(p, "type") for p in (CONTENT / "works").glob("*.md"))
+    def _ty2(p):
+        _t = _fm_get(p, "type")
+        _s = _fm_get(p, "subtype")
+        return f"{_t} ／ {_s}" if _t and _s else (_t or "その他")
+    ent_types = _Counter(_ty2(p) for p in (CONTENT / "entities").glob("*.md") if p.stem != "index")
+    work_types = _Counter(_ty2(p) for p in (CONTENT / "works").glob("*.md"))
     auth_list = []
     for p in (CONTENT / "authors").glob("*.md"):
         if p.stem == "index":
