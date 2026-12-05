@@ -1,0 +1,38 @@
+{
+ "cycle": "2026-12-05 11:33 yuragi 常時監査",
+ "strict_gate": {
+  "script": "scan_yuragi_site_cn.py",
+  "result": {
+   "scanned_files": 21997,
+   "cn_total": 0,
+   "cn_strict_total": 0,
+   "non_jis_rare_total": 0,
+   "char_counts": {},
+   "top_files": [],
+   "files_with_hits": 0,
+   "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
+   "scanned_at": "2026-12-05 11:27:15"
+  }
+ },
+ "unihan_gate": {
+  "script": "yuragi_cn_scan.py",
+  "result": {
+   "scanned_files": 21997,
+   "cn_total": 0,
+   "cn_strict_total": 0,
+   "non_jis_rare_total": 0,
+   "char_counts": {},
+   "top_files": [],
+   "files_with_hits": 0,
+   "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
+   "scanned_at": "2026-12-05 11:31:08"
+  }
+ },
+ "processes": "awiki2 processes.json 空=稼働 job 0・tasklist python 8 件=chain/collector 常駐（publish_yuragi_site.py mtime 11:29・yuragi_taxonomy.py 11:24 稼働中）",
+ "strata": "稼働（strata.exe PID 25168・0.0.0.0:8080 LISTENING pid 27728・health 200・/v1/models 401 auth）",
+ "qi_tracking": "U+6C14 气 6 箇所＝entities/カーズガン.md prose4（実違反・無変更）+ works blockquote2（原文逐語＝非混入）14 巡回目・増減なし",
+ "git": {
+  "site": "porcelain 0・HEAD 1bdfc2ce8 2 ahead 未 push（10:21/10:53 audit）→ 本巡回 push 済 origin 一致",
+  "work": "HEAD b02a20953 origin 一致・uncommitted publish_yuragi_site.py +217/-50 + untracked yuragi_taxonomy.py（11:21 taxonomy v0.1 起工直後の稼働中変更・停滞所見なし）本台帳のみコミット"
+ }
+}
