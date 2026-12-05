@@ -1,0 +1,121 @@
+{
+ "scanned_files": 17181,
+ "cn_total": 6467,
+ "cn_strict_total": 6467,
+ "non_jis_rare_total": 6467,
+ "char_counts": {
+  "别": 1,
+  "类": 6446,
+  "变": 1,
+  "赖": 1,
+  "护": 1,
+  "战": 2,
+  "质": 2,
+  "纪": 1,
+  "华": 1,
+  "锅": 1,
+  "记": 1,
+  "显": 1,
+  "纤": 1,
+  "维": 1,
+  "压": 1,
+  "蹰": 1,
+  "绍": 1,
+  "观": 1,
+  "纳": 1,
+  "场": 1
+ },
+ "top_files": [
+  [
+   5,
+   "works\\偶然の三女神.md"
+  ],
+  [
+   4,
+   "works\\観測庁_2.md"
+  ],
+  [
+   4,
+   "works\\中華的鉄人.md"
+  ],
+  [
+   4,
+   "works\\ゆらぎ.md"
+  ],
+  [
+   3,
+   "works\\魔法少女必殺鎖鎌.md"
+  ],
+  [
+   2,
+   "works\\大長虫.md"
+  ],
+  [
+   2,
+   "works\\けっこんしたい_ダイコン.md"
+  ],
+  [
+   1,
+   "works\\龍牢会.md"
+  ],
+  [
+   1,
+   "works\\龍滅者.md"
+  ],
+  [
+   1,
+   "works\\齧る四肢.md"
+  ],
+  [
+   1,
+   "works\\鼠の秩序均一化.md"
+  ],
+  [
+   1,
+   "works\\黙示録(アポカリプス)の定義.md"
+  ],
+  [
+   1,
+   "works\\黒騎士ディーアンシー.md"
+  ],
+  [
+   1,
+   "works\\黒竜ディスタングスの生い立ち.md"
+  ],
+  [
+   1,
+   "works\\黒田速投.md"
+  ],
+  [
+   1,
+   "works\\黒猫_2.md"
+  ],
+  [
+   1,
+   "works\\黒江リタ.md"
+  ],
+  [
+   1,
+   "works\\黒歌子病.md"
+  ],
+  [
+   1,
+   "works\\黒川教授.md"
+  ],
+  [
+   1,
+   "works\\黒の碑文.md"
+  ]
+ ],
+ "files_with_hits": 6450,
+ "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
+ "scanned_at": "2026-12-05 15:43:58",
+ "ts": "2026-12-05 15:46",
+ "method_extra": "yuragi_cn_scan.py（Unihan kSimplifiedVariant minus JP_SHARED 的了叶马乌风飞书东车、引用「」nested/frontmatter/fenced/inline code/HTML/URL/wiki/md-link 除去）",
+ "jobs": "processes.json=[] だが Win32 実プロセス＝publisher pid6160（scripts/publish_yuragi_site.py 15:42:04 起工・site content 書込 15:42-15:45 継続、porcelain 17,682→17,683 増加中）＋ hermes kernel runner pid20040/30408。chain 進行中＝停滞ではない",
+ "strata": "127.0.0.1:8080 /health 200 ok（model swift-1.5-iq3_xxs loaded・max_context 262144）＝稼働",
+ "git": "site HEAD 8b632aadc(15:39 taxonomy v0.4 final overlay)  CLEAN（類型=正しい・CN 0）／work tree 未コミット 17,683（publisher 進行中）。work HEAD 2bb65d0cb(15:37 final publish)＋scripts/publish_yuragi_site.py 1 行（unlink missing_ok 並列競合対策）未コミット。供給側 runs/20261205T1418_l1rc..1436_l1rc reclass_v2.jsonl 类型=0・说明=0 確認（clean）",
+ "cn_rootcause": "site 类型=6446 は works 全ページヘッダ行『（作者: … ／ 类型: … ／ 収録群: N）』のラベル字列＋掲載文脈行の単発簡体 20 字（说明/依赖/守护/战斗/显/护/质 等）。work scripts *.py（build_yuragi_works.py L113・publish・taxonomy 全部 類型）。scripts/__pycache__/build_yuragi_works.cpython-314.pyc(2026-11-19 由来) に 类型 1・classify_yuragi_entities.cpython-314.pyc に 类型 4 のコンパ済み字列が残存＝publisher が旧 pyc 経由で 类型 ラベルを出す経路が最有力。推奨処置＝__pycache__ purge → publish 再走 → CN ゲート 0 確認 → site final commit",
+ "ki_19": "气 19 巡回目: entities/カーズガン.md prose 4（L18/53/57/66＝18 巡回目と同一・増減なし、气 は JIS 圏内＝正規ゲート対象外・手動追跡対象）、works/紀神設定_2.md:61 原文逐語＝非混入踏襲。供給側 20261204T0403_l1k5 气人 1 未正規化のまま",
+ "verdict": "異常 1 件（重大）＝稼働中 publisher 出力の site work tree に CN 混入 6,467（类型 6,446＝works 全面ヘッダラベル＋単発 21 字）。HEAD は clean。chain 進行中（停滞なし）。background+notify チェーン側へ再提出: publisher 完走後 __pycache__ purge→publish 再走→正規 CN ゲート 0→site final commit。付随: work の publish 1 行編集のコミット、work tree 完一走行確認"
+}
