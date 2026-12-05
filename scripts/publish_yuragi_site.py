@@ -14,6 +14,7 @@ import unicodedata as _udx
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import yuragi_taxonomy as _txmod  # 分類表の単一の正（TAXONOMY.md v0.1）
+import yuragi_worldmap as _wdmod  # 世界観軸（第二分類軸・unit→world 決定論表）
 
 WORK = Path(__file__).resolve().parents[1]
 L1 = WORK / "work" / "yuragi" / "L1"
@@ -647,8 +648,34 @@ def main() -> int:
                                                    or d.name.endswith("_l1rct"))])
             _ms_runs0 = sorted([d for d in (L1 / "runs").iterdir()
                                 if d.is_dir() and d.name.endswith("_l1ms")])
+            _wd_runs0 = sorted([d for d in (L1 / "runs").iterdir()
+                                if d.is_dir() and (d.name.endswith("_l1wd")
+                                                  or d.name.endswith("_l1wl"))])
             _map_tab, _rc_tab = {}, {}  # slug 単位 / term 単位（entities LLM）
             _ms_tab = {}  # term → merge_candidate 提案（表記ゆれ機械検出）
+            _wd_tab = {}  # term → 世界観（第二軸: 決定論票 → LLM → 票多数フォールバック）
+            for d in _wd_runs0:
+                fp0 = d / "world.jsonl"
+                if not fp0.is_file():
+                    continue
+                for r0 in jl(fp0):
+                    t0 = r0.get("term", "")
+                    if not t0:
+                        continue
+                    w0 = r0.get("world", "")
+                    if d.name.endswith("_l1wl"):
+                        if w0 in _wdmod.WORLDS:
+                            _wd_tab[t0] = {"world": w0, "wrun": d.name}
+                    else:
+                        if w0 in _wdmod.WORLDS:
+                            _wd_tab.setdefault(t0, {"world": w0, "wrun": d.name})
+                        elif r0.get("lane") == "llm":
+                            for wv0, c0 in sorted(r0.get("world_votes", {}).items(),
+                                                  key=lambda x: -x[1]):
+                                if wv0 in _wdmod.WORLDS and c0 >= 2 and wv0 != _wdmod.W_META:
+                                    _wd_tab.setdefault(
+                                        t0, {"world": wv0, "wrun": d.name})
+                                    break
             for d in _ms_runs0:
                 fp0 = d / "candidates.jsonl"
                 if fp0.is_file():
@@ -703,6 +730,11 @@ def main() -> int:
                         a1 = _fm_set(a1, "subtype", rec0["subtype"])
                     if rec0.get("aspect_of"):
                         a1 = _fm_set(a1, "aspect_of", rec0["aspect_of"])
+                    _wrec = _wd_tab.get(p0.stem)
+                    if _wrec is None and mt0:
+                        _wrec = _wd_tab.get(mt0.group(1))
+                    if _wrec:
+                        a1 = _fm_set(a1, "world", _wrec["world"])
                     a1 = _fm_set(a1, "tax_run", rec0["tax_run"])
                     if a1 != a0:
                         p0.write_text(a1, encoding="utf-8")
@@ -849,6 +881,81 @@ def main() -> int:
             _gen_topicix()
         except Exception as _gt_e:
             print("topics_index gen skip:", type(_gt_e).__name__, _gt_e)
+
+        def _gen_worldix():
+            # ── 世界観軸索引（worlds/index.md + 世界別ページ、frontmatter world: が正）
+            _wix: dict = {}
+            for _ep in (CONTENT / "entities").glob("*.md"):
+                if _ep.stem == "index":
+                    continue
+                _t = _ep.read_text(encoding="utf-8", errors="replace")
+                _wt = re.search(r'world:\s*"([^"]+)"', _t)
+                if not _wt:
+                    continue
+                _ty = re.search(r'type:\s*"([^"]+)"', _t)
+                _st = re.search(r'subtype:\s*"([^"]*)"', _t)
+                _tt = re.search(r'title:\s*"([^"]+)"', _t)
+                _wix.setdefault(_wt.group(1), []).append(
+                    (_ty.group(1) if _ty else "未分類",
+                     _st.group(1).strip() if _st else "",
+                     _tt.group(1) if _tt else _ep.stem, _ep.stem))
+            _wd_dir = CONTENT / "worlds"
+            _wd_dir.mkdir(parents=True, exist_ok=True)
+            for _old0 in _wd_dir.glob("*.md"):
+                _old0.unlink(missing_ok=True)
+            _L = ["---", 'title: "世界観索引（第二分類軸）"', "run: publish", "---", "",
+                  "# 世界観索引", "",
+                  "実体を『どの世界の設定か』で分類する第二軸（type 軸と直交）。",
+                  "決定論（ユニット出現票）+ LLM 判定で付与。各世界のページは大分類（type）順の小分類一覧。", ""]
+            for _w0 in _wdmod.WORLDS:
+                _its = _wix.get(_w0, [])
+                _slug0 = _slugN(_w0)
+                _tys: dict = {}
+                for ty0, _s0, _t0, _p0 in _its:
+                    _tys.setdefault(ty0, []).append((_s0, _t0, _p0))
+                _nav0 = " ／ ".join(
+                    f"{k}（{len(v)}）" for k, v in
+                    sorted(_tys.items(), key=lambda x: (-len(x[1]), x[0])))
+                _L.append(f"## {_w0}（{len(_its)} 件）")
+                _L.append(_wdmod.WORLD_DESC.get(_w0, ""))
+                _L.append("")
+                if _its:
+                    _L.append(f"- 大分類内訳: {_nav0}")
+                    _pages0: list = []
+                    _cur0: list = []
+                    for ty0 in sorted(_tys, key=lambda x: (-len(_tys[x]), x)):
+                        _grp0 = [f"## {ty0}（{len(_tys[ty0])}）", ""]
+                        _ct0 = None
+                        for s0, t0, p0 in sorted(_tys[ty0], key=lambda x: (x[0] == "", x[0], x[1])):
+                            if s0 != _ct0:
+                                _grp0.append(f"### {s0 or '未判定'}")
+                                _ct0 = s0
+                            _grp0.append(f"- [[entities/{p0}|{t0}]]")
+                        _grp0.append("")
+                        _cur0.extend(_grp0)
+                        if len(_cur0) > 500:
+                            _pages0.append(_cur0)
+                            _cur0 = []
+                    if _cur0:
+                        _pages0.append(_cur0)
+                    _pp = len(_pages0)
+                    for _i0, _blk in enumerate(_pages0):
+                        _fn0 = _slug0 if _pp == 1 else f"{_slug0}_{_i0 + 1}"
+                        _hdr0 = ["---", f'title: "世界観 { _w0 }（{_i0 + 1}/{_pp}）"' if _pp > 1
+                                 else f'title: "世界観 {_w0}"', "run: publish", "---", "",
+                                 f"# 世界観: {_w0}（{len(_its)} 件）", "",
+                                 _wdmod.WORLD_DESC.get(_w0, ""), ""]
+                        if _pp > 1:
+                            _hdr0.append(f"- 索引: [[worlds/index|世界観索引]]")
+                        (_wd_dir / f"{_fn0}.md").write_text("\n".join(_hdr0 + _blk), encoding="utf-8")
+                    _L.append(f"- 一覧ページ: [[worlds/{_slug0}|{_w0} 一覧]]" +
+                              (f"（{_pp} ページ）" if _pp > 1 else ""))
+                _L.append("")
+            (_wd_dir / "index.md").write_text("\n".join(_L), encoding="utf-8")
+        try:
+            _gen_worldix()
+        except Exception as _gwd_e:
+            print("worlds_index gen skip:", type(_gwd_e).__name__, _gwd_e)
         for cp in sorted((CONTENT / "works_index").glob("*.md")):
             ct = cp.read_bytes().decode("utf-8", "replace")
             for mo in _re.finditer(r"\[\[works/([^\]|]+)", ct):
@@ -940,6 +1047,7 @@ def main() -> int:
              "人物・物品・国・事件・概念など、作中実体のページ群（wiki 中核）。登場 2 以上を収録。",
              "各ページは概要・記述の流れ・関連実体・注目投稿（原文逐語リンク）・言及篇・共起実体を持ちます。", "",
              "- 類型別索引: [[entities_index|実体索引（類型別）]]",
+             "- 世界観索引: [[worlds/index|世界観索引（第二軸）]]",
              "- 見方: [[guide|読み方ガイド]]", ""])
         ).encode("utf-8"))
 

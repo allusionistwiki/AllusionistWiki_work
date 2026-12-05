@@ -1,0 +1,120 @@
+# -*- coding: utf-8 -*-
+"""YuragiWiki 世界観軸 導出（TAXONOMY §7・第二分類軸）。
+
+決定論レーン: 185 ユニット本文を 1 回スキャンし term→unit 出現行列を作る。
+UNIT_MAP（yuragi_worldmap.py）で world/aspect 票を集約し、
+top1 ≥ 3×top2 の語を world/aspect 確定（lane=mapped）、それ以外は lane=llm。
+
+出力: work/yuragi/L1/runs/<ts>_l1wd/world.jsonl  {term, world, aspect, votes, lane}
+使い方: python scripts/derive_yuragi_world.py [--limit N]
+"""
+import argparse
+import datetime as dt
+import json
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import yuragi_worldmap as WM
+from build_yuragi_l1_gen import call_llm, jl, l0_paths, unit_dirs, CFG, rd
+
+WORK = Path(r"C:/Users/d5dx/Downloads/Code/AllusionistWiki_work")
+L1 = WORK / "work/yuragi/L1"
+CONTENT = Path(r"C:/Users/d5dx/Downloads/Code/YuragiWiki/content")
+RUNS = L1 / "runs"
+
+
+def entity_terms():
+    out = []
+    for p in (CONTENT / "entities").glob("*.md"):
+        if p.stem == "index":
+            continue
+        head = p.read_bytes()[:1500].decode("utf-8", "replace")
+        import re
+        tm = re.search(r'term: "([^"]+)"', head)
+        term = tm.group(1) if tm else p.stem
+        out.append(term)
+    return out
+
+
+def unit_texts(udirs):
+    for uid, (u, d) in udirs.items():
+        sj = Path(d) / "structured.jsonl"
+        if not sj.exists():
+            continue
+        buf = []
+        for u in jl(sj):
+            buf.append(str(u.get("title", "")))
+            buf.append(str(u.get("body", u.get("text", ""))))
+        t = "\n".join(buf)
+        if t:
+            yield uid, t
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--limit", type=int, default=0)
+    args = ap.parse_args()
+
+    ts = dt.datetime.now().strftime("%Y%m%dT%H%M")
+    run_dir = RUNS / f"{ts}_l1wd"
+    run_dir.mkdir(parents=True, exist_ok=False)
+    terms = entity_terms()
+    if args.limit:
+        terms = terms[: args.limit]
+    print(f"terms={len(terms)} run={run_dir.name}", flush=True)
+
+    latest, _sdir = l0_paths()
+    udirs = unit_dirs(latest)
+
+    # term -> unit vote matrix (single pass over unit texts)
+    votes = defaultdict(lambda: defaultdict(int))
+    tl = [t for t in terms if t]
+    n = 0
+    for uid, text in unit_texts(udirs):
+        n += 1
+        for t in tl:
+            c = text.count(t)
+            if c:
+                votes[t][uid] = min(c, 50)
+        if n % 25 == 0:
+            print(f"units scanned {n}/{len(udirs)}", flush=True)
+
+    out = run_dir / "world.jsonl"
+    stamp = dt.datetime.now(dt.timezone.utc).isoformat()
+    n_map = n_llm = 0
+    with out.open("w", encoding="utf-8") as f:
+        for t in tl:
+            wv = defaultdict(int)
+            for uid, c in votes[t].items():
+                m = WM.UNIT_MAP.get(uid)
+                if not m:
+                    continue
+                wv[m[0]] += c
+            if not wv:
+                continue
+            ws = sorted(wv.items(), key=lambda x: -x[1])
+            top_w, c1 = ws[0]
+            c2 = ws[1][1] if len(ws) > 1 else 0
+            det = c1 >= 2 * max(c2, 1) and c1 >= 2
+            row = {
+                "term": t,
+                "world": top_w if det else "",
+                "world_votes": dict(ws[:3]),
+                "lane": "mapped" if det else "llm",
+                "model": "deterministic-unit-votes",
+                "ts": stamp,
+            }
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            n_map += det
+            n_llm += not det
+    (run_dir / "run.json").write_text(
+        json.dumps({"run": run_dir.name, "kind": "l1wd", "terms": len(tl),
+                    "mapped": n_map, "llm": n_llm, "ts": stamp}, ensure_ascii=False),
+        encoding="utf-8")
+    print(f"DONE {run_dir.name} mapped={n_map} llm={n_llm}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
