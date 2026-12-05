@@ -193,3 +193,4 @@ python scripts/extract_yuragi_allusions.py --uids <uids...> --run-dir <run_dir> 
 - gen_yuragi_ae_k6.py 新規（篇横断/出現 両表記対応 patch 済）。**ok=482 err=11**（493 対象・err は LLM 無出力・ページ無影響）。
 - **30 件全件実読 0 欠陥**（表記ゆれ behモス/人浪/ナゴヤ 検出・篇横断変転・共起すべて材料内）。品質層監査累計 90 件 100%。
 - publish Lane K6 接続（*_l1k6 供給・AE 概要付与・laneK6_summaries 計上）恒久化。統合公開 flow 起動（壊 0・概要面 正準CN 0 監査込）。
+- 2026-12-05 体系分類レーン完結: 全層（entities 5,175 / works 728 / allusion 1,116 / topics 428）二階級分類 + 400×2 回層別監査 + v0.1→v0.4+R13/R14 収束。最終 micro-repair 107 件完了（allusion 98 / entities 9）。publish 最終実行後 YuragiWiki 二階級索引・frontmatter・stats 公開。
