@@ -142,3 +142,12 @@ works 20 種・allusion 11 種: §2・§3 対応列。mixed・その他・非創
 - 世界索引ページの多分割リンク（キュトス世界_1..6 等）を索引側へ実リンク化。
 - world LLM 監査 lane: 新語追加 889 語 → `world_missing2.txt`、裁定 lane: `world_fix2.txt`（R7 prompt）。
 - publish マージ順序: `_l1wd/_l1wl` run を**新しい順**に走査し setdefault で新台優先。
+
+### 7.5 v0.3 再監査・R7 規則・観測 lane（2026-12-05 深夜）
+
+- 再監査 300 件（層別）で world 精度 96.7%。残 10 件の主因:
+  - 言語の妖精語りの**帖子書式**が BBS 名前である件を LLM が世界証拠と誤認 → prompt R7（形式は証拠ではない）追加。
+  - 決定論票が薄い語（2 件未満）の LLM 判定で parse 失敗 → 行内世界名位置パーサに緩和（旧: 先頭 ':' 必須）。
+  - 世界索引ページの多分割リンク（キュトス世界_1..6 等）を索引側へ実リンク化。
+- world LLM 監視 lane: 新語追加 889 語（未観測实体の全話検索後の欠損）に対し coverage-fill 実行中（`world_llm_v3.log`）。
+- 観測台統合順序: `_l1wd`（決定論）→ `_l1wl`（LLM）→ 旧 `_l1wl` は新 run が駆逐（`_wd_runs0.reverse()`＋first-wins）。

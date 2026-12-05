@@ -658,6 +658,13 @@ def main() -> int:
             _map_tab, _rc_tab = {}, {}  # slug 単位 / term 単位（entities LLM）
             _ms_tab = {}  # term → merge_candidate 提案（表記ゆれ機械検出）
             _wd_tab = {}  # term → 世界観（第二軸: 決定論票 → LLM → 票多数フォールバック）
+            # 監査裁定（full-read 監査で確定した語）が最優先の権威台
+            _waudit0 = L1.parent / "audit_verdicts.json"
+            if _waudit0.is_file():
+                import json as _json0
+                for _t0, _w0 in _json0.loads(_waudit0.read_text(encoding="utf-8")).items():
+                    if _w0 in _wdmod.WORLDS:
+                        _wd_tab[_t0] = {"world": _w0, "wrun": "audit"}
             for d in _wd_runs0:
                 fp0 = d / "world.jsonl"
                 if not fp0.is_file():
@@ -669,9 +676,19 @@ def main() -> int:
                     w0 = r0.get("world", "")
                     if d.name.endswith("_l1wl"):
                         if w0 in _wdmod.WORLDS:
-                            # 新規 run 優先: 古い run の verdict を上書きしない
+                            # 新規 run 優先（runs は reverse 済み）: 先着=最新を尊重し古い verdict で上書きしない
                             if t0 not in _wd_tab:
                                 _wd_tab[t0] = {"world": w0, "wrun": d.name}
+                    elif d.name.endswith("_l1wd"):
+                        if w0 in _wdmod.WORLDS:
+                            _wd_tab.setdefault(t0, {"world": w0, "wrun": d.name})
+                        elif r0.get("lane") == "llm":
+                            for wv0, c0 in sorted(r0.get("world_votes", {}).items(),
+                                                  key=lambda x: -x[1]):
+                                if wv0 in _wdmod.WORLDS and c0 >= 2 and wv0 != _wdmod.W_META:
+                                    _wd_tab.setdefault(
+                                        t0, {"world": wv0, "wrun": d.name})
+                                    break
                     else:
                         if w0 in _wdmod.WORLDS:
                             _wd_tab.setdefault(t0, {"world": w0, "wrun": d.name})
