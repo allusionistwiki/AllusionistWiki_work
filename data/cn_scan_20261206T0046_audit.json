@@ -1,0 +1,86 @@
+{
+ "run_id": "cn_scan_20261206T0046_audit",
+ "scanned_at": "2026-12-06 00:45:30",
+ "method": "Unihan kSimplifiedVariant (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车) [yuragi_cn_scan.py] + cn_gate._CN_STRICT/cp932 併走 [scan_yuragi_site_cn.py]; 引用「」nested/frontmatter/code/html/URL/wikilink/md-link-target 除去",
+ "site_files_scanned": 22043,
+ "unihan": {
+  "cn_total": 6473,
+  "files_with_hits": 6456,
+  "char_counts_top": {
+   "类": 6447,
+   "别": 3,
+   "种": 3,
+   "战": 2,
+   "质": 2
+  }
+ },
+ "gate": {
+  "cn_total": 6670,
+  "cn_strict": 6462,
+  "non_jis_rare": 208,
+  "fffd": 136
+ },
+ "signature": "works meta heading 类型 (=12-03 23:36 / 12-05 21:15 と同一). pub_v19 完走 00:41:41 後も content 18,220 ファイル mtime 00:44-00:46 で再生成継続＝CN 安全網(jp_fix)通過後に供給側コピーが再通過している時系列。jp_fix 実測: 类->類・种->種 変換 OK（cn_gate 正常）、混入は publish 終端後の再生成経路側に原因。",
+ "body_level_non_lei_cn_lines": 16,
+ "real_violations_new": {
+  "axis_label_zhongzu": {
+   "frontmatter_files": 106,
+   "body_chars": 4,
+   "note": "type ラベル『人物/种族・生物』が簡体 種 を使用（在来 種族 へ）。frontmatter はゲート設計上除外のため過去監査で 0 表示、今回初検出"
+  },
+  "generated_prose_cn": {
+   "works_context_lines": 10,
+   "allusion_entities_chuangzao": 3,
+   "entities_chu_yu": 1,
+   "entities_biemu": 3,
+   "examples": [
+    "works/ゆらぎ.md 掲載文脈: 說明怪生物ゆらぎ依赖可能性，きゆ拉守护并战斗",
+    "allusion_entities/女神転生.md 創作行為（创 U+521B）",
+    "entities/万事変身.md 現在于している状態",
+    "entities/マグドール.md 别名"
+   ]
+  }
+ },
+ "qi_u6c14": {
+  "sites": 6,
+  "files": [
+   "content/entities/カーズガン.md L19/L54/L58/L67",
+   "content/works/カーズガンの種類と基人のカーズガン.md L32(引用)"
+  ],
+  "supply_files_unchanged": {
+   "L1/runs/20261204T0403_l1k5/summaries/カーズガン.json": "mtime 12-04 04:06, 气人 1",
+   "L1/runs/20261122T2100_l1en/entities/カーズガン.md": "mtime 12-04 03:26, 气人 3"
+  },
+  "patrol": 15
+ },
+ "processes": {
+  "awiki2_alive": 2,
+  "detail": "pub_v19 publish chain (PID 27288 bash, 00:33:41 起動・00:41:41 PUBV19_OK) + watcher sleep600。chain 稼働継続中（content 再生成 00:46 現在も進行）＝停滞なし"
+ },
+ "strata": {
+  "health": 200,
+  "v1_models": "401 auth",
+  "state": "稼働"
+ },
+ "git": {
+  "site": {
+   "head": "1100d5316",
+   "origin_sync": "0/0",
+   "porcelain": 17699,
+   "note": "publish 稼働中の content 未コミット（chain の publish 完走後コミット待ち）"
+  },
+  "work": {
+   "head": "ec8a458f5",
+   "origin_sync": "0/0",
+   "porcelain": 4,
+   "note": "chain 稼働中変更（derive_yuragi_world.py / publish_yuragi_site.py / audit_verdicts.json・run 20261206T0012_l1wd 追加専用）＝正規"
+  }
+ },
+ "resubmit_to_chain": [
+  "①publish 終端（CN 安全網 jp_fix）を全生成ステップの最終段階に固定し、类型 0・种族(簡体)0・U+FFFD 0 を site 全面で再スキャン確認（12-03/12-05/12-06 と 3 巡回同一シグネチャ＝供給側コピーが安全網後に再通過する時系列が恒久要因）",
+  "②type 軸ラベル 人物/种族・生物 → 人物/種族・生物（供給側 yuragi_taxonomy / 生成側ラベルの恒久修正・106 ファイル）",
+  "③生成 prose の CN 混入（掲載文脈 記述投稿 line 10 件・allusion_entities 创作 3 件・万事変身 处于・マグドール他 别名 3 件）を供給側正規化。jp_fix は 创→(除去) で意味欠落を作るため生成側プロンプト側で抑制",
+  "④气(U+6C14) 供給側 气人→気人 正規化（15 巡回未実行）→ publish 再生成 → site 全面 U+6C14 grep 0 で閉判定（判定は必ず U+6C14 を照合）",
+  "⑤audit 系コミットは毎回 push まで（本巡回で実施）"
+ ]
+}
