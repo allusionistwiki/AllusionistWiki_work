@@ -1494,7 +1494,8 @@ def main() -> int:
             used_slugs[slug7] = used_slugs.get(slug7, 0) + 1
             if used_slugs[slug7] > 1:
                 slug7 = f"{slug7}_{used_slugs[slug7]}"
-            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + '---', "",
+            _cls7 = _fine_map.get("allusion_entities/" + slug7 + ".md", "")
+            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + (f'class: "{_cls7}"\n' if _cls7 else "") + '---', "",
                      f"# {disp7}（実世界参照 実体）", "",
                      f"分類: {_new7 if _new7 else best7} ／ 篇横断: {len(us7)} 篇", ""]
             if v7["usage"]:
@@ -1525,8 +1526,9 @@ def main() -> int:
             used_slugs[slug7] = used_slugs.get(slug7, 0) + 1
             if used_slugs[slug7] > 1:
                 slug7 = f"{slug7}_{used_slugs[slug7]}"
+            _cls7s = _fine_map.get("allusion_entities/" + slug7 + ".md", "")
             u7, ql7 = us7[0]
-            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + '---', "",
+            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + (f'class: "{_cls7s}"\n' if _cls7s else "") + '---', "",
                      f"# {disp7}（実世界参照 実体）", "",
                      f"分類: {_new7 if _new7 else best7} ／ 出現: 1 篇（{u7}）", ""]
             if v7["usage"]:

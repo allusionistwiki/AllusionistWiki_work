@@ -53,5 +53,20 @@
   }
  ],
  "_same": 0,
- "status": "GOAL_REACHED: v3.9 gate 99.0% (>= 99 target). Loop stopped 2026-12-06."
+ "status": "GOAL_REACHED: v3.9 gate 99.0% (>= 99 target). Loop stopped 2026-12-06.",
+ "fine_gate": {
+  "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
+  "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
+  "commits": {
+   "yuragiwiki": "d70f9f960",
+   "work": "9e91ab95a"
+  },
+  "leaf_gate": {
+   "pages": 18781,
+   "leaves": 12893,
+   "over20": 0,
+   "max": 20
+  },
+  "next": "v57 allusion class injection chain running (proc_ace9a4720efc)"
+ }
 }
