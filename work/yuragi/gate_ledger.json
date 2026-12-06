@@ -2,16 +2,10 @@
  "plan": "world-axis autonomous gate loop -> 99%",
  "start": "2026-12-06",
  "deadline": "2026-12-11",
- "verdicts": 2073,
+ "verdicts": 2075,
  "current": {
-  "chain": "v3.9 publish v53 + commits (proc_ca0e47d1c521)",
-  "next_gate": {
-   "id": "v3.9",
-   "seed": 20270131,
-   "target_pub": "v53",
-   "sheet": "audit_world_v39.md",
-   "status": "not_generated"
-  }
+  "chain": "v4.0 final chain (derive v11 + publish v54 + commits)",
+  "next_gate": null
  },
  "rounds": [
   {
@@ -41,7 +35,23 @@
    "major": 98.2,
    "verdicts_after": 2073,
    "pub": "v53-pending"
+  },
+  {
+   "id": "v3.9",
+   "seed": 20270131,
+   "major": 99.0,
+   "frames": {
+    "kyutos": 98.0,
+    "meta": 99.3,
+    "cross": 100.0,
+    "modern": 100.0,
+    "language": 100.0
+   },
+   "verdicts_after": 2075,
+   "pub": "v54",
+   "sheet": "audit_world_v39.md"
   }
  ],
- "_same": 0
+ "_same": 0,
+ "status": "GOAL_REACHED: v3.9 gate 99.0% (>= 99 target). Loop stopped 2026-12-06."
 }
