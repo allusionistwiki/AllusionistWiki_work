@@ -671,7 +671,7 @@ def main() -> int:
                 if not fp0.is_file():
                     continue
                 for r0 in jl(fp0):
-                    if r0.get("lane") == "form":
+                    if r0.get("lane") in ("form", "realword"):
                         t0 = r0.get("term", "")
                         w0 = r0.get("world", "")
                         if t0 and w0 in _wdmod.WORLDS and t0 not in _wd_tab:

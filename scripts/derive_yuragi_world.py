@@ -107,9 +107,65 @@ def main():
         if len(ln) > 100 and any(se in ln for se in SENT_ENDS):
             return False
         return any(k in ln for k in TCG_MARKERS)
+    # R13 実在語層（v3.0 ゲート残余パターン）: 星座/天体/実在地名/実在種族・科学語/純ASCII → 内容枠への混入を検出。
+    # 全タイトル一致のホワイトリスト方式で保守的に運用（監査裁定の累積から表を成長させる）。
+    R13_TABLE = {
+        # 星座・黄道帯 → 横断・普遍
+        "おひつじ座": WM.W_UNIV, "おうし座": WM.W_UNIV, "ふたご座": WM.W_UNIV, "きょう座": WM.W_UNIV,
+        "かに座": WM.W_UNIV, "しし座": WM.W_UNIV, "おとめ座": WM.W_UNIV, "てんびん座": WM.W_UNIV,
+        "さそり座": WM.W_UNIV, "いて座": WM.W_UNIV, "やぎ座": WM.W_UNIV, "うお座": WM.W_UNIV,
+        "キャンサー": WM.W_UNIV, "レオ": WM.W_UNIV, "スコーピオン": WM.W_UNIV, "サジタリウス": WM.W_UNIV,
+        "アクエリアス": WM.W_UNIV, "カプリコーン": WM.W_UNIV,
+        # 天体 → 現代系
+        "太陽": WM.W_MODERN, "地上の太陽": WM.W_MODERN, "月": WM.W_MODERN, "地球": WM.W_MODERN,
+        "太陽系": WM.W_MODERN, "銀河系": WM.W_MODERN, "流星群": WM.W_MODERN,
+        # 実在地名 → 現代系
+        "ナゴヤ": WM.W_MODERN, "名古屋": WM.W_MODERN, "埼玉": WM.W_MODERN, "大阪": WM.W_MODERN,
+        "横浜": WM.W_MODERN, "福岡": WM.W_MODERN, "札幌": WM.W_MODERN, "京都": WM.W_MODERN,
+        "精霊指定都市SAITAMA": WM.W_MODERN,
+        # 実在生物・食品 → 現代系（TCG 由来カード名は判定通りメタ）
+        "ゴキブリ": WM.W_MODERN, "ハムスター": WM.W_MODERN, "カニ": WM.W_MODERN, "金魚": WM.W_MODERN,
+        "ウサギ": WM.W_MODERN, "カラス": WM.W_MODERN, "ネズミ": WM.W_MODERN, "キノコ": WM.W_MODERN,
+        "湯葉": WM.W_MODERN, "醤油": WM.W_MODERN, "納豆": WM.W_MODERN, "豆腐": WM.W_MODERN,
+        "ヴァンパイア": WM.W_META, "人狼": WM.W_META, "エンジェル": WM.W_META, "オーク": WM.W_META,
+        # 科学・社会語 → 現代系
+        "地盤沈下": WM.W_MODERN, "転送エンジン": WM.W_MODERN, "マルチコアCPU": WM.W_MODERN,
+        "人工臓器": WM.W_MODERN, "遺伝子": WM.W_MODERN, "相対性理論": WM.W_MODERN, "熱力学": WM.W_MODERN,
+        "株式": WM.W_MODERN, "法人成り": WM.W_MODERN, "増税": WM.W_MODERN,
+    }
+    R13_ASCII_EXCLUDE = {"Nothung", "nothung"}  # 横断裁定済み表記
+    def _ascii_word(t):
+        if any(c.isspace() for c in t) or len(t) > 16:
+            return False
+        return all(ord(c) < 128 for c in t) and any(c.isalpha() for c in t)
     n_map = n_llm = n_form = 0
     with out.open("w", encoding="utf-8") as f:
         for t in tl:
+            # R13 実在語テーブル（audit_verdicts より下位・内容票より上位）
+            if t in R13_TABLE:
+                row = {
+                    "term": t,
+                    "world": R13_TABLE[t],
+                    "world_votes": {},
+                    "lane": "realword",
+                    "model": "deterministic-realword-r13",
+                    "ts": stamp,
+                }
+                f.write(json.dumps(row, ensure_ascii=False) + "\n")
+                n_map += 1
+                continue
+            if _ascii_word(t) and t not in R13_ASCII_EXCLUDE:
+                row = {
+                    "term": t,
+                    "world": WM.W_META,
+                    "world_votes": {},
+                    "lane": "realword",
+                    "model": "deterministic-ascii-r13",
+                    "ts": stamp,
+                }
+                f.write(json.dumps(row, ensure_ascii=False) + "\n")
+                n_map += 1
+                continue
             # R12 形態層: 当該語の引用行がすべて表式（要素表行）なら メタ 確定。
             q_lines = [ln for txt in unit_text_map.values() for ln in txt.splitlines() if t in ln]
             # R12.1: 表式行内作中 content key がある場合は作中語の表引用 → form 発火させない
