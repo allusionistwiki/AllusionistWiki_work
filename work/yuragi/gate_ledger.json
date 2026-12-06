@@ -1,0 +1,47 @@
+{
+ "plan": "world-axis autonomous gate loop -> 99%",
+ "start": "2026-12-06",
+ "deadline": "2026-12-11",
+ "verdicts": 2073,
+ "current": {
+  "chain": "v3.9 publish v53 + commits (proc_ca0e47d1c521)",
+  "next_gate": {
+   "id": "v3.9",
+   "seed": 20270131,
+   "target_pub": "v53",
+   "sheet": "audit_world_v39.md",
+   "status": "not_generated"
+  }
+ },
+ "rounds": [
+  {
+   "id": "v3.5",
+   "seed": 20270123,
+   "major": 97.8,
+   "verdicts_after": 2058,
+   "pub": "v50"
+  },
+  {
+   "id": "v3.6",
+   "seed": 20270125,
+   "major": 98.0,
+   "verdicts_after": 2065,
+   "pub": "v51"
+  },
+  {
+   "id": "v3.7",
+   "seed": 20270127,
+   "major": 97.6,
+   "verdicts_after": 2070,
+   "pub": "v52"
+  },
+  {
+   "id": "v3.8",
+   "seed": 20270129,
+   "major": 98.2,
+   "verdicts_after": 2073,
+   "pub": "v53-pending"
+  }
+ ],
+ "_same": 0
+}
