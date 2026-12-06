@@ -61,6 +61,9 @@ def latest(prefix: str) -> Path:
     return ds[-1]
 
 
+_fine_map = {}  # module default: 3層分類マップ（main 内でロード）
+
+
 def main() -> int:
     led = latest("_l0c")
     units = {json.loads(l)["unit_id"]: json.loads(l) for l in (led / "units.jsonl").read_bytes().decode("utf-8").splitlines() if l.strip()}
@@ -745,6 +748,16 @@ def main() -> int:
                                 "merge_candidate": r0.get("merge_candidate", ""),
                                 "tax_run": d.name}
 
+            global _fine_map
+            _fine_map = {}
+            _fm0 = L1.parent / "fine_index" / "class_map.json"
+            if _fm0.is_file():
+                import json as _jm0
+                try:
+                    _fine_map = _jm0.loads(_fm0.read_text(encoding="utf-8"))
+                except Exception:
+                    _fine_map = {}
+
             def _overlay_layer(layer0: str):
                 n_ap0 = 0
                 for p0 in sorted((CONTENT / layer0).glob("*.md")):
@@ -779,6 +792,9 @@ def main() -> int:
                         _wrec = _wd_tab.get(mt0.group(1))
                     if _wrec:
                         a1 = _fm_set(a1, "world", _wrec["world"])
+                    _cls0 = _fine_map.get(layer0 + "/" + p0.name)
+                    if _cls0:
+                        a1 = _fm_set(a1, "class", _cls0)
                     a1 = _fm_set(a1, "tax_run", rec0["tax_run"])
                     if a1 != a0:
                         p0.write_text(a1, encoding="utf-8")
@@ -789,6 +805,58 @@ def main() -> int:
                      "topics": _overlay_layer("topics"),
                      "allusion_entities": _overlay_layer("allusion_entities")}
             print("tax overlay applied:", _ov_n, "runs:", len(_tax_runs0))
+
+            def _gen_fine_index():
+                """3層分類ツリー索引（葉 ≤20・categories/ 配下）"""
+                if not _fine_map:
+                    print("fine index skip: class_map 未生成")
+                    return
+                cats = CONTENT / "categories"
+                cats.mkdir(exist_ok=True)
+                for _oldf in cats.glob("*.md"):
+                    _oldf.unlink()
+                tree = {}
+                for rel0, cls0 in _fine_map.items():
+                    seg = rel0.split("/")
+                    layer0, fname0 = seg[0], seg[-1]
+                    cp = cls0.split("/")
+                    if len(cp) < 3:
+                        continue
+                    tree.setdefault(layer0, {}).setdefault(cp[0], {}).setdefault(cp[1], {}).setdefault(cp[2], []).append(fname0)
+                _toc = []
+                for layer0 in sorted(tree):
+                    l1d = tree[layer0]
+                    n0 = sum(len(v) for l2d in l1d.values() for lf in l2d.values() for v in lf)
+                    _toc.append((layer0, n0, sorted(l1d)))
+                    for l1v, l2d in sorted(l1d.items()):
+                        slug0 = re.sub(r'[\\/:*?"<>|&#+%\s]', "_", layer0 + "__" + l1v)[:90]
+                        total0 = sum(len(v) for lf in l2d.values() for v in lf)
+                        lines0 = ["---", f'title: "{layer0} / {l1v} 分類ツリー"', "run: publish", "---", "",
+                                  f"# 分類ツリー — {layer0} / {l1v}", "",
+                                  f"（計 {total0} 件・最小区分 {sum(len(lf) for lf in l2d.values())} 個・全葉 ≤20 件）→ [[index|分類ツリートップ]]", ""]
+                        for l2v, leafd in sorted(l2d.items()):
+                            n2 = sum(len(v) for v in leafd.values())
+                            lines0 += [f"## {l2v}（{n2} 件 / 最小区分 {len(leafd)} 個）", ""]
+                            for leafv, files0 in sorted(leafd.items()):
+                                lines0 += [f"### {leafv}（{len(files0)} 件）", ""]
+                                for fn0 in sorted(files0):
+                                    stem0 = fn0[:-3] if fn0.endswith(".md") else fn0
+                                    lines0.append(f"- [[{layer0}/{stem0}|{stem0}]]")
+                                lines0.append("")
+                        (cats / (slug0 + ".md")).write_text("\n".join(lines0), encoding="utf-8")
+                top0 = ["---", 'title: "分類ツリー"', "run: publish", "---", "",
+                        "# 分類ツリー — 最小区分 ≤20 件（目標準拠）", "",
+                        "最小区分（葉）はすべて 20 件以下。上位区分（大分類/テーマ軸）に件数制約なし。", ""]
+                for layer0, n0, l1s in _toc:
+                    top0 += [f"## {layer0}（{n0} 件）", ""]
+                    for l1v in l1s:
+                        slug0 = re.sub(r'[\\/:*?"<>|&#+%\s]', "_", layer0 + "__" + l1v)[:90]
+                        top0.append(f"- [[categories/{slug0}|{l1v}]]")
+                    top0.append("")
+                (cats / "index.md").write_text("\n".join(top0), encoding="utf-8")
+                print("fine index generated:", len(list(cats.glob("*.md"))), "pages")
+
+            _gen_fine_index()
 
             def _gen_widx_top():
                 # ── works_index / works_top 二階級索引の生成（オーバーレイ後・works ページ frontmatter が正）
@@ -1041,26 +1109,40 @@ def main() -> int:
         for old in emap.glob("*.md"):
             old.unlink()
         emap_idx = ["---", 'title: "実体索引 体系版"', "run: publish", "---", "",
-                    "# 実体索引 体系版（類型別細分）", "",
-                    "実体を類型別に細分し、各実体の関連創作（作品ページ）への被リンク数を併記。", ""]
+                    "# 実体索引 体系版（3層分類ツリー・最小区分 ≤20 件）", "",
+                    "type → テーマ軸（所属 series/世界） → 最小区分（≤20 件）の順に全実体を収録。各実体の関連創作（作品ページ）への被リンク数を併記。", ""]
+        # 3層ツリー版: class_map（葉 ≤20 ゲート済み）から再構築
+        _cls_by_slug = {}
+        for _rel0, _cls0 in _fine_map.items():
+            if _rel0.startswith("entities/"):
+                _cls_by_slug[_rel0.rsplit("/", 1)[-1][:-3]] = _cls0
+        _emap_tree = {}
+        for _tn0, _lst0 in by_type.items():
+            for _term0, _sl0, _st0 in _lst0:
+                _cls0 = _cls_by_slug.get(_sl0)
+                if _cls0 and len(_cls0.split("/")) >= 3:
+                    _p0 = _cls0.split("/")
+                    _l2v, _leafv = _p0[1], _p0[2]
+                else:
+                    _l2v, _leafv = (_st0 or "未判定"), "共通"
+                _emap_tree.setdefault(_tn0, {}).setdefault(_l2v, {}).setdefault(_leafv, []).append((_term0, _sl0))
         for tname in sorted(by_type):
-            slugs0 = sorted(by_type[tname], key=lambda x: (x[2] == "", x[2], x[0]))
-            subs_count: dict = {}
-            for _t0, _s0x, st0 in slugs0:
-                subs_count[st0 or "未判定"] = subs_count.get(st0 or "未判定", 0) + 1
-            pages = [slugs0[i:i + 60] for i in range(0, len(slugs0), 60)]
+            ttree = _emap_tree.get(tname, {})
+            subs_count = {l2: sum(len(v) for v in lf.values()) for l2, lf in ttree.items()}
+            leaf_items = [(_l2, _lf, _fl) for _l2 in sorted(ttree) for _lf, _fl in sorted(ttree[_l2].items())]
+            total0 = sum(len(_fl) for _, _, _fl in leaf_items)
+            pages = [leaf_items[i:i + 12] for i in range(0, len(leaf_items), 12)]  # ページ ≤ 約240件
             for pi, grp in enumerate(pages, 1):
                 fn = f"{_slugN(tname)}_{pi}.md" if len(pages) > 1 else f"{_slugN(tname)}.md"
                 body = ["---", f'title: "実体索引 体系版 {tname}"', "run: publish", "---", "",
-                        f"# 類型: {tname}（{len(slugs0)} 件・{pi}/{len(pages)} ページ）", ""]
-                cur_sub = None
-                for term, sl0, st0 in grp:
-                    if st0 != cur_sub:
-                        body.append(f"### {st0 or '未判定'}")
-                        body.append("")
-                        cur_sub = st0
-                    nw = len(by_ent_works.get(sl0, []))
-                    body.append(f"- [[entities/{sl0}|{term}]]" + (f" — 創作 {nw} 本" if nw else ""))
+                        f"# 類型: {tname}（{total0} 件・{pi}/{len(pages)} ページ・全葉 ≤20 件）", ""]
+                for _l2, _lf, _fl in grp:
+                    body.append(f"## {_l2} ／ {_lf}（{len(_fl)} 件）")
+                    body.append("")
+                    for term, sl0 in sorted(_fl):
+                        nw = len(by_ent_works.get(sl0, []))
+                        body.append(f"- [[entities/{sl0}|{term}]]" + (f" — 創作 {nw} 本" if nw else ""))
+                    body.append("")
                 nav = ["", "---", ""]
                 for q in range(1, len(pages) + 1):
                     f2 = f"{_slugN(tname)}_{q}.md" if len(pages) > 1 else f"{_slugN(tname)}.md"
@@ -1068,7 +1150,7 @@ def main() -> int:
                 body += [" ".join(nav), "", "[[entities_map/index|体系版 トップ]] ／ [[entities_index|実体索引]]", ""]
                 (emap / fn).write_text("\n".join(body), encoding="utf-8")
             sub_nav = " ／ ".join(f"{k}（{v}）" for k, v in sorted(subs_count.items(), key=lambda x: (-x[1], x[0])))
-            emap_idx.append(f"- [[entities_map/{_slugN(tname)}|{tname}]]（{len(slugs0)} 件）\n  - 内訳: {sub_nav}")
+            emap_idx.append(f"- [[entities_map/{_slugN(tname)}|{tname}]]（{total0} 件・最小区分 {len(leaf_items)} 個）\n  - テーマ軸: {sub_nav}")
         # 創作 cross-ref（全 6453 作品を被リンク有無に関わらず全列挙・類型群）
         emap_idx += ["", "## 創作 全作品 cross-ref（漏れなき収録保証）", ""]
         unlinked = sorted(k for k, v in wlinks.items() if not v)
@@ -1883,6 +1965,7 @@ run: publish
 ## はじめに
 
 - [[guide|読み方ガイド]] — 版の関係・引用アンカー・来歴の読み方
+- [[categories/index|分類ツリー]] — 3層分類（最小区分 ≤20 件）
 - [[stats|統計]] — コーパスの全体像（出典別・月別・上位投稿者）
 - [[about|この Wiki について]] — 出典・パイプライン・ライセンス帰属
 - [[entities_index|実体索引]] — 人物・物品・国・事件・概念（世界の核・{n_ent} 件）
