@@ -109,7 +109,11 @@ def main():
         return any(k in ln for k in TCG_MARKERS)
     # R13 実在語層（v3.0 ゲート残余パターン）: 星座/天体/実在地名/実在種族・科学語/純ASCII → 内容枠への混入を検出。
     # 全タイトル一致のホワイトリスト方式で保守的に運用（監査裁定の累積から表を成長させる）。
-    R13_TABLE = {
+    R13_TABLE = {    # v3.7 ゲート追分（実在食品・実在人名・神話語派生）
+    "オタネニンジン": WM.W_MODERN, "コックローチ": WM.W_MODERN, "ストロベリー": WM.W_MODERN,
+    "牧野敏男": WM.W_MODERN, "関田将信": WM.W_MODERN, "ザラスシュトラ": WM.W_MODERN,
+    "レーヴァテイン": WM.W_UNIV, "ヴァルヴァレッタ": WM.W_UNIV, "星座": WM.W_UNIV,
+
         # 星座・黄道帯 → 横断・普遍
         "おひつじ座": WM.W_UNIV, "おうし座": WM.W_UNIV, "ふたご座": WM.W_UNIV, "きょう座": WM.W_UNIV,
         "かに座": WM.W_UNIV, "しし座": WM.W_UNIV, "おとめ座": WM.W_UNIV, "てんびん座": WM.W_UNIV,
