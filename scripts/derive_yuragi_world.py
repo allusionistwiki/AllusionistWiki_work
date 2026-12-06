@@ -133,6 +133,9 @@ def main():
         "人工臓器": WM.W_MODERN, "遺伝子": WM.W_MODERN, "相対性理論": WM.W_MODERN, "熱力学": WM.W_MODERN,
         "株式": WM.W_MODERN, "法人成り": WM.W_MODERN, "増税": WM.W_MODERN,
         "観測者理論": WM.W_MODERN, "霊力保存則": WM.W_META, "法人": WM.W_MODERN,
+        # 神話語 → 横断・普遍（v3.4 ゲート集約）
+        "アヌビス": WM.W_UNIV, "ヘカトンケイル": WM.W_UNIV, "シーシュポス": WM.W_UNIV,
+        "エクスカリバー": WM.W_UNIV, "ブリュンヒルデ": WM.W_UNIV, "リーヴァリオン": WM.W_UNIV,
         "都市": WM.W_MODERN, "義足": WM.W_MODERN, "合成オイルの蒸留酒": WM.W_MODERN,
     }
     R13_ASCII_EXCLUDE = {"Nothung", "nothung"}  # 横断裁定済み表記
