@@ -68,5 +68,11 @@
    "max": 20
   },
   "next": null
+ },
+ "system_gate": {
+  "goal": "スレッド非依存の神話体系軸 system:（ドメイン→世界→主体グループ、葉 2..20）品質 major>=99%（LLM 全件実読 + 500 件全件実読ゲート）",
+  "v62": "2026-12-08 決定論 v1 publish 済（YURIW48/WORKW48）。frontmatter system: 18,527 ページ、体系索引 78 ページ。初回 500 監査 major 40%（subject 解決バグ）→ 決定論修正（主体=ページ自己、unit 票上書き）でメタ drift 1234→506、横断 1126→300。",
+  "current": "2026-12-08 01:50 tick: LLM 全件実読稼働中（chain_system_llm.ps1 の works レーンのみ生存・単一レーン確認済）。進捗 entities 5742/5743 完了、works 2127/9126（chain log batch 170/1500）、allusion 0/3533 未達、topics 0/428 未達。旧セッション残留の並走 bash ループ（for entities works allusion topics、works.jsonl 二重追記の元）を kill で収束。次 tick: works 完走監視→allusion→topics→マージ→葉ゲート→publish v63→500 監査。",
+  "next": "LLM 台帳マージ（system_verdicts > LLM > 決定論）→ GATE_CLEAN 検証 → publish → 500 件全件実読"
  }
 }
