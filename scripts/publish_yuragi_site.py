@@ -62,6 +62,7 @@ def latest(prefix: str) -> Path:
 
 
 _fine_map = {}  # module default: 3層分類マップ（main 内でロード）
+_sys_map = {}   # module default: 神話体系軸マップ（スレッド非依存・main 内でロード）
 
 
 def main() -> int:
@@ -748,7 +749,7 @@ def main() -> int:
                                 "merge_candidate": r0.get("merge_candidate", ""),
                                 "tax_run": d.name}
 
-            global _fine_map
+            global _fine_map, _sys_map
             _fine_map = {}
             _fm0 = L1.parent / "fine_index" / "class_map.json"
             if _fm0.is_file():
@@ -757,6 +758,12 @@ def main() -> int:
                     _fine_map = _jm0.loads(_fm0.read_text(encoding="utf-8"))
                 except Exception:
                     _fine_map = {}
+            _sm0 = L1.parent / "system_index" / "system_map.json"
+            if _sm0.is_file():
+                try:
+                    _sys_map = json.loads(_sm0.read_text(encoding="utf-8"))
+                except Exception:
+                    _sys_map = {}
 
             def _overlay_layer(layer0: str):
                 n_ap0 = 0
@@ -795,6 +802,9 @@ def main() -> int:
                     _cls0 = _fine_map.get(layer0 + "/" + p0.name)
                     if _cls0:
                         a1 = _fm_set(a1, "class", _cls0)
+                    _sys0 = _sys_map.get(layer0 + "/" + p0.name)
+                    if _sys0:
+                        a1 = _fm_set(a1, "system", _sys0)
                     a1 = _fm_set(a1, "tax_run", rec0["tax_run"])
                     if a1 != a0:
                         p0.write_text(a1, encoding="utf-8")
@@ -857,6 +867,69 @@ def main() -> int:
                 print("fine index generated:", len(list(cats.glob("*.md"))), "pages")
 
             _gen_fine_index()
+
+            def _gen_system_index():
+                """神話体系索引（スレッド非依存・ドメイン→世界→主体グループ）"""
+                if not _sys_map:
+                    return
+                sysd = CONTENT / "system"
+                sysd.mkdir(exist_ok=True)
+                tree = {}
+                for rel0, sp0 in _sys_map.items():
+                    parts0 = sp0.split("/")
+                    if len(parts0) < 3:
+                        continue
+                    d0, w0 = parts0[0], parts0[1]
+                    l0 = "/".join(parts0[2:])
+                    tree.setdefault(d0, {}).setdefault(w0, {}).setdefault(l0, []).append(rel0)
+                _toc = []
+                for dom in sorted(tree):
+                    ws = tree[dom]
+                    n0 = sum(len(v) for wd in ws.values() for v in wd.values())
+                    # 300 件ごとに分頁（iOS 巨大 DOM 回避）
+                    chunks = []
+                    cur, cnt = [], 0
+                    for wv in sorted(ws, key=lambda w: -sum(len(v) for v in ws[w].values())):
+                        for leafv in sorted(ws[wv]):
+                            blk = (wv, leafv, sorted(ws[wv][leafv]))
+                            if cnt + len(blk[2]) > 300 and cur:
+                                chunks.append(cur)
+                                cur, cnt = [], 0
+                            cur.append(blk)
+                            cnt += len(blk[2])
+                    if cur:
+                        chunks.append(cur)
+                    _toc.append((dom, n0, len(chunks)))
+                    slugd = re.sub(r'[\\/:*?"<>|&#+%\s]', "_", dom)[:80]
+                    for ci, ch in enumerate(chunks):
+                        nch = sum(len(b[2]) for b in ch)
+                        if len(chunks) == 1:
+                            sl = slugd
+                        else:
+                            sl = slugd + "__%02d" % ci
+                        lines0 = ["---", f'title: "{dom} 体系（{ci + 1}/{len(chunks)}）"', "run: publish", "---", "",
+                                  f"# ゆらぎ神話体系 — {dom}", "",
+                                  f"（この頁 {nch} 件・ドメイン計 {n0} 件・掲載スレッド非依存の体系軸）→ [[index|体系トップ]]", ""]
+                        for wv, leafv, rels0 in ch:
+                            lines0 += [f"### {wv} / {leafv}（{len(rels0)} 件）", ""]
+                            for rel1 in rels0:
+                                stem1 = rel1.rsplit("/", 1)[-1][:-3]
+                                lines0.append(f"- [[{rel1[:-3]}|{stem1}]]")
+                            lines0.append("")
+                        (sysd / (sl + ".md")).write_text("\n".join(lines0), encoding="utf-8")
+                top0 = ["---", 'title: "ゆらぎ神話体系索引"', "run: publish", "---", "",
+                        "# ゆらぎ神話体系索引 — スレッド非依存の体系整理軸", "",
+                        "掲載スレッド（series）に依存せず、内容の存在カテゴリ（ドメイン）→ 世界 → 主体グループ（2〜20 件）で全ページを配列する。",
+                        "（frontmatter の `system:` に対応。分類ツリー（掲載系譜）とは直交する別軸）", ""]
+                for dom, n0, nch0 in sorted(_toc, key=lambda x: -x[1]):
+                    slugd = re.sub(r'[\\/:*?"<>|&#+%\s]', "_", dom)[:80]
+                    tgt0 = slugd + ("__00" if nch0 > 1 else "")
+                    top0.append(f"- [[system/{tgt0}|{dom}]]（{n0} 件）")
+                top0.append("")
+                (sysd / "index.md").write_text("\n".join(top0), encoding="utf-8")
+                print("system index generated:", len(_toc), "domains")
+
+            _gen_system_index()
 
             def _gen_widx_top():
                 # ── works_index / works_top 二階級索引の生成（オーバーレイ後・works ページ frontmatter が正）
@@ -1495,7 +1568,10 @@ def main() -> int:
             if used_slugs[slug7] > 1:
                 slug7 = f"{slug7}_{used_slugs[slug7]}"
             _cls7 = _fine_map.get("allusion_entities/" + slug7 + ".md", "")
-            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + (f'class: "{_cls7}"\n' if _cls7 else "") + '---', "",
+            _cls7s = _fine_map.get("allusion_entities/" + slug7 + ".md", "")
+            _sys7b = _sys_map.get("allusion_entities/" + slug7 + ".md", "")
+            _sys7s = _sys_map.get("allusion_entities/" + slug7 + ".md", "")
+            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + (f'class: "{_cls7s}"\n' if _cls7s else "") + (f'system: "{_sys7s}"\n' if _sys7s else "") + '---', "",
                      f"# {disp7}（実世界参照 実体）", "",
                      f"分類: {_new7 if _new7 else best7} ／ 篇横断: {len(us7)} 篇", ""]
             if v7["usage"]:
@@ -1527,8 +1603,9 @@ def main() -> int:
             if used_slugs[slug7] > 1:
                 slug7 = f"{slug7}_{used_slugs[slug7]}"
             _cls7s = _fine_map.get("allusion_entities/" + slug7 + ".md", "")
+            _sys7b = _sys_map.get("allusion_entities/" + slug7 + ".md", "")
             u7, ql7 = us7[0]
-            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + (f'class: "{_cls7s}"\n' if _cls7s else "") + '---', "",
+            body7 = [f'---\ntitle: "{disp7}"\nrun: publish\n' + (f'type: "{_new7}"\n' if _new7 else "") + (f'class: "{_cls7s}"\n' if _cls7s else "") + (f'system: "{_sys7b}"\n' if _sys7b else "") + '---', "",
                      f"# {disp7}（実世界参照 実体）", "",
                      f"分類: {_new7 if _new7 else best7} ／ 出現: 1 篇（{u7}）", ""]
             if v7["usage"]:
@@ -1967,7 +2044,8 @@ run: publish
 ## はじめに
 
 - [[guide|読み方ガイド]] — 版の関係・引用アンカー・来歴の読み方
-- [[categories/index|分類ツリー]] — 3層分類（最小区分 ≤20 件）
+- [[categories/index|分類ツリー]] — 3層分類（最小区分 2〜20 件）
+- [[system/index|ゆらぎ神話体系索引]] — スレッド非依存の体系整理軸（ドメイン→世界→主体グループ）
 - [[stats|統計]] — コーパスの全体像（出典別・月別・上位投稿者）
 - [[about|この Wiki について]] — 出典・パイプライン・ライセンス帰属
 - [[entities_index|実体索引]] — 人物・物品・国・事件・概念（世界の核・{n_ent} 件）
