@@ -280,7 +280,7 @@ for parent, plist in sorted(by_parent.items()):
     k = 0
     while i < len(ps):
         rem = len(ps) - i
-        take = 20 if rem > 21 else rem  # 末尾 1 件孤立を避け 2 件以上を保証
+        take = 20 if rem >= 21 else rem  # 21 件余り→20 件にして 1 件は安全弁へ
         nl = "%s/共通%02d" % (parent, k)
         k += 1
         for p in ps[i:i+take]:
@@ -303,22 +303,37 @@ for parent1, plist in sorted(leftover_by.items()):
         i += take
         merged += take
 leaf_count = _recount()
-# 最終安全弁: まだ 1 件葉が残った場合は同親の未满葉へ吸収
-for _ in range(3):
+# 最終安全弁: 1 件葉は同親→同 L1 順で未满葉（2..19）へ吸収、残りは同士で 2 件対（一意名）を作る
+pair_seq = Counter()
+for _ in range(4):
     leaf_count = _recount()
     single = [p for p, cls in class_map.items() if leaf_count[cls] == 1]
     if not single:
         break
     for p in single:
-        parent = "/".join(class_map[p].split("/")[:2])
+        cls0 = class_map[p]
+        parent = "/".join(cls0.split("/")[:2])
+        l1 = cls0.split("/")[0]
         target = None
-        for cls, c in leaf_count.items():
-            if cls.startswith(parent + "/") and 2 <= c <= 19:
-                target = cls
+        for scope in (parent + "/", l1 + "/"):
+            for cls, c in leaf_count.items():
+                if cls.startswith(scope) and 2 <= c <= 19:
+                    target = cls
+                    break
+            if target:
                 break
         if target:
             class_map[p] = target
-leaf_count = _recount()
+        else:
+            other = [q for q in single if q != p and class_map[q] != cls0
+                     and leaf_count[class_map[q]] == 1]
+            if other:
+                q0 = other[0]
+                pair_seq[parent] += 1
+                nl = parent + "/共通99-%02d" % pair_seq[parent]
+                class_map[p] = nl
+                class_map[q0] = nl
+    leaf_count = _recount()
 print("leaf>=2 merge:", merged, "min_leaf:", min(leaf_count.values()), flush=True)
 
 over = {k: c for k, c in leaf_count.items() if c > 20}
