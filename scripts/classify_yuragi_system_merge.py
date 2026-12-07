@@ -89,6 +89,11 @@ for _p in list(sys_map):
     _parts = sys_map[_p].split("/")
     if len(_parts) < 3:
         continue
+    if _parts[1] == "キュトス世界":
+        _parts[1] = "現代系"
+        sys_map[_p] = "/".join(_parts)
+        n_rule_a += 1
+        _parts = sys_map[_p].split("/")
     if _parts[0].startswith("実世界参照・") or _parts[0] == "メタ・創作活動":
         continue
     _d = AE_MAP.get(_parts[0])
@@ -96,10 +101,16 @@ for _p in list(sys_map):
         _parts[0] = _d
         sys_map[_p] = "/".join(_parts)
         n_rule_a += 1
+    if sys_map[_p].split("/")[1] == "キュトス世界":
+        _parts = sys_map[_p].split("/")
+        _parts[1] = "現代系"
+        sys_map[_p] = "/".join(_parts)
+        n_rule_a += 1
 
 # 規剉 B: works 面は frontmatter type に律う
 CONTENT = Path("C:/Users/d5dx/Downloads/Code/YuragiWiki/content")
 TYPE_MAP = {
+    "物語": "物語・文学", "韻文": "物語・文学",
     "短編・小説": "物語・文学", "小説": "物語・文学",
     "小説断片": "物語・文学", "小説採録": "物語・文学",
     "短編": "物語・文学", "詩": "物語・文学",
@@ -115,7 +126,15 @@ def _tc(t):
     t = t.replace("（", "(").replace("）", ")").strip()
     if t.startswith("劇中作品文"):
         return "劇中文献"
-    return TYPE_MAP.get(t)
+    t = t.split("(")[0].strip()
+    d = TYPE_MAP.get(t)
+    if d:
+        return d
+    for seg in t.split("・"):
+        d = TYPE_MAP.get(seg.strip())
+        if d:
+            return d
+    return None
 n_rule_b = 0
 for _p in list(sys_map):
     if not _p.startswith("works/"):
