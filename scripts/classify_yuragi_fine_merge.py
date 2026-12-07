@@ -324,17 +324,76 @@ for _ in range(4):
                 break
         if target:
             class_map[p] = target
-        else:
+            leaf_count[cls0] -= 1
+            leaf_count[target] += 1
+        elif leaf_count[cls0] == 1:  # まだ孤立なら他孤立と 2 件対
             other = [q for q in single if q != p and class_map[q] != cls0
                      and leaf_count[class_map[q]] == 1]
             if other:
                 q0 = other[0]
+                cls1 = class_map[q0]
                 pair_seq[parent] += 1
                 nl = parent + "/共通99-%02d" % pair_seq[parent]
                 class_map[p] = nl
                 class_map[q0] = nl
+                leaf_count[cls0] -= 1
+                leaf_count[cls1] -= 1
+                leaf_count[nl] += 2
     leaf_count = _recount()
 print("leaf>=2 merge:", merged, "min_leaf:", min(leaf_count.values()), flush=True)
+
+# ---- 最終ゲート（来源非依存の双方向収束 2..20）: over20 は 2..20 chunk に再分割、1 件葉は吸収/対作り ----
+import math
+def _split_over(leaf_path, pages):
+    c = len(pages)
+    nc = max(2, math.ceil(c / 20))
+    size = math.ceil(c / nc)  # 例: 21→11+10、2..20 を保証
+    ps = sorted(pages)
+    for i in range(0, c, size):
+        nl = "%s・%02d" % (leaf_path, i // size + 1)
+        for p in ps[i:i + size]:
+            class_map[p] = nl
+
+for _round in range(8):
+    leaf_count = _recount()
+    over = {k: c for k, c in leaf_count.items() if c > 20}
+    single = [p for p, cls in class_map.items() if leaf_count[cls] == 1]
+    if not over and not single:
+        break
+    for leaf_path in over:
+        _split_over(leaf_path, [p for p, v in class_map.items() if v == leaf_path])
+    leaf_count = _recount()
+    single = [p for p, cls in class_map.items() if leaf_count[cls] == 1]
+    for p in single:
+        cls0 = class_map[p]
+        l1 = cls0.split("/")[0]
+        target = None
+        for scope in ("/".join(cls0.split("/")[:2]) + "/", l1 + "/"):
+            for cls, c in leaf_count.items():
+                if cls.startswith(scope) and 2 <= c <= 19:
+                    target = cls
+                    break
+            if target:
+                break
+        if target:
+            class_map[p] = target
+            leaf_count[cls0] -= 1
+            leaf_count[target] += 1
+        elif leaf_count[cls0] == 1:
+            other = [q for q in single if q != p and class_map[q] != cls0
+                     and leaf_count[class_map[q]] == 1]
+            if other:
+                q0 = other[0]
+                cls1 = class_map[q0]
+                pair_seq[l1] += 1
+                nl = l1 + "/最終対%02d" % pair_seq[l1]
+                class_map[p] = nl
+                class_map[q0] = nl
+                leaf_count[cls0] -= 1
+                leaf_count[cls1] -= 1
+                leaf_count[nl] += 2
+    print("final-gate round", _round, "over:", sum(1 for c in leaf_count.values() if c > 20),
+          "single:", sum(1 for c in leaf_count.values() if c == 1), flush=True)
 
 over = {k: c for k, c in leaf_count.items() if c > 20}
 (OUT / "class_map.json").write_text(json.dumps(class_map, ensure_ascii=False, indent=1), encoding="utf-8")
