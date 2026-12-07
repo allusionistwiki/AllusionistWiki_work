@@ -226,6 +226,7 @@ def norm_key(t):
     t = re.sub(r'[〔\[（(].*?[〕\]）)]', '', t)
     return re.sub(r'\s+', '', t)
 
+over = {k: c for k, c in leaf_count.items() if c > 20}
 for _round in range(6):
     over = {k: c for k, c in leaf_count.items() if c > 20}
     if not over:
@@ -254,6 +255,71 @@ for _round in range(6):
                 leaf_count[nl] = len(ps[i:i+20])
             del leaf_count[leaf_path]
     print("post-split round", _round, "over:", sum(1 for v in leaf_count.values() if v > 20), flush=True)
+
+# ---- 葉 ≥2 束合: 1件葉を同一上位区分（L1/L2）内の共通葉へ寄せる（2..20 件保証） ----
+def _recount():
+    lc = Counter()
+    for cls in class_map.values():
+        lc[cls] += 1
+    return lc
+
+leaf_count = _recount()
+orphans = [p for p, cls in class_map.items() if leaf_count[cls] == 1]
+by_parent = defaultdict(list)
+for p in orphans:
+    parts = class_map[p].split("/")
+    by_parent["/".join(parts[:2])].append(p)
+merged = 0
+leftover = []
+for parent, plist in sorted(by_parent.items()):
+    ps = sorted(set(plist))
+    if len(ps) == 1:
+        leftover.append(ps[0])
+        continue
+    i = 0
+    k = 0
+    while i < len(ps):
+        rem = len(ps) - i
+        take = 20 if rem > 21 else rem  # 末尾 1 件孤立を避け 2 件以上を保証
+        nl = "%s/共通%02d" % (parent, k)
+        k += 1
+        for p in ps[i:i+take]:
+            class_map[p] = nl
+        i += take
+        merged += take
+leftover_by = defaultdict(list)
+for p in leftover:
+    leftover_by[class_map[p].split("/")[0]].append(p)
+for parent1, plist in sorted(leftover_by.items()):
+    ps = sorted(set(plist))
+    i, k = 0, 90
+    while i < len(ps):
+        rem = len(ps) - i
+        take = 20 if rem > 21 else rem
+        nl = "%s/共通%02d" % (parent1, k)
+        k += 1
+        for p in ps[i:i+take]:
+            class_map[p] = nl
+        i += take
+        merged += take
+leaf_count = _recount()
+# 最終安全弁: まだ 1 件葉が残った場合は同親の未满葉へ吸収
+for _ in range(3):
+    leaf_count = _recount()
+    single = [p for p, cls in class_map.items() if leaf_count[cls] == 1]
+    if not single:
+        break
+    for p in single:
+        parent = "/".join(class_map[p].split("/")[:2])
+        target = None
+        for cls, c in leaf_count.items():
+            if cls.startswith(parent + "/") and 2 <= c <= 19:
+                target = cls
+                break
+        if target:
+            class_map[p] = target
+leaf_count = _recount()
+print("leaf>=2 merge:", merged, "min_leaf:", min(leaf_count.values()), flush=True)
 
 over = {k: c for k, c in leaf_count.items() if c > 20}
 (OUT / "class_map.json").write_text(json.dumps(class_map, ensure_ascii=False, indent=1), encoding="utf-8")
