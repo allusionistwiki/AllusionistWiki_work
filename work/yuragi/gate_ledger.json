@@ -72,7 +72,7 @@
  "system_gate": {
   "goal": "スレッド非依存の神話体系軸 system:（ドメイン→世界→主体グループ、葉 2..20）品質 major>=99%（LLM 全件実読 + 500 件全件実読ゲート）",
   "v62": "2026-12-08 決定論 v1 publish 済（YURIW48/WORKW48）。frontmatter system: 18,527 ページ、体系索引 78 ページ。初回 500 監査 major 40%（subject 解決バグ）→ 決定論修正（主体=ページ自己、unit 票上書き）でメタ drift 1234→506、横断 1126→300。",
-  "current": "2026-12-08 02:30 tick: LLM 全件実読 直列レーン 1 本稼働中（chain 4416→allusion 29548）。進捗 entities 5742/5743（-1 残・次起動 resume で埋まる）、works 3473/9127 ページ（行 6723・page 集計）、allusion 60/3534（稼働開始）、topics 0/428 未達（チェーン次段）。並走重複 3 起動（works×2・topics×1）を kill で収束、works.jsonl 破損行 0 検証済。次 tick: allusion→topics 完走監視→マージ→葉ゲート→publish v63→500 監査。",
-  "next": "LLM 台帳マージ（system_verdicts > LLM > 決定論）→ GATE_CLEAN 検証 → publish → 500 件全件実読"
+  "current": "2026-12-08 03:35 cron tick: LLM 全件実読 進捗（unique 実測）works 8180/9127（-947 残）、entities 5742/5744（-2 残: 七感・万事変身）、allusion 3521/3534（-13 残）、topics 429/429 完了。稼働中: 前 tick 起動チェーンの works ラウンド（PID 24920・batch 925/943・ok=5520/fail=30・残り 18 バッチ）、完走後 allusion 自動継続。恒久レーン = works→entities→allusion→topics 直列（entities 2 件回収をループに含む）。次 tick: LLM-SYS ROUND DONE 検知後、fail 分は resume 再走で回収→全層完了なら台帳マージ（system_verdicts > LLM > 決定論）→葉ゲート 2..20 検証→GATE_CLEAN で publish＋両 repo commit→500 件全件実読ゲート（major>=99%）。",
+  "next": "LLM 台帳マージ → GATE_CLEAN 検証 → publish → 500 件全件実読（major>=99%）"
  }
 }
