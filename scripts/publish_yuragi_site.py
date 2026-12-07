@@ -872,6 +872,31 @@ def main() -> int:
                 """神話体系索引（スレッド非依存・ドメイン→世界→主体グループ）"""
                 if not _sys_map:
                     return
+                import unicodedata as _ud9
+                _sys_unres = [0]
+
+                def _norm9(s0):
+                    s0 = _ud9.normalize("NFKC", s0).lower()
+                    for _ch0 in ("_", "ー", "゙", "゚", "・", "・", " ", "　", "…"):
+                        s0 = s0.replace(_ch0, "")
+                    return s0
+
+                def _resolve_sys1(r1):
+                    if (CONTENT / r1).is_file():
+                        return r1
+                    _lay9 = r1.rsplit("/", 1)[0]
+                    _stem9 = r1.rsplit("/", 1)[-1][:-3]
+                    _k9 = _norm9(_stem9)
+                    _c9 = sorted({q.stem for q in (CONTENT / _lay9).glob("*.md")
+                                  if _k9 and _norm9(q.stem).startswith(_k9)})
+                    if len(_c9) == 1:
+                        return _lay9 + "/" + _c9[0] + ".md"
+                    _c9b = sorted({q.stem for q in (CONTENT / _lay9).glob("*.md")
+                                   if _k9 and _k9 in _norm9(q.stem)})
+                    if len(_c9b) == 1:
+                        return _lay9 + "/" + _c9b[0] + ".md"
+                    return None
+
                 sysd = CONTENT / "system"
                 sysd.mkdir(exist_ok=True)
                 tree = {}
@@ -913,8 +938,12 @@ def main() -> int:
                         for wv, leafv, rels0 in ch:
                             lines0 += [f"### {wv} / {leafv}（{len(rels0)} 件）", ""]
                             for rel1 in rels0:
-                                stem1 = rel1.rsplit("/", 1)[-1][:-3]
-                                lines0.append(f"- [[{rel1[:-3]}|{stem1}]]")
+                                rr0 = _resolve_sys1(rel1)
+                                if rr0 is None:
+                                    _sys_unres[0] += 1
+                                    continue
+                                stem1 = rr0.rsplit("/", 1)[-1][:-3]
+                                lines0.append(f"- [[{rr0[:-3]}|{stem1}]]")
                             lines0.append("")
                         (sysd / (sl + ".md")).write_text("\n".join(lines0), encoding="utf-8")
                 top0 = ["---", 'title: "ゆらぎ神話体系索引"', "run: publish", "---", "",
@@ -927,7 +956,7 @@ def main() -> int:
                     top0.append(f"- [[system/{tgt0}|{dom}]]（{n0} 件）")
                 top0.append("")
                 (sysd / "index.md").write_text("\n".join(top0), encoding="utf-8")
-                print("system index generated:", len(_toc), "domains")
+                print("system index generated:", len(_toc), "domains, unresolved-stripped:", _sys_unres[0])
 
             _gen_system_index()
 

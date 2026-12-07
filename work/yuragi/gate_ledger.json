@@ -70,24 +70,16 @@
   "next": null
  },
  "system_gate": {
-  "status": "loop_running: full-read gate rounds v2-v6 done, 109 verdicts, GATE_CLEAN each merge; v7 sheet ready for next tick",
-  "llm_layers_done": [
-   "works",
-   "allusion",
-   "entities",
-   "topics"
-  ],
-  "merge": "system_verdicts > llm > deterministic, rules AE-prefix+AE-world+type-conform(compound)",
-  "gate": "GATE_CLEAN 18781/2377 min2 max20",
-  "audit_rounds": [
-   {"id": "v2", "seed": 20271209, "major": 30, "rate": 94.0, "verdicts_after": 41},
-   {"id": "v3", "seed": 20271210, "major": 21, "rate": 95.8, "verdicts_after": 62, "rules_added": "TYPE_MAP 物語/韻文+compound, AE world キュトス->現代系"},
-   {"id": "v4", "seed": 20271211, "major": 8, "rate": 98.4, "verdicts_after": 70},
-   {"id": "v5", "seed": 20271212, "major": 14, "rate": 97.2, "verdicts_after": 84},
-   {"id": "v6", "seed": 20271213, "major": 26, "rate": 94.8, "verdicts_after": 109}
-  ],
-  "cause_classes_residual": "works pages world=メタ・コミュニティ/横断・普遍/現代系 misassignment (judgment-layer), type-domain boundary (narration/character lists)",
-  "next": "v7 sheet seed 20271214 ready; next tick full-read 500 -> verdicts -> merge -> publish loop until >=99%",
-  "updated": "2026-12-08T07:30:00"
+  "status": "major_rate=94.8% (v7) -> 25 verdicts added; GATE_CLEAN map 18781 pages / 2377 leaves 2..20; published site 6985d5055; 500-item gate below 99% -> next round after re-publish",
+  "updated": "2026-12-08T14:30+09:00",
+  "last_round": "v7",
+  "rounds": {
+   "v7": {
+    "sample": 500,
+    "major": 26,
+    "major_rate": 0.948
+   }
+  },
+  "target": "major>=99% over 500-item fresh sample before public stop"
  }
 }

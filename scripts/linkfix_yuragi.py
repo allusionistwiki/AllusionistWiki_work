@@ -10,7 +10,8 @@ from pathlib import Path
 CONTENT = Path("C:/Users/d5dx/Downloads/Code/YuragiWiki/content")
 SCAN_DIRS = ("entities", "entities_map", "allusion_entities",
              "allusions", "flicker", "authors", "topics",
-             "works_index", "widx_units", "widx_authors")
+             "works_index", "widx_units", "widx_authors",
+             "system", "categories")
 
 def build():
     folders = {}
