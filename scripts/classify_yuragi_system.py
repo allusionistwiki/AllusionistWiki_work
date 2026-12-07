@@ -49,6 +49,7 @@ DOMAIN_BY_TYPE = {
     "組織・勢力": "組織・勢力", "概念・思想": "概念・思想",
     "現象・出来事": "現象・出来事", "作中実体": "現象・出来事",
     "作中作品": "劇中文献", "メタ・外界": "メタ・創作活動",
+    "作品・メタ": "メタ・創作活動", "言語": "言語・文字",
     # works
     "物語": "物語・文学", "韻文": "物語・文学", "脚本": "物語・文学",
     "劇中作品文": "劇中文献", "メタ・討論": "メタ・創作活動", "作品": "物語・文学",
@@ -130,18 +131,28 @@ for rel, cls in sorted(fine_map.items()):
     s600 = s[:600]
     ptype = fm_get("type", s600)
     pworld = fm_get("world", s600)
-    subject = leaf_subject(cls)
-    etype, eworld = resolve_subject_world(subject)
-    if not subject:
+    if layer in ("entities", "topics"):
+        # 実体/話題ページ: 主体＝ページ自その（title/type）。series 名で解決しない。
         subject = fm_get("title", s600) or page.stem
-    # ドメイン: 主体実体の type 優先 → 掲載 type の写像
+        etype, eworld = (ptype, "")
+        _meta = ent_meta.get(norm(subject))
+        if _meta and _meta["type"]:
+            etype = _meta["type"] if len(_meta["type"]) > len(ptype) else ptype
+    else:
+        subject = leaf_subject(cls)
+        etype, eworld = resolve_subject_world(subject)
+        if not subject:
+            subject = fm_get("title", s600) or page.stem
+    # ドメイン: ページ type（type 軸写像）→ 主体実体 type → 既定
     dom = domain_of(etype, "") if etype else ""
     if not dom:
         dom = domain_of(ptype, "世界観・宇宙論")
-    # 世界: 主体実体/台帳 world > ページ world > L0 単位票（UNIT_MAP 多数決） > 横断
-    w = eworld if eworld in WORLDS else (pworld if pworld in WORLDS else "")
-    if not w:
-        w = units_world(s)
+    # 世界: ページ world > 主体 world > L0 単位票 > 横断（cross/meta は単位票で上書き）
+    w = pworld if pworld in WORLDS else (eworld if eworld in WORLDS else "")
+    if w in ("横断・普遍", "メタ・コミュニティ", ""):
+        uw = units_world(s)
+        if uw:
+            w = uw
     if not w:
         w = "横断・普遍"
     # 主体グループ名: 語彙系譜（主体名そのまま。1 件はテーマ単位で束合を後処理に委ねる）
