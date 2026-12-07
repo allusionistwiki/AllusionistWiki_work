@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""classify_yuragi_system_merge.py — system 軸権威マージ
+優先: system_verdicts.json（監査裁定）> system_llm/*.jsonl（LLM 全件実読）> 決定論 system_map.json。
+葉ゲート 2..20 収束ループは classify_yuragi_system.py と同一。
+出力: system_index/system_map.json（権威版）, system_leaves.json, GATE_CLEAN マーク。
+"""
+import json, re, sys, math
+from pathlib import Path
+from collections import Counter, defaultdict
+
+BASE = Path("C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi")
+OUT = BASE / "system_index"
+LLMDIR = BASE / "system_llm"
+WORLDS = {"キュトス世界", "言語魔術世界", "現代系", "メタ・コミュニティ", "横断・普遍"}
+LAYERS = {"works": "works", "entities": "entities", "allusion": "allusion_entities", "topics": "topics"}
+
+base_file = OUT / "system_map_v1.json"
+if not base_file.is_file():
+    base_file = OUT / "system_map.json"
+base_map = json.loads(base_file.read_text(encoding="utf-8"))
+sys_map = dict(base_map)
+n_llm = n_verd = 0
+
+# 1) LLM 全件実読台帳（同一ページは後続 run の再裁定で上書き）
+for layer, dname in LAYERS.items():
+    f = LLMDIR / (layer + ".jsonl")
+    if not f.is_file():
+        continue
+    for line in f.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            rec = json.loads(line)
+        except Exception:
+            continue
+        page = rec.get("page")
+        dom = rec.get("domain", "")
+        if not page or not dom:
+            continue
+        w = rec.get("world", "")
+        if w not in WORLDS:
+            w = "横断・普遍"
+        grp = rec.get("grp", "").replace("/", "・").strip()
+        rel = "%s/%s" % (dname, page)
+        if rel not in base_map:
+            continue
+        sys_map[rel] = "%s/%s/%s" % (dom, w, grp)
+        n_llm += 1
+
+# 2) 監査裁定（system_verdicts.json があれば最高優先）
+vp = BASE / "system_verdicts.json"
+if vp.is_file():
+    v = json.loads(vp.read_text(encoding="utf-8"))
+    for rel, path in v.items():
+        parts = path.split("/")
+        if len(parts) >= 3 and rel in sys_map:
+            sys_map[rel] = "/".join(parts[:3])
+            n_verd += 1
+
+
+# ---- 監本 500 件全件実読（2026-12-08）による原因層恒久規剉 ----
+# 規剉 A: allusion_entities 面は domain に実世界参照・ 接頭必須
+AE_MAP = {
+    "人物": "実世界参照・歴史・人物",
+    "神格・信仰": "実世界参照・神話",
+    "魔術・科学の仕組み": "実世界参照・科学",
+    "物品・道具": "実世界参照・生活",
+    "生活・文化": "実世界参照・生活",
+    "种族・生物": "実世界参照・生活",
+    "種族・生物": "実世界参照・生活",
+    "技・武具": "実世界参照・生活",
+    "言語・文字": "実世界参照・文学",
+    "物語・文学": "実世界参照・文学",
+    "劇中文献": "実世界参照・文学",
+    "世界観・宇宙论": "実世界参照・社会",
+    "世界観・宇宙論": "実世界参照・社会",
+    "組絑・势力": "実世界参照・社会",
+    "組織・勢力": "実世界参照・社会",
+    "現象・出来事": "実世界参照・社会",
+    "概念・思想": "実世界参照・社会",
+    "地理・場所": "実世界参照・社会",
+}
+n_rule_a = 0
+for _p in list(sys_map):
+    if not _p.startswith("allusion_entities/"):
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) < 3:
+        continue
+    if _parts[0].startswith("実世界参照・") or _parts[0] == "メタ・創作活動":
+        continue
+    _d = AE_MAP.get(_parts[0])
+    if _d:
+        _parts[0] = _d
+        sys_map[_p] = "/".join(_parts)
+        n_rule_a += 1
+
+# 規剉 B: works 面は frontmatter type に律う
+CONTENT = Path("C:/Users/d5dx/Downloads/Code/YuragiWiki/content")
+TYPE_MAP = {
+    "短編・小説": "物語・文学", "小説": "物語・文学",
+    "小説断片": "物語・文学", "小説採録": "物語・文学",
+    "短編": "物語・文学", "詩": "物語・文学",
+    "脚本": "物語・文学", "落書": "物語・文学",
+    "朗读": "物語・文学", "朗読": "物語・文学",
+    "唱問": "物語・文学", "歌唱": "物語・文学",
+    "劇中作品": "劇中文献", "劇中詩": "劇中文献",
+    "劇中歌词": "劇中文献", "劇中歌詞": "劇中文献",
+    "劇中书籍": "劇中文献", "劇中書籍": "劇中文献",
+    "资料集": "メタ・創作活動", "資料集": "メタ・創作活動",
+}
+def _tc(t):
+    t = t.replace("（", "(").replace("）", ")").strip()
+    if t.startswith("劇中作品文"):
+        return "劇中文献"
+    return TYPE_MAP.get(t)
+n_rule_b = 0
+for _p in list(sys_map):
+    if not _p.startswith("works/"):
+        continue
+    f = CONTENT / _p
+    if not f.is_file():
+        continue
+    head = f.read_text(encoding="utf-8")[:1200]
+    i0 = head.find("---")
+    if i0 < 0:
+        continue
+    i1 = head.find("---", i0 + 3)
+    fm = head[i0 + 3:i1]
+    tm = re.search(r"(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
+    if not tm:
+        continue
+    _d = _tc(tm.group(1))
+    if not _d:
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) >= 3 and _parts[0] != _d:
+        _parts[0] = _d
+        sys_map[_p] = "/".join(_parts)
+        n_rule_b += 1
+print("SYS RULES: AE-prefix", n_rule_a, "type-conform", n_rule_b, flush=True)
+
+# ---- 葉ゲート 2..20（fine と同一の収束ロジック） ----
+def _recount():
+    lc = Counter()
+    for v in sys_map.values():
+        lc[v] += 1
+    return lc
+
+leaf_count = _recount()
+
+def _split_over(leaf_path, pages):
+    c = len(pages)
+    nc = max(2, math.ceil(c / 20))
+    size = math.ceil(c / nc)
+    ps = sorted(pages)
+    for i in range(0, c, size):
+        nl = "%s・%02d" % (leaf_path, i // size + 1)
+        for p in ps[i:i + size]:
+            sys_map[p] = nl
+
+pair_seq = Counter()
+for _round in range(8):
+    leaf_count = _recount()
+    over = {k: c for k, c in leaf_count.items() if c > 20}
+    if not over:
+        singles = [p for p, v in sys_map.items() if leaf_count[v] == 1]
+        if not singles:
+            break
+        by_parent = defaultdict(list)
+        for p in singles:
+            by_parent["/".join(sys_map[p].split("/")[:2])].append(p)
+        for parent, plist in sorted(by_parent.items()):
+            ps = sorted(set(plist))
+            i, k = 0, 90
+            while i < len(ps):
+                rem = len(ps) - i
+                take = 20 if rem >= 21 else rem
+                if take == 1:
+                    break
+                nl = "%s/同系%02d" % (parent, k)
+                k += 1
+                for p in ps[i:i + take]:
+                    sys_map[p] = nl
+                i += take
+        leaf_count = _recount()
+        for p in [q for q, v in sys_map.items() if leaf_count[v] == 1]:
+            cls0 = sys_map[p]
+            l1 = cls0.split("/")[0]
+            target = None
+            for scope in ("/".join(cls0.split("/")[:2]) + "/", l1 + "/"):
+                for cls, c in leaf_count.items():
+                    if cls.startswith(scope) and 2 <= c <= 19:
+                        target = cls
+                        break
+                if target:
+                    break
+            if target:
+                sys_map[p] = target
+                leaf_count[cls0] -= 1
+                leaf_count[target] += 1
+            elif leaf_count[cls0] == 1:
+                other = [q for q in leaf_count if q != p and sys_map[q] != cls0
+                         and leaf_count[sys_map[q]] == 1]
+                if other:
+                    q0 = other[0]
+                    cls1 = sys_map[q0]
+                    pair_seq[l1] += 1
+                    nl = l1 + "/同系対%02d" % pair_seq[l1]
+                    sys_map[p] = nl
+                    sys_map[q0] = nl
+                    leaf_count[cls0] -= 1
+                    leaf_count[cls1] -= 1
+                    leaf_count[nl] += 2
+    else:
+        for leaf_path in over:
+            _split_over(leaf_path, [p for p, v in sys_map.items() if v == leaf_path])
+    print("sys-gate round", _round, "over:", sum(1 for c in leaf_count.values() if c > 20),
+          "single:", sum(1 for c in leaf_count.values() if c == 1), flush=True)
+
+leaf_count = _recount()
+mn, mx = min(leaf_count.values()), max(leaf_count.values())
+(OUT / "system_map.json").write_text(json.dumps(sys_map, ensure_ascii=False, indent=1), encoding="utf-8")
+gate = {"total_pages": len(sys_map), "leaves": len(leaf_count),
+        "min_leaf": mn, "max_leaf": mx, "llm_applied": n_llm, "verdicts_applied": n_verd}
+(OUT / "system_leaves.json").write_text(json.dumps(gate, ensure_ascii=False, indent=1), encoding="utf-8")
+dom_counts = Counter(v.split("/")[0] for v in sys_map.values())
+print("SYS PAGES:", len(sys_map), "LEAVES:", len(leaf_count), "MIN:", mn, "MAX:", mx,
+      "LLM:", n_llm, "VERD:", n_verd, flush=True)
+assert mn >= 2 and mx <= 20, "LEAF GATE FAIL min=%s max=%s" % (mn, mx)
+print("GATE_CLEAN", flush=True)

@@ -1,0 +1,37 @@
+{
+ "audit": "system-axis v1 500-case stratified full-read",
+ "date": "2026-12-08",
+ "seed": 20271208,
+ "cases": 500,
+ "strata": {
+  "works_settei": 200,
+  "works_bussitsu": 100,
+  "entities": 100,
+  "allusion": 50,
+  "topics": 50
+ },
+ "major": 11,
+ "major_ids": [
+  "038",
+  "062",
+  "091",
+  "147",
+  "157",
+  "198",
+  "236",
+  "388",
+  "403",
+  "433",
+  "479"
+ ],
+ "major_rate": 0.022,
+ "verdicts_file": "work/yuragi/system_verdicts.json",
+ "verdicts_applied": 11,
+ "result_rate_after_fix": "11/500 verdicted + class rules added; sheet re-generation for re-audit pending",
+ "cause_classes": [
+  "AE domain prefix loss (deterministic fix: AE_MAP prefix rule, 319 pages corrected)",
+  "type-domain mismatch for works pages (deterministic fix: TYPE_MAP rule, 295 pages corrected)",
+  "world misassignment (verdicts: 038 A-Cup->現代系 via 062-style corrections applied per-case)"
+ ],
+ "gate_after_fix": "GATE_CLEAN 18781 pages / 2399 leaves / min2 max20"
+}
