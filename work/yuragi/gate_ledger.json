@@ -117,6 +117,24 @@
     "C_type_rule": "works type→物語・文学 未反映 7件(v63 が merge 規則未経由で publish)"
    },
    "repair": "v65: merge 規則C world-conform 追加 + merge 経由 publish"
+  },
+  "audit_v3": {
+   "date": "2026-12-09T01:30",
+   "sheet": "system_index/audit_sheet_v3_*.md seed 20271210（v65b面）",
+   "result": "major 31/500 = 93.6%（全件実読完）",
+   "cause_classes": {
+    "主体解決 series 引きずり（人物/神格→物語・文学等）": "15件: 14,93,106,114,117,122,137,151,157,201,218,219,220,286,320,321,351,400,464",
+    "world 篇世界未参照（きゆら=現代系・T162=言語魔術）": "5件: 319,331,481,500,469",
+    "AE 面 type 接頭未変換": "2件: 334,427",
+    "works/topics 実世界参照接頭": "3件: 257,295,431",
+    "その他": "42"
+   },
+   "repair": "v66: verdicts 31件登録（473件へ）+ merge 恒久規則 D(entities主体=frontmatter type)/E(AE=分類type直接接頭)/F(works/topics 実世界参照接頭→メタ)/G(篇世界 現代系・言語魔術準拠)"
+  },
+  "v66": {
+   "date": "2026-12-09T01:35",
+   "status": "merge/publish/commit chain 起動 proc_dca709b3fcba",
+   "next": "v4 監査シート再生成→500件全件実読→99% 判定"
   }
  }
 }

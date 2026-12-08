@@ -51,13 +51,21 @@ for layer, dname in LAYERS.items():
 
 # 2) 監査裁定（system_verdicts.json があれば最高優先）
 vp = BASE / "system_verdicts.json"
+VERDED = set()
 if vp.is_file():
     v = json.loads(vp.read_text(encoding="utf-8"))
     for rel, path in v.items():
         parts = path.split("/")
-        if len(parts) >= 3 and rel in sys_map:
+        if rel not in sys_map:
+            continue
+        if len(parts) >= 3:
             sys_map[rel] = "/".join(parts[:3])
             n_verd += 1
+        elif len(parts) == 2:
+            grp = sys_map[rel].split("/")[2] if len(sys_map[rel].split("/")) >= 3 else "同系99"
+            sys_map[rel] = "%s/%s/%s" % (parts[0], parts[1], grp)
+            n_verd += 1
+        VERDED.add(rel)
 
 
 # ---- 監本 500 件全件実読（2026-12-08）による原因層恒久規剉 ----
@@ -190,6 +198,135 @@ for _p in list(sys_map):
         sys_map[_p] = "/".join(_parts)
         n_rule_b += 1
 print("SYS RULES: AE-prefix", n_rule_a, "type-conform", n_rule_b, "world-conform", n_rule_c, flush=True)
+
+# ---- v3 監査 93.4%→ 恒久規則 D/E/F/G（2026-12-09）----
+# 規則 D: entities 面は frontmatter type（主体型）に律う。series 名でなくページ主体。
+ENT_TYPE_MAP = {
+    "登場人物": "人物", "人物": "人物", "神": "神格・信仰", "神格": "神格・信仰",
+    "種族": "種族・生物", "生物": "種族・生物", "動物": "種族・生物",
+    "場所": "地理・場所", "地域": "地理・場所",
+    "物品": "物品・道具", "武具": "技・武具", "技術": "技・武具", "能力": "技・武具",
+    "魔術": "魔術・科学の仕組み", "魔法": "魔術・科学の仕組み",
+    "組織": "組織・勢力", "勢力": "組織・勢力", "国家": "組織・勢力",
+    "現象": "現象・出来事", "出来事": "現象・出来事", "事件": "現象・出来事",
+    "言語": "言語・文字", "文字": "言語・文字", "用語": "言語・文字",
+    "書物・文献": "劇中文献", "劇中文献": "劇中文献", "劇中作品": "劇中文献",
+    "概念": "概念・思想", "思想": "概念・思想",
+    "文化": "生活・文化", "生活": "生活・文化", "風俗": "生活・文化",
+}
+SPECIES_RE = re.compile(r"人間|人種|種族|神々?|精霊|竜|龍|魔物|妖怪|生物")
+n_rule_d = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    f = CONTENT / _p
+    if not f.is_file():
+        continue
+    fm = f.read_text(encoding="utf-8")[:1200]
+    i0 = fm.find("---")
+    if i0 < 0:
+        continue
+    i1 = fm.find("---", i0 + 3)
+    fm = fm[i0 + 3:i1]
+    tm = re.search(r"(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
+    if not tm:
+        continue
+    _t = tm.group(1).strip()
+    _parts = sys_map[_p].split("/")
+    if len(_parts) < 3:
+        continue
+    _d = None
+    if _p.startswith("entities/"):
+        _d = ENT_TYPE_MAP.get(_t)
+    elif _p.startswith("topics/"):
+        if _t == "人物・存在":
+            _d = "種族・生物" if SPECIES_RE.search(_p) else "人物"
+        elif _t == "出来事":
+            _d = "現象・出来事"
+        elif _t in ("企画・活動", "企画", "活動"):
+            _d = "メタ・創作活動"
+    if _d and _parts[0] != _d:
+        _parts[0] = _d
+        sys_map[_p] = "/".join(_parts)
+        n_rule_d += 1
+
+# 規則 E: AE 面は frontmatter 分類 type に律い実世界参照接頭を直接付与。
+AE_TYPE_MAP = {
+    "文学": "実世界参照・文学", "神話・宗教": "実世界参照・神話",
+    "ブランド・商品": "実世界参照・ブランド", "ブランド": "実世界参照・ブランド",
+    "歴史・人物": "実世界参照・歴史・人物", "人物": "実世界参照・歴史・人物",
+    "科学・技術": "実世界参照・科学", "科学": "実世界参照・科学",
+    "地理": "実世界参照・地理", "生活": "実世界参照・生活",
+    "社会・制度": "実世界参照・社会", "ゲーム・遊戯": "実世界参照・ゲーム",
+    "芸能": "実世界参照・芸能",
+}
+n_rule_e = 0
+for _p in list(sys_map):
+    if not _p.startswith("allusion_entities/") or _p in VERDED:
+        continue
+    f = CONTENT / _p
+    if not f.is_file():
+        continue
+    fm = f.read_text(encoding="utf-8")[:1200]
+    i0 = fm.find("---")
+    if i0 < 0:
+        continue
+    i1 = fm.find("---", i0 + 3)
+    fm = fm[i0 + 3:i1]
+    tm = re.search(r"(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
+    if not tm:
+        continue
+    _d = AE_TYPE_MAP.get(tm.group(1).strip())
+    if not _d:
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) >= 3 and _parts[0] != _d:
+        _parts[0] = _d
+        sys_map[_p] = "/".join(_parts)
+        n_rule_e += 1
+
+# 規則 F: works/topics 面は AE 専用接頭を使わない → メタ・創作活動へ。
+n_rule_f = 0
+for _p in list(sys_map):
+    if not (_p.startswith("works/") or _p.startswith("topics/")):
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) >= 3 and _parts[0].startswith("実世界参照・"):
+        _parts[0] = "メタ・創作活動"
+        sys_map[_p] = "/".join(_parts)
+        n_rule_f += 1
+
+# 規則 G: works/topics 面は出典篇の世界が現代系/言語魔術世界の特定世界なら内容世界もそれに従う
+#（きゆら series 等、篇世界が内容世界を規定する）。public world: frontmatter が最優先。
+import importlib.util as _iu
+_spec = _iu.spec_from_file_location("ywm", "C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/scripts/yuragi_worldmap.py")
+_ywm = _iu.module_from_spec(_spec)
+_spec.loader.exec_module(_ywm)
+UNIT_WORLD = {u: t[0] for u, t in _ywm.UNIT_MAP.items()}
+n_rule_g = 0
+for _p in list(sys_map):
+    if not (_p.startswith("works/") or _p.startswith("topics/")):
+        continue
+    f = CONTENT / _p
+    if not f.is_file():
+        continue
+    body = f.read_text(encoding="utf-8")
+    if re.search(r"world:\s*['\"]?(?:キュトス世界|言語魔術世界|現代系|メタ・コミュニティ|横断・普遍)", body[:1500]):
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) < 3 or _parts[1] not in ("キュトス世界", "メタ・コミュニティ", "横断・普遍"):
+        continue
+    votes = Counter(UNIT_WORLD.get(u) for u in re.findall(r"YJ-[TM]\d+", body) if u in UNIT_WORLD)
+    votes = Counter({k: c for k, c in votes.items() if k in ("現代系", "言語魔術世界")})
+    if not votes:
+        continue
+    top, tc = votes.most_common(1)[0]
+    tot = sum(votes.values())
+    if tc >= max(3, tot):
+        _parts[1] = top
+        sys_map[_p] = "/".join(_parts)
+        n_rule_g += 1
+print("SYS RULES2: subject", n_rule_d, "ae-type", n_rule_e, "prefix", n_rule_f, "unit-world", n_rule_g, flush=True)
 
 # ---- 葉ゲート 2..20（fine と同一の収束ロジック） ----
 def _recount():
