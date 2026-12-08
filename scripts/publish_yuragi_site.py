@@ -289,7 +289,8 @@ def main() -> int:
                 continue
             t = units.get(uid, {}).get("title", uid)
             nposts = units.get(uid, {}).get("n_posts", 0)
-            p1_body = ("---\n" + f'title: "{t}（原文 1-" + str(min(100, nposts) or 100) + "）"\n'
+            _p1end = min(100, nposts) if nposts else 100
+            p1_body = ("---\n" + f'title: "{t}（原文 1-{_p1end}）"\n'
                        + f'unit: "{uid}"\n' + 'source: l1full\n' + f'run: {pages_run}\n---\n\n'
                        + f"# {t}（原文全文版 p1）\n\n"
                        + f"スレッド版記事: [[units/{uid}|{uid}]]\n\n"

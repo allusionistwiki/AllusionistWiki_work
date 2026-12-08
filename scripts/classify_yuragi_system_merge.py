@@ -140,9 +140,18 @@ def _tc(t):
         if d:
             return d
     return None
+
+# 規則 C（v2 監査 90.8%→ 原因クラス A: 作中創作の world が篇メタ票で drift）:
+# works/topics 面は frontmatter type に律い作中創作の内容世界＝キュトス世界。
+# 篇がメタ実況であること（form 層）は作中設定の観測であり、内容世界の meta/現代系化は誤り。
+# 公開 world: frontmatter があればそれが最優先（世界軸 v4.0 99% 収束台）。
+WORK_TYPE_SET = {"設定資料", "物語", "韻文", "伝承・記録", "劇中作品", "世界観", "仕組み",
+                 "伝承文", "設定文", "人物", "人物・存在", "組織", "組織・勢力", "場所",
+                 "出来事", "生物", "文化", "生活", "物品", "技術", "能力", "神格", "宗教"}
 n_rule_b = 0
+n_rule_c = 0
 for _p in list(sys_map):
-    if not _p.startswith("works/"):
+    if not (_p.startswith("works/") or _p.startswith("topics/")):
         continue
     f = CONTENT / _p
     if not f.is_file():
@@ -156,6 +165,22 @@ for _p in list(sys_map):
     tm = re.search(r"(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
     if not tm:
         continue
+    # 規則 C: 作中 type のページは内容世界＝キュトス世界（篇メタ票による drift 是正）
+    _wm = re.search(r"world:\s*['\"]?([^'\"]+)", fm)
+    _wfm = _wm.group(1).strip() if _wm else ""
+    if _p.startswith("works/"):
+        _t0 = tm.group(1)
+    else:
+        _t0 = tm.group(1)
+    _parts0 = sys_map[_p].split("/")
+    if (len(_parts0) >= 3 and _wfm not in WORLDS
+            and any(s in _t0 for s in WORK_TYPE_SET)
+            and _parts0[1] in ("メタ・コミュニティ", "現代系", "横断・普遍")):
+        _parts0[1] = "キュトス世界"
+        sys_map[_p] = "/".join(_parts0)
+        n_rule_c += 1
+    if not _p.startswith("works/"):
+        continue
     _d = _tc(tm.group(1))
     if not _d:
         continue
@@ -164,7 +189,7 @@ for _p in list(sys_map):
         _parts[0] = _d
         sys_map[_p] = "/".join(_parts)
         n_rule_b += 1
-print("SYS RULES: AE-prefix", n_rule_a, "type-conform", n_rule_b, flush=True)
+print("SYS RULES: AE-prefix", n_rule_a, "type-conform", n_rule_b, "world-conform", n_rule_c, flush=True)
 
 # ---- 葉ゲート 2..20（fine と同一の収束ロジック） ----
 def _recount():

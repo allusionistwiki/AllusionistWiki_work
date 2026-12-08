@@ -99,12 +99,24 @@
     "yuragi": "587153325",
     "work": "166a1623d"
    },
-   "next": "system 500件 全件実読品質ゲート (major>=99%) 反復"
-   },
-   "v17_round": {
+   "next": "system 500件 全件実読品質ゲート (major>=99%) 反復",
+   "note": "v63 は classify_yuragi_system.py 直出し（規則A/B/C merge 未経由）"
+  },
+  "v17_round": {
    "date": "2026-12-08T21:03",
    "status": "LLM 4層完遂確認（entities 5744/works 12377/allusion 3540/topics 429 目標超過）。work 台帳コミット 064a9f9ca push 済。稼働中 publish (pid 27396) の完了検知→v17 監査シート生成チェーン起動（scripts/chain_gate_v17.ps1・seed 20261225・5×100 分割）",
    "next": "シート生成後 500件全件実読（100件×5 読了）→ 裁定適用 → マージ GATE_CLEAN → publish → 収束まで反復（major>=99%）"
-   }
-   }
+  },
+  "audit_v2": {
+   "date": "2026-12-08T23:30",
+   "sheet": "system_index/audit_sheet_v2_*.md (seed 20271209)",
+   "result": "major 46/500 = 90.8% gate 未達",
+   "cause_classes": {
+    "A_world_drift": "作中創作(設定資料/物語/韻文)が篇メタ票でmeta/現代系 27件",
+    "B_AE_prefix": "AE面 実世界参照接頭欠落 9件",
+    "C_type_rule": "works type→物語・文学 未反映 7件(v63 が merge 規則未経由で publish)"
+   },
+   "repair": "v65: merge 規則C world-conform 追加 + merge 経由 publish"
+  }
+ }
 }
