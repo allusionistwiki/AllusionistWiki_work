@@ -40,7 +40,7 @@ for f in (BASE / "system_llm").glob("*.jsonl"):
         except Exception:
             pass
 sys_verdicts = {}
-_sv = BASE / "system_index" / "system_verdicts.json"
+_sv = BASE / "system_verdicts.json"  # 権威台帳（merge と同一。system_index 側は旧路径）
 if _sv.is_file():
     sys_verdicts = json.loads(_sv.read_text(encoding="utf-8"))
 
@@ -173,6 +173,9 @@ for rel, cls in sorted(fine_map.items()):
     grp = subject
     # --- LLM 全件実読裁定 / 監査裁定 があれば優先 ---
     _lv = sys_verdicts.get(rel) or sys_llm.get(fname)
+    if isinstance(_lv, str):  # 権威台帳は "major/world/leaf" 文字列値
+        _p = _lv.split("/")
+        _lv = {"domain": _p[0], "world": _p[1], "grp": "/".join(_p[2:])}
     if _lv:
         dom = _lv.get("domain", dom)
         w = _lv.get("world", w)
@@ -240,7 +243,7 @@ for _round in range(8):
                 leaf_count[cls0] -= 1
                 leaf_count[target] += 1
             elif leaf_count[cls0] == 1:
-                other = [q for q in leaf_count if q != p and sys_map[q] != cls0
+                other = [q for q in sys_map if q != p and sys_map[q] != cls0
                          and leaf_count[sys_map[q]] == 1]
                 if other:
                     q0 = other[0]
