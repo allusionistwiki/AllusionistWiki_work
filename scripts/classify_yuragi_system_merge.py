@@ -92,6 +92,8 @@ AE_MAP = {
 }
 n_rule_a = 0
 for _p in list(sys_map):
+    if _p in VERDED:
+        continue
     if not _p.startswith("allusion_entities/"):
         continue
     _parts = sys_map[_p].split("/")
@@ -161,6 +163,8 @@ n_rule_c = 0
 for _p in list(sys_map):
     if not (_p.startswith("works/") or _p.startswith("topics/")):
         continue
+    if _p in VERDED:
+        continue
     f = CONTENT / _p
     if not f.is_file():
         continue
@@ -170,7 +174,7 @@ for _p in list(sys_map):
         continue
     i1 = head.find("---", i0 + 3)
     fm = head[i0 + 3:i1]
-    tm = re.search(r"(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
+    tm = re.search(r"(?<![A-Za-z_])(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
     if not tm:
         continue
     # 規則 C: 作中 type のページは内容世界＝キュトス世界（篇メタ票による drift 是正）
@@ -181,9 +185,11 @@ for _p in list(sys_map):
     else:
         _t0 = tm.group(1)
     _parts0 = sys_map[_p].split("/")
+    # v67: C は篇世界が特定不能（横断・普遍）の page のみキュトス化。
+    # 篇世界が特定（現代系/言語魔術/メタ）なら G の篇準拠が世界軸権威として優先（v4 監査 92.6% 裁定）。
     if (len(_parts0) >= 3 and _wfm not in WORLDS
             and any(s in _t0 for s in WORK_TYPE_SET)
-            and _parts0[1] in ("メタ・コミュニティ", "現代系", "横断・普遍")):
+            and _parts0[1] == "横断・普遍"):
         _parts0[1] = "キュトス世界"
         sys_map[_p] = "/".join(_parts0)
         n_rule_c += 1
@@ -215,6 +221,9 @@ ENT_TYPE_MAP = {
     "文化": "生活・文化", "生活": "生活・文化", "風俗": "生活・文化",
 }
 SPECIES_RE = re.compile(r"人間|人種|種族|神々?|精霊|竜|龍|魔物|妖怪|生物")
+# v67: 主体が神格か人物かは frontmatter type 直接写像を優先し、人物系 type のとき title 語彙で神格/職業を判別する。
+DIV_RE = re.compile(r"神|神格|女神|神霊|神々|魔神|天使|竜神|祖神|聖神|耀神|大力神|主神")
+JOBO_RE = re.compile(r"騎士|王女|王|女王|皇帝|錬金術師|プログラマー|魔法使い|陰陽師|巫女|剣士|武闘家|歌手|作曲家|技術者|監督|画家|作者|職人|商|番長|令嬢|令子|王子|姫|戦士|僧|司祭|神官|工匠|鍛冶")
 n_rule_d = 0
 for _p in list(sys_map):
     if _p in VERDED:
@@ -228,23 +237,48 @@ for _p in list(sys_map):
         continue
     i1 = fm.find("---", i0 + 3)
     fm = fm[i0 + 3:i1]
-    tm = re.search(r"(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
+    tm = re.search(r"(?<![A-Za-z_])(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
     if not tm:
-        continue
-    _t = tm.group(1).strip()
+        # v67: type 欠落 page は class frontmatter L1 で主体型を補う（305 class の裁定）
+        cm = re.search(r"class:\s*['\"]?([^/\"']+)", fm)
+        if not cm:
+            continue
+        _t = cm.group(1).strip()
+    else:
+        _t = tm.group(1).strip()
     _parts = sys_map[_p].split("/")
     if len(_parts) < 3:
         continue
     _d = None
     if _p.startswith("entities/"):
         _d = ENT_TYPE_MAP.get(_t)
+        if _t in ("人物", "登場人物", "人物・存在"):
+            # type が人物系のとき title 語彙が主体規定（神格名/職業名）
+            if DIV_RE.search(_p) and not re.search(r"猫|犬|竜騎士", _p):
+                _d = "神格・信仰"
+            elif JOBO_RE.search(_p):
+                _d = "人物"
+            else:
+                _d = "人物"
+        elif _d is None:
+            _d = "神格・信仰" if DIV_RE.search(_p) else None
     elif _p.startswith("topics/"):
         if _t == "人物・存在":
-            _d = "種族・生物" if SPECIES_RE.search(_p) else "人物"
+            _d = "種族・生物" if SPECIES_RE.search(_p) else ("神格・信仰" if DIV_RE.search(_p) else "人物")
         elif _t == "出来事":
             _d = "現象・出来事"
         elif _t in ("企画・活動", "企画", "活動"):
             _d = "メタ・創作活動"
+        elif _t in ("世界観",):
+            _d = None
+        elif _t in ("仕組み",):
+            _d = None
+    elif _p.startswith("works/") and _t in ("設定資料", "設定文", "物語", "短編", "小説", "伝承", "伝承文"):
+        # v67: works 面の主体名紹介ページ（神格設定等）は title 主体に律う。
+        # 創世/宇宙論・技/道具が主題のページは主体解決しない（v4 監査 217/382 の class）。
+        if (re.search(r"神|魔神|天使|竜神", _p)
+                and not re.search(r"創世|神話|宇宙|必殺技|大魔法|魔法|宝剣|剣|砲|道具|アイテム|武具|拳|斬り", _p)):
+            _d = "神格・信仰"
     if _d and _parts[0] != _d:
         _parts[0] = _d
         sys_map[_p] = "/".join(_parts)
@@ -273,7 +307,7 @@ for _p in list(sys_map):
         continue
     i1 = fm.find("---", i0 + 3)
     fm = fm[i0 + 3:i1]
-    tm = re.search(r"(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
+    tm = re.search(r"(?<![A-Za-z_])(?:类型|類型|type):\s*['\"]?([^'\"]+)", fm)
     if not tm:
         continue
     _d = AE_TYPE_MAP.get(tm.group(1).strip())
@@ -305,7 +339,7 @@ _spec.loader.exec_module(_ywm)
 UNIT_WORLD = {u: t[0] for u, t in _ywm.UNIT_MAP.items()}
 n_rule_g = 0
 for _p in list(sys_map):
-    if not (_p.startswith("works/") or _p.startswith("topics/")):
+    if not (_p.startswith("works/") or _p.startswith("topics/") or _p.startswith("entities/")):
         continue
     f = CONTENT / _p
     if not f.is_file():
@@ -317,16 +351,78 @@ for _p in list(sys_map):
     if len(_parts) < 3 or _parts[1] not in ("キュトス世界", "メタ・コミュニティ", "横断・普遍"):
         continue
     votes = Counter(UNIT_WORLD.get(u) for u in re.findall(r"YJ-[TM]\d+", body) if u in UNIT_WORLD)
-    votes = Counter({k: c for k, c in votes.items() if k in ("現代系", "言語魔術世界")})
+    votes = Counter({k: c for k, c in votes.items() if k in ("現代系", "言語魔術世界", "メタ・コミュニティ")})
     if not votes:
         continue
     top, tc = votes.most_common(1)[0]
     tot = sum(votes.values())
-    if tc >= max(3, tot):
+    if tc >= max(2, tot):
         _parts[1] = top
         sys_map[_p] = "/".join(_parts)
         n_rule_g += 1
-print("SYS RULES2: subject", n_rule_d, "ae-type", n_rule_e, "prefix", n_rule_f, "unit-world", n_rule_g, flush=True)
+
+# 規則 I（v4 監査 92.6%→ 018/158 class）: 公開 world: frontmatter（世界軸 v4.0 99% 収束台帳）への能動準則。
+# system 軸の L2 は frontmatter world と一致しなければならない（設計方針「frontmatter 最優先」の能動実装）。
+n_rule_i = 0
+for _p in list(sys_map):
+    if not (_p.startswith("works/") or _p.startswith("topics/") or _p.startswith("entities/")):
+        continue
+    if _p in VERDED:
+        continue
+    f = CONTENT / _p
+    if not f.is_file():
+        continue
+    body = f.read_text(encoding="utf-8")[:1500]
+    wm = re.search(r"world:\s*['\"]?(キュトス世界|言語魔術世界|現代系|メタ・コミュニティ|横断・普遍)", body)
+    if not wm:
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) >= 3 and _parts[1] != wm.group(1):
+        _parts[1] = wm.group(1)
+        sys_map[_p] = "/".join(_parts)
+        n_rule_i += 1
+
+# 規則 H1b（v4 監査 92.6%→ 4类）: メタ・コミュニティ篇の物語・劇中文献 = 現実コミュニティの創作活動
+#（実況スレの即興朗読・劇・ゲーム実況は作品内容でなく実活動）。篇世界が現代系（きゆら/ゆらぎ学園）は内容世界を維持。
+n_rule_h1b = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    if not (_p.startswith("works/") or _p.startswith("topics/")):
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) >= 3 and _parts[1] == "メタ・コミュニティ" and _parts[0] in ("物語・文学", "劇中文献"):
+        _parts[0] = "メタ・創作活動"
+        sys_map[_p] = "/".join(_parts)
+        n_rule_h1b += 1
+
+# 規則 H1c: 無題系 = 実在作者の実況劇（実世界の創作活動）
+n_rule_h1c = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    if not _p.startswith("works/"):
+        continue
+    _title = _p[len("works/"):].rsplit(".", 1)[0]
+    if _title.startswith("無題"):
+        _parts = sys_map[_p].split("/")
+        if len(_parts) >= 3 and _parts[0] != "メタ・創作活動":
+            _parts[0] = "メタ・創作活動"
+            sys_map[_p] = "/".join(_parts)
+            n_rule_h1c += 1
+
+# 規則 H2（044类）: メタ・創作活動は現実コミュニティの活動 → world はメタ・コミュニティ
+n_rule_h2 = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) >= 3 and _parts[0] == "メタ・創作活動" and _parts[1] == "キュトス世界":
+        _parts[1] = "メタ・コミュニティ"
+        sys_map[_p] = "/".join(_parts)
+        n_rule_h2 += 1
+print("SYS RULES2: subject", n_rule_d, "ae-type", n_rule_e, "prefix", n_rule_f, "unit-world", n_rule_g,
+      "frontmatter-world", n_rule_i, "meta-creation-conform", n_rule_h1b, n_rule_h1c, n_rule_h2, flush=True)
 
 # ---- 葉ゲート 2..20（fine と同一の収束ロジック） ----
 def _recount():

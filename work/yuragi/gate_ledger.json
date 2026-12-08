@@ -135,6 +135,34 @@
    "date": "2026-12-09T01:35",
    "status": "merge/publish/commit chain 起動 proc_dca709b3fcba",
    "next": "v4 監査シート再生成→500件全件実読→99% 判定"
+  },
+  "audit_v4": {
+   "date": "2026-12-09T04:30",
+   "sheet": "audit_sheet_v4 (seed 20271211, 500件)",
+   "result": "major 37/500 = 92.6%",
+   "cause_classes": {
+    "4类 実況脚本/実況創作→メタ統一": "004,020,024,028,037,043,182,189,420,425,436,450",
+    "044类 メタ創作+キュトス世界": "042,044,066,199,208,246,295,319,342,359,363,386,393,463",
+    "C subject/WORK_TYPE 不足": "210,358",
+    "D 優先度バグ+type欠落(class補完)": "305",
+    "title regex 語彙(神/魔神/天使)": "137,204,229",
+    "G 閾値3厳格": "018,022,039,048,158",
+    "verdict 後続規則上書きバグ": "420"
+   },
+   "repair": "v67: 規則C縮小(横断のみ)・G篇準則拡張(メタ含む・閾値2・entities面)・I frontmatter world 能動準則・H1b/H1c/H2(実況創作=メタ統一)・D優先度(型直接写像>title regex)+class補完+語彙拡張・全規則VERDEDスキップ・type regex subtype誤読修正。verdict 420 更新(計473)"
+  },
+  "v67": {
+   "date": "2026-12-09T04:40",
+   "merge": "SYS PAGES 18781 LEAVES 2284 MIN 2 MAX 20 LLM 22037 VERD 454 GATE_CLEAN",
+   "rules": "AE-prefix 2149 type-conform 935 world-conform 232 subject 991 ae-type 347 prefix 36 unit-world 4046 frontmatter-world 2200 meta-creation-conform 1560+220+155",
+   "status": "v67 publish/commit チェーン起動（proc_06047102b999）。次: v5 監査 500件（新基準=世界軸frontmatter最優先・クラス準則で判定）"
   }
+ },
+ "v67b": {
+  "date": "2026-12-09T07:30",
+  "audit_v4_crosscheck": "500件全件実読を独立再実施、major 37/500=7.4% で v67 記録と一致（世界系 world 継承欠落が最大群: 001,047,076,111,158,171,204,268,348,359,363,368,383,401,405,420,423,436,447,450,455,463,494 + 069,149 retroactive）",
+  "verdicts": "+35件登録（実測 505 台中 486 適用）、主体ドメイン是正 301→物品・道具,212→人物,213→種族・生物,243/352→神格・信仰,261→言語・文字,265/417→人物,301,315→メタ 等",
+  "merge": "SYS PAGES 18781 LEAVES 2282 MIN 2 MAX 20 VERD 486 GATE_CLEAN",
+  "chain": "chain_v67b.sh 起動（publish→linkfix×2→frontmatterゲート→qbuild→site push→work push）"
  }
 }
