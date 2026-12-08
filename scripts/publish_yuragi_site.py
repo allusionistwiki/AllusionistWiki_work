@@ -141,7 +141,7 @@ def main() -> int:
         if not rel:
             continue
         nums = [r["post_no"] for r in jl(RAW_BBS / rel / "structured.jsonl")]
-        post_page[uid] = {pno: ("" if (k := i // 100 + 1) == 1 else f"p{k}")
+        post_page[uid] = {pno: (f"p{(k := i // 100 + 1)}")
                           for i, pno in enumerate(nums)}
     # 恒久: raw 由来 ref_url が空の ref を permalink 地図から補完（観測 3,640 件の markdown 壊れ防止）
     for _uid0, _m0 in post_page.items():
@@ -257,14 +257,70 @@ def main() -> int:
         # 直下 pages の相対 depth 修正（../../units は full/<uid>/pK 用・直下では 1 過剰）
         cur = cur.replace("](../../units/", "](../units/")
         if "[[units/" not in cur:
-            fp.write_bytes((cur.rstrip("\r\n") + f"\n\n---\n関連: [[units/{uid}|L1 版記事]]\n").encode("utf-8"))
-    pages_dir = L1 / "runs" / FULL_RUN / "pages"
+            fp.write_bytes((cur.rstrip(chr(13) + chr(10)) + f"\n\n---\n関連: [[units/{uid}|L1 版記事]]\n").encode("utf-8"))
+    pages_run = FULL_RUN
+    try:
+        _fullruns = sorted(p.name for p in (L1 / "runs").iterdir()
+                           if p.is_dir() and p.name.endswith("_l1full")
+                           and (p / "pages").is_dir())
+        if _fullruns:
+            pages_run = _fullruns[-1]
+    except OSError:
+        pass
+    pages_dir = L1 / "runs" / pages_run / "pages"
     if pages_dir.exists():
+        # 恒久「全面掃除→単一供給源」: 旧 run の分頁ページ残骸（幽霊）を防ぐため full/<uid>/ を先に削除
+        for _d in list((CONTENT / "full").iterdir()):
+            if _d.is_dir():
+                for _f in _d.glob("*.md"):
+                    _f.unlink()
+                _d.rmdir()
+        # p1: 新 full run の units（篇記事本文＋「## スレッド原文」節）から原文節のみ抽出し
+        # full/<uid>/p1.md として emit（flat 篇記事ページと本文を重複させない）。
+        import re as _re_p1
+        full_index: dict[str, int] = {}  # uid -> ページ数
+        for pp in sorted(pages_dir.glob("*/*.md")):
+            full_index.setdefault(pp.parent.name, 0)
+        for up in sorted((L1 / "runs" / pages_run / "units").glob("*.md")):
+            uid = up.stem
+            art = up.read_bytes().decode("utf-8", "replace")
+            mk = art.find("## スレッド原文")
+            if mk < 0:
+                continue
+            t = units.get(uid, {}).get("title", uid)
+            nposts = units.get(uid, {}).get("n_posts", 0)
+            p1_body = ("---\n" + f'title: "{t}（原文 1-" + str(min(100, nposts) or 100) + "）"\n'
+                       + f'unit: "{uid}"\n' + 'source: l1full\n' + f'run: {pages_run}\n---\n\n'
+                       + f"# {t}（原文全文版 p1）\n\n"
+                       + f"スレッド版記事: [[units/{uid}|{uid}]]\n\n"
+                       + art[mk:].replace("](p", "](p").replace("[篇記事へ](../../units/",
+                                  "[篇記事へ](../../units/"))
+            udir = CONTENT / "full" / uid
+            udir.mkdir(parents=True, exist_ok=True)
+            (udir / "p1.md").write_text(p1_body, encoding="utf-8")
+            full_index[uid] = 1
         for pp in sorted(pages_dir.glob("*/*.md")):
             uid = pp.parent.name
             t = units.get(uid, {}).get("title", uid)
             emit(pp, CONTENT / "full" / uid / pp.name, f"{t}（原文 {pp.stem}）",
-                 {"link_audit": FULL_RUN, "unit": uid})
+                 {f"link_audit": pages_run, "unit": uid})
+            full_index[uid] = max(full_index.get(uid, 0), int(pp.stem[1:]) if pp.stem[1:].isdigit() else 1)
+            # nav の「前のページ」p1 参照 `](..)` は directory 形（index 無く 404）→ flat 篇記事へ
+            _fp2 = CONTENT / "full" / uid / pp.name
+            _c2 = _fp2.read_bytes().decode("utf-8", "replace")
+            if "](..)" in _c2:
+                _fp2.write_bytes(_c2.replace(f"](..)", f"](../{uid})").encode("utf-8"))
+        # flat 篇記事ページに「スレッド原文」インデックス節を追記（全 pK への直接導線）
+        for uid, np in sorted(full_index.items()):
+            fp = CONTENT / "full" / f"{uid}.md"
+            if not fp.is_file():
+                continue
+            cur = fp.read_bytes().decode("utf-8", "replace")
+            if "## スレッド原文" in cur:
+                continue
+            links = " ・ ".join(f"[[full/{uid}/p{k}|p{k}]]" for k in range(1, np + 1))
+            fp.write_bytes((cur.rstrip(chr(13) + chr(10)) +
+                            f"\n\n## スレッド原文（投稿アンカー付き・100件分頁）\n\n{links}\n").encode("utf-8"))
 
     # units（L1 版）
     for p in sorted((L1 / "runs" / UNITS_RUN / "units").glob("*.md")):
@@ -2508,6 +2564,75 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
         if _t2 != _t:
             _p.write_text(_t2, encoding="utf-8")
     print(f"[linkfix] remapped={_fixed} dropped={_dropped}")
+
+    # Lane Z（2026-12-08）: 原文引用リンク → 投稿アンカー・分頁形への恒久解決。
+    # ① `[[full/<uid>#post-N|label]]` → `[[full/<uid>/pK#post-N|label]]`（pK=投稿Nの実ページ、
+    #    100件分頁でスレッド内の前後の流れが同じ画面に見える）。
+    # ② 引用行の篇のみの ref（`「…」 [[full/<uid>|label]]`・投稿番号なし）は
+    #    Q 台帳（l1intra extract）の引用逐語→ref 対応で解決し該当投稿アンカーへ張る。
+    _z_qpairs: dict = {}
+    for _sd in (L1 / "runs" / "20261123T1200_l1intra3" / "extract",
+                L1 / "runs" / "20261122T1700_l1intra2" / "extract",
+                L1 / "runs" / "20261122T1600_l1intra" / "extract"):
+        if not _sd.is_dir():
+            continue
+        for _sf in _sd.glob("*.jsonl"):
+            for _row in jl(_sf):
+                _src = _row.get("src") or {}
+                for q in _row.get("quotes", []):
+                    r = str(q.get("ref", ""))
+                    if ":" not in r and _src.get("uid") and _src.get("post_no"):
+                        r = "%s:%s" % (_src["uid"], _src["post_no"])
+                    if ":" not in r:
+                        continue
+                    key = _ud.normalize("NFKC", str(q.get("q", ""))).replace(" ", "")[:80]
+                    if key:
+                        _z_qpairs.setdefault(key, r)
+    _z_rx = re.compile(r"\[\[full/(YJ-[A-Za-z0-9]+)#post-(\d+)\|")
+    _z_rx2 = re.compile(r"> 「([^」]{6,}?)」 \[\[full/(YJ-[A-Za-z0-9]+)\|([^\]]*)\]\]")
+
+    def _z_seg(uid: str, pno: int) -> str:
+        return post_page.get(uid, {}).get(pno, "")
+
+    _zn1 = _zn2 = 0
+    for _zp in [p for _fd in ("entities", "allusion_entities", "works", "topics", "allusions")
+                for p in (CONTENT / _fd).rglob("*.md")]:
+        _t = _zp.read_text(encoding="utf-8", errors="replace")
+        if "[[full/" not in _t:
+            continue
+
+        def _za(m):
+            nonlocal _zn1
+            uid, pno = m.group(1), int(m.group(2))
+            seg = _z_seg(uid, pno)
+            if not seg:
+                return m.group(0)
+            _zn1 += 1
+            return f"[[full/{uid}/{seg}#post-{pno}|"
+
+        _t = _z_rx.sub(_za, _t)
+
+        def _zb(m):
+            nonlocal _zn2
+            q, uid = m.group(1), m.group(2)
+            key = _ud.normalize("NFKC", q).replace(" ", "")[:80]
+            r = _z_qpairs.get(key)
+            if not r:
+                return m.group(0)
+            u2, _, pno = r.partition(":")
+            try:
+                pn = int(pno)
+            except ValueError:
+                return m.group(0)
+            seg = _z_seg(u2, pn)
+            if not seg:
+                return m.group(0)
+            _zn2 += 1
+            return f"> 「{q}」 [[full/{u2}/{seg}#post-{pn}|{u2}:{pn}]]"
+
+        _t = _z_rx2.sub(_zb, _t)
+        _zp.write_text(_t, encoding="utf-8")
+    print(f"[laneZ] anchored={_zn1} entity_refs_fixed={_zn2}")
 
     # 2026-11-23 恒久安全網: 改行正規化（CRLF・単独 CR → LF）＋ HTML コメント除去
     # 引用逐語の非表示マーカー block HTML comment と多重 CR が結合すると
