@@ -81,6 +81,31 @@
   "merge": "GATE_CLEAN 18781 pages / 2373 leaves / min2 max20 / LLM 22037 / VERD 241 (AE-prefix rule 拡張: 全 world→現代系 2171 hits, type-conform 877)",
   "llm_ledger": "全層完了: entities 5744/5743, works 12377/9127, allusion 3540/3534, topics 429/428",
   "next": "v13 監査シート生成済（seed 20261213・5x100）。次ラウンド: 全件実読 → major<=1% (>=99% clean) まで裁定→再マージ反復",
-  "publish": "chain 14:48→15:10 rc=0, linkfix 2 pass (2nd remapped=2) + 3rd pass 0 収束, site 4e8d12777 + work 3d26c4fa push"
+  "publish": "chain 14:48→15:10 rc=0, linkfix 2 pass (2nd remapped=2) + 3rd pass 0 収束, site 4e8d12777 + work 3d26c4fa push",
+  "rounds": [
+   {
+    "id": "v13_20261208",
+    "sheet": "audit_sheet_v13_1..5.md",
+    "seed": 20261213,
+    "sampled": 500,
+    "majors": 28,
+    "major_rate": 0.056,
+    "gate": "FAIL",
+    "verdict": "major>=99% 未達 → 28 件 system_verdicts 修正適用",
+    "clusters": {
+     "言語魔術過剰吸収_キュトスへ": 11,
+     "kyura_anchor_現代系": 4,
+     "作中現代系逸脱_キュトスへ": 4,
+     "横断過剰吸収_キュトスへ": 3,
+     "横断へ抽出": 3,
+     "ゆらぎ市学園枠_メタへ": 5,
+     "TCG実況_メタへ": 1,
+     "劇中文学_キュトスへ": 1
+    },
+    "fixes_applied": 28
+   }
+  ],
+  "current_round": "v13_20261208",
+  "v13_read_date": "2026-12-08"
  }
 }
