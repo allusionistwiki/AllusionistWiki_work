@@ -874,6 +874,7 @@ def main() -> int:
                     return
                 import unicodedata as _ud9
                 _sys_unres = [0]
+                _sys_stem_idx = {}
 
                 def _norm9(s0):
                     s0 = _ud9.normalize("NFKC", s0).lower()
@@ -882,19 +883,23 @@ def main() -> int:
                     return s0
 
                 def _resolve_sys1(r1):
-                    if (CONTENT / r1).is_file():
-                        return r1
+                    # 台帳 stem → site 実 stem（大文字小文字・表記ゆれ）への決定論解決。
+                    # 実在 stem の完全一致のみリンク化し、曖昧・不在は項目を落とす。
                     _lay9 = r1.rsplit("/", 1)[0]
                     _stem9 = r1.rsplit("/", 1)[-1][:-3]
+                    _idx9 = _sys_stem_idx.setdefault(_lay9, {
+                        (q.stem, q.stem.casefold()) for q in (CONTENT / _lay9).glob("*.md")})
+                    for _real9, _cf9 in _idx9:
+                        if _real9 == _stem9:
+                            return _lay9 + "/" + _real9 + ".md"
+                    _m9 = sorted({_real9 for _real9, _cf9 in _idx9 if _cf9 == _stem9.casefold()})
+                    if len(_m9) == 1:
+                        return _lay9 + "/" + _m9[0] + ".md"
                     _k9 = _norm9(_stem9)
-                    _c9 = sorted({q.stem for q in (CONTENT / _lay9).glob("*.md")
-                                  if _k9 and _norm9(q.stem).startswith(_k9)})
-                    if len(_c9) == 1:
-                        return _lay9 + "/" + _c9[0] + ".md"
-                    _c9b = sorted({q.stem for q in (CONTENT / _lay9).glob("*.md")
-                                   if _k9 and _k9 in _norm9(q.stem)})
-                    if len(_c9b) == 1:
-                        return _lay9 + "/" + _c9b[0] + ".md"
+                    _m9b = sorted({_real9 for _real9, _cf9 in _idx9
+                                    if _k9 and _norm9(_real9) == _k9})
+                    if len(_m9b) == 1:
+                        return _lay9 + "/" + _m9b[0] + ".md"
                     return None
 
                 sysd = CONTENT / "system"
