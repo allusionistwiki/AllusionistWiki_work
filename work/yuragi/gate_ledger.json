@@ -70,34 +70,10 @@
   "next": null
  },
  "system_gate": {
-  "status": "v8 round closed: 500-item full read (seed 20261208) found 6 majors (98.8% < 99 target), 6 verdicts applied, merge GATE_CLEAN, publish chain launched. v9 sheet (seed 20261209, 500 items) prepared; next tick starts v9 full read (gate target major>=99%).",
-  "updated": "2026-12-08T00:00+09:00",
-  "last_round": "v8",
-  "rounds": {
-   "v7": {
-    "sample": 500,
-    "major": 26,
-    "major_rate": 0.948
-   },
-   "v8": {
-    "sample": 500,
-    "major": 6,
-    "major_rate": 0.988,
-    "seed": 20261208,
-    "defects": [
-     "works/猫の国.md: 神格・信仰→地理・場所",
-     "works/ジャホラット_パピルス.md: 言語魔術世界→キュトス世界",
-     "entities/ギャリソン虫.md: 現代系→キュトス世界",
-     "entities/フリールヴ.md: メタ・コミュニティ→キュトス世界",
-     "entities/魔人皇帝.md: 現代系→キュトス世界",
-     "works/『はれー!ときどきメガネ2』紹介文.md: 実世界参照・文学/現代系→メタ・創作活動/メタ・コミュニティ"
-    ],
-    "verdicts_applied": 6,
-    "verdicts_total_after": 140,
-    "gate": "GATE_CLEAN (18781 pages, leaves 2376, min 2 max 20, LLM 22037)"
-   }
-  },
-  "target": "major>=99% over 500-item fresh sample before public stop",
-  "next_round": "v9 (work/yuragi/system_index/audit_sheet_v9_[1-5].md)"
+  "status": "v9 round closed: 500-item full read (seed 20261209) found 27 majors (94.6% < 99 target; dominant classes: 言語魔術世界↔キュトス世界 語界ズレ8, メタ・コミュニティ↔現代系 文脈ズレ7, 一般魔語=言語魔術世界過剰). 27 verdicts applied to system_verdicts.json (167 total). Merge re-run GATE_CLEAN: 18781 pages / 2375 leaves / min2 max20 / LLM 22037 / VERD 167. Publish chain (round12) launched 2026-12-08 11:03. Next: after chain DONE, verify publish/linkfix rc=0, commit site, v10 sheet (seed 20261210, build deferred due to WinError32 contention), v10 full read.",
+  "pages_emitted": 18781,
+  "llm_pages": 22037,
+  "audit_pages": 500,
+  "merge_chain": "classify_yuragi_system_merge.py"
  }
 }
