@@ -2595,6 +2595,13 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
     def _z_seg(uid: str, pno: int) -> str:
         return post_page.get(uid, {}).get(pno, "")
 
+    def _z_norm_uid(u: str) -> str:
+        # ref 変異 uid 正規化: YJ-43/YJ-1 → YJ-T043/YJ-T001（台帳の数値 uid 変異）
+        m = re.fullmatch(r"YJ-T?(\d{1,3})", u)
+        if m:
+            return "YJ-T%03d" % int(m.group(1))
+        return u
+
     _zn1 = _zn2 = 0
     for _zp in [p for _fd in ("entities", "allusion_entities", "works", "topics", "allusions")
                 for p in (CONTENT / _fd).rglob("*.md")]:
@@ -2621,6 +2628,7 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
             if not r:
                 return m.group(0)
             u2, _, pno = r.partition(":")
+            u2 = _z_norm_uid(u2)
             try:
                 pn = int(pno)
             except ValueError:
@@ -2632,6 +2640,21 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
             return f"> 「{q}」 [[full/{u2}/{seg}#post-{pn}|{u2}:{pn}]]"
 
         _t = _z_rx2.sub(_zb, _t)
+        # ref 変異 plain 表記（YJ-43:1 / YJ-xxx:9）: 正規化解汰でリンク化、解汰不能は ref 除去（引用本文保全）
+        _z_rx3 = re.compile(r" (YJ-[A-Za-z0-9]+):\d+")
+
+        def _zc(m):
+            u2 = _z_norm_uid(m.group(1))
+            try:
+                pn = int(m.group(2))
+            except ValueError:
+                return ""
+            seg = _z_seg(u2, pn)
+            if not seg:
+                return ""
+            return f" [[full/{u2}/{seg}#post-{pn}|{u2}:{pn}]]"
+
+        _t = _z_rx3.sub(_zc, _t)
         _zp.write_text(_t, encoding="utf-8")
     print(f"[laneZ] anchored={_zn1} entity_refs_fixed={_zn2}")
 

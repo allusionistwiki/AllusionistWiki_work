@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2075,
  "current": {
-  "chain": "v4.0 final chain (derive v11 + publish v54 + commits)",
-  "next_gate": null
+  "chain": "v6 audit 完了 -> 修復チェーン v70 (A rename + B verdict階層 + F ref正規化)",
+  "next_gate": "v70 GATE_CLEAN(葉2..20+連番0) -> publish -> commit"
  },
  "rounds": [
   {
@@ -50,6 +50,22 @@
    "verdicts_after": 2075,
    "pub": "v54",
    "sheet": "audit_world_v39.md"
+  },
+  {
+   "id": "v69-structure",
+   "date": "2026-12-09",
+   "type": "leaf-cluster-structure",
+   "desc": "同系N連番排除：cluster_yuragi_system_leaves 95units/14138p -> apply_leaf_clusters rename 10829/absorb 3092/split 1475/manual(人監査)305 -> 葉3821 min2 max20 GATE_CLEAN、葉ゲート2..20収束、連番・雑多系名消滅",
+   "leaf_gate": "CLEAN(2..20)",
+   "pub": "v69 (site 6e3c4e467 / work 902f3c07a pushed)"
+  },
+  {
+   "id": "v6-audit",
+   "date": "2026-12-09",
+   "type": "content-audit",
+   "desc": "v500件全件実読完了（seed 20271213）: major 123/500=25% 閾値超過。原因分類: A=leaf名連番残存46葉/529p(71姉妹・01-03/同系90-101/TCG要素・01/きゆら・ティアテラ連番, v69目標未達の実測) B=主体系group異world階層配置(きゆらgroup@キュトス/ネコノクニ/DEDAIA/建築魔術/ワールドマスター/ジパトゥ/往道敬竜 = verdict世界階層追従則なし) C=主体解決未徹底(詩・物語=メタ創作→メタworld, 種別contents主体) D=group内容不一致 E=4段パス F=ref変異形(YJ-43:1/YJ-xxx リテラル=台帳側)",
+   "major_rate": "25% (123/500)",
+   "verdict": "major>=1% -> 規則改修レーン起動: A=LLM主体系細分rename(46葉) B=verdict世界階層決定論移動 C=type主体マップ D=実読verdict登録 F=ref正規化。連番46葉は機械列挙済み"
   }
  ],
  "_same": 0,
