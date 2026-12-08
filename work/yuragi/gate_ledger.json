@@ -100,6 +100,11 @@
     "work": "166a1623d"
    },
    "next": "system 500件 全件実読品質ゲート (major>=99%) 反復"
-  }
- }
+   },
+   "v17_round": {
+   "date": "2026-12-08T21:03",
+   "status": "LLM 4層完遂確認（entities 5744/works 12377/allusion 3540/topics 429 目標超過）。work 台帳コミット 064a9f9ca push 済。稼働中 publish (pid 27396) の完了検知→v17 監査シート生成チェーン起動（scripts/chain_gate_v17.ps1・seed 20261225・5×100 分割）",
+   "next": "シート生成後 500件全件実読（100件×5 読了）→ 裁定適用 → マージ GATE_CLEAN → publish → 収束まで反復（major>=99%）"
+   }
+   }
 }
