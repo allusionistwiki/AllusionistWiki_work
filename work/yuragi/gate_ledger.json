@@ -70,7 +70,7 @@
   "next": null
  },
  "system_gate": {
-  "status": "v11 audit complete; v11 verdicts applied; merge GATE_CLEAN; publish chain running 12:54",
+  "status": "v11 round closed (publish+CI+live verified); v12 full-read queued",
   "ver": "v11",
   "seed": 20261211,
   "judged_total": 500,
@@ -80,7 +80,7 @@
   "verdicts_applied": "29+legacy fix -> system_verdicts.json 206 entries, all matched system_map_v1 (12 slug 転写不一致を TSV→実 slug へ REN 修復, 嵯峨本光健 1 件=実体なし除去)",
   "merge": "GATE_CLEAN 18781 pages / 2377 leaves / min2 max20 / LLM 22037 / VERD 206 (2nd run 13:26, 1st run 13:15 VERD 195)",
   "llm_ledger": "全層完了: entities 5744/5743, works 12377/9127, allusion 3540/3534, topics 429/428",
-  "publish": "chain#1 12:54→13:15 rc=0 (site 36701e5ec push+CI success), chain#2 13:27 (verdict slug 修復再公開)",
-  "next": "chain#2 完走→site commit→CI→v12 全件実読（シート audit_sheet_v12_* 生成済 seed 20261212）"
+  "publish": "chain#1 12:54→13:15 + chain#2 13:27→13:45 両 rc=0, linkfix×2 0, self-dead 0 (22,297 files); site 36701e5ec + ba8e75881 push, CI success 両 run (47985399015, 47989299156), live 200 確認",
+  "next": "v12 全件実読（audit_sheet_v12_* 生成済 seed 20261212・5x100）。焦点: 44 borderline の系列境界（きゆら シリーズ現代系統一後の整合、allusion 面 system 体系統一、実況/ゲームログ境界）"
  }
 }
