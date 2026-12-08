@@ -53,7 +53,7 @@
   }
  ],
  "_same": 0,
- "status": "GOAL_REACHED: v3.9 gate 99.0% (>= 99 target). Loop stopped 2026-12-06.",
+ "status": "system axis: v16 収束ラウンド（50 裁定適用・GATE_CLEAN・publish 起動）",
  "fine_gate": {
   "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
   "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
@@ -70,13 +70,13 @@
   "next": null
  },
  "system_gate": {
-  "status": "v15 72 裁定登録後、LLM 全件実読 4 層完走（works 12377/entities 5744/allusion 3540/topics 429, ROUND DONE 2026-12-07T18:35Z）→ マージ再生成 GATE_CLEAN（2026-12-08: 18781 頁・葉 2387・MIN2/MAX20・LLM 22037・VERD 390）。publish チェーン起動中。次: publish 完走→両 repo commit→v16 500 件全件実読監査。",
-  "ver": "v15",
+  "status": "v16 500件全件実読 → major 50 裁定登録(台帳 438) → マージ再生成 GATE_CLEAN（2026-12-08: 18781 頁・葉 2388・MIN2/MAX20・LLM 22037・VERD 438）。次: publish→両 repo commit→v17 500 件監査。",
+  "ver": "v16",
   "seed": 20261223,
   "judged_total": 500,
-  "major_count": 72,
-  "clean_rate": "85.6%",
-  "classes": "学校・ゆらぎ市フレーム→メタ 14 (063/149/150/329/368/376/415/422/438/462 他), 実況・ゲームログ/アンケート境界→メタ 12 (029/081/090/131/159/237/267/363/417/423/450/470), 言語魔術世界 over-absorption→キュトス 9 (038/046/103/115/182/190/206/282/382→413), きゅら系列境界→現代系アンカー 7 (072/125/140/188/249/348/374), 横断普遍 over-absorption→キュトス 8 (006/120/170/212/291/328/394/468), 実世界参照→現代系 4 (010/061/076/164), 作中→ズレ 4 (217/281/285/474 他), ドメイン表記 3 (207 宇宙論・生成→神格・信仰, 227 種族→技・武具, 439 種族→生活・文化), 作中ゲーム→キュトス 1 (092 ALTH)",
+  "major_count": 50,
+  "clean_rate": "90.0%",
+  "classes": "言語魔術世界 over-absorption→キュトス 12 (004/006/077/087/121/182/246/281/283/435/468 他), 実況・ゲームログ/作者空間→メタ 7 (037/097/134/363/384/478/481枠), 学校・学園フレーム→メタ 3 (190/196/409), きゆら系列境界→現代系 7 (086/095/169/355/372/436/…=5+2), 横断普遍 over-absorption→是正 3 (084/187/386), ドメイン表記(クラスG) 16 (034/043/046/239/260/262/348/357/377/380/397/458/463/469/470/479), AE面实世界性欠如 2 (287/369), 劇中ゲーム(クラスI) 2 (264/441)",
   "verdicts_applied": "system_verdicts.json 72 entries (v15 新生成・全 key を system_map と 0-missing 照合済)",
   "ver_next": "v16",
   "merge_gate_clean": {
@@ -87,6 +87,7 @@
    "max": 20,
    "llm_applied": 22037,
    "verdicts_applied": 390
-  }
+  },
+  "prev_v15": "major 72/500 (85.6%)"
  }
 }
