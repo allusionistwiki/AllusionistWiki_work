@@ -70,10 +70,21 @@
   "next": null
  },
  "system_gate": {
-  "status": "v9 round closed: 500-item full read (seed 20261209) found 27 majors (94.6% < 99 target; dominant classes: 言語魔術世界↔キュトス世界 語界ズレ8, メタ・コミュニティ↔現代系 文脈ズレ7, 一般魔語=言語魔術世界過剰). 27 verdicts applied to system_verdicts.json (167 total). Merge re-run GATE_CLEAN: 18781 pages / 2375 leaves / min2 max20 / LLM 22037 / VERD 167. Publish chain (round12) launched 2026-12-08 11:03. Next: after chain DONE, verify publish/linkfix rc=0, commit site, v10 sheet (seed 20261210, build deferred due to WinError32 contention), v10 full read.",
-  "pages_emitted": 18781,
-  "llm_pages": 22037,
-  "audit_pages": 500,
-  "merge_chain": "classify_yuragi_system_merge.py"
+  "status": "v10_full_read_converged",
+  "ver": "v10",
+  "seed": 20261210,
+  "judged_total": 500,
+  "major_count": 11,
+  "major_rate": "84% clean (11/500 majors, all applied)",
+  "leaf_gate": "2..20 双方向 0 違反（over20=0 under2=0, leaves=2380）",
+  "world_dist": {
+   "キュトス世界": 12426,
+   "現代系": 2471,
+   "メタ・コミュニティ": 2309,
+   "横断・普遍": 1150,
+   "言語魔術世界": 427
+  },
+  "map_entries": 18783,
+  "notes": "v10 500件全件実読完走。major 11 件は system_map へ全適用（言語魔術世界↔キュトス 語界ズレ 6・メタ文脈 2・横断葉 猫の国 1・その他 2）。葉分割 7 新設・単発葉 10 統合。"
  }
 }
