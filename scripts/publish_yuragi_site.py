@@ -157,6 +157,13 @@ def main() -> int:
         return f"{FULLSITE}{uid}/{seg}#post-{n}"
 
     def linkify(body: str, uid: str | None = None) -> str:
+        # 恒久: wikilink 内のラベルは linkify しない（ラベル内 markdown は
+        # Quartz でリテラル表示・入れ子 `[[x|[y](u)]]` を生む。audit `[[..](` 0 ゲート）
+        _wl_spans = []
+        def _wl_protect(mo):
+            _wl_spans.append(mo.group(0))
+            return "\x00WL%d\x00" % (len(_wl_spans) - 1)
+        body = re.sub(r"\[\[[^\]]*\]\]", _wl_protect, body)
         def rep(mo):
             ref = mo.group(0)
             u = ref_url.get(ref)
@@ -177,6 +184,9 @@ def main() -> int:
                 pl = permalink(uid, n)
                 return f"[投稿{n}]({pl})" if pl else mo.group(0)
             body = re.sub(r"投稿(\d+)", rep3, body)
+        def _wl_restore(mo):
+            return _wl_spans[int(mo.group(1))]
+        body = re.sub("\x00WL(\\d+)\x00", _wl_restore, body)
         return body
 
     def _linkify_summary(text: str, page_text: str) -> str:
