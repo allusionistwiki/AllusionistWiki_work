@@ -30,6 +30,20 @@ def norm(t):
 fine_map = json.loads((FINEMAP / "class_map.json").read_text(encoding="utf-8"))
 sys_map, leaf_count = {}, Counter()
 
+# LLM 全件実読台帳（system 軸）・監査裁定（最高権威）
+sys_llm = {}
+for f in (BASE / "system_llm").glob("*.jsonl"):
+    for ln in f.read_text(encoding="utf-8").splitlines():
+        try:
+            rec = json.loads(ln)
+            sys_llm[rec["page"]] = rec  # 後読み優先（新しめラウンドが上書き）
+        except Exception:
+            pass
+sys_verdicts = {}
+_sv = BASE / "system_index" / "system_verdicts.json"
+if _sv.is_file():
+    sys_verdicts = json.loads(_sv.read_text(encoding="utf-8"))
+
 # 実体 title -> (type, world)
 ent_meta = {}
 for f in (CONTENT / "entities").glob("*.md"):
@@ -157,6 +171,12 @@ for rel, cls in sorted(fine_map.items()):
         w = "横断・普遍"
     # 主体グループ名: 語彙系譜（主体名そのまま。1 件はテーマ単位で束合を後処理に委ねる）
     grp = subject
+    # --- LLM 全件実読裁定 / 監査裁定 があれば優先 ---
+    _lv = sys_verdicts.get(rel) or sys_llm.get(fname)
+    if _lv:
+        dom = _lv.get("domain", dom)
+        w = _lv.get("world", w)
+        grp = _lv.get("grp", "") or grp
     add_sys(rel, dom, w, grp)
 
 # ---- 葉ゲート 2..20（fine と同一の収束ロジック） ----

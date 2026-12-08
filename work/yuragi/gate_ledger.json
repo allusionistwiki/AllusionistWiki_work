@@ -70,7 +70,7 @@
   "next": null
  },
  "system_gate": {
-  "status": "v16 500件全件実読 → major 50 裁定登録(台帳 438) → マージ再生成 GATE_CLEAN（2026-12-08: 18781 頁・葉 2388・MIN2/MAX20・LLM 22037・VERD 438）。次: publish→両 repo commit→v17 500 件監査。",
+  "status": "v63 published (LLM 全件実読反映) — 500件品質ゲート残",
   "ver": "v16",
   "seed": 20261223,
   "judged_total": 500,
@@ -88,6 +88,18 @@
    "llm_applied": 22037,
    "verdicts_applied": 390
   },
-  "prev_v15": "major 72/500 (85.6%)"
+  "prev_v15": "major 72/500 (85.6%)",
+  "v63": {
+   "date": "2026-12-08T19:28",
+   "llm_full_read": "complete: entities 5744 / works 12377 / allusion 3540 / topics 429 (再読含む台帳行)",
+   "merge": "system_verdicts > system_llm > deterministic",
+   "gate": "leaves 2932 min 2 max 20 — GATE_CLEAN",
+   "publish": "PUBV63_OK",
+   "commits": {
+    "yuragi": "587153325",
+    "work": "166a1623d"
+   },
+   "next": "system 500件 全件実読品質ゲート (major>=99%) 反復"
+  }
  }
 }
