@@ -70,8 +70,8 @@
   "next": null
  },
  "system_gate": {
-  "status": "major_rate=94.8% (v7) -> 25 verdicts added; GATE_CLEAN map 18781 pages / 2377 leaves 2..20; published site 6985d5055; 500-item gate below 99% -> next round after re-publish",
-  "updated": "2026-12-08T14:30+09:00",
+  "status": "v7 round closed: 26 majors adjudicated, map GATE_CLEAN, published (CI 47952167733 success), live system 31 pages 200 / 6950 hrefs broken 0. v8 sheet (new seed 20261208, 500 items) prepared; next tick starts v8 full read (gate target major>=99%).",
+  "updated": "2026-12-08T15:40+09:00",
   "last_round": "v7",
   "rounds": {
    "v7": {
@@ -80,6 +80,7 @@
     "major_rate": 0.948
    }
   },
-  "target": "major>=99% over 500-item fresh sample before public stop"
+  "target": "major>=99% over 500-item fresh sample before public stop",
+  "next_round": "v8 (work/yuragi/system_index/audit_sheet_v8_[1-5].md)"
  }
 }
