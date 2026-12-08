@@ -70,17 +70,16 @@
   "next": null
  },
  "system_gate": {
-  "status": "v11 round closed (publish+CI+live verified); v12 full-read queued",
-  "ver": "v11",
-  "seed": 20261211,
+  "status": "v12 round closed (500件全件実読 + verdicts適用 + merge GATE_CLEAN); publish chain launching",
+  "ver": "v12",
+  "seed": 20261212,
   "judged_total": 500,
-  "major_count": 29,
-  "clean_rate": "94.2% (29/500 major) — below 99 target; major classes fixed via verdicts, v12 round required",
-  "classes": "きゆら シリーズ world 断片化 7 (160/249/275/331/440/442/494→現代系アンカー統一), 作中/神話→現代系 4 (055/338/401/408), 作中人物記述→メタ 3 (183/345/383), キュトス語彙→言語魔術 3 (023/109/246), 世界固有→横断 2 (094/224), allusion 語界外 2 (040/305), 実況/ゲーム実況境界 3 (097/364/491), 自己申告 1 (106), 外世界 1 (283), コピペ 1 (185)",
-  "verdicts_applied": "29+legacy fix -> system_verdicts.json 206 entries, all matched system_map_v1 (12 slug 転写不一致を TSV→実 slug へ REN 修復, 嵯峨本光健 1 件=実体なし除去)",
-  "merge": "GATE_CLEAN 18781 pages / 2377 leaves / min2 max20 / LLM 22037 / VERD 206 (2nd run 13:26, 1st run 13:15 VERD 195)",
+  "major_count": 67,
+  "clean_rate": "86.6% (67/500 major) — below 99 target; 67件裁定適用済（AE world 統一29=規則A拡張で恒久化、系列境界/実況境界/語界分断38=system_verdicts）",
+  "classes": "AE world ズレ 29 (23/60/62/76/96/126/131/152/157/170/181/207/209/224/240/245/247/250/264/278/343/349/379/383/387/394/399/452/466→現代系統一 規則A恒久), きゅら系列境界 5 (16/99/119/364/447→現代系アンカー), キュトス語彙→言語魔術 4+断片2 (167/340/351/401→キュトス、212/455 YJ-T046 断片化), 作中ゲーム内→キュトス 8 (107/132/197/254/263/284/359/438), 実況/ゲームログ境界 11 (24/48/57/213/222/305/311/469/470/477/499→メタ側), 作中→現代系ズレ 4 (141/158/252/433→キュトス), メタ文脈 5 (15/135/304/377/57)",
+  "verdicts_applied": "241 entries in system_verdicts.json (v11 206 + v12 38 + slug REN 修復 2: 決闘記述_屠殺彦vsniv_mizzet/TRPGセッションログ再試行)",
+  "merge": "GATE_CLEAN 18781 pages / 2373 leaves / min2 max20 / LLM 22037 / VERD 241 (AE-prefix rule 拡張: 全 world→現代系 2171 hits, type-conform 877)",
   "llm_ledger": "全層完了: entities 5744/5743, works 12377/9127, allusion 3540/3534, topics 429/428",
-  "publish": "chain#1 12:54→13:15 + chain#2 13:27→13:45 両 rc=0, linkfix×2 0, self-dead 0 (22,297 files); site 36701e5ec + ba8e75881 push, CI success 両 run (47985399015, 47989299156), live 200 確認",
-  "next": "v12 全件実読（audit_sheet_v12_* 生成済 seed 20261212・5x100）。焦点: 44 borderline の系列境界（きゆら シリーズ現代系統一後の整合、allusion 面 system 体系統一、実況/ゲームログ境界）"
+  "next": "publish chain (publish + linkfix x2) → 両 repo commit → v13 監査シート生成（新 seed）→ 500件全件実読反復（major<=1% まで）"
  }
 }

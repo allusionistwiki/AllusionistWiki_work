@@ -95,13 +95,18 @@ for _p in list(sys_map):
         n_rule_a += 1
         _parts = sys_map[_p].split("/")
     if _parts[0].startswith("実世界参照・") or _parts[0] == "メタ・創作活動":
+        # v12 規則 A 拡張: AE 面 world は全 world から現代系へ統一（実在参照=現代系）
+        if _parts[1] != "現代系":
+            _parts[1] = "現代系"
+            sys_map[_p] = "/".join(_parts)
+            n_rule_a += 1
         continue
     _d = AE_MAP.get(_parts[0])
     if _d:
         _parts[0] = _d
         sys_map[_p] = "/".join(_parts)
         n_rule_a += 1
-    if sys_map[_p].split("/")[1] == "キュトス世界":
+    if sys_map[_p].split("/")[1] != "現代系":
         _parts = sys_map[_p].split("/")
         _parts[1] = "現代系"
         sys_map[_p] = "/".join(_parts)
