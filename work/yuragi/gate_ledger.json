@@ -70,21 +70,17 @@
   "next": null
  },
  "system_gate": {
-  "status": "v10_full_read_converged",
-  "ver": "v10",
-  "seed": 20261210,
+  "status": "v11 audit complete; v11 verdicts applied; merge GATE_CLEAN; publish chain running 12:54",
+  "ver": "v11",
+  "seed": 20261211,
   "judged_total": 500,
-  "major_count": 11,
-  "major_rate": "84% clean (11/500 majors, all applied)",
-  "leaf_gate": "2..20 双方向 0 違反（over20=0 under2=0, leaves=2380）",
-  "world_dist": {
-   "キュトス世界": 12426,
-   "現代系": 2471,
-   "メタ・コミュニティ": 2309,
-   "横断・普遍": 1150,
-   "言語魔術世界": 427
-  },
-  "map_entries": 18783,
-  "notes": "v10 500件全件実読完走。major 11 件は system_map へ全適用（言語魔術世界↔キュトス 語界ズレ 6・メタ文脈 2・横断葉 猫の国 1・その他 2）。葉分割 7 新設・単発葉 10 統合。"
+  "major_count": 29,
+  "clean_rate": "94.2% (29/500 major) — below 99 target; major classes fixed via verdicts, v12 round required",
+  "classes": "きゆら シリーズ world 断片化 7 (160/249/275/331/440/442/494→現代系アンカー統一), 作中/神話→現代系 4 (055/338/401/408), 作中人物記述→メタ 3 (183/345/383), キュトス語彙→言語魔術 3 (023/109/246), 世界固有→横断 2 (094/224), allusion 語界外 2 (040/305), 実況/ゲーム実況境界 3 (097/364/491), 自己申告 1 (106), 外世界 1 (283), コピペ 1 (185)",
+  "verdicts_applied": "29 -> system_verdicts.json (178->207, .bak_v10 保存)",
+  "merge": "GATE_CLEAN 18781 pages / 2377 leaves / min2 max20 / LLM 22037 / VERD 195 (scripts/classify_yuragi_system_merge.py 224行目 走査対象バグ leaf_count→sys_map 修正済)",
+  "llm_ledger": "全層完了: entities 5744/5743, works 12377/9127, allusion 3540/3534, topics 429/428",
+  "publish": "chain_system_pub 12:54:21 起動 (publish + linkfix x2)",
+  "next": "publish 完走→site commit→両 repo push→v12 監査シート生成 (major 1% 超え残余: 系列境界 borderline 44 件の再点検)"
  }
 }

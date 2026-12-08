@@ -221,7 +221,7 @@ for _round in range(8):
                 leaf_count[cls0] -= 1
                 leaf_count[target] += 1
             elif leaf_count[cls0] == 1:
-                other = [q for q in leaf_count if q != p and sys_map[q] != cls0
+                other = [q for q in sys_map if q != p and sys_map[q] != cls0
                          and leaf_count[sys_map[q]] == 1]
                 if other:
                     q0 = other[0]
