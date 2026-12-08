@@ -70,7 +70,7 @@
   "next": null
  },
  "system_gate": {
-  "status": "v12 round closed (500件全件実読 + verdicts適用 + merge GATE_CLEAN); publish chain launching",
+  "status": "v12 round closed + published (CI 48000439908 success, live 200 x5); v13 full-read queued",
   "ver": "v12",
   "seed": 20261212,
   "judged_total": 500,
@@ -80,6 +80,7 @@
   "verdicts_applied": "241 entries in system_verdicts.json (v11 206 + v12 38 + slug REN 修復 2: 決闘記述_屠殺彦vsniv_mizzet/TRPGセッションログ再試行)",
   "merge": "GATE_CLEAN 18781 pages / 2373 leaves / min2 max20 / LLM 22037 / VERD 241 (AE-prefix rule 拡張: 全 world→現代系 2171 hits, type-conform 877)",
   "llm_ledger": "全層完了: entities 5744/5743, works 12377/9127, allusion 3540/3534, topics 429/428",
-  "next": "publish chain (publish + linkfix x2) → 両 repo commit → v13 監査シート生成（新 seed）→ 500件全件実読反復（major<=1% まで）"
+  "next": "v13 監査シート生成済（seed 20261213・5x100）。次ラウンド: 全件実読 → major<=1% (>=99% clean) まで裁定→再マージ反復",
+  "publish": "chain 14:48→15:10 rc=0, linkfix 2 pass (2nd remapped=2) + 3rd pass 0 収束, site 4e8d12777 + work 3d26c4fa push"
  }
 }
