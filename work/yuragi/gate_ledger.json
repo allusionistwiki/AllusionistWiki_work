@@ -77,10 +77,10 @@
   "major_count": 29,
   "clean_rate": "94.2% (29/500 major) — below 99 target; major classes fixed via verdicts, v12 round required",
   "classes": "きゆら シリーズ world 断片化 7 (160/249/275/331/440/442/494→現代系アンカー統一), 作中/神話→現代系 4 (055/338/401/408), 作中人物記述→メタ 3 (183/345/383), キュトス語彙→言語魔術 3 (023/109/246), 世界固有→横断 2 (094/224), allusion 語界外 2 (040/305), 実況/ゲーム実況境界 3 (097/364/491), 自己申告 1 (106), 外世界 1 (283), コピペ 1 (185)",
-  "verdicts_applied": "29 -> system_verdicts.json (178->207, .bak_v10 保存)",
-  "merge": "GATE_CLEAN 18781 pages / 2377 leaves / min2 max20 / LLM 22037 / VERD 195 (scripts/classify_yuragi_system_merge.py 224行目 走査対象バグ leaf_count→sys_map 修正済)",
+  "verdicts_applied": "29+legacy fix -> system_verdicts.json 206 entries, all matched system_map_v1 (12 slug 転写不一致を TSV→実 slug へ REN 修復, 嵯峨本光健 1 件=実体なし除去)",
+  "merge": "GATE_CLEAN 18781 pages / 2377 leaves / min2 max20 / LLM 22037 / VERD 206 (2nd run 13:26, 1st run 13:15 VERD 195)",
   "llm_ledger": "全層完了: entities 5744/5743, works 12377/9127, allusion 3540/3534, topics 429/428",
-  "publish": "chain_system_pub 12:54:21 起動 (publish + linkfix x2)",
-  "next": "publish 完走→site commit→両 repo push→v12 監査シート生成 (major 1% 超え残余: 系列境界 borderline 44 件の再点検)"
+  "publish": "chain#1 12:54→13:15 rc=0 (site 36701e5ec push+CI success), chain#2 13:27 (verdict slug 修復再公開)",
+  "next": "chain#2 完走→site commit→CI→v12 全件実読（シート audit_sheet_v12_* 生成済 seed 20261212）"
  }
 }
