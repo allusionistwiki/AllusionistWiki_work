@@ -68,6 +68,21 @@ if vp.is_file():
         VERDED.add(rel)
 
 
+# ---- 規則 R1（v17・2026-12-09 v5 監査）: メタ・創作活動ドメインの葉 world はメタ・コミュニティに統一 ----
+# 実況・お題・メタ議論の創作は作者コミュニティ活動であり、篇世界（言語魔術/キュトス/現代系）を葉に持たない。
+n_rule_r1 = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) < 3:
+        continue
+    if _parts[0] == "メタ・創作活動" and _parts[1] != "メタ・コミュニティ":
+        _parts[1] = "メタ・コミュニティ"
+        sys_map[_p] = "/".join(_parts)
+        n_rule_r1 += 1
+print("R1 meta-domain world normalize:", n_rule_r1, flush=True)
+
 # ---- 監本 500 件全件実読（2026-12-08）による原因層恒久規剉 ----
 # 規剉 A: allusion_entities 面は domain に実世界参照・ 接頭必須
 AE_MAP = {
@@ -322,6 +337,8 @@ for _p in list(sys_map):
 # 規則 F: works/topics 面は AE 専用接頭を使わない → メタ・創作活動へ。
 n_rule_f = 0
 for _p in list(sys_map):
+    if _p in VERDED:
+        continue
     if not (_p.startswith("works/") or _p.startswith("topics/")):
         continue
     _parts = sys_map[_p].split("/")
@@ -339,6 +356,8 @@ _spec.loader.exec_module(_ywm)
 UNIT_WORLD = {u: t[0] for u, t in _ywm.UNIT_MAP.items()}
 n_rule_g = 0
 for _p in list(sys_map):
+    if _p in VERDED:
+        continue
     if not (_p.startswith("works/") or _p.startswith("topics/") or _p.startswith("entities/")):
         continue
     f = CONTENT / _p
@@ -360,6 +379,37 @@ for _p in list(sys_map):
         _parts[1] = top
         sys_map[_p] = "/".join(_parts)
         n_rule_g += 1
+
+# 規則 G2（v5 監査 83.6%→ 世界軸 drift 44件）: 作中主体ページの主要篇準則。
+# 最多参照（>=2件）の篇の世界へ L2 を一致させる。篇横断の混合票で本文世界と無関係な世界へ流れるのを防ぐ。
+# AE 面・メタ・創作活動面は対象外。public world: frontmatter は規則 I で処理済み（ここでは対象篇に frontmatter 世界がある page を素通りさせない）。
+n_rule_g2 = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    if not (_p.startswith("works/") or _p.startswith("topics/") or _p.startswith("entities/")):
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) < 3:
+        continue
+    if _parts[0].startswith("実世界参照・") or _parts[0] == "メタ・創作活動":
+        continue
+    if _parts[1] == "横断・普遍":
+        continue
+    f = CONTENT / _p
+    if not f.is_file():
+        continue
+    us = Counter(re.findall(r"YJ-[TM]\d+", f.read_text(encoding="utf-8")))
+    if not us:
+        continue
+    top_u, tc = us.most_common(1)[0]
+    if tc < 2:
+        continue
+    w = UNIT_WORLD.get(top_u)
+    if w and w != _parts[1]:
+        _parts[1] = w
+        sys_map[_p] = "/".join(_parts)
+        n_rule_g2 += 1
 
 # 規則 I（v4 監査 92.6%→ 018/158 class）: 公開 world: frontmatter（世界軸 v4.0 99% 収束台帳）への能動準則。
 # system 軸の L2 は frontmatter world と一致しなければならない（設計方針「frontmatter 最優先」の能動実装）。
@@ -411,18 +461,47 @@ for _p in list(sys_map):
             sys_map[_p] = "/".join(_parts)
             n_rule_h1c += 1
 
-# 規則 H2（044类）: メタ・創作活動は現実コミュニティの活動 → world はメタ・コミュニティ
+# 規則 H2（044类→v5 265/319/432/471/488 class に拡張）: メタ・創作活動は現実コミュニティの活動
+# → world はメタ・コミュニティ（篇世界が言語魔術/キュトス/横断でも実活動はメタ世界）。
+# ただし主要篇が現代系（ゆらぎ学園/ゆらぎ市/きゆら系の実活動篇）の page は内容世界（現代系）を維持する。
 n_rule_h2 = 0
 for _p in list(sys_map):
     if _p in VERDED:
         continue
     _parts = sys_map[_p].split("/")
-    if len(_parts) >= 3 and _parts[0] == "メタ・創作活動" and _parts[1] == "キュトス世界":
-        _parts[1] = "メタ・コミュニティ"
+    if len(_parts) < 3 or _parts[0] != "メタ・創作活動" or _parts[1] == "メタ・コミュニティ":
+        continue
+    w_main = ""
+    f = CONTENT / _p
+    if f.is_file():
+        us = Counter(re.findall(r"YJ-[TM]\d+", f.read_text(encoding="utf-8")))
+        if us:
+            w_main = UNIT_WORLD.get(us.most_common(1)[0][0], "")
+    if w_main == "現代系":
+        continue
+    _parts[1] = "メタ・コミュニティ"
+    sys_map[_p] = "/".join(_parts)
+    n_rule_h2 += 1
+
+# 規則 K（v5 監査 C class）: 組織語彙の主体解決。topics/works 面の作中タイトルが
+# 教団・騎士団・連合・共和国・国家群・聖社で終わる page は組織・勢力へ（人物/種族 drift 防止）。
+n_rule_k = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    if not (_p.startswith("topics/") or _p.startswith("works/")):
+        continue
+    _title = _p.split("/", 1)[1].rsplit(".", 1)[0]
+    if not re.search(r"(教団|騎士団|連合|共和国|国家群|聖社)$", _title):
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) >= 3 and _parts[0] in ("人物", "種族・生物") and _parts[1] == "キュトス世界":
+        _parts[0] = "組織・勢力"
         sys_map[_p] = "/".join(_parts)
-        n_rule_h2 += 1
+        n_rule_k += 1
 print("SYS RULES2: subject", n_rule_d, "ae-type", n_rule_e, "prefix", n_rule_f, "unit-world", n_rule_g,
-      "frontmatter-world", n_rule_i, "meta-creation-conform", n_rule_h1b, n_rule_h1c, n_rule_h2, flush=True)
+      "main-unit-world", n_rule_g2, "frontmatter-world", n_rule_i, "meta-creation-conform", n_rule_h1b, n_rule_h1c, n_rule_h2,
+      "org-lex", n_rule_k, flush=True)
 
 # ---- 葉ゲート 2..20（fine と同一の収束ロジック） ----
 def _recount():

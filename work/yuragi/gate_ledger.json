@@ -71,14 +71,14 @@
  },
  "system_gate": {
   "status": "v63 published (LLM 全件実読反映) — 500件品質ゲート残",
-  "ver": "v16",
+  "ver": "v17",
   "seed": 20261223,
   "judged_total": 500,
   "major_count": 50,
   "clean_rate": "90.0%",
   "classes": "言語魔術世界 over-absorption→キュトス 12 (004/006/077/087/121/182/246/281/283/435/468 他), 実況・ゲームログ/作者空間→メタ 7 (037/097/134/363/384/478/481枠), 学校・学園フレーム→メタ 3 (190/196/409), きゆら系列境界→現代系 7 (086/095/169/355/372/436/…=5+2), 横断普遍 over-absorption→是正 3 (084/187/386), ドメイン表記(クラスG) 16 (034/043/046/239/260/262/348/357/377/380/397/458/463/469/470/479), AE面实世界性欠如 2 (287/369), 劇中ゲーム(クラスI) 2 (264/441)",
   "verdicts_applied": "system_verdicts.json 72 entries (v15 新生成・全 key を system_map と 0-missing 照合済)",
-  "ver_next": "v16",
+  "ver_next": "v17 (chain_v68 完走後再生成)",
   "merge_gate_clean": {
    "date": "2026-12-08",
    "pages": 18781,
@@ -156,6 +156,21 @@
    "merge": "SYS PAGES 18781 LEAVES 2284 MIN 2 MAX 20 LLM 22037 VERD 454 GATE_CLEAN",
    "rules": "AE-prefix 2149 type-conform 935 world-conform 232 subject 991 ae-type 347 prefix 36 unit-world 4046 frontmatter-world 2200 meta-creation-conform 1560+220+155",
    "status": "v67 publish/commit チェーン起動（proc_06047102b999）。次: v5 監査 500件（新基準=世界軸frontmatter最優先・クラス準則で判定）"
+  },
+  "audit_v5": {
+   "date": "2026-12-09T08:30",
+   "sheet": "audit_sheet_v5_*.md seed 20271212（v67b面）500件全件実読完",
+   "result": "major 66/500 = 86.8% gate 未達",
+   "cause_classes": {
+    "type直写像未遵守（frontmatter type→domain 乖離・topics/works 面）": "14,170,240,241,249,252,255,303,343,428,464,480",
+    "world 篇世界未参照（作中創作→meta/現代系 系）": "45,105,109,133,189,232,247,251,254,261,262,267,401,407,448,452,455,461,462,466,467,474,475,482,495",
+    "メタ・創作活動葉 world 非メタ（265型）": "265,319,342,403,404,432,471,488",
+    "実況詩/実況創作→メタ統一": "18,29,83,141,200,323,381,018,029,200",
+    "主体解決（人物→技/物品等・逆）": "118,306,109",
+    "きゆら葉3世界分裂（048/373/500→現代系統一）": "373,500",
+    "AE 自己開示（220・publish 自白ゲート既備）": "220"
+   },
+   "repair": "v68: system_verdicts 68件登録（計611）+ merge 規則R1（メタ・創作活動ドメイン world=メタ・コミュニティ 機械統一）追加。chain_v68.sh = merge→publish→linkfix x2→FM gate→local qbuild→両 repo push。"
   }
  },
  "v67b": {
