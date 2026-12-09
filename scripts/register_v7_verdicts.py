@@ -6,15 +6,16 @@ metadoc→メタ・創作活動、組織語→組織・勢力、人物→人物�
 主体系名（連番・CN・雑多をゲート、同一親の既存名があれば同名を使用）で組み、
 検証不能な件は review-queue に残す（登録しない）。冪等: 同一 page は v7 登録で上書き、台帳は
 system_index/v7_verdict_reg.json に登録来歴を持つ。"""
-import json, re, sys, unicodedata
+import json, re, sys, os, unicodedata
 from pathlib import Path
 from collections import Counter
 
+VER = os.environ.get("YJ_REG_VER", "v7")
 BASE = Path("C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi")
 OUT = BASE / "system_index"
 VERD = BASE / "system_verdicts.json"
-REG = OUT / "v7_verdict_reg.json"
-REVIEW = OUT / "v7_verdict_review.jsonl"
+REG = OUT / ("%s_verdict_reg.json" % VER)
+REVIEW = OUT / ("%s_verdict_review.jsonl" % VER)
 MAPF = OUT / "system_map.json"
 
 WORLDS = ["キュトス世界", "言語魔術世界", "現代系", "メタ・コミュニティ", "横断・普遍"]
@@ -57,8 +58,23 @@ def stem_name(page, title_hint=""):
 
 def main():
     rows = []
+    # id -> page map from the audit sheets (rows may carry only sheet ids)
+    idmap = {}
+    import glob as _glob
+    for fi, sheet in enumerate(sorted(OUT.glob("audit_sheet_%s_[0-9]*.md" % VER))):
+        for line in sheet.read_text(encoding="utf-8", errors="ignore").splitlines():
+            m = re.search(r"##\s*(\d+)\s+(\S+)", line)
+            if m:
+                idmap[m.group(1).zfill(3)] = m.group(2)
     for i in range(1, 6):
-        rows += json.loads((OUT / f"audit_v7_read_{i}.json").read_text(encoding="utf-8"))
+        f = OUT / ("audit_%s_read_%d.json" % (VER, i))
+        if not f.is_file():
+            continue
+        for r in json.loads(f.read_text(encoding="utf-8")):
+            if not r.get("page"):
+                rid = str(r.get("id", "")).strip()
+                r["page"] = idmap.get(rid) or idmap.get(rid.zfill(3)) or ""
+            rows.append(r)
     sm = json.loads(MAPF.read_text(encoding="utf-8"))
     verd = json.loads(VERD.read_text(encoding="utf-8")) if VERD.is_file() else {}
     try:

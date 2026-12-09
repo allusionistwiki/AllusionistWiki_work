@@ -4,14 +4,15 @@
 台帳 v7_verdict_reg.json の now 経路のみを使う（旧 system_verdicts の 同系N 経路は再導入しない）。
 移動先の葉が 20 件を超える場合は同親の主体系グループへ「後篇/外伝/設定資料」系の区別語で作り、
 1 件葉は作らない（同親の同語幹グループへ寄せる）。台帳: leaf_clusters/v7_apply_state.json"""
-import json, re, sys, unicodedata
+import json, re, sys, os, unicodedata
 from pathlib import Path
 from collections import Counter
 
+VER = os.environ.get("YJ_REG_VER", "v7")
 W = Path("C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi")
 SM = W / "system_index/system_map.json"
-REG = W / "system_index/v7_verdict_reg.json"
-STATE = W / "system_index/leaf_clusters/v7_apply_state.json"
+REG = W / ("system_index/%s_verdict_reg.json" % VER)
+STATE = W / ("system_index/leaf_clusters/%s_apply_state.json" % VER)
 SEQ_RE = re.compile(r"[・(]\d{1,3}[)]?$|第\d+$|同系\d+|同系対\d+", re.I)
 
 

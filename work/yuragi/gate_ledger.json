@@ -83,6 +83,14 @@
    "desc": "v7 監査シート 500 件全件実読（delegate 5 レーン）。major 180 件を register_v7_verdicts.py で system_verdicts へ登録（type 主体解決・世界 frontmatter 準則・G2 主要篇準則・メタ創作=メタ世界）。全面再生成（classify merge）は 835 連番葉/78% を再生産したため增量経路に切替え: v70 収束済み map へ apply_v7_verdicts.py で 179 件適用、normalize_leaf_depth.py で 4 段パス 297・2 段 6 を 3 段へ正規化、fold_single 反復で単件葉解消。GATE_CLEAN（18,781p/3,973 葉 2..20/連番 0）→ publish→linkfix 0/0→frontmatter PASS→ローカル quartz build exit 0（22,490 頁）。site dabc53169 push 済み",
    "gate": "GATE_CLEAN pages=18781 leaves=3973 min=2 max=20 seq=0",
    "site_commit": "dabc53169"
+  },
+  {
+   "id": "v72-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v10 監査シート 400 件（500 目標・4 レーン）全件実読の登録: major 136（meta 世界是正 70・連番葉主体系名 56・type 4・world 1）。増分適用（YJ_REG_VER=v10 apply_v7_verdicts）132 件、normalize+fold 反復で GATE_CLEAN（18,781p/3,959 葉 2..20/連番 0）→ publish→linkfix 54/2→frontmatter PASS→ローカル quartz build exit 0（22,490 頁）。site 95d8d7311 push 済み。次ラウンド v12（seed 20280125）シート 500 件生成済み",
+   "gate": "GATE_CLEAN pages=18781 leaves=3959 min=2 max=20 seq=0",
+   "site_commit": "95d8d7311"
   }
  ],
  "_same": 0,
