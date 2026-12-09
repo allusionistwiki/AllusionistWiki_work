@@ -1,23 +1,13 @@
 {
- "scan": "cn_gate canonical (frontmatter+body, code/HTML/URL/link strip, quotes verbatim-excluded)",
  "ts": "2026-12-10T06:23 JST",
- "site_head": "6849943fb (v74, origin parity, 315 dirty after publish run)",
- "findings": {
-  "type_contamination_files": 6447,
-  "works_pages_with_header_类型": 6446,
-  "frontmatter_种_files": 63,
-  "note": "v74 適用済み(139裁定)で site 表層の 类型→類型 変換は進行中"
- },
- "root_cause": {
-  "supply": "work/yuragi/L1/runs/20261122T2200_l1works/works/*.md ヘッダ 类型（11-22 15:04 生成、15:44 の gen_yuragi_works_p3 型→類型 修正(0d34c0341)より前）",
-  "mechanism": "publish は supply ページ本文を逐語コピー → 供给页未再生成のため site に残留",
-  "fixed_script": "0d34c0341 (11-22 15:44) gen_yuragi_works_p3.py 类型→類型; build_yuragi_works.py:113 类型→類型 (a9d031411)"
- },
- "remedy": "supply 20261122T2200_l1works works ページ再生成(全run併合恒久化 a2090d186 経路)→ publish → site commit/push",
- "resolution": {
-  "ts": "2026-12-10T06:30 JST",
-  "commits": "v74 6849943fb(类型→類型 site 表層置換)+v75 711065d6c",
-  "verified": "22491 content ページ canonical 再スキャン FM-hit 0 / body-hit 0（cn_gate 準拠・引用外・共用字除外）",
-  "head": "711065d6c origin 一致 dirty 0"
- }
+ "scan": "YuragiWiki site content 再スキャン: HEAD 6849943fb(v74) で 类型 6447ファイル（works 6446・entities 1）。frontmatter 种 64ファイル。",
+ "root_cause": "供給側 L1 run work/yuragi/L1/runs/20261122T2200_l1works の works ページヘッダ（作者: … 类型: …）が 11-22 15:04 生成（gen 修正 commit 0d34c0341 15:44 より前）。publish_yuragi_site が供給 works をそのまま publish するため site works ページへ 类型 が再増殖する。v73 publish 産出 2cecae041 で site 混入 6447 化。",
+ "site_head_类型_files": 6447,
+ "works_pages_with_类型_header": 6446,
+ "frontmatter_种_files": 64,
+ "chain_action_required": [
+  "供給 run 20261122T2200_l1works（および同種の 11-22 15:44 以前生成 run）の works ページヘッダ 类型→類型 を normalize（ヘッダ行のみ決定論置換）",
+  "frontmatter 种:64（tax taxonomy 種別ヘッダ由来）は tax 側生成箇所を確認し 種 へ",
+  "publish 前に供給 works 全文 normalize を publish 内常時ゲートへ組込み（cn_gate.find_cn 再スキャン 0 を公開ゲート化）"
+ ]
 }
