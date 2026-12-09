@@ -2,10 +2,10 @@
  "plan": "world-axis autonomous gate loop -> 99%",
  "start": "2026-12-06",
  "deadline": "2026-12-11",
- "verdicts": 1933,
+ "verdicts": 2100,
  "current": {
-  "chain": "v71 公開チェーン（chain_v71.sh 起動中）: publish→linkfix x2→frontmatter gate→ローカル qbuild→site/work commit/push（'L1: v71 — v17 裁定144適用 GATE_CLEAN 4307葉'）。",
-  "next_gate": "V71_DONE 検知後: git fetch で origin に SHA 載ったか確認→CI/live 反映検証→ v18 監査シート生成（YJ_AUDIT_SEED 新・500件全件実読 delegate 5 レーン、出力は audit_v18_read_N.json 直書き形）→ major>=1% は register(YJ_REG_VER=v18)→apply→normalize→fold→GATE_CLEAN→次 pub ラウンド。傾向: major 28.8% の主因は type 主体解決 65（works 面 type→L1 写像の生成側規則が未実装）と leafsubject 45。生成側レーン（works 面 type 主体解決・G2 世界投票の恒久規則）が next 構造課題。"
+  "chain": "chain_v72 起動中: publish→linkfix x2→frontmatter gate→ローカル qbuild→site/work commit/push（'L1: v72 — v18 裁定167適用 GATE_CLEAN 4277葉'）。",
+  "next_gate": "V72_DONE 検知後: git fetch で origin SHA 確認→CI/live 反映検証→ v19 監査シート生成（YJ_AUDIT_SEED 新・500件全件実読 delegate 5 レーン、fix は L1/L2/L3 素形）。major 33.8% の内訳は leafsubject 82（雑多ラベル・上位語葉）と world 53 — 葉名主体系化（gen_seq_rename 系 GEN 対象拡張）と world frontmatter 準則の生成側確認が next 構造課題。"
  },
  "rounds": [
   {
@@ -149,6 +149,14 @@
    "major_rate": "28.8% (144/500)",
    "gate": "GATE_CLEAN pages=18781 leaves=4307 min=2 max=20 seq=0",
    "pub": "v71 chain running"
+  },
+  {
+   "id": "v72-structure",
+   "date": "2026-12-10",
+   "type": "content-audit",
+   "desc": "v18 監査 500件全件実読（seed 20280402・delegate 5 レーン）: major 169/500=33.8%（leafsubject 82/world 53/type 24/meta 10）。register(YJ_REG_VER=v18) 167 登録/skip 2（page not in map 正当）。apply+normalize_leaf_depth+fold 164→GATE_CLEAN 4277葉 2..20 連番0 18,781p 不変。恒久教訓: 監査レーンの fix 書式は moved-> 無し（L1/L2/L3 素形）で必須 — register の L1 検証は moved-> 付きを L1 名として全件弾く（v18 初回 registered 0 の真犯人）。major 主因は雑多ラベル葉・上位語葉（leafsubject 82）→ 葉名主体系化レーンが next 構造課題。",
+   "leaf_gate": "CLEAN(2..20) seq_left=0",
+   "pub": "v72 (chain_v72 起動)"
   }
  ],
  "_same": 0,
