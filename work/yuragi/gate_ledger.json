@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2075,
  "current": {
-  "chain": "v75 published (site b1b046cbc / deploy run 463 success) — 葉ゲート 4,412 min2 max20 連番0 独立検証 PASS・site content CN 0/FFFD 0（22,491 頁）・live sample 153 頁 non-200 0",
-  "next_gate": "v14 監査（audit_sheet_v14_1..5 生成済・seed 20280310）500件全件実読 → 原因分類 → register v14 → 増分適用 → GATE_CLEAN → publish → commit"
+  "chain": "v76 publish chain running (v14 監査 500件全件実読 major207→register190→増分適用190→GATE_CLEAN 18781p/4384葉 2..20)",
+  "next_gate": "v76 完走確認（chain_v76.out V76_DONE）→ 公開 live 検証 → review-queue 17 件（v14_verdict_review.jsonl）処理 → v15 監査（新 seed）"
  },
  "rounds": [
   {
@@ -101,6 +101,15 @@
    "id": "v75-audit",
    "date": "2026-12-09",
    "desc": "v13 監査 500 件全件実読（5レーン: major 214=42.8%→登録 316 件=minor 含 fix 全件、cause 内訳 leafsubject 119/world 89/type 28/seq 12/layer 12/meta 8）。register_v12（YJ_REG_VER=v13 兼用化・dict fix join 正規化）・増分適用 312・fold/normalize 反復 GATE_CLEAN 18781p/4448 葉 2..20 連番0。publish exit 0、linkfix pass1 54→pass2 2→pass3 0、frontmatter 22,491 PASS、ローカル quartz build exit 0。site b1b406cbc push。傾向: 厳格化レーン（葉主題⇄内容一致・type 主体解決）で major 率 42.8%。残構造課題: works 面（v67 一括写像）の type→L1 主体解決・世界逆流出・主題無関係葉配置。次: v14 で v75 map 実測 + works 面の生成側規則（type 主体解決・G2 世界投票）決定論レーン。"
+  },
+  {
+   "id": "v76-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v14 監査 500 件全件実読（delegate 5 レーン）。major 207/500=41.4%（leafsubject 92・world 61・type 15・seq/meta 少数）・minor 32・ok 261。register_v12（YJ_REG_VER=v14）で 190 件登録（skip 17=葉長>12字・連番裁定衝突→v14_verdict_review.jsonl）。apply_v7_verdicts 増分 190 件、normalize_leaf_depth/fold_single 反復で GATE_CLEAN（18,781p / 4,384 葉 2..20 / 連番 0、2 周冪等）。publish チェーン v76 起動中（publish→linkfix x2→frontmatter→local build→push）。傾向: major 率 41.4% は v12/v13（42.8%）と同等＝厳格レーン安定。残課題: review-queue 17 件（長題名葉の主体系命名）と works 面 type 主体解決の生成側規則。",
+   "major_rate": "41.4% (207/500)",
+   "gate": "GATE_CLEAN pages=18781 leaves=4384 min=2 max=20 seq=0",
+   "pub": "v76 chain running"
   }
  ],
  "_same": 0,
