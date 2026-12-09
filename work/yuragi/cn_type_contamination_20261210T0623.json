@@ -1,0 +1,17 @@
+{
+ "scan": "cn_gate canonical (frontmatter+body, code/HTML/URL/link strip, quotes verbatim-excluded)",
+ "ts": "2026-12-10T06:23 JST",
+ "site_head": "6849943fb (v74, origin parity, 315 dirty after publish run)",
+ "findings": {
+  "type_contamination_files": 6447,
+  "works_pages_with_header_类型": 6446,
+  "frontmatter_种_files": 63,
+  "note": "v74 適用済み(139裁定)で site 表層の 类型→類型 変換は進行中"
+ },
+ "root_cause": {
+  "supply": "work/yuragi/L1/runs/20261122T2200_l1works/works/*.md ヘッダ 类型（11-22 15:04 生成、15:44 の gen_yuragi_works_p3 型→類型 修正(0d34c0341)より前）",
+  "mechanism": "publish は supply ページ本文を逐語コピー → 供给页未再生成のため site に残留",
+  "fixed_script": "0d34c0341 (11-22 15:44) gen_yuragi_works_p3.py 类型→類型; build_yuragi_works.py:113 类型→類型 (a9d031411)"
+ },
+ "remedy": "supply 20261122T2200_l1works works ページ再生成(全run併合恒久化 a2090d186 経路)→ publish → site commit/push"
+}
