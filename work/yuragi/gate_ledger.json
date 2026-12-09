@@ -2,10 +2,10 @@
  "plan": "world-axis autonomous gate loop -> 99%",
  "start": "2026-12-06",
  "deadline": "2026-12-11",
- "verdicts": 2100,
+ "verdicts": 2245,
  "current": {
-  "chain": "chain_v73 起動中: publish→linkfix x2→frontmatter gate→ローカル qbuild→site/work commit/push（'L1: v73 — v19 裁定163適用 GATE_CLEAN 4261葉'）。",
-  "next_gate": "V73_DONE 検知後: origin SHA 確認→CI success→live 検証→ v20 監査シート生成（新 seed・500件全件実読、fix は L1/L2/L3 素形）。major 33.0% 内訳 leafsubject 78/world 56 → 葉名主体系化レーン（gen_seq_rename GEN 対象拡張）と world frontmatter 生成側準則が next 構造課題。"
+  "chain": "chain_v74 起動中: publish→linkfix x2→frontmatter gate→ローカル qbuild→site/work commit/push（'L1: v74 — v20 裁定139適用 GATE_CLEAN 4233葉'）。",
+  "next_gate": "V74_DONE 検知後: git fetch で origin SHA 確認→CI success→live 検証（served content marker）→ v21 監査シート生成（新 seed・500件全件実読・レーン id はグローバル契約）。major 27.8% 内訳 world 56/meta 31/leafsubject 24 → 葉名主体系化レーン（GEN 対象拡張）と world frontmatter 生成側準則が next 構造課題。"
  },
  "rounds": [
   {
@@ -166,6 +166,15 @@
    "major_rate": "33.0% (165/500)",
    "gate": "GATE_CLEAN pages=18781 leaves=4261 min=2 max=20 seq=0",
    "pub": "v73 chain (起動)"
+  },
+  {
+   "id": "v20-audit",
+   "date": "2026-12-10",
+   "type": "system-axis-audit-apply",
+   "desc": "v20 監査 500件全件実読（delegate 5 レーン 2+2+1 直列・sheet seed 20280406）。major 139/500=27.8%（world 56・meta 31・leafsubject 24・type 14・subject 14）、minor 47、ok 314 — v19 33.0%・v18 33.8% から継続低下。恒久教訓: 監査レーン・register の id 契約はグローバル（sheet ヘッダ 001-500・idmap グローバル）。ローカル 1..100 に正規化して投入すると lane2-5 の page↔fix が lane1 ページへ系統ドリフト（v19 は register 163 行→reg 87 ページへ衝突圧縮、major 主因の一部はこの漂移と推定）。v20 はレーン出力をグローバル id のまま整備し register 139/0 skips・139 ページ 1:1。L3 ゲート却下 7 件（12字超・記号混在）は準拠葉名へ修复後全件登録。apply_v7 moved139 + normalize fold149 + fold_single 3 → 葉 4233 min2 max20 seq0（ローカル・chain publish merge で再確認）。",
+   "major_rate": "27.8% (139/500)",
+   "gate": "GATE_CLEAN local pages=18781 leaves=4233 min=2 max=20 seq=0 (chain_v74 publish 再確認)",
+   "pub": "v74 chain (起動)"
   }
  ],
  "_same": 0,
