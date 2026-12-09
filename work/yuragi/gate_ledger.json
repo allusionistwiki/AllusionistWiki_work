@@ -91,6 +91,11 @@
    "desc": "v10 監査シート 400 件（500 目標・4 レーン）全件実読の登録: major 136（meta 世界是正 70・連番葉主体系名 56・type 4・world 1）。増分適用（YJ_REG_VER=v10 apply_v7_verdicts）132 件、normalize+fold 反復で GATE_CLEAN（18,781p/3,959 葉 2..20/連番 0）→ publish→linkfix 54/2→frontmatter PASS→ローカル quartz build exit 0（22,490 頁）。site 95d8d7311 push 済み。次ラウンド v12（seed 20280125）シート 500 件生成済み",
    "gate": "GATE_CLEAN pages=18781 leaves=3959 min=2 max=20 seq=0",
    "site_commit": "95d8d7311"
+  },
+  {
+   "id": "v74-structure",
+   "date": "2026-12-09",
+   "desc": "v12 監査 500 件全件実読（major 214=42.8%: type 54/world 52/leafsubject 66/seq 23/meta 11/layer 8）、register_v12 全件登録（v12_verdict_reg 214）・増分適用 135・GATE_CLEAN。主要構造レーンとして gen 層（gen_seq_rename GEN 対象拡張: 雑多バケット葉名 断片/定義/体系/集団/用語集/関連/その他/群 193 葉 1,133p → LLM 主体名 172 件 RENAMEd、残 SKIP）を実行、収束後 GATE_CLEAN 18781p/4151 葉 2..20 連番0、publish exit 0、linkfix pass1 remapped=54 / pass2 remapped=2 / pass3 0 収束、frontmatter gate PASS、ローカル quartz build exit 0（Emitted 22705 files）、site c8f4a9381 push 済み。監査基準は v10/v12 レーン準拠（world frontmatter 最優先・G2 主要篇世界・type 主体解決・連番/雑多=_major）。次ラウンド: v13 監査は v74 収束済み map へ新 seed で 500 件生成。"
   }
  ],
  "_same": 0,
