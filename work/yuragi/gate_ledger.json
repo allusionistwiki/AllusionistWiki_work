@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2075,
  "current": {
-  "chain": "v76 publish chain running (v14 監査 500件全件実読 major207→register190→増分適用190→GATE_CLEAN 18781p/4384葉 2..20)",
-  "next_gate": "v76 完走確認（chain_v76.out V76_DONE）→ 公開 live 検証 → review-queue 17 件（v14_verdict_review.jsonl）処理 → v15 監査（新 seed）"
+  "chain": "v77 chain running (v14 review-queue 17件人裁定: 主体系移動7・現位置正当keep10 → apply+normalize+fold GATE_CLEAN 18781p/4383葉 2..20 seq0 → publish)",
+  "next_gate": "v77 完走確認（chain_v77.out V77_DONE）→ v15 監査シート生成（新 seed）→ 500件全件実読 → register v15 → 増分適用 → 公開"
  },
  "rounds": [
   {
@@ -110,6 +110,14 @@
    "major_rate": "41.4% (207/500)",
    "gate": "GATE_CLEAN pages=18781 leaves=4384 min=2 max=20 seq=0",
    "pub": "v76 chain running"
+  },
+  {
+   "id": "v77-review",
+   "date": "2026-12-09",
+   "type": "review-queue-adjudication",
+   "desc": "v14 review-queue 17件全件実読裁定。主体系葉へ移動7件（アビス・ゼロ/林江軍将/大寺院・院/PTA聖遺物/閾下・隔絶世界/事象・現象/武神・騎士神）、現位置正当keep10件（アリバイブレイカー=特殊能力・エイスロネ=職人と部族・MLK=歴史上の人物・夜明=歌曲歌詞スレ・高麗牛蒡=食卓界・両冥刀=七天八刀・国母閣下=ヴォア系譜・羽人=アヴロノ・地域別神話=神話設定・魔導書=魔導書と文献）。判定基準=world frontmatter最優先（閾下frontmatter world=メタ→メタL2）・type主体解決・現位置が主体群と一致するならmajor裁定を棄却。apply v14増分7移動→normalize/fold 8件収束→GATE_CLEAN 18781p/4383葉 2..20 連番0",
+   "gate": "GATE_CLEAN pages=18781 leaves=4383 min=2 max=20 seq=0",
+   "pub": "v77 chain running"
   }
  ],
  "_same": 0,
