@@ -193,11 +193,11 @@
    "major_rate": "43.2% (216/500)",
    "verdicts_after": 2245,
    "gate": "GATE_CLEAN local pages=18781 leaves=4185 min=2 max=20 seq=0 depths=3 (機械検証)",
-   "pub": "v78 chain（起動時記録・完走後に本項目更新）"
+   "pub": "v78 chain DONE 08:11（site ea532c42e / work 148642e8d push・qbuild 0・linkfix 2pass 収束 54+2/0・frontmatter 0）"
   }
  ],
  "_same": 0,
- "status": "system axis: v22 監査 500件全件実読(major216/43.2%)・register216/0skip・apply/normalize/fold GATE_CLEAN 18781p/4185葉 2..20・v78 publish チェーン起動待ち 2026-12-10",
+ "status": "system axis: v22 監査 500件全件実読(major216/43.2%)・register216/0skip・apply/normalize/fold GATE_CLEAN 18781p/4185葉 2..20・v78 公開チェーン完走（CI run 48427923615 監視中）2026-12-10",
  "fine_gate": {
   "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
   "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
