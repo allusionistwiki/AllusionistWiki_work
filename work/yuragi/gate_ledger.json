@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2075,
  "current": {
-  "chain": "v77 chain running (v14 review-queue 17件人裁定: 主体系移動7・現位置正当keep10 → apply+normalize+fold GATE_CLEAN 18781p/4383葉 2..20 seq0 → publish)",
-  "next_gate": "v77 完走確認（chain_v77.out V77_DONE）→ v15 監査シート生成（新 seed）→ 500件全件実読 → register v15 → 増分適用 → 公開"
+  "chain": "v77 完走・公開反映・live 検証済。v15 監査シート 500件生成済（seed 20280312）",
+  "next_gate": "v15 500件全件実読（5レーン）→ register_v12（YJ_REG_VER=v15）→ 増分適用 → GATE → publish v78 → live 検証"
  },
  "rounds": [
   {
@@ -117,7 +117,8 @@
    "type": "review-queue-adjudication",
    "desc": "v14 review-queue 17件全件実読裁定。主体系葉へ移動7件（アビス・ゼロ/林江軍将/大寺院・院/PTA聖遺物/閾下・隔絶世界/事象・現象/武神・騎士神）、現位置正当keep10件（アリバイブレイカー=特殊能力・エイスロネ=職人と部族・MLK=歴史上の人物・夜明=歌曲歌詞スレ・高麗牛蒡=食卓界・両冥刀=七天八刀・国母閣下=ヴォア系譜・羽人=アヴロノ・地域別神話=神話設定・魔導書=魔導書と文献）。判定基準=world frontmatter最優先（閾下frontmatter world=メタ→メタL2）・type主体解決・現位置が主体群と一致するならmajor裁定を棄却。apply v14増分7移動→normalize/fold 8件収束→GATE_CLEAN 18781p/4383葉 2..20 連番0",
    "gate": "GATE_CLEAN pages=18781 leaves=4383 min=2 max=20 seq=0",
-   "pub": "v77 chain running"
+   "pub": "v77 chain DONE 18:28 (publish0/linkfix 54->2/frontmatter PASS/local build Emitted 22705) site b293feca7 pushed・CI success・live 7p 200 検証済",
+   "fold_note": "new leaf 7件は fold で既存主体系群へ吸収着地（ギニッシャルド/悪魔地獄/時空設定/南東の脅威/架空大陸・惑星/リーグス神話/水晶人のプリズム論）。九頭竜院=架空大陸・惑星は leafsubject 候補として v15 監査サンプルで再裁定対象"
   }
  ],
  "_same": 0,
