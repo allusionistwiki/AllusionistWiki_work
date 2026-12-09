@@ -11,10 +11,11 @@ from pathlib import Path
 BASE = Path("C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi")
 OUT = BASE / "system_index"
 VERD = BASE / "system_verdicts.json"
-REG = OUT / "v12_verdict_reg.json"
-REVIEW = OUT / "v12_verdict_review.jsonl"
+VER = os.environ.get("YJ_REG_VER", "v12")
+REG = OUT / ("%s_verdict_reg.json" % VER)
+REVIEW = OUT / ("%s_verdict_review.jsonl" % VER)
 MAPF = OUT / "system_map.json"
-STATE = OUT / "leaf_clusters/v12_verdict_state.json"
+STATE = OUT / ("leaf_clusters/%s_verdict_state.json" % VER)
 WORLDS = ["キュトス世界", "言語魔術世界", "現代系", "メタ・コミュニティ", "横断・普遍"]
 L1S = ["物語・文学", "メタ・創作活動", "人物", "神格・信仰", "地理・場所", "種族・生物", "組織・勢力",
        "技・武具", "魔術・科学の仕組み", "言語・文字", "概念・思想", "生活・文化", "世界観・宇宙論",
@@ -37,14 +38,14 @@ except Exception:
 
 def main():
     idmap = {}
-    for sheet in sorted(OUT.glob("audit_sheet_v12_[0-9]*.md")):
+    for sheet in sorted(OUT.glob("audit_sheet_%s_[0-9]*.md" % VER)):
         for line in sheet.read_text(encoding="utf-8", errors="ignore").splitlines():
             m = re.search(r"##\s*(\d+)\s+(\S+)", line)
             if m:
                 idmap[m.group(1).zfill(3)] = m.group(2)
     rows = []
     for i in range(1, 6):
-        f = OUT / ("audit_v12_read_%d.json" % i)
+        f = OUT / ("audit_%s_read_%d.json" % (VER, i))
         if f.is_file():
             rows += json.loads(f.read_text(encoding="utf-8"))
     sm = json.loads(MAPF.read_text(encoding="utf-8"))
@@ -89,9 +90,9 @@ def main():
             skipped.append((rid, "page not in map"))
             continue
         reg[page] = {"now": leaf, "cause": r.get("cause", "other"),
-                     "src": "v12-audit " + rid, "ts": time_str()}
+                     "src": VER + "-audit " + rid, "ts": time_str()}
         verd[page] = {"was": sm[page], "now": leaf, "cause": r.get("cause", "other"),
-                      "src": "v12-audit " + rid}
+                      "src": VER + "-audit " + rid}
         state[rid] = "registered"
         registered += 1
     REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
