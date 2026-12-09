@@ -13,5 +13,11 @@
   "mechanism": "publish は supply ページ本文を逐語コピー → 供给页未再生成のため site に残留",
   "fixed_script": "0d34c0341 (11-22 15:44) gen_yuragi_works_p3.py 类型→類型; build_yuragi_works.py:113 类型→類型 (a9d031411)"
  },
- "remedy": "supply 20261122T2200_l1works works ページ再生成(全run併合恒久化 a2090d186 経路)→ publish → site commit/push"
+ "remedy": "supply 20261122T2200_l1works works ページ再生成(全run併合恒久化 a2090d186 経路)→ publish → site commit/push",
+ "resolution": {
+  "ts": "2026-12-10T06:30 JST",
+  "commits": "v74 6849943fb(类型→類型 site 表層置換)+v75 711065d6c",
+  "verified": "22491 content ページ canonical 再スキャン FM-hit 0 / body-hit 0（cn_gate 準拠・引用外・共用字除外）",
+  "head": "711065d6c origin 一致 dirty 0"
+ }
 }
