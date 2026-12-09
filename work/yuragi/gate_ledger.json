@@ -4,8 +4,8 @@
   "deadline": "2026-12-11",
   "verdicts": 2245,
   "current": {
-    "chain": "chain_v75 起動中: publish→linkfix x2→frontmatter gate→ローカル qbuild→site/work commit/push（'L1: v75 — v21 裁定156適用 GATE_CLEAN 4216葉'）。",
-    "next_gate": "V75_DONE 検知後: git fetch で origin SHA 確認→CI success→live 検証（served /system/ 200・同系N 0）→ v22 監査シート生成（新 seed・500件全件実読・レーン id グローバル契約）。major 32.4% 内訳 leafsubject 77/world 57/type 19 → 葉名主体系化レーン（GEN 対象拡張）と type 主体解決生成側準則が next 構造課題。"
+    "chain": "chain_v75 完走・CI success・live 検証済（v75 served 反映）。",
+    "next_gate": "v22 監査シート生成済み（seed 20280410・audit_sheet_v22_1..5.md）。next = 500件全件実読 5 レーン（2+2+1 直列・id グローバル契約）→ register（YJ_REG_VER=v22）→ apply→normalize→fold→GATE→chain v76 公開。major 32.4% 内訳 leafsubject 77/world 57/type 19 → 葉名主体系化レーン（GEN 対象拡張）と type 主体解決生成側準則が next 構造課題。"
   },
   "rounds": [
     {
@@ -183,11 +183,11 @@
       "desc": "v21 監査 500件全件実読（delegate 5 レーン 2+2+1 直列・sheet seed 20280408・id グローバル契約）。major 162/500=32.4%（leafsubject 77・world 57・type 19・meta 7・subject 2）、minor 69（leafsubject 56 他）、ok 269 — v20 27.8% から微増（leafsubject 77 が主体群、world 57 継続）。register_v12（YJ_REG_VER=v21）156 登録/skip 6（L3 12字超・記号混在）→ 主体系葉名（メクセト血統/世界の視点/クラゲ戦争史/高位存在と権能/遺骨帰還隊/ケイオス層）へ修复後全件登録。apply_v7 増分 156 + normalize_leaf_depth 158 fold + fold_single 3 → 葉 4216 min2 max20 seq0。",
       "major_rate": "32.4% (162/500)",
       "gate": "GATE_CLEAN local pages=18781 leaves=4216 min=2 max=20 seq=0 depths=3 (機械検証)",
-      "pub": "v75 chain (起動)"
+      "pub": "v75 chain DONE（site 711065d6c / work a38b7966a push・CI run 491 success・live served /system/ 同系N 0・主体系葉見出し メクセト系譜6/ケイオス層3 反映確認）"
     }
   ],
   "_same": 0,
-  "status": "system axis: v21 監査完走・register 156 適用・GATE_CLEAN 4216葉・chain v75 公開中",
+  "status": "system axis: v21 監査・register156 適用・GATE_CLEAN 4216葉・v75 公開/CI/live 完結。v22 シート生成済み（全件実読レーン待機）",
   "fine_gate": {
     "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
     "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
