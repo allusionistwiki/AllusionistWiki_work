@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2075,
  "current": {
-  "chain": "v77 完走・公開反映・live 検証済。v15 監査シート 500件生成済（seed 20280312）",
-  "next_gate": "v15 500件全件実読（5レーン）→ register_v12（YJ_REG_VER=v15）→ 増分適用 → GATE → publish v78 → live 検証"
+  "chain": "v15 監査 500件全件実読完（delegate 5 レーン・major 125=25.0%: leafsubject 63/type 38/world 25/seq 8/meta 1、minor 10、ok 365）。register_v12（YJ_REG_VER=v15）122 件登録・review 3件（L3 12字超 2・葉名1字 1→v15_verdict_review.jsonl）。apply_v7_verdicts 増分 122 件、normalize/fold 反復 1 pass で単件葉 84 吸収、GATE_CLEAN 18781p/4358 葉 2..20 連番0（2周冪等確認）。",
+  "next_gate": "chain_system_pub v78（稼働中 proc_d5a4cb1505bb・data/log_system_pub.ps.log）→ DONE 検知後: frontmatter gate → ローカル quartz build → work/site commit/push（'L1: v78 — v15 verdicts 122 適用 葉ゲート CLEAN'）→ CI/live 検証 → v16 監査シート生成 → v15 review-queue 3件裁定レーン"
  },
  "rounds": [
   {
@@ -119,6 +119,15 @@
    "gate": "GATE_CLEAN pages=18781 leaves=4383 min=2 max=20 seq=0",
    "pub": "v77 chain DONE 18:28 (publish0/linkfix 54->2/frontmatter PASS/local build Emitted 22705) site b293feca7 pushed・CI success・live 7p 200 検証済",
    "fold_note": "new leaf 7件は fold で既存主体系群へ吸収着地（ギニッシャルド/悪魔地獄/時空設定/南東の脅威/架空大陸・惑星/リーグス神話/水晶人のプリズム論）。九頭竜院=架空大陸・惑星は leafsubject 候補として v15 監査サンプルで再裁定対象"
+  },
+  {
+   "id": "v78-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v15 監査 500件全件実読（delegate 5 レーン・id 空間は lane2/4 が global・lane1/3/5 が local のため +200/+400 で正規化し 1..500 収束検証済）。major 125/500=25.0%（leafsubject 63・type 38・world 25・seq 8・meta 1）→ register_v12 122 登録（skip 3=v15_verdict_review.jsonl: L3 12字超 2・1字 1）。apply 増分 122、fold 84 件吸収、GATE_CLEAN 18781p/4358 葉 2..20 連番0。major 率 25% は v13/v14（42%）より低 = レーン1（14%）・レーン5（23%）が寛容側に振れた可能性、次ラウンドで基準照合。publish chain v78 起動。",
+   "major_rate": "25.0% (125/500)",
+   "gate": "GATE_CLEAN pages=18781 leaves=4358 min=2 max=20 seq=0",
+   "pub": "v78 chain running (proc_d5a4cb1505bb)"
   }
  ],
  "_same": 0,
