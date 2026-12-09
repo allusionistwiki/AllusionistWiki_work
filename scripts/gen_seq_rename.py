@@ -2,7 +2,7 @@
 """v70: 連番 leaf（同系N/同系対N/主体系・01 型）を LLM で主体系名称へ rename。
 system_map.json の leaf 末尾名のみ書換（構造・件数不変 = gate 維持）。
 台帳: leaf_clusters/seq_rename.json（old->new）+ 冪等 flag seq_rename_state.json。"""
-import json, re, sys, time
+import json, re, sys, os, time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -17,6 +17,8 @@ STATE = OUT / "leaf_clusters" / "seq_rename_state.json"
 MAPF = OUT / "leaf_clusters" / "seq_rename.json"
 
 SEQ_RE = re.compile(r"[・(]\d{1,3}[)]?$|第\d+$|No[.\s]?\d+$|同系\d+|同系対\d+", re.I)
+GEN_RE = re.compile(r"断片$|定義$|体系$|集団$|用語集|関連$|雑談|バケット|前スレ|創作主体|無題群|設定群|カテゴリ|未分類|その他|群$|一覧$|まとめ$|一般論")
+EXTRA = re.compile(os.environ.get("YJ_SEQ_EXTRA", "") or "(?!x)x")
 ALLOWED = {"物語・文学", "人物", "神格・信仰", "地理・場所", "種族・生物", "組織・勢力",
            "技・武具", "魔術・科学の仕組み", "言語・文字", "概念・思想", "生活・文化",
            "世界観・宇宙論", "宇宙論・創世", "現象・出来事", "劇中文献", "劇中作品文",
@@ -54,7 +56,7 @@ def main():
     leaves = {}
     for p, v in sm.items():
         leaves.setdefault(v, []).append(p)
-    targets = [lv for lv in leaves if SEQ_RE.search(lv.split("/")[-1]) and lv not in done]
+    targets = [lv for lv in leaves if (SEQ_RE.search(lv.split("/")[-1]) or (os.environ.get("YJ_SEQ_EXTRA") and GEN_RE.search(lv.split("/")[-1]))) and lv not in done]
     print("SEQ LEAVES TODO:", len(targets), flush=True)
     renamed = 0
     for lv in sorted(targets, key=lambda x: len(leaves[x])):
