@@ -1,0 +1,702 @@
+[
+ {
+  "id": 1,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "L1は小説断片に対応の物語・文学、篇ゆらぎ市は現代系で一致し、葉名が作中企業名（ゆらぎ物産）で作品主体と軽微に不一致"
+ },
+ {
+  "id": 2,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "登録裁定（v15系）と現行systemが完全一致し、world frontmatter キュトス世界もL2と一致"
+ },
+ {
+  "id": 3,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "world frontmatter 現代系とL2一致で世界は裁定通り、葉名が高麗ニンジン主体でなく上位語『高麗』で軽微な不一致"
+ },
+ {
+  "id": 4,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "物語・文学/メタ・コミュニティ/つなぎの神話",
+  "reason": "frontmatter type=物語は物語・文学が直接対応で、メタ・創作活動へのL1付けはtype準則に反する（篇メタ中心で世界は妥当）"
+ },
+ {
+  "id": 5,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "人物主体・篇キュトス(T048)は妥当だが葉名が系名『揚羽醇系』で主体名ヨハナと軽微に不一致"
+ },
+ {
+  "id": 6,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "物語・文学/メタ・コミュニティ/トクラシュ",
+  "reason": "type=短編・小説は物語・文学が正でメタ・創作活動はtype準則違反、葉名も『小説』という種別語で主体でなく"
+ },
+ {
+  "id": 7,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "神格・信仰/メタ・コミュニティ/神話の記述",
+  "reason": "登録裁定v14-audit185のnowパスが権威で現行葉名メカメカしい神様は裁定と不一致"
+ },
+ {
+  "id": 8,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "実世界参照・文学/現代系/馬耳東風",
+  "reason": "故事成語は実世界参照・文学系が整合で、葉名が層名そのまま『実世界参照』というプレースホルダ"
+ },
+ {
+  "id": 9,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "組織・勢力/言語魔術世界/アルセミラ",
+  "reason": "国家（華の国）は組織接尾準則により組織・勢力が正で地理・場所は主体誤り、葉名も無関係（赤いキャベツ畑）"
+ },
+ {
+  "id": 10,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "脚本→物語・文学、篇レストロオセと四十四士(T063)の言語魔術世界への一致と篇名葉で分類妥当"
+ },
+ {
+  "id": 11,
+  "verdict": "major",
+  "cause": "world",
+  "fix": "物語・文学/キュトス世界/人形姫アレッテ",
+  "reason": "登録裁定v16-audit183はL2キュトス世界（篇T177）で現行のメタ・コミュニティ/悪魔地獄は世界drift"
+ },
+ {
+  "id": 12,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "world frontmatter メタ・コミュニティとL2一致（frontmatter最優先）、葉名『蒸気機械』は主体略称で軽微な不一致"
+ },
+ {
+  "id": 13,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "world frontmatter キュトス世界とL2一致で世界はfrontmatter優先に従い、葉名は作品名でなく群名『現代神話』で軽微な不一致"
+ },
+ {
+  "id": 14,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "劇中作品文→劇中文献・篇キュトス(T006)一致は妥当、葉名が主体でなく群名『架空文献群』で軽微な不一致"
+ },
+ {
+  "id": 15,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "world frontmatter メタ・コミュニティとL2一致（frontmatter最優先）、物品主体で葉名は親系オルガンローデの許容再利用"
+ },
+ {
+  "id": 16,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "概念・思想/横断・普遍/全ての神話の終着駅",
+  "reason": "全神話虚構化の地点・概念は世界構造の概念・思想が正で神格・信仰は主体誤り（world frontmatter 横断・普遍は一致）"
+ },
+ {
+  "id": 17,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "武具設定の主体と篇T001キュトスは妥当、葉名が兄弟主体『滅ぶべき鉄槌』で軽微な不一致"
+ },
+ {
+  "id": 18,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "歌詞→物語・文学・篇T168キュトスは妥当、葉名が主題群名『人間関係と心理劇』で軽微な不一致"
+ },
+ {
+  "id": 19,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "実在科学理論参照→実世界参照・科学・現代系惯例は妥当、葉名が主体でなく一般カテゴリ名で軽微な不一致"
+ },
+ {
+  "id": 20,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "ことわざ参照→実世界参照・文学・現代系は妥当、葉名が主体でなく群名『記号と語源』で軽微な不一致"
+ },
+ {
+  "id": 21,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "登録裁定v15-audit361のnow=現行systemと完全一致（人物/キュトス/姉妹葉）でok"
+ },
+ {
+  "id": 22,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "創作ジャンル語参照→実世界参照・文学は許容、葉名が主体でなく群名『創作メタ概念』で軽微な不一致"
+ },
+ {
+  "id": 23,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "技・武具/キュトス世界/炎天使",
+  "reason": "frontmatter type=技・能力・方法（スキル・クラス名）の直接対応は技・武具で、神格・信仰は主体誤り（world frontmatter キュトスは一致）"
+ },
+ {
+  "id": 24,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "登録裁定v16-audit199のnow=現行systemと完全一致（実世界参照・芸能/現代系/チューバ）でok"
+ },
+ {
+  "id": 25,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "人物/キュトス世界/上井ラナ",
+  "reason": "萌えキャラ神の人物設定記述で主体は人物、篇T135キュトス世界は一致するがメタ・創作活動へのL1付けはtype準則に反する"
+ },
+ {
+  "id": 26,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "メタ・創作活動/メタ・コミュニティ/パンゲオン",
+  "reason": "篇T127（企画リレー・メタ）中心でL1/L2はメタ創作準則に沿うが、葉名が別主体『何もしないミュリエンティ』の葉"
+ },
+ {
+  "id": 27,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "人物設定の主体ラギル・ナ・ケブーヌ・篇T026キュトス世界一致と主体葉で分類妥当"
+ },
+ {
+  "id": 28,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "作中文献→劇中文献・world frontmatter キュトス一致は妥当、葉名が主体でなく群名『禁書と異端文書』で軽微な不一致"
+ },
+ {
+  "id": 29,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "物語・文学/メタ・コミュニティ/ゲームブック分岐",
+  "reason": "type=小説（ゲームブック篇断片）は物語・文学が直接対応でメタ・創作活動はtype準則違反（篇ゲームブックはメタで世界は一致）"
+ },
+ {
+  "id": 30,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "篇T081メタ・記述一般中心で世界メタはRule3準守、物品設定の主体解決と親名葉アルセス（アスペクト親葉）で許容"
+ },
+ {
+  "id": 31,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "物語・文学/メタ・コミュニティ/快を得たら言祝げばいい",
+  "reason": "frontmatter type=韻文（詩）は物語・文学が直接対応で、メタ・創作活動と群名葉『聖絶と言祝い』の二重の準則違反"
+ },
+ {
+  "id": 32,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "登録裁定のL1/L2（魔術・科学の仕組み/キュトス世界）とは一致し裁定葉は連番プレースホルダのため現行葉名古代魔術を軽微な葉名不一致とする"
+ },
+ {
+  "id": 33,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "概念・思想/キュトス世界/魔女化と四面相",
+  "reason": "世界観概念設定→概念・思想・篇T177キュトスは妥当だが、葉名が作者ペルソナ『言理の妖精』で無関係主体の葉"
+ },
+ {
+  "id": 34,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "実在宗教概念参照→実世界参照・神話/現代系惯例は妥当、葉名がゾロアスター教（上位宗教カテゴリ）で軽微な不一致"
+ },
+ {
+  "id": 35,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "world frontmatter キュトス世界とL2一致（frontmatter優先）、騎士団主体→組織・勢力と篇名葉で分類妥当"
+ },
+ {
+  "id": 36,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "概念・思想/キュトス世界/中の人",
+  "reason": "登録裁定v15系は概念・思想/キュトス世界でL1/L2一致、裁定葉は連番で現行葉名『相手』は別主体の葉"
+ },
+ {
+  "id": 37,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "組織・勢力/キュトス世界/チームアルセス",
+  "reason": "一味・組の組織主体とL1/L2（篇T014キュトス）は妥当だが葉名が無関係主体『単眼神の群』"
+ },
+ {
+  "id": 38,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "実在フリーゲーム参照→実世界参照・ゲーム/現代系は妥当、葉名が主体でなくカテゴリ名『RPG』で軽微な不一致"
+ },
+ {
+  "id": 39,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "理想郷・地獄転換の概念は概念・思想・world frontmatter キュトス一致で妥当、葉名が主体でなく群名『世界観原理』で軽微な不一致"
+ },
+ {
+  "id": 40,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "TCG企画（魔王十四歳Online）のガイドはメタ・創作活動/メタ・コミュニティが正で篇名葉も一致"
+ },
+ {
+  "id": 41,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "人物/メタ・コミュニティ/ルクシオン",
+  "reason": "world frontmatter メタ・コミュニティとL2一致・人物主体は妥当だが、葉名が無関係の現代系葉『魔法少女きゆら』"
+ },
+ {
+  "id": 42,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "登録裁定（v12-audit413・world裁定済）now=現行systemと完全一致（組織・勢力/キュトス/長椅子組合）でok"
+ },
+ {
+  "id": 43,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "登録裁定v16-audit054のnow=現行systemと完全一致（人物/キュトス/インクルーザ）でok"
+ },
+ {
+  "id": 44,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "劇中作品文→劇中文献・篇T002キュトスは妥当、葉名が主体でなく群名『叙事詩章』で軽微な不一致"
+ },
+ {
+  "id": 45,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "物品（紀性を失った納豆）主体とL1/L2は妥当、葉名が実在ブランド『おかめ納豆』で軽微な不一致"
+ },
+ {
+  "id": 46,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "詩→物語・文学・篇T065キュトスは妥当、葉名が主題群名『魔女王対話と歴史派閥』で軽微な不一致"
+ },
+ {
+  "id": 47,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "ロワスカーグの異名はアスペクト親葉ロワスカーグ・篇T109言語魔術世界への一致で分類妥当"
+ },
+ {
+  "id": 48,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "人物/キュトス世界/ペレテケンヌル",
+  "reason": "登録裁定now=人物/キュトス世界/ペレテケンヌルが権威で現行葉名ピュクティエトは別主体の葉"
+ },
+ {
+  "id": 49,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "world frontmatter キュトス世界とL2一致・魔女（姉妹）の人物主体と葉名一致で分類妥当"
+ },
+ {
+  "id": 50,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "実世界参照・生活/現代系/キューピー人形",
+  "reason": "実在玩具参照は実世界参照・生活が対応で、体系外L1『実世界参照・ブランド』とカテゴリ葉『キャラクター』の二重の準則違反"
+ },
+ {
+  "id": 51,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "飛来神群の神格はR3により神格・信仰が正でworld frontmatter キュトス一致・主体葉で分類妥当"
+ },
+ {
+  "id": 52,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "物語・文学/メタ・コミュニティ/ドナドナ",
+  "reason": "type=歌詞（実在歌曲の歌唱実況）は物語・文学が直接対応で、メタ・創作活動と別主体葉『あの女』の準則違反"
+ },
+ {
+  "id": 53,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "物語・文学/メタ・コミュニティ/大企業リレー小説",
+  "reason": "type=小説断片（リレー企画篇）は物語・文学が直接対応でメタ・創作活動はtype準則違反（篇T092メタ世界は一致）"
+ },
+ {
+  "id": 54,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "神格・信仰/キュトス世界/クルグ・キュトス",
+  "reason": "紀械神（造られた神）は人物系type＋神格語→神格・信仰が正で技・武具は主体誤り"
+ },
+ {
+  "id": 55,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "猫・竜の化身種としての記述は種族・生物で許容・篇T018キュトスは一致、葉名が群名『騎士と伝承』で軽微な不一致"
+ },
+ {
+  "id": 56,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "実在小説シリーズ参照→実世界参照・文学/現代系は妥当、葉名が主体でなくカテゴリ名『実在小説作品』で軽微な不一致"
+ },
+ {
+  "id": 57,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "組織・勢力/言語魔術世界/フレウテリスの騎士",
+  "reason": "題名は騎士団（組織接尾）で同一篇T071の兄弟ページ(_5)も組織・勢力裁定、人物へのL1付けはtype準則に反する"
+ },
+ {
+  "id": 58,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "神格・信仰/メタ・コミュニティ/マロウド",
+  "reason": "東方に流れ着いた神の定義は神格・信仰・篇T136メタで妥当、葉名が兄弟神『マロゾロンド』"
+ },
+ {
+  "id": 59,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "world frontmatter キュトス世界とL2一致（frontmatter優先）、商業都市の場所主体と葉名一致で分類妥当"
+ },
+ {
+  "id": 60,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "作中ペルソナ（リディ日記）の日記活動はメタ・創作活動/メタ・コミュニティが正で篇名主体葉も一致"
+ },
+ {
+  "id": 61,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "実在文学ジャンル参照→実世界参照・文学は妥当、葉名が主体でなくカテゴリ名『文学ジャン』で軽微な不一致"
+ },
+ {
+  "id": 62,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "world frontmatter キュトス一致でL2はfrontmatter優先に従い、葉名が主体でなく一般カテゴリ『魚介』で軽微な不一致"
+ },
+ {
+  "id": 63,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "魔法の仕組み→魔術・科学の仕組み・篇T059現代系一致・源作品葉『魔法少女きゆら』はv15以降の確立惯例でok"
+ },
+ {
+  "id": 64,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "メタ・創作活動/キュトス世界/スランプ体験ギプス",
+  "reason": "frontmatter type=メタ・議論（販促文）の直接対応はメタ・創作活動で、物品・道具と無関係葉『異次元問屋』の二重の違反"
+ },
+ {
+  "id": 65,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "world frontmatter 言語魔術世界とL2一致（frontmatter優先）、語られ続けることで存在を保証する制度は概念・思想で葉名も親系"
+ },
+ {
+  "id": 66,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "物語・文学/メタ・コミュニティ/リアの死",
+  "reason": "frontmatter type=脚本は物語・文学が直接対応でメタ・創作活動はtype準則違反、葉名も一般群名『神話記述』"
+ },
+ {
+  "id": 67,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "チャットログ実況（TCG戦闘ログ）はメタ・創作活動/メタ・コミュニティが正で主体葉も一致"
+ },
+ {
+  "id": 68,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "勇神の伝承文は人物系＋神格語→神格・信仰・篇T039言語魔術世界一致で信仰葉も主体に一致"
+ },
+ {
+  "id": 69,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "世界は槍なる説は概念・思想・篇T015キュトスは妥当、葉名が群名『マロゾロンド哲学』で主体と軽微な不一致"
+ },
+ {
+  "id": 70,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "滅びの女神格設定は神格・信仰・篇メタ記述(M2706511)一致で妥当、葉名が汎称『他神格』で軽微な不一致"
+ },
+ {
+  "id": 71,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "world frontmatter キュトス一致で地理・場所（地域・領土）は妥当、葉名が別地域葉『大陸国家』で軽微な不一致"
+ },
+ {
+  "id": 72,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "物品・道具/キュトス世界/ジンバーブ・ラバースーツ",
+  "reason": "ラバースーツ（礼装代用の物品設定）はtype/class物品→物品・道具が正で、生活・文化と一般葉『生活文化』の二重の違反"
+ },
+ {
+  "id": 73,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "TCG対戦プラン提案はゲーム設計議論としてメタ・創作活動/メタ・コミュニティが正で主体葉も一致"
+ },
+ {
+  "id": 74,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "作中ペルソナ（ドルネスタンルフ）の実況随筆はメタ・創作活動/メタ・コミュニティでペルソナ主体葉も一致"
+ },
+ {
+  "id": 75,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "登録裁定v13-audit369のnow=現行systemと完全一致（物語・文学/キュトス/リブシーゼ作品）でok"
+ },
+ {
+  "id": 76,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "type=韻文→物語・文学・篇T162言語魔術世界一致は妥当、葉名が篇スレ名『ゆらぎ実況』で主体と軽微な不一致"
+ },
+ {
+  "id": 77,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "D&D実在モンスター参照→実世界参照・ゲーム/現代系は妥当、葉名が主体でなくカテゴリ名『格闘ゲーム』で軽微な不一致"
+ },
+ {
+  "id": 78,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "神格・信仰/メタ・コミュニティ/シプトツェルム",
+  "reason": "飛来神群の情報神は神格・信仰で主要篇T076（メタ4件）にL2一致は妥当だが、葉名が無関係主体『ホー族の伝承』"
+ },
+ {
+  "id": 79,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "技・武具/キュトス世界/正義の鉄槌",
+  "reason": "登録裁定now=技・武具/キュトス世界/正義の鉄槌が権威で現行葉名『神話生物・現象』は別主体の葉"
+ },
+ {
+  "id": 80,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "組織・勢力/現代系/サイバーカラテの流派",
+  "reason": "流派（学派・流派）の組織主体と現代系篇T056は妥当、葉名が汎称プレースホルダ『組織・機構』"
+ },
+ {
+  "id": 81,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "実在銀行家一族参照→実世界参照・歴史・人物/現代系は妥当、葉名が主体でなくカテゴリ名『実業家』で軽微な不一致"
+ },
+ {
+  "id": 82,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "登録裁定v13-audit426のnow=現行systemと完全一致（人物/キュトス/キュトスの魔女）でok"
+ },
+ {
+  "id": 83,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "実在語源参照→実世界参照・文学/現代系は妥当、葉名が主体でなく群名『記号と語源』で軽微な不一致"
+ },
+ {
+  "id": 84,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "脚本→物語・文学・篇T084キュトスは妥当、葉名が主題群名『日常と生活の記録』で軽微な不一致"
+ },
+ {
+  "id": 85,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "神格・信仰/キュトス世界/ハジャール神話",
+  "reason": "アラリア崇拝の食人文化と神話の記述は信仰対象中心で神格・信仰が正、世界観・宇宙論と無関係葉『新史暦』の二重の違反"
+ },
+ {
+  "id": 86,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "world frontmatter キュトス世界とL2一致（frontmatter優先）、称号・異名の人物主体と系譜親葉ヴォア系譜で許容"
+ },
+ {
+  "id": 87,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "world frontmatter メタ・コミュニティとL2一致（frontmatter優先）、type=企画・活動→メタ・創作活動の直接対応で主体葉も一致"
+ },
+ {
+  "id": 88,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "姉妹一覧の人物設定は人物・篇T061（まとめスレ・メタ）へのL2一致で、集団葉キュトス71姉妹は親系葉として許容"
+ },
+ {
+  "id": 89,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "world frontmatter キュトス一致、星見の塔の部屋は施設＝地理・場所が正で主体葉も一致"
+ },
+ {
+  "id": 90,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "人物/キュトス世界/岐阜元光武",
+  "reason": "登録裁定は人物/キュトス世界（実在名の作中人物化）でL1/L2一致、裁定葉は連番で現行葉名『紀元神』は無関係主体の葉"
+ },
+ {
+  "id": 91,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "予定説の神ラクルラールの記述は神格語→神格・信仰・篇T023キュトス一致で主体葉も一致"
+ },
+ {
+  "id": 92,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "短編小説→物語・文学・篇T064（ティアテラ）キュトス一致で篇葉も確立惯例に一致"
+ },
+ {
+  "id": 93,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "魔術・科学の仕組み/メタ・コミュニティ/メテスカテス",
+  "reason": "魔術用語の原音解説はL1/L2（篇T025メタ）で妥当、葉名が兄弟主体『魔眼の仕組み』"
+ },
+ {
+  "id": 94,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "五大弟子ムーラパの人物設定は人物で正・篇T026キュトス一致、集団愛称葉は親系葉として許容"
+ },
+ {
+  "id": 95,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "実世界参照・社会/現代系/ニトロプラス",
+  "reason": "実在ゲームブランド（企業）参照は実世界参照・社会が対応で、体系外L1『実世界参照・ブランド』と一般葉『企業・団体』の二重の違反"
+ },
+ {
+  "id": 96,
+  "verdict": "ok",
+  "cause": "",
+  "fix": "",
+  "reason": "登録裁定（v12-audit072・type裁定済）now=現行systemと完全一致（メタ・創作活動/メタ・コミュニティ/心理テスト・紀元槍）でok"
+ },
+ {
+  "id": 97,
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "物語・文学/キュトス世界/PUNGEON",
+  "reason": "小説→物語・文学・篇T135キュトスは妥当だが、葉名が作者ペルソナ『言理の妖精語り』で無関係主体の葉"
+ },
+ {
+  "id": 98,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "組織・勢力/メタ・コミュニティ/ハンドレッドドラゴン",
+  "reason": "frontmatter type=組織・勢力（一味・組）の直接対応は組織・勢力で、world frontmatter メタ一致は保ちつつL1種族・生物はtype準則に反する"
+ },
+ {
+  "id": 99,
+  "verdict": "major",
+  "cause": "type",
+  "fix": "神格・信仰/横断・普遍/死の王オルフェウス",
+  "reason": "frontmatter type=人物＋subtype 神・神格（冥府を統べる王）は神格語準則で神格・信仰が正、world frontmatter 横断・普遍とは一致"
+ },
+ {
+  "id": 100,
+  "verdict": "minor",
+  "cause": "leafsubject",
+  "fix": "",
+  "reason": "紀人（芸術・音楽の神）の起源伝承→神格・信仰・篇T065キュトスは妥当、葉名が主題群名『芸術と詩』で軽微な不一致"
+ }
+]

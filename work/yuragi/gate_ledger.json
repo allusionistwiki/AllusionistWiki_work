@@ -2,10 +2,10 @@
  "plan": "world-axis autonomous gate loop -> 99%",
  "start": "2026-12-06",
  "deadline": "2026-12-11",
- "verdicts": 2075,
+ "verdicts": 1933,
  "current": {
-  "chain": "v70 公開チェーン（chain_v70.sh・22:0x 起動）: publish→linkfix x2→frontmatter gate→ローカル qbuild→site/work commit/push（'L1: v70 — v16 裁定156適用 GATE_CLEAN 4333葉'）。",
-  "next_gate": "V70_DONE 検知後: origin に SHA 載ったか git fetch 確認→CI/live 反映検証（v16 葉名が site 面に出ていること）→ v17 監査シート生成（YJ_AUDIT_SEED 新・500件全件実読 delegate 5 レーン）→ major>=1% は原因分類→fix レーン→register→apply→fold→次 pub ラウンド。major 31.2% の主因は seq 69（連番葉残存）: v16 fix で主体系名化済み、次ラウンドで収束確認。"
+  "chain": "v71 公開チェーン（chain_v71.sh 起動中）: publish→linkfix x2→frontmatter gate→ローカル qbuild→site/work commit/push（'L1: v71 — v17 裁定144適用 GATE_CLEAN 4307葉'）。",
+  "next_gate": "V71_DONE 検知後: git fetch で origin に SHA 載ったか確認→CI/live 反映検証→ v18 監査シート生成（YJ_AUDIT_SEED 新・500件全件実読 delegate 5 レーン、出力は audit_v18_read_N.json 直書き形）→ major>=1% は register(YJ_REG_VER=v18)→apply→normalize→fold→GATE_CLEAN→次 pub ラウンド。傾向: major 28.8% の主因は type 主体解決 65（works 面 type→L1 写像の生成側規則が未実装）と leafsubject 45。生成側レーン（works 面 type 主体解決・G2 世界投票の恒久規則）が next 構造課題。"
  },
  "rounds": [
   {
@@ -140,6 +140,15 @@
    "date": "2026-12-09",
    "type": "system-axis-audit-apply",
    "desc": "v16 監査 500件全件実読（delegate 5 レーン・sheet seed 20280314）。major 156/500=31.2%（seq 69・leafsubject 34・world 28・type 13・meta 12）、minor 68、ok 276。major 全件へ修復レーン A/B（delegate 2・78件ずつ）で fix 156 生成 → register_v12（YJ_REG_VER=v16）156 登録 skip 0 → apply_v7 増分 156 → normalize_leaf_depth + fold_single_leaves 159 吸収 → GATE_CLEAN 18781p/4333 葉 2..20 連番0 単件0。prev: v69 公開チェーン完（apply_leaf_clusters manual 20 反映・同系N 完全排除公開 06:18 初回→20:51 全面再走）。"
+  },
+  {
+   "id": "v17-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v17 監査 500件全件実読（delegate 5 レーン・sheet seed 20280316）。major 144/500=28.8%（type 65・leafsubject 45・world 28・meta 4・seq 2）、minor 124、ok 232。レーンは register 形式（audit_v17_read_N.json に id/verdict/cause/fix/reason 直書き）で出力→register_v12（YJ_REG_VER=v17）144 登録 skip 0 → apply_v7 増分 144 → normalize_leaf_depth（4段0・2段0）+ fold_single_leaves 155 吸収 → GATE_CLEAN 18781p/4307 葉 2..20 連番0。連番葉残存 0 確認（v16 seq 69→0 収束）。major 主因は type 主体解決（works 面）へ集中。publish chain v71 起動。",
+   "major_rate": "28.8% (144/500)",
+   "gate": "GATE_CLEAN pages=18781 leaves=4307 min=2 max=20 seq=0",
+   "pub": "v71 chain running"
   }
  ],
  "_same": 0,
