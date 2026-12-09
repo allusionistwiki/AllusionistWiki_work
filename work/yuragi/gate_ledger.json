@@ -66,6 +66,15 @@
    "desc": "v500件全件実読完了（seed 20271213）: major 123/500=25% 閾値超過。原因分類: A=leaf名連番残存46葉/529p(71姉妹・01-03/同系90-101/TCG要素・01/きゆら・ティアテラ連番, v69目標未達の実測) B=主体系group異world階層配置(きゆらgroup@キュトス/ネコノクニ/DEDAIA/建築魔術/ワールドマスター/ジパトゥ/往道敬竜 = verdict世界階層追従則なし) C=主体解決未徹底(詩・物語=メタ創作→メタworld, 種別contents主体) D=group内容不一致 E=4段パス F=ref変異形(YJ-43:1/YJ-xxx リテラル=台帳側)",
    "major_rate": "25% (123/500)",
    "verdict": "major>=1% -> 規則改修レーン起動: A=LLM主体系細分rename(46葉) B=verdict世界階層決定論移動 C=type主体マップ D=実読verdict登録 F=ref正規化。連番46葉は機械列挙済み"
+  },
+  {
+   "id": "v70-structure",
+   "date": "2026-12-09",
+   "type": "leaf-cluster-structure",
+   "desc": "v6監査原因A（連番葉残存46葉/529p）の完全収束: gen_seq_rename LLM主体系rename 46 -> 同系N消滅、残存13葉は同名既存グループが20件満杯でrename空振りだったため split_series_pools_v70 で同名グループごとプール化し LLM 実読分割+語幹決定論クラスタ（遺された紀憶後篇/ロズロォの懺悔後篇/魔法少女きゆら後篇/アルセス後篇/二つの遺作 合流 等）、fold_single_leaves で単件葉 7 解消、reunify_series_pages で語幹一致の散在 143 ページを主体系へ集約、fix_verdict_layers で主体グループ 4 件の世界階層是正。葉 3819・min2 max20・連番 0・18,781ページ不変 GATE_CLEAN",
+   "leaf_gate": "CLEAN(2..20) seq_left=0",
+   "ref_lane": "Lane Z ref 変異正規化（anchored=17180 entity_refs_fixed=1702）・md_linkfix 5・frontmatter 全量 PASS(22490)",
+   "pub": "v70 (publish -> linkfix x2 -> frontmatter PASS -> local quartz build -> site+work push)"
   }
  ],
  "_same": 0,

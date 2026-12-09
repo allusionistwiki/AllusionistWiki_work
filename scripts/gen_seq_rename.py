@@ -37,7 +37,7 @@ def clean_name(s: str) -> str:
     s = s[:20]
     if len(s) < 2:
         return ""
-    if find_cn(s):
+    if find_cn(s)[0]:
         return ""
     if SEQ_RE.search(s):
         return ""
