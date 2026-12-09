@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2075,
  "current": {
-  "chain": "v6 audit 完了 -> 修復チェーン v70 (A rename + B verdict階層 + F ref正規化)",
-  "next_gate": "v70 GATE_CLEAN(葉2..20+連番0) -> publish -> commit"
+  "chain": "v75 published (site b1b046cbc / deploy run 463 success) — 葉ゲート 4,412 min2 max20 連番0 独立検証 PASS・site content CN 0/FFFD 0（22,491 頁）・live sample 153 頁 non-200 0",
+  "next_gate": "v14 監査（audit_sheet_v14_1..5 生成済・seed 20280310）500件全件実読 → 原因分類 → register v14 → 増分適用 → GATE_CLEAN → publish → commit"
  },
  "rounds": [
   {
@@ -104,7 +104,7 @@
   }
  ],
  "_same": 0,
- "status": "system axis: v16 収束ラウンド（50 裁定適用・GATE_CLEAN・publish 起動）",
+ "status": "system axis: v14 監査シート生成済み（500件）、全件実読レーン待機（Strata 空闲・2026-12-09T15:55 点検）",
  "fine_gate": {
   "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
   "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
