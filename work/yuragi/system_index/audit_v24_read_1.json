@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "001",
+  "page": "works/ラプンシエル.md",
+  "type": "設定資料",
+  "system": "人物/キュトス世界/レーラァ",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "002",
+  "page": "works/私立ゆらぎ学園_登場人物紹介_2.md",
+  "type": "設定資料",
+  "system": "人物/現代系/私立ゆらぎ学園",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "003",
+  "page": "works/ディルノラフの鍵(抜粋).md",
+  "type": "劇中作品文",
+  "system": "劇中文献/言語魔術世界/劇中書籍抜粋",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "004",
+  "page": "works/クラウ_ソラス.md",
+  "type": "設定資料",
+  "system": "技・武具/キュトス世界/武具伝承",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "005",
+  "page": "works/カオスに引かれてやって来たよ.md",
+  "type": "韻文",
+  "system": "物語・文学/メタ・コミュニティ/神話の起源",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "006",
+  "page": "entities/戦斧.md",
+  "type": "物品",
+  "system": "物品・道具/メタ・コミュニティ/武器・武具",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "007",
+  "page": "works/サメライダー帝国兵ゾンビ.md",
+  "type": "設定資料",
+  "system": "メタ・創作活動/メタ・コミュニティ/ゆらぎカードゲーム",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "008",
+  "page": "works/タリ_デーデェイア.md",
+  "type": "設定資料",
+  "system": "神格・信仰/言語魔術世界/デーデェイア系",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "009",
+  "page": "entities/白臥猫チルマフ.md",
+  "type": "人物",
+  "system": "人物/キュトス世界/白臥猫チルマフ",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "010",
+  "page": "topics/化身なる騎士.md",
+  "type": "人物・存在",
+  "system": "人物/キュトス世界/化身なる騎士",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "011",
+  "page": "allusion_entities/サングラス.md",
+  "type": "生活",
+  "system": "実世界参照・生活/現代系/道具・生活用品",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "012",
+  "page": "works/消えたレナリアへの痛手.md",
+  "type": "物語",
+  "system": "物語・文学/キュトス世界/リクシャマー帝国",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "013",
+  "page": "works/姉妹の呼称.md",
+  "type": "設定資料",
+  "system": "言語・文字/キュトス世界/姉妹の呼称",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "014",
+  "page": "works/ゼルディーオ.md",
+  "type": "設定資料",
+  "system": "人物/メタ・コミュニティ/神格/剣・魔道士使い",
+  "verdict": "major",
+  "cause": "layer",
+  "fix": "人物/メタ・コミュニティ/神格",
+  "reason": "人物配下 4 段 person/meta-community/神格/剣・魔道士使い。v71 の normalize_leaf_depth 対象",
+  "fix_note": "葉深度正規化"
+ },
+ {
+  "id": "015",
+  "page": "works/陳腐な愛.md",
+  "type": "韻文",
+  "system": "物語・文学/キュトス世界/人間関係と心理劇",
+  "verdict": "major",
+  "cause": "meta",
+  "fix": "メタ・創作活動/メタ・コミュニティ/人間関係と心理劇",
+  "reason": "実在体系文脈なき自由歌詞は H1b でメタ・創作活動（実況スレ歌詞）",
+  "fix_note": "メタ・創作活動/メタ・コミュニティへ"
+ },
+ {
+  "id": "016",
+  "page": "entities/風紀委員.md",
+  "type": "組織・勢力",
+  "system": "組織・勢力/現代系/組織・機構",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "017",
+  "page": "works/デフォンさんとの散歩.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/ヘリステラとデフォン",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "018",
+  "page": "works/スターシュとナインスチームの再会.md",
+  "type": "物語",
+  "system": "物語・文学/キュトス世界/スターシュとナインスチーム",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "019",
+  "page": "topics/小説.md",
+  "type": "企画・活動",
+  "system": "メタ・創作活動/メタ・コミュニティ/バキスタ展開図",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "020",
+  "page": "allusion_entities/胎児.md",
+  "type": "科学・技術",
+  "system": "実世界参照・科学/現代系/医学用語",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "021",
+  "page": "works/無題_ロワスカーグ.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/ロワスカーグ",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "022",
+  "page": "allusion_entities/六本木ヒルズ.md",
+  "type": "地理",
+  "system": "実世界参照・地理/現代系/日本国内",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "023",
+  "page": "works/ザイ三姉妹.md",
+  "type": "設定資料",
+  "system": "人物/キュトス世界/ザイ三姉妹",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "024",
+  "page": "works/無題_化け猫.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/ゆらぎ実況スレッド",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "025",
+  "page": "works/ボーステンタクスの姓名表記法.md",
+  "type": "設定資料",
+  "system": "言語・文字/キュトス世界/姓名表記",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "026",
+  "page": "works/インクルーザと予言書.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/二番目の息子と猫の首",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "027",
+  "page": "entities/災駆龍(サイクロン).md",
+  "type": "組織・勢力",
+  "system": "組織・勢力/キュトス世界/災駆龍(サイクロン)",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "028",
+  "page": "works/ルウテト.md",
+  "type": "設定資料",
+  "system": "神格・信仰/キュトス世界/ルウテト",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "029",
+  "page": "works/聖火教団.md",
+  "type": "設定資料",
+  "system": "組織・勢力/キュトス世界/宗教・教団組織",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "030",
+  "page": "entities/風の王.md",
+  "type": "人物",
+  "system": "人物/キュトス世界/異界の王権",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "031",
+  "page": "works/ラギル_ナ_ケブーヌ.md",
+  "type": "設定資料",
+  "system": "人物/キュトス世界/アザミ機関",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "032",
+  "page": "allusion_entities/メガネ.md",
+  "type": "生活",
+  "system": "実世界参照・生活/現代系/眼鏡視覚",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "033",
+  "page": "works/お嬢様の未来記述.md",
+  "type": "設定資料",
+  "system": "メタ・創作活動/メタ・コミュニティ/お嬢様(TCG)",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "034",
+  "page": "entities/カオウモ.md",
+  "type": "種族・生物",
+  "system": "種族・生物/横断・普遍/カタルマリーナ",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "035",
+  "page": "entities/鏖殺戦鬼.md",
+  "type": "人物",
+  "system": "人物/キュトス世界/鏖殺戦鬼",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "036",
+  "page": "entities/レメス.md",
+  "type": "人物",
+  "system": "人物/キュトス世界/ワーリャバ",
+  "verdict": "major",
+  "cause": "type",
+  "fix": "神格・信仰/キュトス世界/ワーリャバ",
+  "reason": "レメスは『弓使いの神』＝神格語内容。規則 D により神格・信仰面へ",
+  "fix_note": "L1 神格・信仰へ"
+ },
+ {
+  "id": "037",
+  "page": "works/人造魔女を生み出した術者.md",
+  "type": "設定資料",
+  "system": "人物/キュトス世界/ファフマト",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "038",
+  "page": "allusion_entities/PISA.md",
+  "type": "社会・制度",
+  "system": "実世界参照・社会/現代系/言語遊戯",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "039",
+  "page": "works/異端者ラカジンの処刑.md",
+  "type": "設定資料",
+  "system": "現象・出来事/キュトス世界/アルセスバハル三世",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "040",
+  "page": "topics/被召芯.md",
+  "type": "人物・存在",
+  "system": "魔術・科学の仕組み/メタ・コミュニティ/魔術理論",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "041",
+  "page": "entities/パンテオォォンストライク.md",
+  "type": "技・能力・方法",
+  "system": "技・武具/メタ・コミュニティ/必殺技",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "042",
+  "page": "entities/QlairenosefimteErs.md",
+  "type": "メタ・外界",
+  "system": "物語・文学/キュトス世界/シシトウ改変句",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "043",
+  "page": "works/十二脚鳥の書_2.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/十二脚鳥の書",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "044",
+  "page": "works/姉妹と影.md",
+  "type": "設定資料",
+  "system": "種族・生物/キュトス世界/キュトス71姉妹",
+  "verdict": "major",
+  "cause": "layer",
+  "fix": "種族・生物/キュトス世界/キュトス71姉妹",
+  "reason": "同一葉キュトス71姉妹は 098(V) により人物配下。種族・生物側の分裂配置は layer drift",
+  "fix_note": "person/Cyトス世界/Cyトス71姉妹へ"
+ },
+ {
+  "id": "045",
+  "page": "entities/エネフターク部族.md",
+  "type": "組織・勢力",
+  "system": "組織・勢力/メタ・コミュニティ/組織・共同体",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "046",
+  "page": "allusion_entities/輪廻転生.md",
+  "type": "神話・宗教",
+  "system": "実世界参照・神話/現代系/冥界と死後",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "047",
+  "page": "works/ナナ_ハチ.md",
+  "type": "設定資料",
+  "system": "種族・生物/キュトス世界/動物変異",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "048",
+  "page": "topics/リクシャマー公国.md",
+  "type": "仕組み",
+  "system": "組織・勢力/キュトス世界/リクシャマー帝国",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "049",
+  "page": "works/討伐パーティ詳細_チルマフと魔女アルセスの設定.md",
+  "type": "設定資料",
+  "system": "人物/現代系/英雄と戦士",
+  "verdict": "major",
+  "cause": "world",
+  "fix": "人物/現代系/英雄と戦士",
+  "reason": "チルマフ・アルセスはキュトス世界主体（白臥猫チルマフ/魔女アルセス）。現代系配下は G2 主要篇準則に反",
+  "fix_note": "世界=Cyトス世界へ"
+ },
+ {
+  "id": "050",
+  "page": "works/ガンド人の転生者アメイジアの予言.md",
+  "type": "伝承・記録",
+  "system": "物語・文学/言語魔術世界/洪水と転生の予言",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "051",
+  "page": "works/トヘロス.md",
+  "type": "韻文",
+  "system": "メタ・創作活動/メタ・コミュニティ/クトゥルフ神話",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "052",
+  "page": "works/ゆらぎ死.md",
+  "type": "設定資料",
+  "system": "概念・思想/メタ・コミュニティ/ハテナ",
+  "verdict": "major",
+  "cause": "world",
+  "fix": "概念・思想/現代系/ハテナ",
+  "reason": "主要篇 YJ-T169 ゆらぎ市（現代系主要篇）は H2 例外で内容世界維持",
+  "fix_note": "世界=現代系へ"
+ },
+ {
+  "id": "053",
+  "page": "works/ガドカレク.md",
+  "type": "設定資料",
+  "system": "人物/キュトス世界/ガロアンディアン",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "054",
+  "page": "works/艦船ラインナップ一覧.md",
+  "type": "設定資料",
+  "system": "物品・道具/キュトス世界/都市船",
+  "verdict": "major",
+  "cause": "meta",
+  "fix": "物品・道具/キュトス世界/都市船",
+  "reason": "艦船ラインナップは作中素材の創作企画（都市船計画スレ）。作中主体系への接続なしは実活動としてメタ世界",
+  "fix_note": "メタ・世界へ"
+ },
+ {
+  "id": "055",
+  "page": "works/紀元神群の勢力を支える仕組み.md",
+  "type": "設定資料",
+  "system": "神格・信仰/言語魔術世界/紀人神話体系",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "056",
+  "page": "allusion_entities/マイナスイオン.md",
+  "type": "科学・技術",
+  "system": "実世界参照・科学/現代系/科学技術用語",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "057",
+  "page": "works/カーズガンについての伝承カーズガンの死(2_4).md",
+  "type": "伝承・記録",
+  "system": "メタ・創作活動/メタ・コミュニティ/カーズガン",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "058",
+  "page": "entities/エブグルブ.md",
+  "type": "人物",
+  "system": "人物/キュトス世界/イオニソル系",
+  "verdict": "major",
+  "cause": "type",
+  "fix": "神格・信仰/キュトス世界/イオニソル系",
+  "reason": "エブグルブは天霊（天使）で寺院を持つ神格。type 主体解決で神格・信仰",
+  "fix_note": "L1 神格・信仰へ"
+ },
+ {
+  "id": "059",
+  "page": "works/デルシーク.md",
+  "type": "設定資料",
+  "system": "技・武具/キュトス世界/紀元槍",
+  "verdict": "major",
+  "cause": "world",
+  "fix": "技・武具/言語魔術世界/紀元槍",
+  "reason": "デーデェイア六槍は言語魔術世界のデーデェイア神群（008/055 の同系葉=言語魔術世界）。連番葉でなく同系葉への配置追従",
+  "fix_note": "世界=言語魔術世界へ"
+ },
+ {
+  "id": "060",
+  "page": "allusion_entities/化物語.md",
+  "type": "文学",
+  "system": "実世界参照・文学/現代系/西尾維新作品",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "061",
+  "page": "works/スィア_グーラ紀_3.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/スィアグーラ紀",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "062",
+  "page": "works/ルスクウォミーズの復活画策.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/キュトス姉妹",
+  "verdict": "major",
+  "cause": "meta",
+  "fix": "物語・文学/メタ・コミュニティ/キュトス姉妹",
+  "reason": "ルスクウォミーズ＝キュトス姉妹主体の作中文脈（YJ-T142 キュトス復活派）。主体系文脈のある作中作品は世界側維持（v6 基準3）",
+  "fix_note": "世界側（物語・文学/Cyトス世界）へ"
+ },
+ {
+  "id": "063",
+  "page": "works/万能市場.md",
+  "type": "物語",
+  "system": "物語・文学/キュトス世界/都市と社会の記録",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "064",
+  "page": "allusion_entities/ヤム.md",
+  "type": "神話・宗教",
+  "system": "実世界参照・神話/現代系/ウガリット神話",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "065",
+  "page": "works/虚在衆愚.md",
+  "type": "設定資料",
+  "system": "概念・思想/現代系/世界観",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "066",
+  "page": "works/呪印大賞.md",
+  "type": "設定資料",
+  "system": "生活・文化/メタ・コミュニティ/文化風俗",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "067",
+  "page": "works/創世起点書一章.md",
+  "type": "伝承・記録",
+  "system": "メタ・創作活動/メタ・コミュニティ/ギランディアン派",
+  "verdict": "major",
+  "cause": "meta",
+  "fix": "神格・信仰/メタ・コミュニティ/ギランディアン派",
+  "reason": "ギランディアン派＝作中宗教の聖典『創世起点書』は作中主体系文脈。世界側維持",
+  "fix_note": "世界側（神格・信仰/作中教団）へ"
+ },
+ {
+  "id": "068",
+  "page": "works/糸つむげ己おりなせ.md",
+  "type": "設定資料",
+  "system": "魔術・科学の仕組み/キュトス世界/現象制御",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "069",
+  "page": "works/グレンテルヒのウニ.md",
+  "type": "設定資料",
+  "system": "種族・生物/キュトス世界/言理の妖精",
+  "verdict": "major",
+  "cause": "world",
+  "fix": "種族・生物/メタ・コミュニティ/言理の妖精",
+  "reason": "言理の妖精＝作者ペルソナ（コーパス全体の語り手）。言理の妖精のウニは作者ペルソナ属性＝メタ",
+  "fix_note": "世界=メタ・コミュニティへ"
+ },
+ {
+  "id": "070",
+  "page": "entities/神の足.md",
+  "type": "物品",
+  "system": "物品・道具/キュトス世界/聖なる概念",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "071",
+  "page": "works/最古の都市ハイダル_マリクの伝説.md",
+  "type": "伝承・記録",
+  "system": "地理・場所/キュトス世界/ハイダル・マリク",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "072",
+  "page": "entities/ムーディガー.md",
+  "type": "場所",
+  "system": "地理・場所/キュトス世界/ムーディガー",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "073",
+  "page": "allusion_entities/パチンコ.md",
+  "type": "ゲーム・遊戯",
+  "system": "実世界参照・ゲーム/現代系/スポーツ・eスポーツ",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "074",
+  "page": "entities/完全破壊シーケンサ.md",
+  "type": "物品",
+  "system": "物品・道具/メタ・コミュニティ/機械と兵器",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "075",
+  "page": "works/飛行機.md",
+  "type": "伝承・記録",
+  "system": "魔術・科学の仕組み/キュトス世界/科学理論",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "076",
+  "page": "works/ムーフォトーリーグ.md",
+  "type": "設定資料",
+  "system": "地理・場所/キュトス世界/ムーフォトーリーグ",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "077",
+  "page": "entities/ムベイル教.md",
+  "type": "組織・勢力",
+  "system": "神格・信仰/キュトス世界/ムベイル教",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "078",
+  "page": "works/ヤグル_マギクの生態.md",
+  "type": "設定資料",
+  "system": "種族・生物/メタ・コミュニティ/人造存在",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "079",
+  "page": "works/ハルバンデフのステータス評価.md",
+  "type": "設定資料",
+  "system": "人物/メタ・コミュニティ/ハルバンデフ",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "080",
+  "page": "topics/万猫殿.md",
+  "type": "人物・存在",
+  "system": "地理・場所/キュトス世界/万猫殿",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "081",
+  "page": "works/孔雀色のブリシュール.md",
+  "type": "韻文",
+  "system": "物語・文学/キュトス世界/ハルバンデフ",
+  "verdict": "major",
+  "cause": "world",
+  "fix": "物語・文学/メタ・コミュニティ/ハルバンデフ",
+  "reason": "詩の内容はブリシュールとハルバンデフの伝説。同系葉ハルバンデフ（079）はメタ・コミュニティ配下で多数派追従",
+  "fix_note": "世界=メタ・コミュニティへ"
+ },
+ {
+  "id": "082",
+  "page": "works/ベータリ地方.md",
+  "type": "設定資料",
+  "system": "地理・場所/キュトス世界/ベータリ地方",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "083",
+  "page": "works/隠し階段.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/創作技法と用語",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "084",
+  "page": "works/姫様復活記念アゲ.md",
+  "type": "メタ・議論",
+  "system": "メタ・創作活動/メタ・コミュニティ/姫様復活の祝い",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "085",
+  "page": "works/無題_ティアテラと夢の中の不死蝶_3_3.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/ティアテラとレナリア",
+  "verdict": "major",
+  "cause": "meta",
+  "fix": "物語・文学/メタ・コミュニティ/ティアテラとレナリア",
+  "reason": "ティアテラ・レナリアは作中主体（リクシャマー/キュトス文脈 YJ-T064）。主体系文脈あり",
+  "fix_note": "世界側（物語・文学/Cyトス世界）へ"
+ },
+ {
+  "id": "086",
+  "page": "works/二つの遺作_7.md",
+  "type": "物語",
+  "system": "メタ・創作活動/メタ・コミュニティ/二つの遺作",
+  "verdict": "major",
+  "cause": "meta",
+  "fix": "メタ・創作活動/メタ・コミュニティ/二つの遺作",
+  "reason": "ダインスレイフ・ティルヴィングは作中武器（人鉄の魔剣 087 と同系の紀剣群）。物語スレ連作だが主体系文脈あり",
+  "fix_note": "世界側へ"
+ },
+ {
+  "id": "087",
+  "page": "topics/人鉄の魔剣.md",
+  "type": "仕組み",
+  "system": "技・武具/キュトス世界/人鉄の魔剣",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "088",
+  "page": "works/魔術師マロゾロンド.md",
+  "type": "設定資料",
+  "system": "人物/キュトス世界/魔術師マロゾロンド",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "089",
+  "page": "allusion_entities/光ファイバー.md",
+  "type": "科学・技術",
+  "system": "実世界参照・科学/現代系/技術発明",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "090",
+  "page": "entities/ナーナー!ナーナー!.md",
+  "type": "メタ・外界",
+  "system": "メタ・創作活動/メタ・コミュニティ/ゆらぎ実況スレッド7",
+  "verdict": "major",
+  "cause": "leafsubject",
+  "fix": "メタ・創作活動/メタ・コミュニティ/ゆらぎ実況スレッド7",
+  "reason": "葉名『ゆらぎ実況スレッド7』は連番サフィックス。gen_seq_rename の主体系グループ名へ",
+  "fix_note": "連番葉の主体系名化"
+ },
+ {
+  "id": "091",
+  "page": "works/眼球体操.md",
+  "type": "設定資料",
+  "system": "概念・思想/キュトス世界/哲学・思想・概念",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "092",
+  "page": "works/ラバルバー_マルメラーデ.md",
+  "type": "設定資料",
+  "system": "神格・信仰/メタ・コミュニティ/ペレケテンヌ",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "093",
+  "page": "entities/【キュトスの姉妹】.md",
+  "type": "人物",
+  "system": "人物/キュトス世界/キュトスの姉妹",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "094",
+  "page": "topics/ウィッチ欧州.md",
+  "type": "人物・存在",
+  "system": "地理・場所/キュトス世界/ウィッチ欧州",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "095",
+  "page": "entities/箱舟.md",
+  "type": "物品",
+  "system": "物品・道具/キュトス世界/乗り物",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "096",
+  "page": "works/チュアン_トーン_ウェイファ.md",
+  "type": "設定資料",
+  "system": "人物/キュトス世界/ピュクティエト",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "097",
+  "page": "works/存在素と信仰者に関する教義的記述.md",
+  "type": "伝承・記録",
+  "system": "神格・信仰/キュトス世界/終末信仰の教義",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "098",
+  "page": "works/サンズ.md",
+  "type": "設定資料",
+  "system": "人物/キュトス世界/キュトス71姉妹",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "verdict 登録済み（verdict 優先）"
+ },
+ {
+  "id": "099",
+  "page": "allusion_entities/ナタリエル.md",
+  "type": "歴史・人物",
+  "system": "実世界参照・歴史・人物/現代系/思想家",
+  "verdict": "clean",
+  "cause": "other",
+  "fix": "現行維持",
+  "reason": "slug+system+本文照合で整合"
+ },
+ {
+  "id": "100",
+  "page": "entities/紀元神ウエイラナ.md",
+  "type": "人物",
+  "system": "神格・信仰/キュトス世界/紀元神",
+  "verdict": "major",
+  "cause": "world",
+  "fix": "神格・信仰/キュトス世界/紀元神",
+  "reason": "紀元神は 055 紀人神話体系=言語魔術世界・092=メタ・コミュニティ と 3 世界に分裂。本文は投稿者の神格化（ペルソナ）でメタ系が妥当",
+  "fix_note": "紀人神群クラスタの世界統一（多数派/verdict 追従）"
+ }
+]
