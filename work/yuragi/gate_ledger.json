@@ -2,7 +2,7 @@
  "plan": "world-axis autonomous gate loop -> 99%",
  "start": "2026-12-06",
  "deadline": "2026-12-11",
- "verdicts": 2393,
+ "verdicts": 2821,
  "current": {
   "chain": "v69 完走（v6 監査 224 裁定登録→増分適用 180→単件吸収→GATE_CLEAN、publish/qbuild/push 完）",
   "next_gate": "次監査: 新 verdict 源 v7 seed 連続（build_system_audit_sheet YJ_AUDIT_VER 次回ラウンド）、major>=1% は同一ループ"
@@ -219,7 +219,9 @@
    "date": "2026-12-10",
    "type": "audit-verdict-registration",
    "desc": "v6 監査 500件 major 224: register_v12 機械検証 224/224（skipped 6 は機械裁定で解消）、apply_v7 増分 180→apply_leaf_clusters 単件吸収→葉ゲート 2..20",
-   "verdicts_after": null
+   "verdicts_after": 2821,
+   "leaf_gate": "4221 leaves min2 max20 seq0 (pages 18781)",
+   "pub": "v69 (Deploy run 48468174239 success, live 概念・思想__00 new leaf verified)"
   }
  ],
  "_same": 0,
