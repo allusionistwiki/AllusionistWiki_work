@@ -99,13 +99,35 @@ def main():
         pages = pages[:args.max]
     print("target:", layer, "pages:", len(pages), "already:", len(done), flush=True)
     n_ok = n_fail = 0
+    RAGX = None
+    if __import__("os").environ.get("YJ_RAG") == "1":
+        try:
+            import sys as _sys
+            _sys.path.insert(0, str(DATA.parent.parent.parent / "scripts"))
+            from yuragi_rag import RagIndex
+            RAGX = RagIndex.load()
+            print("RAG evidence enabled", flush=True)
+        except Exception as e:
+            print("RAG disabled:", repr(e)[:80], flush=True)
     for bi in range(0, len(pages), BATCH):
         chunk = pages[bi:bi + BATCH]
         blocks = []
         for i, p in enumerate(chunk):
             s = p.read_text(encoding="utf-8", errors="ignore")
-            blocks.append("### ページ %d: %s\ntype: %s\n本文: %s" % (
-                i + 1, p.stem, fm_get("type", s[:600]), body_excerpt(s)))
+            blk = "### ページ %d: %s\ntype: %s\n本文: %s" % (
+                i + 1, p.stem, fm_get("type", s[:600]), body_excerpt(s))
+            if RAGX is not None:
+                try:
+                    rel = layer_dir + "/" + p.name
+                    ev = RAGX.query(p.stem + " " + body_excerpt(s)[:300], kind="post", k=1)
+                    if ev:
+                        blk += "\n参考原文: [%0.3f] full/%s :: %s" % (
+                            ev[0]["sim"],
+                            ev[0].get("anchor", ev[0]["id"]).replace("full/", ""),
+                            ev[0]["text"][:80])
+                except Exception:
+                    pass
+            blocks.append(blk)
         out = call_with_retry(PROMPT + "\n".join(blocks))
         verdicts = {}
         for ln in out.splitlines():

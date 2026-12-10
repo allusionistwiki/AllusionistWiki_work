@@ -54,12 +54,32 @@ rng.shuffle(sample)
 print("pools:", len(ws), len(wn), len(en), len(al), len(tp), "sample:", len(sample))
 
 chunks = [sample[i:i+100] for i in range(0, len(sample), 100)]
+RAG = None
+if os.environ.get("YJ_RAG") == "1":
+    import sys as _sys
+    _sys.path.insert(0, str(Path(__file__).parent))
+    from yuragi_rag import RagIndex
+    RAG = RagIndex.load()
+    print("RAG evidence enabled", flush=True)
 for ci, ch in enumerate(chunks):
     lines = [f"# system 監査シート v1 分割 {ci+1}/5（seed {SEED}・major 判定用）", ""]
     for i, (rel, path, t, ex) in enumerate(ch):
         lines.append(f"## {ci*100+i+1:03d} {rel} | type={t}")
         lines.append(f"system: {path}")
         lines.append(ex)
+        if RAG is not None:
+            try:
+                ev = RAG.evidence_for_page(rel, k_posts=2, k_verdicts=1)
+                evl = []
+                for h in ev["posts"]:
+                    evl.append("- 原文参考 [%.3f] full/%s :: %s" % (h["sim"], h.get("anchor", h["id"]).replace("full/", ""), h["text"][:100]))
+                for h in ev["verdicts"]:
+                    evl.append("- 同種裁定 [%.3f] %s" % (h["sim"], h["text"][:140]))
+                if evl:
+                    lines.append("【検索証拠】")
+                    lines.extend(evl)
+            except Exception as e:
+                print("rag fail", rel, repr(e)[:60], flush=True)
         lines.append("")
     (OUT / Path("audit_sheet_%s_%d.md" % (VER, ci+1))).write_text("\n".join(lines), encoding="utf-8")
     print("wrote", OUT / Path("audit_sheet_%s_%d.md" % (VER, ci+1)), len(ch))

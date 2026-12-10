@@ -2,11 +2,10 @@
  "plan": "world-axis autonomous gate loop -> 99%",
  "start": "2026-12-06",
  "deadline": "2026-12-11",
- "verdicts": 2978,
+ "verdicts": 3036,
  "current": {
-  "chain": "chain_v69d 稼働中（publish/linkfix2/fm/CN ゲート PASS・qbuild 進行@23:09→commit/push まで自動）。chain_v83 連鎖起動済み（v69d 完走検知→SEQ残叶50 rename 継続→apply_leaf 20超葉分割→gate→publish→push、PID 23428 detached @23:12）",
-  "next_gate": "v83 完走検知（GATE_CLEAN seq0+2..20 → publish → linkfix×2 → fm gate → cn gate → qbuild → site/work push）。v83 完走後は次監査: build_system_audit_sheet 続ラウンド 500件全件実読、major>=1% は verdict 登録/規則改修ループ",
-  "read_state": "v6 監査 500 件完読・verdict 登録済（chain_v69 系で適用済み）。SEQ レーン: gen_seq_rename v26 690 rename 完・残 50（LEFT 一覧 gen_rename_v26.log）"
+  "chain": "chain_v87 稼働中（publish→linkfix×2→fm→qbuild→site/work commit/push 自動、@03:1x 起動）。GATE_CLEAN 実測済 18,781p・3,107 葉 2..20・seq0・雑多0（apply_leaf 2 走: absorb3+split343+manual 160/15、manual_split 38 分割登録）。v6-new 監査 500件全件実読 delegated 5 レーン: major 182/36.4%（leaf_subject134/world27/type18/meta3）→ register v6 182/0skip → apply_v7 増分 86。",
+  "next_gate": "v87 完走（PUBLISH/LINKFIX/FM/QBUILD EXIT 0 + SITE/WORK PUSH 0）→ live 検証（/system/ 索引面の new leaf 名 grep・link crawl）→ GEN 再試行キュー 41 葉（SKIP(no name)・連番ではないが低品質バケット名）回収レーン → 次監査 seed。"
  },
  "rounds": [
   {
@@ -260,11 +259,19 @@
    "id": "v26-read-lane2",
    "date": "2026-12-10",
    "type": "audit-read",
-   "desc": "v26 read lane2 完（101-200 全件実読: major 10/100=10% = world8/meta1/type1、leafsubject は gen_seq_rename v26 全件処理対象のため重複登録せず）。world 主因: キュトス作中設定が Meta・コミュニティ/現代系へ drift（エリクシール・高精度敵味方識別爆撃・造淵士組合）、言語魔術世界語（アヴロノ）の world 不一致（150⇄188）、外典批評→現代系混入。"
+   "desc": "v26 read lane2 完（101-200 全件実読: major 10/100=10% = world8/meta1/type1、leafsubject は gen_seq_rename v26 全件処理対象のため重複登録せず）。world 主因: キュトス作中設定が Meta・コミュニティ/現代系へ drift（エリクシール・高精度敵味方識別爆撃・造淵士組合）、言語魔術世界語（アヴロノ）の world 不一致（150⇄188）、外典批評→現代系混入。",
+   "verdicts_after": null
+  },
+  {
+   "id": "v6-new",
+   "seed": 20271213,
+   "major": 36.4,
+   "verdicts_after": 3036,
+   "pub": "v87(queued)"
   }
  ],
  "_same": 0,
- "status": "system axis: v22 監査 500件全件実読(major216/43.2%)・register216/0skip・apply/normalize/fold GATE_CLEAN 18781p/4185葉 2..20・v78 公開チェーン完走（CI run 48427923615 監視中）2026-12-10",
+ "status": "system axis: v6-new 監査 500件 全件実読(major182/36.4%)・register182/0skip・apply86・apply_leaf 収束 GATE_CLEAN 3107葉 2..20・chain_v87 公開中 2026-12-11T03:20。chain_v86 は embed_rag_corpus 併走の publish レースで 2 回空振り（content 未変、site HEAD v85 起点で v87 が初公開）。",
  "fine_gate": {
   "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
   "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
