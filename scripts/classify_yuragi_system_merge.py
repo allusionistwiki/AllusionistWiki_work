@@ -55,6 +55,11 @@ VERDED = set()
 if vp.is_file():
     v = json.loads(vp.read_text(encoding="utf-8"))
     for rel, path in v.items():
+        # register_v12 以降の dict 形裁定 {"was","now","cause","src"} は now を採用（was は来歴）
+        if isinstance(path, dict):
+            path = path.get("now", "")
+        if not isinstance(path, str) or not path:
+            continue
         parts = path.split("/")
         if rel not in sys_map:
             continue
@@ -411,7 +416,77 @@ for _p in list(sys_map):
         sys_map[_p] = "/".join(_parts)
         n_rule_g2 += 1
 
-# 規則 I（v4 監査 92.6%→ 018/158 class）: 公開 world: frontmatter（世界軸 v4.0 99% 収束台帳）への能動準則。
+# 規則 G3（v25 監査 17.8%→ 世界軸 drift 主因）: 引用 1 件でも篇世界の多数（共有率>=60%）へ L2 を一致させる。
+# G/G2 の閾値 max(2,tot) に落ちる単一引用ページ（v25 で 304/313/345/416/422/446/449 型 13+件）の恒久対策。
+# 内属 override: 主体名が非メタ篇に出現してその世界が多数なら篇引用より内属世界を優先する（ヴァンパイア→キュトス型）。
+# AE 面・メタ・創作活動面・frontmatter world 付きページは対象外（規則 I 権威が先）。
+n_rule_g3 = 0
+_g3_cand = []
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    if not (_p.startswith("works/") or _p.startswith("topics/") or _p.startswith("entities/")):
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) < 3:
+        continue
+    if _parts[0].startswith("実世界参照・") or _parts[0] == "メタ・創作活動":
+        continue
+    if _parts[1] == "横断・普遍":
+        continue
+    f = CONTENT / _p
+    if not f.is_file():
+        continue
+    _body = f.read_text(encoding="utf-8")
+    if re.search(r"world:\s*['\"]?(?:キュトス世界|言語魔術世界|現代系|メタ・コミュニティ|横断・普遍)", _body[:1500]):
+        continue
+    votes = Counter(UNIT_WORLD.get(u) for u in set(re.findall(r"YJ-[TM]\d+", _body))
+                    if UNIT_WORLD.get(u) in ("キュトス世界", "言語魔術世界", "現代系", "メタ・コミュニティ"))
+    if not votes:
+        continue
+    top, tc = votes.most_common(1)[0]
+    if tc * 5 < sum(votes.values()) * 3:
+        continue
+    if top == _parts[1]:
+        continue
+    stem = _p.split("/", 1)[1].rsplit(".", 1)[0]
+    names = {n for n in (stem, stem.replace("_", "・"), stem.replace("_", "/")) if len(n) >= 3}
+    if not names:
+        names = {stem}
+    _g3_cand.append((_p, top, names))
+_name_world = defaultdict(Counter)
+if _g3_cand:
+    _all_names = set()
+    for _, _, ns in _g3_cand:
+        _all_names |= ns
+    _ordered = sorted(_all_names, key=len, reverse=True)
+    _pat = [re.compile("|".join(re.escape(n) for n in _ordered[i:i + 80])) for i in range(0, len(_ordered), 80)]
+    for u, w in UNIT_WORLD.items():
+        if w not in ("キュトス世界", "言語魔術世界", "現代系"):
+            continue
+        uf = CONTENT / "units" / (u + ".md")
+        if not uf.is_file():
+            continue
+        utxt = uf.read_text(encoding="utf-8", errors="ignore")
+        for _rx in _pat:
+            for mm in _rx.findall(utxt):
+                _name_world[mm][w] += 1
+for _p, _top, _names in _g3_cand:
+    _nw = Counter()
+    for n in _names:
+        _nw += _name_world.get(n, Counter())
+    if _nw:
+        _wtop, _wc = _nw.most_common(1)[0]
+        if _wc * 5 >= sum(_nw.values()) * 3:
+            _top = _wtop
+    _parts = sys_map[_p].split("/")
+    if _parts[1] != _top:
+        _parts[1] = _top
+        sys_map[_p] = "/".join(_parts)
+        n_rule_g3 += 1
+print("SYS RULES: g3-main-unit-world", n_rule_g3, flush=True)
+
+# 規則 I（v4 監査 92.6%→ 018/158 class）: 公開 world: frontmatter（世界軸 v4.0 99% 台帳）への能動準則。
 # system 軸の L2 は frontmatter world と一致しなければならない（設計方針「frontmatter 最優先」の能動実装）。
 n_rule_i = 0
 for _p in list(sys_map):
@@ -502,6 +577,54 @@ for _p in list(sys_map):
 print("SYS RULES2: subject", n_rule_d, "ae-type", n_rule_e, "prefix", n_rule_f, "unit-world", n_rule_g,
       "main-unit-world", n_rule_g2, "frontmatter-world", n_rule_i, "meta-creation-conform", n_rule_h1b, n_rule_h1c, n_rule_h2,
       "org-lex", n_rule_k, flush=True)
+
+# 規則 D2（v25 監査 major type 11件の恒久化）: タイトル語彙による主体解決。
+# 神群→神格・信仰／組織語（教団…師団・委員会・劇団・結社・帝国・王国）→組織・勢力／
+# 武器語（槍・剣・刀・弓）で世界観・概念・現象に付いているもの→技・武具／魔術・加工→魔術・科学の仕組み。
+n_rule_d2 = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    if _p.startswith("allusion_entities/"):
+        continue
+    _title = _p.split("/", 1)[1].rsplit(".", 1)[0]
+    _parts = sys_map[_p].split("/")
+    if len(_parts) < 3:
+        continue
+    _l1 = _parts[0]
+    if _l1 in ("メタ・創作活動",):
+        continue
+    _new = None
+    if re.search(r"神群$", _title) and _l1 != "神格・信仰":
+        _new = "神格・信仰"
+    elif re.search(r"(教団|騎士団|連合|共和国|国家群|聖社|師団|委員会|劇団|結社|帝国|王国)$", _title) \
+            and _l1 in ("人物", "種族・生物", "神格・信仰"):
+        _new = "組織・勢力"
+    elif re.search(r"(槍|剣|刀|弓)$", _title) and _l1 in ("世界観・宇宙論", "概念・思想", "現象・出来事"):
+        _new = "技・武具"
+    elif re.search(r"(魔術|加工)$", _title) and _l1 in ("神格・信仰", "技・武具"):
+        _new = "魔術・科学の仕組み"
+    if _new and _new != _l1:
+        _parts[0] = _new
+        sys_map[_p] = "/".join(_parts)
+        n_rule_d2 += 1
+
+# ---- v25 パス正規化: L1 エイリアス統一 + 4 段（グループ/葉の入れ子）パスを L1/L2/葉 へ畳む ----
+_L1_ALIAS = {"宇宙論・創世": "世界観・宇宙論", "メタ&創作活動": "メタ・創作活動",
+             "劇中作品文": "劇中文献", "実世界参照・歴史人物": "実世界参照・歴史・人物"}
+n_pathfix = 0
+for _p in list(sys_map):
+    _parts = sys_map[_p].split("/")
+    _o = sys_map[_p]
+    if _parts[0] in _L1_ALIAS:
+        _parts[0] = _L1_ALIAS[_parts[0]]
+    if len(_parts) > 3:
+        _parts = [_parts[0], _parts[1]] + _parts[-1:]
+    _n = "/".join(_parts)
+    if _n != _o:
+        sys_map[_p] = _n
+        n_pathfix += 1
+print("SYS PATHFIX:", n_pathfix, "d2-lex", n_rule_d2, flush=True)
 
 # ---- 葉ゲート 2..20（fine と同一の収束ロジック） ----
 def _recount():

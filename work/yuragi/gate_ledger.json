@@ -2,10 +2,10 @@
  "plan": "world-axis autonomous gate loop -> 99%",
  "start": "2026-12-06",
  "deadline": "2026-12-11",
- "verdicts": 2821,
+ "verdicts": 2978,
  "current": {
-  "chain": "v69 完走（v6 監査 224 裁定登録→増分適用 180→単件吸収→GATE_CLEAN、publish/qbuild/push 完）",
-  "next_gate": "次監査: 新 verdict 源 v7 seed 連続（build_system_audit_sheet YJ_AUDIT_VER 次回ラウンド）、major>=1% は同一ループ"
+  "chain": "v81 稼働中（v25 監査 89裁定登録→classify dict-verdict 修復+G3 規則→GATE_CLEAN→publish→qbuild→push チェーン chain_v81）",
+  "next_gate": "chain_v81 完走確認→CI/live 検証→次監査 v26 seed 連続"
  },
  "rounds": [
   {
@@ -230,6 +230,15 @@
    "desc": "v24 監査 500件全件実読（seed 20271215）major 114/500=22.8% cause world60/leafsubject20/meta15/type10/layer7/ae2 -> register_v12 機械検証 114/114 -> apply_v7 増分 -> apply_leaf_clusters（同系 0・manual_split 2 葉細分含む）-> 葉ゲート 2..20",
    "verdicts_after": 2914,
    "leaf_gate": "4262 leaves min2 max20 seq0 (pages 18781) GATE_CLEAN"
+  },
+  {
+   "id": "v25-verdicts",
+   "date": "2026-12-10",
+   "type": "audit-verdict-registration",
+   "desc": "v25 監査 500件全件実読 major 89/500=17.8% cause world/meta 主因（drift）+type/leafsubject -> classify dict形裁定不受理クラッシュ修復（now 採用）+ 規則 G3 追加（単一引用ページ篇世界 majority 一致）-> GATE_CLEAN 18781p 2309 leaves min2 max20 VERD 2963",
+   "verdicts_after": 2978,
+   "leaf_gate": "GATE_CLEAN (2..20)",
+   "pub": "v81-pending (chain_v81 running)"
   }
  ],
  "_same": 0,
