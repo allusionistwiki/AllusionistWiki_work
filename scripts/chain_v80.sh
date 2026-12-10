@@ -9,17 +9,17 @@ log(){ echo "$1 $(date +%H:%M:%S)" >> "$OUT"; }
 log "START"
 cd "$W" || { log "WORK_CD_FAIL"; exit 1; }
 
-python scripts/publish_yuragi_site.py >> "$OUT" 2>&1
+PY="$(echo /c/Users/d5dx/AppData/Local/hermes/tools/python-3.14.7*/python)"; "$PY" scripts/publish_yuragi_site.py >> "$OUT" 2>&1
 RC=$?
 log "PUBLISH_EXIT $RC"
 [ $RC -ne 0 ] && { log "CHAIN_ABORT publish"; exit 1; }
 
-python scripts/linkfix_yuragi.py >> "$OUT" 2>&1
+PY="$(echo /c/Users/d5dx/AppData/Local/hermes/tools/python-3.14.7*/python)"; "$PY" scripts/linkfix_yuragi.py >> "$OUT" 2>&1
 log "LINKFIX1_EXIT $?"
-python scripts/linkfix_yuragi.py >> "$OUT" 2>&1
+PY="$(echo /c/Users/d5dx/AppData/Local/hermes/tools/python-3.14.7*/python)"; "$PY" scripts/linkfix_yuragi.py >> "$OUT" 2>&1
 log "LINKFIX2_EXIT $?"
 
-python scripts/check_yuragi_frontmatter.py >> "$OUT" 2>&1
+PY="$(echo /c/Users/d5dx/AppData/Local/hermes/tools/python-3.14.7*/python)"; "$PY" scripts/check_yuragi_frontmatter.py >> "$OUT" 2>&1
 FM=$?
 log "FM_GATE_EXIT $FM"
 [ $FM -ne 0 ] && { log "CHAIN_ABORT frontmatter"; exit 1; }
