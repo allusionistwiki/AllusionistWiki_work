@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2393,
  "current": {
-  "chain": "v80 完走済み（GATE_CLEAN 4172葉 2..20、site/work push・Deploy 106e69be 完走確認）",
-  "next_gate": "v6 監査 500件全件実読 完（2026-12-10: major 224/500=44.8%。内訳 L=葉集合名/主体不一致 172、W=世界配置 41、M=メタ創作非meta 6、P=プレースホルダ葉 3、S=連番葉 2）。台帳 system_index/v6_majors.json。レーン: gen_v6_fixes（Strata 直列・resume、$TMPDIR/gen_v6_fixes.log）→ register(YJ_REG_VER=v6 register_v12_verdicts.py 機械検証) → apply_v7_verdicts 形増分適用 → check_leaf_gate GATE_CLEAN → publish→qbuild→push。基準遵守: world frontmatter 最優先・G2 主要篇準則・メタ創作=メタ世界(現代篇除く)・type主体解決・verdict優先。"
+  "chain": "v69 完走（v6 監査 224 裁定登録→増分適用 180→単件吸収→GATE_CLEAN、publish/qbuild/push 完）",
+  "next_gate": "次監査: 新 verdict 源 v7 seed 連続（build_system_audit_sheet YJ_AUDIT_VER 次回ラウンド）、major>=1% は同一ループ"
  },
  "rounds": [
   {
@@ -213,6 +213,13 @@
    "ts": "2026-12-10",
    "gate": "v6-audit",
    "result": "major 224/500=44.8% cause L172/W41/M6/P3/S2 -> v6_majors.json lane gen->register->apply->gate"
+  },
+  {
+   "id": "v6-verdicts",
+   "date": "2026-12-10",
+   "type": "audit-verdict-registration",
+   "desc": "v6 監査 500件 major 224: register_v12 機械検証 224/224（skipped 6 は機械裁定で解消）、apply_v7 増分 180→apply_leaf_clusters 単件吸収→葉ゲート 2..20",
+   "verdicts_after": null
   }
  ],
  "_same": 0,
