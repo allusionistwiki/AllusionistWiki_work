@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2978,
  "current": {
-  "chain": "v81 稼働中（v25 監査 89裁定登録→classify dict-verdict 修復+G3 規則→GATE_CLEAN→publish→qbuild→push チェーン chain_v81）",
-  "next_gate": "chain_v81 完走確認→CI/live 検証→次監査 v26 seed 連続"
+  "chain": "v81 完走（publish/qbuild/push 完・CI run 48503211344 success・deploy SHA 15ee39280 一致・live 変更ページ 5 件 200 検証済 2026-12-10T17:3x）",
+  "next_gate": "v26 監査シート生成済（seed 20271217・500件 5分割 audit_sheet_v26_*.md）→ 500件全件実読 → major>=1% は verdict 登録→増分適用→GATE_CLEAN→publish→qbuild→push（同一ループ）"
  },
  "rounds": [
   {
@@ -238,7 +238,14 @@
    "desc": "v25 監査 500件全件実読 major 89/500=17.8% cause world/meta 主因（drift）+type/leafsubject -> classify dict形裁定不受理クラッシュ修復（now 採用）+ 規則 G3 追加（単一引用ページ篇世界 majority 一致）-> GATE_CLEAN 18781p 2309 leaves min2 max20 VERD 2963",
    "verdicts_after": 2978,
    "leaf_gate": "GATE_CLEAN (2..20)",
-   "pub": "v81-pending (chain_v81 running)"
+   "pub": "v81 published (CI 48503211344 success, live verified deploy-SHA match 2026-12-10)"
+  },
+  {
+   "id": "v26-sheet",
+   "date": "2026-12-10",
+   "type": "audit-sheet-generated",
+   "desc": "v26 監査シート 500件 決定論生成（seed 20271217 連続・pools 4747/4379/5743/3513/399）、500件全件実読待ち",
+   "pub": null
   }
  ],
  "_same": 0,
