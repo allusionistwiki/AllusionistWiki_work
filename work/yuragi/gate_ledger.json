@@ -4,9 +4,9 @@
  "deadline": "2026-12-11",
  "verdicts": 2978,
  "current": {
-  "chain": "chain_v82r 稼働中（gen_seq_rename resume 172 残 @2026-12-10T22:35・detached PID 29724・完走後 gate→publish→qbuild→push 自動連鎖）",
-  "next_gate": "v82r 完走検知（GATE_CLEAN seq0+2..20 → publish → linkfix×2 → fm gate → qbuild → site/work push）。v6 監査 major 修復は findings 文書準拠（works 内容世界割り当て改修は次バッチ）。",
-  "read_state": "v6 監査 500 件完読・major 19・verdict 9 登録（audit_v6_findings.json）"
+  "chain": "chain_v69d 稼働中（publish/linkfix2/fm/CN ゲート PASS・qbuild 進行@23:09→commit/push まで自動）。chain_v83 連鎖起動済み（v69d 完走検知→SEQ残叶50 rename 継続→apply_leaf 20超葉分割→gate→publish→push、PID 23428 detached @23:12）",
+  "next_gate": "v83 完走検知（GATE_CLEAN seq0+2..20 → publish → linkfix×2 → fm gate → cn gate → qbuild → site/work push）。v83 完走後は次監査: build_system_audit_sheet 続ラウンド 500件全件実読、major>=1% は verdict 登録/規則改修ループ",
+  "read_state": "v6 監査 500 件完読・verdict 登録済（chain_v69 系で適用済み）。SEQ レーン: gen_seq_rename v26 690 rename 完・残 50（LEFT 一覧 gen_rename_v26.log）"
  },
  "rounds": [
   {

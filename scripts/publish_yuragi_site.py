@@ -2641,7 +2641,7 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
 
         _t = _z_rx2.sub(_zb, _t)
         # ref 変異 plain 表記（YJ-43:1 / YJ-xxx:9）: 正規化解汰でリンク化、解汰不能は ref 除去（引用本文保全）
-        _z_rx3 = re.compile(r" (YJ-[A-Za-z0-9]+):\d+")
+        _z_rx3 = re.compile(r" (YJ-[A-Za-z0-9]+):(\d+)")
 
         def _zc(m):
             u2 = _z_norm_uid(m.group(1))
