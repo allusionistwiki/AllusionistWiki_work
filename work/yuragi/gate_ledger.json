@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 2393,
  "current": {
-  "chain": "chain_v79 完走（apply 148→normalize→fold→GATE→publish→linkfix2→qbuild→site/work push）。v23: 500/500 全件実読、major 30.2%。",
-  "next_gate": "live 検証後の次レーン: gen_seq_rename 対象拡張（leaf 145・同系N 15/雑多 88 の残存）、type 主体解決生成側準則、v24 監査（major <1% 目標）。"
+  "chain": "chain_v80 完走（apply_leaf_clusters: 同系N連番 0 化、absorb2/split8/manual19、GATE_CLEAN 4172葉 2..20 → publish→linkfix2→FMゲート→qbuild→site/work push）",
+  "next_gate": "v6 監査: YJ_AUDIT_SEED=20271213 YJ_AUDIT_VER=v6 build_system_audit_sheet.py 500件全件実読（major>=1% は原因分類→verdict登録/規則改修→GATE_CLEAN→publish）。基準: world frontmatter 最優先・G2 主要篇準則・メタ創作=メタ世界(現代系篇除く)・type主体解決・verdict優先。"
  },
  "rounds": [
   {
