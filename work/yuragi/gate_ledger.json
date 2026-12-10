@@ -4,8 +4,9 @@
  "deadline": "2026-12-11",
  "verdicts": 2978,
  "current": {
-  "chain": "v82 稼働中（gen_seq_rename 335/778 @2026-12-10T19:5x・chain PID 生・完走後 gate→publish→qbuild→push 自動連鎖）",
-    "next_gate": "chain_v82 完走検知（SEQ 主体系名 rename→GATE_CLEAN→publish→push 連鎖）。read lanes 4-5（audit_v26_read_4..5.json）→ world/type/meta 系 verdict 登録（register_v12 機械検証）→ apply_v7 増分 → GATE_CLEAN → publish → v83。leafsubject 系は gen_seq_rename が対象全件処理済みになるため verdict 二重登録しない。read lanes 1-3 完（lane3=100件 16major: world7/type6/meta2/leafsubject1。meta 系新傾向=実況ラジオ語遊び・耐久神話実況短編→メタ・創作活動 H1b/H1c 準則。leaf 名『無題』バケットは非 SEQ のため GEN 対象拡張 YJ_SEQ_EXTRA 行への追加候補）"
+  "chain": "chain_v82r 稼働中（gen_seq_rename resume 172 残 @2026-12-10T22:35・detached PID 29724・完走後 gate→publish→qbuild→push 自動連鎖）",
+  "next_gate": "v82r 完走検知（GATE_CLEAN seq0+2..20 → publish → linkfix×2 → fm gate → qbuild → site/work push）。v6 監査 major 修復は findings 文書準拠（works 内容世界割り当て改修は次バッチ）。",
+  "read_state": "v6 監査 500 件完読・major 19・verdict 9 登録（audit_v6_findings.json）"
  },
  "rounds": [
   {
@@ -393,5 +394,10 @@
   "verdicts": "+35件登録（実測 505 台中 486 適用）、主体ドメイン是正 301→物品・道具,212→人物,213→種族・生物,243/352→神格・信仰,261→言語・文字,265/417→人物,301,315→メタ 等",
   "merge": "SYS PAGES 18781 LEAVES 2282 MIN 2 MAX 20 VERD 486 GATE_CLEAN",
   "chain": "chain_v67b.sh 起動（publish→linkfix×2→frontmatterゲート→qbuild→site push→work push）"
+ },
+ "v6_audit_20261210": {
+  "date": "2026-12-10T22:30",
+  "result": "500件全件実読 major 19/3.8%（閾値超）→ verdict +9 登録（2084）。原因分類 4 クラス確定（works source-thread 世界継承 / R1 逸脱 / 葉 subject drift / 連番・無題・スレッドID バケツ葉残存）",
+  "chain": "chain_v82 GEN 645/778 rename 完・seq_left=172 GATE_FAIL → chain_v82r detached PID 29724 resume 再走中（完走後 gate→publish→qbuild→push 自動連鎖）"
  }
 }

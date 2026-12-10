@@ -1,0 +1,48 @@
+{
+ "ver": "v6",
+ "seed": 20271213,
+ "date": "2026-12-10",
+ "read": "500件全件実読（audit_sheet_v6_1..5.md）",
+ "major_count": 19,
+ "major_rate": "3.8%",
+ "classes": {
+  "world_drift_works_by_source_thread": {
+   "count": 9,
+   "items": [
+    "107の種族ワコー海賊同盟",
+    "転校生秋津洵と岐阜本瑞樹の心理描写",
+    "月天アトラク・ナウカ",
+    "ベルグとガルラ",
+    "九十九騎士と地球の核",
+    "エディスト・フィルナーレ",
+    "臓物占いのジパトゥ",
+    "緑死人",
+    "001（世界 drift・v4/v67b 既知の継承残存）"
+   ],
+   "cause": "works/設定資料ページの system 世界が source スレッドの世界で決定されている。汎用記述系スレッド（T026/T023/T071/T155/T003）では内容世界≠スレッド世界。G2 主要篇準則に反する。",
+   "fix": "verdict 9件登録済（audit_verdicts.json +9→2084）。生成側恒久修復は works 世界割り当てを内容世界（関連 entity の world frontmatter/verdict 多数決）から導出し source スレッドはメタ創作判定のみに使う。"
+  },
+  "meta_rule_R1_violation": {
+   "count": 1,
+   "items": [
+    "耐久神話編年史（ゆらぎ新聞発→現代系/幻影戦争編年史、R1 はメタ・コミュニティ要求）"
+   ],
+   "fix": "verdict 登録済。publish/apply 側でメタ創作種別ページのメタ系外割り当てをゲート化。"
+  },
+  "leaf_subject_drift_minor": {
+   "count": "多数（297 Crowser→キルシェ葉, 320 電瞳→重力制御技術葉, 351/415/471 歌姫等→YJ-T099名乗り葉, 408 アルセス→黒のサンズ葉 等）",
+   "fix": "葉 subject 一致監査は次ラウンド（葉単位 members 主題チェック）で機械化する。"
+  },
+  "gen_seq_bucket_gap": {
+   "count": "v6 サンプル内 15件（同系90/91/92/93/94/97/101/103/117/122/135/142/146/160・YJ-T099名乗り・無題 バケツ葉）",
+   "cause": "gen_seq_rename v26 は 778 中 645 rename 完了・seq_left=172（GATE_FAIL、chain_v82 CHAIN_ABORT 21:50）。無題/スレッドID命名葉は GEN 対象外。",
+   "fix": "chain_v82r（detached PID 29724）で残り 172 resume 再走中。無題・スレッドID葉の主体系名化は GEN 対象拡張（YJ_SEQ_EXTRA 系）で次バッチ。"
+  }
+ },
+ "verdicts_registered": 9,
+ "next_actions": [
+  "v82r 完走→GATE_CLEAN→publish→push 自動連鎖",
+  "read lanes 残り（メタ系・葉 subject 監査機械化）",
+  "無題/スレッドID葉 GEN 対象拡張"
+ ]
+}
