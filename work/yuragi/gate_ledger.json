@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 3036,
  "current": {
-  "chain": "chain_v87 稼働中（publish→linkfix×2→fm→qbuild→site/work commit/push 自動、@03:1x 起動）。GATE_CLEAN 実測済 18,781p・3,107 葉 2..20・seq0・雑多0（apply_leaf 2 走: absorb3+split343+manual 160/15、manual_split 38 分割登録）。v6-new 監査 500件全件実読 delegated 5 レーン: major 182/36.4%（leaf_subject134/world27/type18/meta3）→ register v6 182/0skip → apply_v7 増分 86。",
-  "next_gate": "v87 完走（PUBLISH/LINKFIX/FM/QBUILD EXIT 0 + SITE/WORK PUSH 0）→ live 検証（/system/ 索引面の new leaf 名 grep・link crawl）→ GEN 再試行キュー 41 葉（SKIP(no name)・連番ではないが低品質バケット名）回収レーン → 次監査 seed。"
+  "chain": "chain_v88 完走 04:58（publish/linkfix×2/fm/qbuild 全 0、site 4f9dfbcd5 + work 61dc21ba push 済、CI run 48634393011 success 05:1x）。v6-new 監査 500件全件実読 delegated 5 レーン: major 182/36.4%（leaf_subject134/world27/type18/meta3）→ register v6 182/0skip → apply_v7 増分 86 → apply_leaf 2 走（absorb3+split343+manual160/15、manual_split 38）→ GATE_CLEAN 実測 18,781p・3,107 葉 2..20・seq0・雑多0 → 公開。",
+  "next_gate": "GEN 再試行キュー 41 葉（SKIP(no name) バケット名）の回収レーン（同一 name 要求の緩和版または manual 登録）→ 次監査 seed（v7-new 相当）で major 率再測定。v87 の qbuild ENOENT は publish 併走レース（embed_rag_corpus・他セッション publish）と確定、chain 起動前に content 面稼働を確認する運用恒久化済。rag/vectors.npy 100MB は .gitignore（work push ゲート）。"
  },
  "rounds": [
   {
@@ -268,10 +268,16 @@
    "major": 36.4,
    "verdicts_after": 3036,
    "pub": "v87(queued)"
+  },
+  {
+   "id": "v6-new-pub",
+   "date": "2026-12-11",
+   "type": "publish",
+   "desc": "v6-new 監査 500件(major182/36.4%)→register182→apply86→apply_leaf 収束→chain_v88 公開（site 4f9dfbcd5/work 61dc21ba・CI success）→ live PASS。同系葉 0・雑多 0・2..20。"
   }
  ],
  "_same": 0,
- "status": "system axis: v6-new 監査 500件 全件実読(major182/36.4%)・register182/0skip・apply86・apply_leaf 収束 GATE_CLEAN 3107葉 2..20・chain_v87 公開中 2026-12-11T03:20。chain_v86 は embed_rag_corpus 併走の publish レースで 2 回空振り（content 未変、site HEAD v85 起点で v87 が初公開）。",
+ "status": "system axis: v6-new 監査 500件全件実読(major182/36.4%)・register182/0skip・apply86・GATE_CLEAN 3107葉 2..20・chain_v88 公開完走 + live 検証 PASS（新主体系名 3 マーカー・同系 0）2026-12-11T05:15。雑多・連番公開面 0、SEQ 完全除去からの初 v6 標本。",
  "fine_gate": {
   "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
   "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
