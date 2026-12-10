@@ -56,7 +56,7 @@ def main():
     leaves = {}
     for p, v in sm.items():
         leaves.setdefault(v, []).append(p)
-    targets = [lv for lv in leaves if (SEQ_RE.search(lv.split("/")[-1]) or (os.environ.get("YJ_SEQ_EXTRA") and GEN_RE.search(lv.split("/")[-1]))) and lv not in done]
+    targets = [lv for lv in leaves if (SEQ_RE.search(lv.split("/")[-1]) or (os.environ.get("YJ_SEQ_EXTRA") and (GEN_RE.search(lv.split("/")[-1]) or EXTRA.search(lv.split("/")[-1])))) and lv not in done]
     print("SEQ LEAVES TODO:", len(targets), flush=True)
     renamed = 0
     for lv in sorted(targets, key=lambda x: len(leaves[x])):
