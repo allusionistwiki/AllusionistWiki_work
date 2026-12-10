@@ -2,10 +2,10 @@
  "plan": "world-axis autonomous gate loop -> 99%",
  "start": "2026-12-06",
  "deadline": "2026-12-11",
- "verdicts": 2245,
+ "verdicts": 2393,
  "current": {
-  "chain": "chain_v75 完走・CI success・live 検証済（v75 served 反映）。",
-  "next_gate": "v22 監査シート生成済み（seed 20280410・audit_sheet_v22_1..5.md）。next = 500件全件実読 5 レーン（2+2+1 直列・id グローバル契約）→ register（YJ_REG_VER=v22）→ apply→normalize→fold→GATE→chain v76 公開。major 32.4% 内訳 leafsubject 77/world 57/type 19 → 葉名主体系化レーン（GEN 対象拡張）と type 主体解決生成側準則が next 構造課題。"
+  "chain": "chain_v79 完走（apply 148→normalize→fold→GATE→publish→linkfix2→qbuild→site/work push）。v23: 500/500 全件実読、major 30.2%。",
+  "next_gate": "live 検証後の次レーン: gen_seq_rename 対象拡張（leaf 145・同系N 15/雑多 88 の残存）、type 主体解決生成側準則、v24 監査（major <1% 目標）。"
  },
  "rounds": [
   {
@@ -194,6 +194,20 @@
    "verdicts_after": 2245,
    "gate": "GATE_CLEAN local pages=18781 leaves=4185 min=2 max=20 seq=0 depths=3 (機械検証)",
    "pub": "v78 chain DONE 08:11（site ea532c42e / work 148642e8d push・qbuild 0・linkfix 2pass 収束 54+2/0・frontmatter 0）"
+  },
+  {
+   "id": "v23",
+   "seed": 20280411,
+   "sample": 500,
+   "major": 148,
+   "major_pct": 30.2,
+   "breakdown": {
+    "leafsubject": 135,
+    "world": 10,
+    "type": 3
+   },
+   "applied": "chain_v79 (v23 verdicts applied, 148/149 registered, 093 AE-side out of system scope)",
+   "date": "2026-12-10"
   }
  ],
  "_same": 0,
@@ -315,7 +329,11 @@
     "AE 自己開示（220・publish 自白ゲート既備）": "220"
    },
    "repair": "v68: system_verdicts 68件登録（計611）+ merge 規則R1（メタ・創作活動ドメイン world=メタ・コミュニティ 機械統一）追加。chain_v68.sh = merge→publish→linkfix x2→FM gate→local qbuild→両 repo push。"
-  }
+  },
+  "last_round": "v23",
+  "applied_total": 2217,
+  "gate": "v23 applied (chain_v79)",
+  "next": "live verify -> gen_seq_rename target expansion (leaf 145)"
  },
  "v67b": {
   "date": "2026-12-09T07:30",
