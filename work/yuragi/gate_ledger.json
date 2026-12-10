@@ -4,8 +4,8 @@
  "deadline": "2026-12-11",
  "verdicts": 3036,
  "current": {
-  "chain": "chain_v89 完走 07:57（GEN 回収レーン 90 葉→79 rename/11 SKIP・GATE_CLEAN 18781p 3099 葉 2..20 seq0・publish 0・linkfix 0/0・frontmatter PASS・qbuild 0・site 7447241c7 + work 8c7f552e1 push 済）。",
-  "next_gate": "CI deploy success 確認→v89 面 live 検証→次監査 seed（v7-new 相当）で major 率再測定。gen_seq_rename 残 11 SKIP 葉は次ラウンド EXTRA 調整で回収（RELAX 実装済・YJ_SEQ_RELAX=1）。publish 併走ゲートの embed_rag 検知式は member-enumeration で 0 を返す実測（検知無効）→ Get-CimInstance の CommandLine を grep する形へ恒久修正が必要。"
+  "chain": "v89 完走・CI success（run523/524）・live PASS（旧連番 0・新主体系名 306 実在・12件 200）。v7-new 監査シート 500 生成（seed 20271218）、lane1 全件実読 完 major12/100（world6/leafsubject6）register 12/12。",
+  "next_gate": "lanes 2-5 全件実読→register→major>=1% なら apply→GATE→publish→commit。v89 残 11 SKIP 葉は EXTRA 調整レーン。"
  },
  "rounds": [
   {
@@ -283,6 +283,26 @@
    "gate": "GATE_CLEAN pages=18781 leaves=3099 min=2 max=20 seq=0",
    "site_commit": "7447241c7",
    "work_commit": "8c7f552e1"
+  },
+  {
+   "id": "v89-ci-live",
+   "date": "2026-12-11",
+   "type": "ci + live verification",
+   "desc": "CI Deploy run 523(7447241c7)/524(490d45363) completed success。live 検証 PASS: 旧同系連番ファイル名 0・新主体系名ページ 306 実在・サンプル 12 件 GET 200。chain_v68/cluster_leaves 完走確認（V68_DONE・95/95）、apply_leaf 系譜は v89 まで適用済。"
+  },
+  {
+   "id": "v7new-sheet",
+   "date": "2026-12-11",
+   "type": "audit-sheet-generated",
+   "desc": "v7-new 監査シート 500 件決定論生成（seed 20271218・設定200/物語100/entities100/allusion50/topics50）、全件実読レーン開始",
+   "pub": null
+  },
+  {
+   "id": "v7new-read-lane1",
+   "date": "2026-12-11",
+   "type": "audit-read + verdict-register",
+   "desc": "v7new lane1 完（1-100 全件実読: major 12/100=12% = world6/leafsubject6、minor 境界 8）。world 主因: キュトス作中設定の Meta drift（触手なる姉妹・冬の魔女火焔竜）、現代系 drift（委員会）、言語魔術世界 drift（塩恐竜・猫殺しの剣）、主要篇 G2 準則（伝説の最強呪文 YJ-M2706511）。leafsubject 主因: 単件吸収先の主体無関係（シャイコース/Pony/トントロポロロン/霊団内宇宙意識/グリム）、女神キュトスの axis 不一致（人物/姉妹後期名簿）。register_v12 ゲート 12 registered 0 skipped。",
+   "verdicts_after": 3043
   }
  ],
  "_same": 0,
