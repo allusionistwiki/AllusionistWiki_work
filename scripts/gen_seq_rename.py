@@ -19,6 +19,7 @@ MAPF = OUT / "leaf_clusters" / "seq_rename.json"
 SEQ_RE = re.compile(r"[・(]\d{1,3}[)]?$|第\d+$|No[.\s]?\d+$|同系\d+|同系対\d+", re.I)
 GEN_RE = re.compile(r"断片$|定義$|体系$|集団$|用語集|関連$|雑談|バケット|前スレ|創作主体|無題群|設定群|カテゴリ|未分類|その他|群$|一覧$|まとめ$|一般論")
 EXTRA = re.compile(os.environ.get("YJ_SEQ_EXTRA", "") or "(?!x)x")
+RELAX = bool(os.environ.get("YJ_SEQ_RELAX"))
 ALLOWED = {"物語・文学", "人物", "神格・信仰", "地理・場所", "種族・生物", "組織・勢力",
            "技・武具", "魔術・科学の仕組み", "言語・文字", "概念・思想", "生活・文化",
            "世界観・宇宙論", "宇宙論・創世", "現象・出来事", "劇中文献", "劇中作品文",
@@ -69,15 +70,15 @@ def main():
             "このグループを一言で表す『主体系名』を1つだけ提示してください。\n"
             "条件: 主題・系譜・作品群の名称として自然な短い日本語（12字以内）。"
             "連番（01・第一 等）禁止。「雑多」禁止。簡体字禁止。"
-            "既存グループ名と同名は不可: " + "、".join(existing[:20]) + "\n"
-            "出力はグループ名のみ（説明不要）。\nタイトル:\n" + "\n".join(titles)
+            + ("" if RELAX else "既存グループ名と同名は不可: " + "、".join(existing[:20]) + "\n")
+            + "出力はグループ名のみ（説明不要）。\nタイトル:\n" + "\n".join(titles)
         )
         name = ""
         for attempt in range(4):
             try:
                 out = call_llm(prompt, max_tokens=400)
                 cand = clean_name(out or "")
-                if cand and cand not in existing:
+                if cand and (RELAX or cand not in existing):
                     name = cand
                     break
             except Exception as e:
