@@ -22,7 +22,7 @@ W = Path(r"C:\Users\d5dx\Downloads\Code\AllusionistWiki_work")
 SITE = Path(r"C:/Users/d5dx/Downloads/Code/YuragiWiki")
 OUT = W / "work" / "yuragi" / "newwiki" / "subject_clusters"
 OUT.mkdir(parents=True, exist_ok=True)
-BATCH = int(os.environ.get("YJ_BATCH", "12"))
+BATCH = int(os.environ.get("YJ_BATCH", "6"))
 FACES = ["entities", "works", "allusion_entities"]
 
 PROMPT = """あなたは『ゆらぎの神話』百科の編集長です。新旧 3 面（entities/works/allusion_entities）のページ群を全文読み、同一主題の統合候補グループを作ってください。new 版では同じ主題は 1 ページ（dossier）に統合されます。
@@ -164,7 +164,7 @@ def main():
                 i + 1, rel, fm_get("type", s[:400]), body_excerpt(s))
             if os.environ.get("YJ_CTX") == "1":
                 try:
-                    ctx = page_context(s, span=1, per_post=140, max_anchors=2)
+                    ctx = page_context(s, span=10, per_post=110, max_anchors=1)
                     if ctx:
                         info += "\n" + ctx
                 except Exception:

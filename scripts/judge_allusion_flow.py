@@ -102,7 +102,7 @@ def main():
             blk = "### ページ %d: %s\n対象: %s\n本文: %s" % (
                 i + 1, nm[:-3], fm_get("title", s[:400]), body_excerpt(s))
             try:
-                ctx = page_context(s, span=2, per_post=160, max_anchors=3)
+                ctx = page_context(s, span=10, per_post=110, max_anchors=1)
                 if ctx:
                     blk += "\n" + ctx
             except Exception:
