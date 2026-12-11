@@ -1,0 +1,41 @@
+---
+title: "蟹座 (Cancer)"
+aliases: "蟹"
+world: "現代系"
+system: "実世界参照・科学/現代系/自然科学"
+units: 2
+quotes: 2
+sources: "allusion_entities/蟹 allusion_entities/蟹座 (Cancer) entities/蟹"
+---
+
+# 蟹座 (Cancer)
+
+## 定義
+
+現実の様態の一つとして実在の生物名が概念用語として定義されている
+作中実体面に同一名の独立記事: [[entities/蟹|蟹]]
+
+## 登場の流れ（原文引用・逐語＋投稿アンカー）
+
+（2 篇・2 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+
+### YJ-T015
+
+> 「「存在」「不在」「蟹」のことです。」 ([YJ-T015:184](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T015/p2#post-184))
+
+### YJ-T114
+
+> 「キャンサーってのは、巨大なカニのことだ。」 ([YJ-T114:28](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/p1#post-28))
+
+## 由来・実世界参照
+
+- 実在参照 **蟹**：現実の様態の一つとして実在の生物名が概念用語として定義されている
+- 実在参照 **蟹座 (Cancer)**：「キャンサー」という語が巨大なカニを指すことを説明する文脈で、天文学・占星術の星座名としての実在概念を参照している。
+
+## 系譜リンク
+
+- 旧面ページ: [[allusion_entities/蟹|蟹]] ／ [[allusion_entities/蟹座 (Cancer)|蟹座 (Cancer)]] ／ [[entities/蟹|蟹]]
+- 主題索引: [[../index|主題索引]]
+
+---
+生成: 決定論組立（段階B・台帳 = 主題クラスタ × A0 価値判定 × L0 逐語照合）。

@@ -33,6 +33,8 @@ A0LEDGER = W / "work" / "yuragi" / "newwiki" / "allusion_value" / "ae.jsonl"
 FLOWLEDGER = W / "work" / "yuragi" / "newwiki" / "allusion_value" / "flow.jsonl"
 OUTROOT = W / "work" / "yuragi" / "newwiki" / "subject_pages"
 L0QLEDGER = OUTROOT / "l0_quotes.jsonl"  # extract_newwiki_l0_quotes.py 産出（no_quotes 群の原文検索引用）
+SHORTLEDGER = W / "data" / "short_names.jsonl"  # shorten_subject_names.py 産出（LLM 略称裁定・gkey→表示名）
+_SHORT = {}  # main() で load_short_names() により設定（gkey → LLM 裁定表示名）
 
 FACES = ["entities", "works", "allusion_entities"]
 SITE_BASE = "https://allusionistwiki.github.io/YuragiWiki"
@@ -494,9 +496,19 @@ def short_name(n: str):
     return t
 
 
+def load_short_names():
+    m = {}
+    for r in jl(SHORTLEDGER):
+        nm = str(r.get("name", "")).strip()
+        if r.get("subject") and name_ok(nm):
+            m[r["subject"]] = nm
+    return m
+
+
 def main():
-    global _L0Q
+    global _L0Q, _SHORT
     _L0Q = load_l0_quotes()
+    _SHORT = load_short_names()
     print("l0_quotes ledger subjects=%d" % len(_L0Q), flush=True)
     limit = int(os.environ.get("YJ_SP_LIMIT", "0"))
     seed = os.environ.get("YJ_SP_SEED", "")
@@ -541,6 +553,9 @@ def main():
             if cand:
                 disp = cand
                 stats["short_name_recover"] += 1
+            elif subject in _SHORT:
+                disp = _SHORT[subject]
+                stats["short_name_llm"] += 1
             else:
                 stats["subject_name_reject"] += 1
                 continue

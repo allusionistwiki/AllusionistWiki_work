@@ -36,4 +36,5 @@
 
 ## 運用記録（逐次追記・恒久手順）
 - 2026-12-12 段階B 引用供給: 面ページに逐語引用を持たない群（no_quotes 7,335）は決定論原文検索レーン `scripts/extract_newwiki_l0_quotes.py` で回収（総称=disp+成員 stem+frontmatter title/term を正規化索引→原文 index マップ→文境界拡張、英字短文と単語内部分一致 False hit と <12字断片をゲート）。7,335→4,891 群・27,112 引用（約 65s・非 Strata・Strata 監査レーンと並列可）。生成器 `build_newwiki_subject_pages.py` は L0QLEDGER を同一逐語ゲートで flow へ供給する（台帳更新→生成器再走のみ）。定義節は works 面の投稿ヘッダ行（`**N**`）・メタ行を除去。主題名 12 字超は括弧注記除去の機械略称で 270 回収、残 1,390 は LLM 略称裁定レーンに委ねる。残 gap no_quotes 2,688 は RAG 近似検索（top-k 原文断片→逐語ゲート）で回収する。
+- 2026-12-12 略称裁定レーン恒久化: `scripts/shorten_subject_names.py`（subject_name_reject 1,390 群・l0 面ページ引用アンカー→前後10投稿文脈付き LLM 裁定・name_ok ゲート 2..12 字・台帳 data/short_names.jsonl last-wins resume）。生成器は `load_short_names()` で gkey→表示名を disp 選択へ読む（short_name_llm）。起動は chain_shorten_lf.sh（v27 lane3 AUDIT_LANE_DONE 検知→Strata 直列引き継ぎ→略称完走後 生成器全量再生成）。二重起動防止 = data/shorten.lock + 稼働プロセス照合。
 - RAG 注意: `build_rag_corpus.py` の page 面は site `content/` 由来。new 面（subject_pages run）は site 配置（Stage C 公開）後に corpus 再構築→embed 増分が正しい順序。

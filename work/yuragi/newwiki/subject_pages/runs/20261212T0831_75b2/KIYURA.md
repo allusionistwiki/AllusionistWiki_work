@@ -1,0 +1,32 @@
+---
+title: "KIYURA"
+aliases: ""
+world: "メタ・コミュニティ"
+system: "概念・思想/現代系/KIYURA"
+units: 1
+quotes: 2
+sources: "entities/KIYURA"
+---
+
+# KIYURA
+
+## 定義
+
+作中の概念または基準。女装魔法少年などの存在が認められる範囲について議論される。
+
+## 登場の流れ（原文引用・逐語＋投稿アンカー）
+
+（1 篇・2 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+
+### YJ-T115
+
+> 「女装魔法青年、女装魔法中年、女装魔法老年、女装魔法白骨など、彼らはどこまで【KIYURA】に認められるのだろうか？」 ([YJ-T115:171](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T115/p2#post-171))
+> 「KIYURAって何ですか？」 ([YJ-T115:172](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T115/p2#post-172))
+
+## 系譜リンク
+
+- 旧面ページ: [[entities/KIYURA|KIYURA]]
+- 主題索引: [[../index|主題索引]]
+
+---
+生成: 決定論組立（段階B・台帳 = 主題クラスタ × A0 価値判定 × L0 逐語照合）。

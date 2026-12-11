@@ -25,12 +25,17 @@
  "a1_flow_final": {
   "status": "DONE (台帳完 1941 件)",
   "ledger": "work/yuragi/newwiki/allusion_value/flow.jsonl",
-  "final": { "keep": 122, "merge": 500, "drop": 1319 },
+  "final": {
+   "keep": 122,
+   "merge": 500,
+   "drop": 1319
+  },
   "summary": "work/yuragi/newwiki/allusion_value/summary_final.json (keep1715/merge500/drop1319)"
  },
  "stage_b_pilot": {
   "run": "work/yuragi/newwiki/subject_pages/runs/20261212T0647_6075",
-  "groups": 20, "written": 17,
+  "groups": 20,
+  "written": 17,
   "overlay": "subjects.jsonl∪面全ページ DSU: pages=18413 comps=13208 merge_absorbed=143 merge_orphan=436",
   "findings_full_read": [
    "定義節=成員 summary 連結に近似重複が残る（キュトスの告白: バックアップ記述2行）→ normalized 累積集合 dedup 必要",
@@ -44,8 +49,18 @@
  "stage_b_full": {
   "run": "work/yuragi/newwiki/subject_pages/runs/20261212T0733_fa27",
   "status": "DONE 2026-12-12（決定論・非 Strata）。prev 20261212T0651_4518 / 20261212T0731_96d1 は履歴",
-  "groups": 11621, "written": 7541,
-  "stats": { "quote_unverified": 5705, "quote_unref": 2231, "quote_dedup": 107, "no_quotes": 2688, "subject_name_reject": 1390, "short_name_recover": 270, "def_dedup": 99, "no_members": 2 },
+  "groups": 11621,
+  "written": 7541,
+  "stats": {
+   "quote_unverified": 5705,
+   "quote_unref": 2231,
+   "quote_dedup": 107,
+   "no_quotes": 2688,
+   "subject_name_reject": 1390,
+   "short_name_recover": 270,
+   "def_dedup": 99,
+   "no_members": 2
+  },
   "quality_checks": "全量機械ゲート 0 実測: frontmatter yaml.safe_load 全頁 OK・テンプレリテラル 0・title 空/プレースホルダ 0・地の文 CN 0・投稿ヘッダ混入 0・post アンカー 31,698 本。サンプル実読: 定義/登場の流れ/由来/系譜 構成確認（10月の擾乱・憑信武装）",
   "gap": "no_quotes 残 2,688 群（面ページ総称が原文に出現しない群・別名由来）→ next: 主題別 RAG 近似検索レーン（yuragi_rag top-k 埋め込み検索で原文断片候補→逐語ゲート）。subject_name_reject 残 1,390 は 12 字超・意味的略称が必要（LLM 略称裁定レーン候補）",
   "log": "C:/Users/d5dx/AppData/Local/Temp/stageb_full3.log"
@@ -59,7 +74,41 @@
  },
  "v27_audit_lanes": {
   "lane1_2": "sheet 生成済・read 未（lane3 完走後に同一スクリプトで逐列起動）",
-  "lane3": "running 2026-12-12（PID 15264・YJ_CTX=1 YJ_RAG=1・resume 90/100）。read_3.json 07:33 現在も更新中・log v27_lane3.log",
+  "lane3": "running 2026-12-12（PID 15264・progress 30/90 08:20 実測・read_3.json 40 verdict まで）",
   "ctx_wiring": "audit_v27_lanes.py に YJ_CTX（前後10投稿 page_context）恒久接続済"
+ },
+ "rag_quotes_lane": {
+  "script": "scripts/extract_newwiki_rag_quotes.py（RAG 近似検索→逐語ゲート・決定論・非 Strata・v27 と並走可）",
+  "chain": "C:/Users/d5dx/AppData/Local/Temp/chain_rag_quotes_lf.sh (PID 15056) → 完了後 build_newwiki_subject_pages 全量再生成",
+  "log": "C:/Users/d5dx/AppData/Local/Temp/rag_quotes_chain.log",
+  "targets": 2430,
+  "probe": "15 群で 14 hit・41 引用（ASCIIアート/Doppelgänger 実読妥当）、起動 2026-12-12T08:17",
+  "watch": "watch_rag_chain.sh notify CHAIN_DONE_RAGQUOTES"
+ },
+ "shorten_lane": {
+  "script": "scripts/shorten_subject_names.py（LLM・Strata 直列・resume 台帳 data/short_names.jsonl・name_ok ゲート）",
+  "wiring": "build_newwiki_subject_pages.py が load_short_names() で gkey→表示名を disp 選択へ消費（short_name_llm カウンタ）。dry 検証済（groups=11621・文脈注入 prompt 1.9-3.5k chars）",
+  "chain": "C:/Users/d5dx/AppData/Local/Temp/chain_shorten_lf.sh (PID 25032・detached): v27 lane3 AUDIT_LANE_DONE 検知 → 略称裁定 1,390 件 → 生成器全量再生成 → CHAIN_SHORTEN_ALL_DONE",
+  "guard": "data/shorten.lock mkdir + 稼働プロセス照合（desktop 側 monitor と二重起動防止）",
+  "log": "C:/Users/d5dx/AppData/Local/Temp/chain_shorten.log → shorten_v1.log → stageb_full4.log",
+  "updated": "2026-12-12T08:57"
+ },
+ "stage_b_full2": {
+  "run": "work/yuragi/newwiki/subject_pages/runs/20261212T0831_75b2",
+  "status": "DONE 2026-12-12T08:32（RAG 近似引用レーン回収後・chain_rag_quotes 完走）",
+  "groups": 11621,
+  "written": 9821,
+  "stats": {
+   "quote_unverified": 5705,
+   "def_dedup": 116,
+   "subject_name_reject": 1390,
+   "quote_unref": 2231,
+   "short_name_recover": 270,
+   "no_quotes": 408,
+   "quote_dedup": 111,
+   "no_members": 2
+  },
+  "gap": "subject_name_reject 1,390 → 略称裁定レーン（下の shorten_chain）。no_quotes 408 は残 gap（追跡継続）",
+  "log": "C:/Users/d5dx/AppData/Local/Temp/rag_quotes_chain.log + stageb_full3.log"
  }
 }
