@@ -645,6 +645,46 @@ def _split_over(leaf_path, pages):
         for p in ps[i:i + size]:
             sys_map[p] = nl
 
+# 規則 L（v26 監査 2026-12-11: メタ・コミュニティ世界 drift 52件の恒久対策）:
+# G/G2 の篇票でメタ・コミュニティへ流れたページのうち、title が作中实体台帳（entities 面 term: 語彙）と
+# 完全一致する作中固有名義は、台帳側の世界（キュトス/言語魔術）へ準拠する。メタ・創作活動と実世界参照系は対象外。
+import unicodedata as _ud
+def _normL(s):
+    return _ud.normalize("NFKC", (s or "")).replace(" ", "").replace("\u3000", "").replace("_", "").lower()
+_mterms = {}
+_sitec = Path("C:/Users/d5dx/Downloads/Code/YuragiWiki/content/entities")
+if _sitec.is_dir():
+    for _f in _sitec.rglob("*.md"):
+        _txt = _f.read_text(encoding="utf-8", errors="ignore")
+        _mt = re.search(r"^term:\s*(.+)$", _txt, re.M)
+        if not _mt:
+            continue
+        _t = _normL(_mt.group(1).strip().strip("'\""))
+        if _t:
+            _mterms.setdefault(_t, _f.stem)
+n_ruleL = 0
+for _p in list(sys_map):
+    if _p in VERDED:
+        continue
+    if not _p.startswith(("works/", "topics/", "entities/")):
+        continue
+    _parts = sys_map[_p].split("/")
+    if len(_parts) != 3 or _parts[1] != "メタ・コミュニティ":
+        continue
+    if _parts[0] == "メタ・創作活動" or _parts[0].startswith("実世界参照"):
+        continue
+    _stem = _normL(_p.rsplit("/", 1)[-1][:-3])
+    _te = _mterms.get(_stem)
+    if not _te:
+        continue
+    _tw = sys_map.get("entities/" + _te + ".md", "")
+    _twl = _tw.split("/")[1] if _tw.count("/") >= 2 else ""
+    if _twl not in ("キュトス世界", "言語魔術世界"):
+        continue
+    sys_map[_p] = _parts[0] + "/" + _twl + "/" + _parts[2]
+    n_ruleL += 1
+print("rule-L intra-term world override:", n_ruleL, "(terms lexicon:", len(_mterms), ")", flush=True)
+
 pair_seq = Counter()
 for _round in range(8):
     leaf_count = _recount()

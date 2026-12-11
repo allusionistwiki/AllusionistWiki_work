@@ -2,8 +2,8 @@
   "plan": "world-axis autonomous gate loop -> 99%",
   "start": "2026-12-06",
   "deadline": "2026-12-11",
-  "verdicts": 3036,
-  "current": "v7-new 監査 lanes1-5 全件実読完（500件）。major 187/500=37.4%、register 187/187 skip 0（L3 ゲート修正: 宵→宵伝、マジカル葉、13字超 2 葉短縮）。apply_v7_verdicts 187 moved held 0。1件葉6→fold 151 + normalize_leaf_depth（depth4 2件正規化・folded 5）→ GATE_CLEAN pages=18781 leaves=3244 min2 max20 seq0 depths全3。publish→frontmatter→linkfix2→qbuild→commit チェーン完走（CHAIN-V7NEW DONE 10:14、site 52eeff246 CI success run 48688505604、live 検証 40 ページ+9 節トップ 200・連番葉 grep 0）。",
+  "verdicts": 3221,
+  "current": "v26 監査完（500 件）。live 75 裁定適用＋規則 L 恒久（メタ・コミュニティ世界 drift の作中固有名 override）→ GATE_CLEAN 18781/3231/min2max20/seq0。v90 公開チェーン稼働中（2026-12-11）。",
   "rounds": [
     {
       "id": "v3.5",
@@ -306,6 +306,14 @@
       "type": "audit-5lanes + register + apply + gate",
       "desc": "v7-new 500 件全件実読（lanes1-5）。major 187（world 54/leafsubject 133 系内訳）register 187/187 skip 0。apply 187 moved 0 held。GATE_CLEAN pages=18781 leaves=3244 min=2 max=20 seq=0 depths={3:3244}。major 原因集計: world drift（作中→Meta/現代系混在）が主、総称葉主体化、深度4正規化。",
       "date": "2026-12-11"
+    },
+    {
+      "id": "v26-full",
+      "type": "audit-5lanes + stale-filter + register + apply + rule-L + gate",
+      "date": "2026-12-11",
+      "desc": "v26 監査 500 件完読（lanes1-3 済 300 + 本ラウンド lanes4-5  delegated 全件実読 200）。生 major 256/500=51.2%。台帳照合で leafsubject 179 件は v85/v89 連番・バケット除去で既修復（シートが v85 生成前に古く、現 map 同系0/バケット0）→ 非登録。live major 75（world 52/type 15/meta 10、leaf 名は現行維持=v7 規則）register 75/75 skip0（Code：Hi-chan. 機械正規化 1）。apply_v7 増分 75 moved 0 held。規則 L 追加（title が Lane M 作中实体台帳 term と完全一致するメタ・コミュニティ flow → 台帳世界準拠、VERDED 優先・正典語彙 5728 走査）で同型残存 23 件を決定論収束。normal+fold 反復 → GATE_CLEAN pages=18781 leaves=3231 min2 max20 seq0。publish→linkfix×2→fm→qbuild→embed(RAG 増分)→両repo push チェーン起動。",
+      "verdicts_after": 3221,
+      "pub": "v90-pending"
     }
   ],
   "_same": 0,
@@ -454,4 +462,4 @@
     "next": "lanes2-5 全件実読 → 原因分類 → verdict 登録 → 規則/葉クラスタ改修 → GATE_CLEAN → publish → commit → live 検証",
     "note": "lane1 出力 = system_index/audit_v6new_read_1.json。v6-new は v7new 後の公開面（52eeff246）に対する独立再監査。"
   }
-}
+}
