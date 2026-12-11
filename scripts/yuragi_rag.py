@@ -38,10 +38,7 @@ class RagIndex:
         rowmap = {r["id"]: r for r in rowset}
         order = [i for i in ids if i in rowmap]
         idx = {pid: i for i, pid in enumerate(ids)}
-        mat = None
-        for pid in order:
-            v = vecs[idx[pid]]
-            mat = v[None, :] if mat is None else np.vstack([mat, v])
+        mat = vecs[[idx[pid] for pid in order]]
         if mat is None:
             raise RuntimeError("no embedded rows")
         norm = np.linalg.norm(mat, axis=1, keepdims=True)
