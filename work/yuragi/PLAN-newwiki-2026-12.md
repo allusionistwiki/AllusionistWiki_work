@@ -33,3 +33,7 @@
 - 進捗: work/yuragi/newwiki/progress.json（段・バッチ・完了数）。
 - LLM は Strata 直列 1 本（A0 → A → B の順）。RAG 増分更新は system_map/内容変更後必ず。
 - cron 7ed9e44b0fac が watchdog（30 分）で次バッチ自走。
+
+## 運用記録（逐次追記・恒久手順）
+- 2026-12-12 段階B 引用供給: 面ページに逐語引用を持たない群（no_quotes 7,335）は決定論原文検索レーン `scripts/extract_newwiki_l0_quotes.py` で回収（総称=disp+成員 stem+frontmatter title/term を正規化索引→原文 index マップ→文境界拡張、英字短文と単語内部分一致 False hit と <12字断片をゲート）。7,335→4,891 群・27,112 引用（約 65s・非 Strata・Strata 監査レーンと並列可）。生成器 `build_newwiki_subject_pages.py` は L0QLEDGER を同一逐語ゲートで flow へ供給する（台帳更新→生成器再走のみ）。定義節は works 面の投稿ヘッダ行（`**N**`）・メタ行を除去。主題名 12 字超は括弧注記除去の機械略称で 270 回収、残 1,390 は LLM 略称裁定レーンに委ねる。残 gap no_quotes 2,688 は RAG 近似検索（top-k 原文断片→逐語ゲート）で回収する。
+- RAG 注意: `build_rag_corpus.py` の page 面は site `content/` 由来。new 面（subject_pages run）は site 配置（Stage C 公開）後に corpus 再構築→embed 増分が正しい順序。
