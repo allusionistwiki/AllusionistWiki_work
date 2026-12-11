@@ -172,7 +172,8 @@ def seed_batches(audit_fp):
     cp = W / "work" / "yuragi" / "rag" / "cross_pairs.jsonl"
     if cp.is_file():
         for rec in jl(cp):
-            union(rec["a"], rec["b"])
+            if rec.get("sim", 0) >= 0.88:
+                union(rec["a"], rec["b"])
     comps = {}
     for node in list(par):
         comps.setdefault(find(node), []).append(node)
