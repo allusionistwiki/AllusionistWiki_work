@@ -1,22 +1,17 @@
 {
- "date": "2026-12-12T04:35",
- "lane": "A1 最終判定集計（原文スレッド文脈付き再判定）",
- "total_pages": 3534,
- "flow_judged": 1941,
- "judge_fail_kept_a0": 0,
- "final": {
-  "drop": 1319,
+ "date": "2026-12-12",
+ "method": "A0 全件ページ判定 → A1 merge/drop 1,941 件をアンカー先全文+前後10投稿の原文流れで最終判定",
+ "totals": {
+  "keep": 1715,
   "merge": 500,
-  "keep": 1715
+  "drop": 1319,
+  "total": 3534
  },
- "src": {
-  "A1": 1941,
-  "A0": 1593
+ "flow_transitions": {
+  "drop_keep": 51,
+  "drop_merge": 32,
+  "merge_keep": 71,
+  "merge_drop": 4
  },
- "ratios": {
-  "drop": 37.3,
-  "merge": 14.1,
-  "keep": 48.5
- },
- "policy": "keep のみ new 版由来節の素材。merge は対象主題ページの由来 1 行。drop は new 版へ移さない。"
+ "note": "drop 見逃し検出率 4.3%（83/1,941）。new 版由来節は keep 1,715 件のみ使用、merge 500 件は主題ページ由来行へ吸収"
 }
