@@ -13,5 +13,37 @@
   "file": "scripts/build_newwiki_subject_pages.py",
   "status": "created 2026-12-12",
   "selftest": "seed run OK (1 page, yaml gate 0 bad, live anchor 200)"
+ },
+ "stage_a_clusters": {
+  "status": "DONE 2026-12-12T06:37",
+  "ledger": "work/yuragi/newwiki/subject_clusters/subjects.jsonl",
+  "batches": "3710/3710 ok=3669 nos=41",
+  "components": 11231,
+  "pages_in_groups": 15334,
+  "log": "C:/Users/d5dx/AppData/Local/Temp/subjects_v5.log"
+ },
+ "a1_flow_final": {
+  "status": "DONE (台帳完 1941 件)",
+  "ledger": "work/yuragi/newwiki/allusion_value/flow.jsonl",
+  "final": { "keep": 122, "merge": 500, "drop": 1319 },
+  "summary": "work/yuragi/newwiki/allusion_value/summary_final.json (keep1715/merge500/drop1319)"
+ },
+ "stage_b_pilot": {
+  "run": "work/yuragi/newwiki/subject_pages/runs/20261212T0647_6075",
+  "groups": 20, "written": 17,
+  "overlay": "subjects.jsonl∪面全ページ DSU: pages=18413 comps=13208 merge_absorbed=143 merge_orphan=436",
+  "findings_full_read": [
+   "定義節=成員 summary 連結に近似重複が残る（キュトスの告白: バックアップ記述2行）→ normalized 累積集合 dedup 必要",
+   "定義節に units リスト行・初出/最終行が混入（イークィ_ノークィス_2）→ 登場の流れ側へ移動",
+   "title に _2 等のファイルサニタイズ接尾が露出（猫の国_2）→ 表示 title は正規化・slug のみ接尾",
+   "merge orphan 436/500: 対象主題が free-text 名で照合不能 → orphan 群の target 解決レーン（台帳 target 語→クラスタ member 正規化照合、解決不能は由来節親なしで主題本体に付す）が必要",
+   "quote_unverified 335（逐語ゲート作動・正常）、no_quotes 3 頁は定義節のみの頁 → 原文準拠則に照らし対象から除くか引用回収"
+  ],
+  "next": "定義節連結 quality 修復（決定論）→ 全量 B 生成 → 全件監査 → 公開チェーン"
+ },
+ "v27_audit_lanes": {
+  "lane1_2": "sheet 生成済・read 未",
+  "lane3": "running 2026-12-12（PID 15264・YJ_CTX=1 YJ_RAG=1・resume 90/100）log v27_lane3.log watch=watch_v27_lane3.sh",
+  "ctx_wiring": "audit_v27_lanes.py に YJ_CTX（前後10投稿 page_context）恒久接続済"
  }
 }

@@ -30,6 +30,7 @@ SITE = Path(r"C:/Users/d5dx/Downloads/Code/YuragiWiki")
 L0 = W / "work" / "yuragi" / "L0"
 SC = W / "work" / "yuragi" / "newwiki" / "subject_clusters"
 A0LEDGER = W / "work" / "yuragi" / "newwiki" / "allusion_value" / "ae.jsonl"
+FLOWLEDGER = W / "work" / "yuragi" / "newwiki" / "allusion_value" / "flow.jsonl"
 OUTROOT = W / "work" / "yuragi" / "newwiki" / "subject_pages"
 FACES = ["entities", "works", "allusion_entities"]
 SITE_BASE = "https://allusionistwiki.github.io/YuragiWiki"
@@ -193,12 +194,34 @@ def desc_lines(md: str, limit=6):
 def load_a0():
     v = {}
     for r in jl(A0LEDGER):
-        v[r["page"]] = r
+        v[r["page"].rsplit("/", 1)[-1]] = r
+    for r in jl(FLOWLEDGER):  # A1 最終値で上書き（last-wins）
+        fn = r["page"].rsplit("/", 1)[-1]
+        if fn in v and r.get("final") in ("keep", "merge", "drop"):
+            v[fn] = dict(v[fn], verdict=r["final"])
     return v
 
 
+def stem_of(rel: str) -> str:
+    return rel.rsplit("/", 1)[-1][:-3]
+
+
+def load_final():
+    """最終判定 map（last-wins: A0 ae.jsonl → A1 flow.jsonl）。merge の note は対象主題名。
+    キーは面共通のファイル名（例 "007.md"）。"""
+    fin = {}
+    for r in jl(A0LEDGER):
+        fin[r["page"].rsplit("/", 1)[-1]] = {"v": r.get("verdict"), "t": r.get("target") or r.get("note", "")}
+    for r in jl(FLOWLEDGER):
+        v = r.get("final")
+        if v in ("keep", "merge", "drop"):
+            fin[r["page"].rsplit("/", 1)[-1]] = {"v": v, "t": r.get("note", "")}
+    return fin
+
+
 def load_groups(limit):
-    """cluster 台帳 → subject → 面ページ集合（正規化名で群統合）。"""
+    """主題群 = subjects.jsonl（段階A v2 台帳）∪ 面全ページ（単独群）∪ 旧 b*.json。
+    正規化 stem で群統合、A0/A1 drop は除外、merge は対象主題群へ由来行として吸収。"""
     groups = {}
     for face in FACES:
         for bf in sorted((SC / face).glob("b*.json")):
@@ -211,6 +234,68 @@ def load_groups(limit):
                 if not nm:
                     continue
                 groups.setdefault(nm, set()).update(g.get("pages", []))
+    parent = {}
+
+    def find(x):
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[ra] = rb
+
+    normroot = {}
+
+    def add(rel):
+        union(rel, rel)
+        k = norm(stem_of(rel))
+        if k in normroot:
+            union(rel, normroot[k])
+        normroot[k] = find(rel)
+
+    for rec in jl(SC / "subjects.jsonl"):
+        for g in rec.get("groups", []):
+            gs = [x for x in g if isinstance(x, str) and x.endswith(".md")]
+            for x in gs:
+                add(x)
+            for x in gs[1:]:
+                union(gs[0], x)
+    for face in FACES:
+        for p in sorted((SITE / "content" / face).glob("*.md")):
+            add(face + "/" + p.name)
+    comp = defaultdict(set)
+    for x in list(parent):
+        comp[find(x)].add(x)
+    fin = load_final()
+    for root in list(comp):
+        comp[root] = {m for m in comp[root] if fin.get(stem_of(m) + ".md", {}).get("v") != "drop"}
+    bynorm = {}
+    for root, ms in comp.items():
+        for m in ms:
+            bynorm.setdefault(norm(stem_of(m)), root)
+    n_absorb = n_orphan = 0
+    for root, ms in list(comp.items()):
+        for m in list(ms):
+            if fin.get(stem_of(m) + ".md", {}).get("v") == "merge":
+                t = fin[stem_of(m) + ".md"].get("t", "")
+                tr = bynorm.get(norm(t)) if t else None
+                ms.discard(m)
+                if tr is not None and tr != root:
+                    comp[tr].add(m)
+                    n_absorb += 1
+                else:
+                    n_orphan += 1
+    print("subjects overlay: pages=%d comps=%d absorbed=%d orphan_merge=%d" % (
+        len(parent), len(comp), n_absorb, n_orphan), flush=True)
+    for root, ms in comp.items():
+        if not ms:
+            continue
+        key = norm(stem_of(sorted(ms)[0]))
+        groups.setdefault(key, set()).update(ms)
     if limit:
         keys = sorted(groups, key=lambda k: (-len(groups[k]), k))[:limit]
         groups = {k: groups[k] for k in keys}

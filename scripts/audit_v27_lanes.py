@@ -19,8 +19,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from build_yuragi_l1_gen import call_llm  # noqa: E402
+from post_context import page_context  # noqa: E402
 
 BASE = Path("C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi")
+SITE = Path("C:/Users/d5dx/Downloads/Code/YuragiWiki")
 OUT = BASE / "system_index"
 SM = OUT / "system_map.json"
 WORLDS = ["キュトス世界", "言語魔術世界", "現代系", "メタ・コミュニティ", "横断・普遍"]
@@ -169,6 +171,15 @@ def main():
         if ln:
             prompt += "既存葉名（%s 系・使用順）: %s\n" % (l1cur, "、".join(ln[:25]))
         prompt += "本文(%d字): %s\n" % (len(it["body"]), it["body"])
+        if os.environ.get("YJ_CTX") == "1":
+            ctx = ""
+            try:
+                s = (SITE / "content" / it["page"]).read_text(encoding="utf-8", errors="ignore")
+                ctx = page_context(s, span=10, per_post=110, max_anchors=1) or ""
+            except Exception:
+                ctx = ""
+            if ctx:
+                prompt += "原文スレッド文脈（前後10投稿）:\n" + ctx + "\n"
         ev = rag_evidence(it["page"].rsplit("/", 1)[-1][:-3] + " " + it["body"][:200])
         if ev:
             prompt += "検索証拠:\n" + ev + "\n"
