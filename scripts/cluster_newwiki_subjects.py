@@ -8,6 +8,7 @@
 """
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -15,12 +16,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_yuragi_l1_gen import call_llm
+from post_context import page_context
 
 W = Path(r"C:\Users\d5dx\Downloads\Code\AllusionistWiki_work")
 SITE = Path(r"C:/Users/d5dx/Downloads/Code/YuragiWiki")
 OUT = W / "work" / "yuragi" / "newwiki" / "subject_clusters"
 OUT.mkdir(parents=True, exist_ok=True)
-BATCH = 24
+BATCH = int(os.environ.get("YJ_BATCH", "12"))
 FACES = ["entities", "works", "allusion_entities"]
 
 
@@ -75,7 +77,7 @@ def unit_batches(face, seed_groups):
     by_name = {p.name: p for p in pages}
     batches = []
     used = set()
-    # 1) RAG 重複群シードから面内群を 24 件単位に
+    # 1) RAG 重複群シードから面内群を batch 単位に（スナップショット後の欠損ページは無視）
     for g in seed_groups:
         names = [n for n in g if n.startswith(face + "/") and n.rsplit("/", 1)[-1] in by_name]
         for i in range(0, len(names), BATCH):
@@ -118,6 +120,13 @@ def main():
                 stem = nm[:-3]
                 info = "### ページ %d: %s\ntype=%s 本文=%s" % (
                     i + 1, stem, fm_get("type", s[:400]), body_excerpt(s))
+                if os.environ.get("YJ_CTX") == "1":
+                    try:
+                        ctx = page_context(s, span=1, per_post=140, max_anchors=2)
+                        if ctx:
+                            info += "\n" + ctx
+                    except Exception:
+                        pass
                 if face == "allusion_entities" and nm in a0:
                     r = a0[nm]
                     info += "\nA0判定=%s %s" % (r.get("verdict"), r.get("note", "")[:40])
