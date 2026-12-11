@@ -79,11 +79,12 @@ def unit_batches(face, seed_groups):
     used = set()
     # 1) RAG 重複群シードから面内群を batch 単位に（スナップショット後の欠損ページは無視）
     for g in seed_groups:
-        names = [n for n in g if n.startswith(face + "/") and n.rsplit("/", 1)[-1] in by_name]
+        names = [n.rsplit("/", 1)[-1] for n in g
+                 if n.startswith(face + "/") and n.rsplit("/", 1)[-1] in by_name]
         for i in range(0, len(names), BATCH):
             ch = names[i:i + BATCH]
             if len(ch) >= 2:
-                batches.append([by_name[n].name for n in ch])
+                batches.append(ch)
                 used.update(ch)
     # 2) 残り
     rest = [p.name for p in pages if p.name not in used]

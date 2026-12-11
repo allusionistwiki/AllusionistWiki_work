@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-12",
+ "lane": "A0 allusion 価値判定（LLM 全件実読・RAG 証拠注入）",
+ "total": 3534,
+ "ok": 3534,
+ "fail": 0,
+ "keep": 1593,
+ "merge": 543,
+ "drop": 1398,
+ "ratios": {
+  "keep": 45.1,
+  "merge": 15.4,
+  "drop": 39.6
+ },
+ "policy": "drop 面=1,398 件は new 版へ移さない。merge 543 件は対象主題ページの由来行へ。keep 1,593 件のみ new 版由来節の素材。"
+}
