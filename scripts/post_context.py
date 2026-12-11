@@ -76,8 +76,9 @@ def extract_anchors(page_text, limit=4):
     return out
 
 
-def page_context(page_text, span=2, per_post=180, max_anchors=3):
-    """アンカー周囲の原文文脈ブロックを返す（スレッドの流れの提示）。"""
+def page_context(page_text, span=10, per_post=110, anchor_per=600, max_anchors=1):
+    """アンカー周囲の原文文脈ブロックを返す。
+    アンカー先（引用元投稿）は全文に近い形（anchor_per まで）、前後投稿は per_post。"""
     blocks = []
     for uid, n in extract_anchors(page_text, max_anchors):
         posts = unit_posts(uid)
@@ -86,8 +87,11 @@ def page_context(page_text, span=2, per_post=180, max_anchors=3):
         ns = [x for x in range(max(1, n - span), n + span + 1) if x in posts]
         lines = []
         for x in ns:
-            mark = "▶" if x == n else " "
-            lines.append("%s投稿%d: %s" % (mark, x, re.sub(r"\s+", " ", posts[x])[:per_post]))
+            if x == n:
+                lines.append("▶アンカー先 投稿%d（引用元・全文）: %s" % (
+                    x, re.sub(r"\s+", " ", posts[x])[:anchor_per]))
+            else:
+                lines.append("  投稿%d: %s" % (x, re.sub(r"\s+", " ", posts[x])[:per_post]))
         pk = (n - 1) // 100 + 1
         blocks.append("【原文の流れ %s p%d 投稿%d 前後】\n%s" % (uid, pk, n, "\n".join(lines)))
     return "\n".join(blocks)
