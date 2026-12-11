@@ -1,0 +1,35 @@
+---
+title: "BLAME_"
+aliases: "BLAME!"
+world: "横断・普遍"
+system: "実世界参照・文学/現代系/近未来SF"
+units: 1
+quotes: 1
+sources: "allusion_entities/BLAME_"
+---
+
+# BLAME_
+
+## 定義
+
+投稿239の冒頭で、作品の構想結果として実在漫画タイトルが明示されている。
+
+## 登場の流れ（原文引用・逐語＋投稿アンカー）
+
+（1 篇・1 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+
+### YJ-T089
+
+> 「『ＢＬＡＭＥ！』になってしまいました」 ([YJ-T089:239](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/p3#post-239))
+
+## 由来・実世界参照
+
+- 実在参照 **BLAME!**：投稿239の冒頭で、作品の構想結果として実在漫画タイトルが明示されている。
+
+## 系譜リンク
+
+- 旧面ページ: [[allusion_entities/BLAME_|BLAME_]]
+- 主題索引: [[../index|主題索引]]
+
+---
+生成: 決定論組立（段階B・台帳 = 主題クラスタ × A0 価値判定 × L0 逐語照合）。

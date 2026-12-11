@@ -1,0 +1,27 @@
+{
+ "run_id": "20261212T0733_fa27",
+ "layer": "newwiki/subject_pages",
+ "ts": 1797028451.4530034,
+ "tool": "build_newwiki_subject_pages.py",
+ "derived_from": {
+  "subject_clusters": "C:\\Users\\d5dx\\Downloads\\Code\\AllusionistWiki_work\\work\\yuragi\\newwiki\\subject_clusters",
+  "allusion_value_ledger": "C:\\Users\\d5dx\\Downloads\\Code\\AllusionistWiki_work\\work\\yuragi\\newwiki\\allusion_value\\ae.jsonl",
+  "L0_run": "20261117T2021_l0c"
+ },
+ "params": {
+  "limit": 0,
+  "seed": false
+ },
+ "stats": {
+  "quote_unverified": 5705,
+  "no_quotes": 2688,
+  "subject_name_reject": 1390,
+  "quote_unref": 2231,
+  "short_name_recover": 270,
+  "quote_dedup": 107,
+  "no_members": 2,
+  "def_dedup": 99
+ },
+ "pages_written": 7541,
+ "groups_seen": 11621
+}

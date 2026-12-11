@@ -1,0 +1,36 @@
+---
+title: "NSA"
+aliases: ""
+world: "横断・普遍"
+system: "実世界参照・社会/現代系/国際機関"
+units: 1
+quotes: 2
+sources: "allusion_entities/NSA"
+---
+
+# NSA
+
+## 定義
+
+米国の国家安全保障局（National Security Agency）の略称として、作中組織のモデル・対比対象として明示されている。
+
+## 登場の流れ（原文引用・逐語＋投稿アンカー）
+
+（1 篇・2 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+
+### YJ-T091
+
+> 「「ＦＢⅠ」 「ＮＳＡ」のような・・・」 ([YJ-T091:17](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-17))
+> 「日本版ＮＳＡがどうしても浮かばないんですよね。」 ([YJ-T091:43](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-43))
+
+## 由来・実世界参照
+
+- 実在参照 **NSA**：米国の国家安全保障局（National Security Agency）の略称として、作中組織のモデル・対比対象として明示されている。
+
+## 系譜リンク
+
+- 旧面ページ: [[allusion_entities/NSA|NSA]]
+- 主題索引: [[../index|主題索引]]
+
+---
+生成: 決定論組立（段階B・台帳 = 主題クラスタ × A0 価値判定 × L0 逐語照合）。

@@ -32,6 +32,8 @@ SC = W / "work" / "yuragi" / "newwiki" / "subject_clusters"
 A0LEDGER = W / "work" / "yuragi" / "newwiki" / "allusion_value" / "ae.jsonl"
 FLOWLEDGER = W / "work" / "yuragi" / "newwiki" / "allusion_value" / "flow.jsonl"
 OUTROOT = W / "work" / "yuragi" / "newwiki" / "subject_pages"
+L0QLEDGER = OUTROOT / "l0_quotes.jsonl"  # extract_newwiki_l0_quotes.py 産出（no_quotes 群の原文検索引用）
+
 FACES = ["entities", "works", "allusion_entities"]
 SITE_BASE = "https://allusionistwiki.github.io/YuragiWiki"
 SEQ_RE = re.compile(r"同系\d|^\d+$|第\d+$|\(\d+\)$")
@@ -39,6 +41,7 @@ QUOTE_RE = re.compile(r"「((?:[^「」]|「[^」]*」)+)」")
 
 _UNIT_INDEX = None
 _UNIT_TEXT = {}
+_L0Q = None  # main() で load_l0_quotes() により設定（group key → 引用 list）
 
 
 def jl(p: Path):
@@ -185,6 +188,10 @@ def desc_lines(md: str, limit=6):
             continue
         if t.startswith("分類:") or t.startswith("出典:"):
             continue
+        if re.match(r"^\*\*\d+\*\*", t):  # works 面の投稿ヘッダ行（**205** 名前 日付）は定義不是
+            continue
+        if "この投稿へのリンク" in t or t.startswith("**"):
+            continue
         if len(t) < 8:
             continue
         keep.append(t)
@@ -311,7 +318,7 @@ def post_anchor(uid, post):
     return "%s/full/%s/p%d#post-%d" % (SITE_BASE, uid, page, int(post))
 
 
-def build_subject(subject, pages, a0, stats):
+def build_subject(subject, pages, a0, stats, gkey=None):
     members = []
     for spec in sorted(pages):
         face, _, fn = spec.partition("/")
@@ -345,6 +352,20 @@ def build_subject(subject, pages, a0, stats):
                 continue
             seen.add(key)
             flow[uid].append((post if post else 0, q))
+    # L0 検索レーン（extract_newwiki_l0_quotes.py）回収引用を同一逐語ゲートで供給
+    if gkey and _L0Q:
+        for uid, post, q in _L0Q.get(gkey, []):
+            cu = canon_unit(uid) or uid
+            nq2 = norm(q)
+            if nq2 not in unit_text(cu):
+                stats["quote_unverified"] += 1
+                continue
+            key2 = (cu, nq2)
+            if key2 in seen:
+                stats["quote_dedup"] += 1
+                continue
+            seen.add(key2)
+            flow[cu].append((post, q))
     total_q = sum(len(v) for v in flow.values())
     if total_q == 0:
         stats["no_quotes"] += 1
@@ -453,7 +474,30 @@ def build_subject(subject, pages, a0, stats):
     return sl, fmtext + "\n" + txt + "\n", {"units": len(flow), "quotes": total_q}
 
 
+def load_l0_quotes():
+    """no_quotes 群回収レーンの台帳（group norm key → [(uid, post, quote)]）。"""
+    q = defaultdict(list)
+    for r in jl(L0QLEDGER):
+        k = r.get("subject")
+        if k and r.get("uid") and r.get("quote"):
+            q[k].append((r["uid"], int(r.get("post") or 0), r["quote"]))
+    return q
+
+
+def short_name(n: str):
+    """12 字超主題名の機械的略称導出（括弧注記・装飾のみ除去、語の切り出しはしない）。"""
+    t = str(n).strip()
+    t = re.sub(r"[（(].*?[)）]", "", t)
+    t = t.replace("【", "").replace("】", "").replace("「", "").replace("」", "")
+    t = re.sub(r"^[\s・・~〜※＊*＋+]+", "", t)
+    t = re.sub(r"[_\-]\d+$", "", t).strip()
+    return t
+
+
 def main():
+    global _L0Q
+    _L0Q = load_l0_quotes()
+    print("l0_quotes ledger subjects=%d" % len(_L0Q), flush=True)
     limit = int(os.environ.get("YJ_SP_LIMIT", "0"))
     seed = os.environ.get("YJ_SP_SEED", "")
     groups = {}
@@ -486,10 +530,22 @@ def main():
         if disp is None:
             disp = sorted(pages, key=len)[0].rsplit("/", 1)[-1][:-3]
         if not name_ok(disp):
-            stats["subject_name_reject"] += 1
-            continue
+            cand = None
+            for spec in pages:
+                sn = short_name(spec.rsplit("/", 1)[-1][:-3])
+                if name_ok(sn):
+                    cand = sn
+                    break
+            if cand is None and name_ok(short_name(disp)):
+                cand = short_name(disp)
+            if cand:
+                disp = cand
+                stats["short_name_recover"] += 1
+            else:
+                stats["subject_name_reject"] += 1
+                continue
         disp = re.sub(r"[_\-]\d+$", "", disp)  # 表示 title からファイルサニタイズ接尾を除去（slug 一意性は衝突ガードで担保）
-        res = build_subject(disp, pages, a0, stats)
+        res = build_subject(disp, pages, a0, stats, gkey=subject)
         if not res:
             continue
         sl, txt, m = res

@@ -1,0 +1,48 @@
+---
+title: "PUNGEON"
+aliases: ""
+world: "メタ・コミュニティ"
+system: "地理・場所/メタ・コミュニティ/PUNGEON"
+units: 5
+quotes: 6
+sources: "entities/PUNGEON"
+---
+
+# PUNGEON
+
+## 定義
+
+世界の中心にある巨大な槍を目指すための超絶の究極ダンジョン。4880階にボスがいるとされるが、その上下にも続きがある。
+
+## 登場の流れ（原文引用・逐語＋投稿アンカー）
+
+（5 篇・6 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+
+### YJ-T041
+
+> 「その名は超絶の究極ダンジョン――PUNGEON」 ([YJ-T041:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T041/p1#post-1))
+> 「PUNGEON攻略にあたって」 ([YJ-T041:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T041/p1#post-5))
+
+### YJ-M2706511
+
+> 「丁度DUNGEONが長い年月を経る内にPUNGEONと誤記されて広まったように、Siva=Rudraもfira=Rudia、そして現在のFirarudiaに変わっていったのです。」 ([YJ-M2706511:245](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p3#post-245))
+
+### YJ-T132
+
+> 「たとえば２０万ぐらい使えば、俺はPUNGEON最強の漢になれるのだろうか。」 ([YJ-T132:15](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T132/p1#post-15))
+
+### YJ-T134
+
+> 「PUNGEONとは、かつての世界の罪を封じる地下牢である。」 ([YJ-T134:238](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T134/p3#post-238))
+
+### YJ-T177
+
+> 「かつての２７番目は紀元槍に挑み、PUNGEONの最終層、槍に触れる直前まで到達したが、扱いきれずに穿たれて消滅した。」 ([YJ-T177:116](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T177/p2#post-116))
+
+## 系譜リンク
+
+- 旧面ページ: [[entities/PUNGEON|PUNGEON]]
+- 主題索引: [[../index|主題索引]]
+
+---
+生成: 決定論組立（段階B・台帳 = 主題クラスタ × A0 価値判定 × L0 逐語照合）。
