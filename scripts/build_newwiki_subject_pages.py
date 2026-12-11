@@ -179,6 +179,8 @@ def desc_lines(md: str, limit=6):
             continue
         if t.startswith("[") and "](" in t:
             continue
+        if t.startswith(("- ", "・", "初出", "最終言及", "初出:", "※")):
+            continue
         if t.startswith("→") or t.startswith("出典:") or t.startswith("※"):
             continue
         if t.startswith("分類:") or t.startswith("出典:"):
@@ -350,7 +352,16 @@ def build_subject(subject, pages, a0, stats):
     # 定義 = 最大引用数の_members の記述行（CN 正規化）
     prim = max(members, key=lambda m: sum(1 for v in flow.values() for _ in parse_quotes(m[1].read_text(encoding="utf-8", errors="ignore"))))
     prim_md = prim[1].read_text(encoding="utf-8", errors="ignore")
-    def_txt = [jp_fix(x) for x in desc_lines(prim_md, 5)]
+    def_txt = []
+    seen_def = set()
+    for x in desc_lines(prim_md, 5):
+        x = jp_fix(x)
+        k = norm(x)[:20]
+        if k in seen_def:
+            stats["def_dedup"] += 1
+            continue
+        seen_def.add(k)
+        def_txt.append(x)
     # 由来 = allusion メンバの keep/merge 判定
     ylai = []
     for face, p in members:
@@ -477,10 +488,16 @@ def main():
         if not name_ok(disp):
             stats["subject_name_reject"] += 1
             continue
+        disp = re.sub(r"[_\-]\d+$", "", disp)  # 表示 title からファイルサニタイズ接尾を除去（slug 一意性は衝突ガードで担保）
         res = build_subject(disp, pages, a0, stats)
         if not res:
             continue
         sl, txt, m = res
+        base = sl
+        n = 2
+        while (rundir / (sl + ".md")).exists():
+            sl = base + "_" + str(n)
+            n += 1
         (rundir / (sl + ".md")).write_text(txt, encoding="utf-8")
         index_rows.append((m["units"], m["quotes"], disp, sl))
         written += 1

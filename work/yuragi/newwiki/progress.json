@@ -41,6 +41,15 @@
   ],
   "next": "定義節連結 quality 修復（決定論）→ 全量 B 生成 → 全件監査 → 公開チェーン"
  },
+ "stage_b_full": {
+  "run": "work/yuragi/newwiki/subject_pages/runs/20261212T0651_4518",
+  "status": "DONE 2026-12-12（決定論・非 Strata・約40s）",
+  "groups": 11621, "written": 2626,
+  "stats": { "quote_unverified": 5657, "quote_unref": 2033, "quote_dedup": 106, "no_quotes": 7333, "subject_name_reject": 1660, "def_dedup": 16, "no_members": 2 },
+  "quality_checks": "title 接尾 0・定義節 bullet 漏れ 0・近似重複 0（def_dedup 稼働）・全頁に登場の流れ節・由来節は keep のみ・CN 見出し 0",
+  "gap": "no_quotes 7,333 群（63%）= 面ページに逐語引用形式が存在しない群 → PLAN の主題別 L0 検索抽出レーン（yuragi_rag/決定論原文検索で 登場の流れ を直接生成）が必要。subject_name_reject 1,660 は 12 字超 title → 略称派生レーン",
+  "log": "C:/Users/d5dx/AppData/Local/Temp/stageb_full.log"
+ },
  "v27_audit_lanes": {
   "lane1_2": "sheet 生成済・read 未",
   "lane3": "running 2026-12-12（PID 15264・YJ_CTX=1 YJ_RAG=1・resume 90/100）log v27_lane3.log watch=watch_v27_lane3.sh",
