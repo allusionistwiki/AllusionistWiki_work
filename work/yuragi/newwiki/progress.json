@@ -1,0 +1,17 @@
+{
+ "a0_allusion_value": {
+  "target_pages": 3540,
+  "rows_done": 2560,
+  "fail": 0,
+  "updated": "2026-12-12T01:20:34",
+  "log": "C:/Users/d5dx/AppData/Local/Temp/aev_a0.log",
+  "chain": "C:/Users/d5dx/AppData/Local/Temp/chain_a0_to_a.out",
+  "chain_pid_launch": "10176",
+  "chain_next": "A0 DONE -> summary.json -> commit/push -> stage A (cluster_newwiki_subjects.py, YJ_RAG=1)"
+ },
+ "stage_b_script": {
+  "file": "scripts/build_newwiki_subject_pages.py",
+  "status": "created 2026-12-12",
+  "selftest": "seed run OK (1 page, yaml gate 0 bad, live anchor 200)"
+ }
+}
