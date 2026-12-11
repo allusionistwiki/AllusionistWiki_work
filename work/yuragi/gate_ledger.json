@@ -3,7 +3,7 @@
   "start": "2026-12-06",
   "deadline": "2026-12-11",
   "verdicts": 3036,
-  "current": "v7-new 監査 lanes1-5 全件実読完（500件）。major 187/500=37.4%、register 187/187 skip 0（L3 ゲート修正: 宵→宵伝、マジカル葉、13字超 2 葉短縮）。apply_v7_verdicts 187 moved held 0。1件葉6→fold 151 + normalize_leaf_depth（depth4 2件正規化・folded 5）→ GATE_CLEAN pages=18781 leaves=3244 min2 max20 seq0 depths全3。publish→frontmatter→linkfix2→qbuild→commit チェーン起動中（chain_v7new.ps1、log data/log_chain_v7new.ps.log）。",
+  "current": "v7-new 監査 lanes1-5 全件実読完（500件）。major 187/500=37.4%、register 187/187 skip 0（L3 ゲート修正: 宵→宵伝、マジカル葉、13字超 2 葉短縮）。apply_v7_verdicts 187 moved held 0。1件葉6→fold 151 + normalize_leaf_depth（depth4 2件正規化・folded 5）→ GATE_CLEAN pages=18781 leaves=3244 min2 max20 seq0 depths全3。publish→frontmatter→linkfix2→qbuild→commit チェーン完走（CHAIN-V7NEW DONE 10:14、site 52eeff246 CI success run 48688505604、live 検証 40 ページ+9 節トップ 200・連番葉 grep 0）。",
   "rounds": [
     {
       "id": "v3.5",
@@ -445,5 +445,13 @@
     "result": "500件全件実読 major 19/3.8%（閾値超）→ verdict +9 登録（2084）。原因分類 4 クラス確定（works source-thread 世界継承 / R1 逸脱 / 葉 subject drift / 連番・無題・スレッドID バケツ葉残存）",
     "chain": "chain_v82 GEN 645/778 rename 完・seq_left=172 GATE_FAIL → chain_v82r detached PID 29724 resume 再走中（完走後 gate→publish→qbuild→push 自動連鎖）"
   },
-  "next_gate": "chain 完走確認（DONE 行・rc 0）→ site/work push → CI success → live 検証 → v89 残 11 SKIP 葉 EXTRA 調整レーン。"
-}
+  "next_gate": "chain 完走確認（DONE 行・rc 0）→ site/work push → CI success → live 検証 → v89 残 11 SKIP 葉 EXTRA 調整レーン。",
+  "v6new_audit_20261211": {
+    "date": "2026-12-11T11:00",
+    "sheet": "seed 20271213 ver=v6new 500件（audit_sheet_v6new_1..5.md）",
+    "lane1": "100件全件実読済 → major 45/100（leafsubject 31・world 4（実況詩/篇世界分裂）・domain 2・他）",
+    "dominant_class": "雑多・主题別葉（技術装置/都市と地区/国家連合/武装組織/魔導具/物語と世界観/実況投稿/世界観理論/言語/生物と変容/同人気スレ解析 等）と汎概念ページ→特定主体葉（049,055,081,085）",
+    "next": "lanes2-5 全件実読 → 原因分類 → verdict 登録 → 規則/葉クラスタ改修 → GATE_CLEAN → publish → commit → live 検証",
+    "note": "lane1 出力 = system_index/audit_v6new_read_1.json。v6-new は v7new 後の公開面（52eeff246）に対する独立再監査。"
+  }
+}
