@@ -1,0 +1,12 @@
+{
+ "ts": "2026-12-11T09:22 JST",
+ "scan": "YuragiWiki site content 再スキャン（publish 最中・working tree）: cn_scan_20261211T0920_audit.json。22491 files・cn_total 6744（类型 6447=works 6446 ヘッダ／U+FFFD 156／类以外 少数）。HEAD 490d45363(v89) 側は 08:05 scan で 0 hits（clean）。",
+ "root_cause": "供給 run work/yuragi/L1/runs/20261121T0743_l1works/works（6453 files に 类型 ヘッダ）が publish 供給として現行有効。publish 末尾の恒久 CN 安全網（cn_gate.jp_fix）が 类→類 を置換・JIS 圏外文字（U+FFFD 含む）を除去するため DONE 時点の site は clean になる設計。中間状態の混入は想定内、供給側 类型 の増殖が 20261210T0623 記録の再発パターン（供給 run 正規化が未実施）。",
+ "site_worktree_类型_files": 6446,
+ "site_worktree_fffd_files": 8,
+ "jobs": "embed_rag_corpus.py pid18172 稼働 60224/72787(82%)・進行正常。chain_v7new.ps1 09:06 launch・publish 進行中・watcher pid23436 稼働。Strata health ok(swift-1.5-iq3_xxs)。",
+ "chain_action_required": [
+  "CHAIN-V7NEW DONE 後、site 全面 CN 再スキャンで 0 確認（安全網の実効検証）",
+  "供給 run 20261121T0743_l1works の works ページ 类型→類型 正規化（20261210T0623 記録の指示の未実施分）、供給側からの増殖を恒久遮断"
+ ]
+}
