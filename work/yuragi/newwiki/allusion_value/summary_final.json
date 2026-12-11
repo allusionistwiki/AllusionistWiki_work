@@ -1,21 +1,22 @@
 {
- "date": "2026-12-12T02:13",
+ "date": "2026-12-12T04:35",
  "lane": "A1 最終判定集計（原文スレッド文脈付き再判定）",
  "total_pages": 3534,
- "flow_judged": 0,
+ "flow_judged": 1941,
  "judge_fail_kept_a0": 0,
  "final": {
-  "drop": 1398,
-  "merge": 543,
-  "keep": 1593
+  "drop": 1319,
+  "merge": 500,
+  "keep": 1715
  },
  "src": {
-  "A0": 3534
+  "A1": 1941,
+  "A0": 1593
  },
  "ratios": {
-  "drop": 39.6,
-  "merge": 15.4,
-  "keep": 45.1
+  "drop": 37.3,
+  "merge": 14.1,
+  "keep": 48.5
  },
  "policy": "keep のみ new 版由来節の素材。merge は対象主題ページの由来 1 行。drop は new 版へ移さない。"
 }
