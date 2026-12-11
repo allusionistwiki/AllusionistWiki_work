@@ -12,7 +12,10 @@ import os
 import re
 import sys
 import time
+from collections import defaultdict
 from pathlib import Path
+
+import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_yuragi_l1_gen import call_llm
@@ -96,8 +99,56 @@ def all_pages():
     return out
 
 
+_VM = None
+
+
+def vecmap():
+    global _VM
+    if _VM is None:
+        from yuragi_rag import RagIndex
+        ri = RagIndex.load()
+        mat = ri.vecs / (np.linalg.norm(ri.vecs, axis=1, keepdims=True) + 1e-9)
+        _VM = {}
+        for i, pid in enumerate(ri.ids):
+            r = ri.rows.get(pid)
+            meta = r.get("meta", {}) if r else {}
+            rel = meta.get("rel")
+            if rel and rel not in _VM:
+                _VM[rel] = mat[i]
+    return _VM
+
+
+def subdivide(members, cap=30, thresh=0.85):
+    """大型連結成分を埋め込み貪欲クラスタで cap 以下の小主題に細分。"""
+    vm = vecmap()
+    pool = [m for m in members if m in vm]
+    missing = [m for m in members if m not in vm]
+    groups = []
+    while pool:
+        seed = pool[0]
+        rest = pool[1:]
+        if not rest:
+            groups.append([seed])
+            pool = []
+            break
+        sims = np.stack([vm[x] for x in rest]) @ vm[seed]
+        order = np.argsort(-sims)
+        picks, keep = [], []
+        for j in order:
+            if sims[j] >= thresh and len(picks) < cap - 1:
+                picks.append(rest[j])
+            else:
+                keep.append(rest[j])
+        groups.append(sorted([seed] + picks))
+        pool = keep
+    for i in range(0, len(missing), cap):
+        groups.append(missing[i:i + cap])
+    return groups
+
+
 def seed_batches(audit_fp):
-    """RAG 構造監査の同一主題群（same_face + cross_face）を連結成分化し batch 分割。"""
+    """RAG 構造監査の同一主題群（same_face top_groups + cross_face 全件ペア台帳）を
+    連結成分化し、大型成分は埋め込み細分して batch 分割する。"""
     au = json.load(open(audit_fp, encoding="utf-8"))
     par = {}
 
@@ -112,21 +163,29 @@ def seed_batches(audit_fp):
         if ra != rb:
             par[ra] = rb
 
-    for grp in au.get("same_face", {}).get("groups", []):
+    for grp in au.get("duplicates", {}).get("top_groups", []):
         for x in grp[1:]:
             union(grp[0], x)
-    for pr in au.get("cross_face_groups", []):
-        union(pr["a"], pr["b"])
+    for key in ("works_entities_sample", "entities_allusion_sample"):
+        for pr in au.get("cross_face", {}).get(key, []):
+            union(pr[0], pr[1])
+    cp = W / "work" / "yuragi" / "rag" / "cross_pairs.jsonl"
+    if cp.is_file():
+        for rec in jl(cp):
+            union(rec["a"], rec["b"])
     comps = {}
     for node in list(par):
         comps.setdefault(find(node), []).append(node)
     batches = []
     for members in sorted(comps.values()):
         members = sorted(members)
-        for i in range(0, len(members), BATCH):
-            ch = members[i:i + BATCH]
-            if len(ch) >= 2:
-                batches.append(ch)
+        groups = [members] if len(members) <= 40 else subdivide(members)
+        for grp in groups:
+            grp = sorted(grp)
+            for i in range(0, len(grp), BATCH):
+                ch = grp[i:i + BATCH]
+                if len(ch) >= 2:
+                    batches.append(ch)
     return batches
 
 
