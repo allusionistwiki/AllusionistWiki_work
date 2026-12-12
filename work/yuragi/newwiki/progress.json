@@ -141,24 +141,25 @@
   "log": "C:/Users/d5dx/AppData/Local/Temp/stageb_full4.log"
  },
  "watchdog_latest": {
-  "updated": "2026-12-12T11:55:16",
-  "v27_lane1": "running (chain_v27_lanes12b bash PID 11816) read_1.json 1件〜逐次生成",
+  "updated": "2026-12-12T12:29:32",
+  "v27_lane1": "running PID 14412（chain_v27_lanes12b bash PID 11816・YJ_CTX=1 YJ_RAG=1 YJ_BATCH=6）progress 10/100 @12:26、FAIL 002/004/013 混在 → judge_fail 回収レーンは lanes 完走後にまとめて扱う",
   "v27_lane2": "queued 同一チェーン逐列",
-  "quotes_full_chain": "running (bash PID 25452) L0 7335 群 → RAG → 全量再生成",
-  "stage_b_full3": "DONE 9912 pages 20261212T1126_8015（次の再生成で上書き、run 追加専用）",
-  "shorten_lane": "DONE ok=1217",
-  "action": "両チェーン完走を watch で受ける → v27 read 集計 → 配置是正 → 公開チェーン",
-  "git": "commit+push 済"
+  "v27_lane3": "DONE（ok=76 judge_fail=24 残課題）",
+  "quotes_full_chain": "DONE → stage B full5 run 20261212T1159_889d",
+  "stage_b": "full5 DONE 9915 頁。no_quotes 1531（定義節のみ群）は公開ゲートで除外する方針（原文準拠則: 引用なし頁を公開しない）。段階C 配置時に publish 側ゲートで実装",
+  "next": "lanes1/2 完 → v27 read 1-3 集計（300 裁定）→ 配置是正＋no_quotes 公開除外ゲート → 公開チェーン → embed 増分",
+  "git": "run 20261212T1159_889d・l0 台帳 union・latest.txt をコミット（進行中 audit_v27_read_1.json は除外）"
  },
  "noquotes_root_cause": {
   "measured": "1217 略称群のうち member-quote=0 が 1126（l0 台帳収録 0）。full3 の no_quotes 1534 増分は表示名変更由来ではなく、略称裁定で生成対象に昇格した群が元々面ページ引用を持たないことの実数",
   "evidence": "scripts 検査 check_noquotes_cause（short_names 1217 群を生成器同一ゲートで再走査）"
  },
  "quotes_full_chain": {
-  "chain": "C:/Users/d5dx/AppData/Local/Temp/chain_quotes_full.sh (bash PID 25452・detached 2026-12-12T11:54)",
-  "flow": "L0 逐語検索レーン（targets 7335 再計算・台帳 union 復元付き: l0 lane は open('w') なので旧 33,855 行を backup→append で和集合）→ RAG 近似レーン → build_newwiki_subject_pages 全量再生成 → CHAIN_QFULL_DONE",
-  "logs": "chain_quotes_full.log / l0_quotes_v2.log / rag_quotes_v2.log / stageb_full5.log",
-  "lane_note": "決定論・非 Strata（v27 監査レーンと並走可）",
-  "updated": "2026-12-12T11:55:16"
+  "chain": "C:/Users/d5dx/AppData/Local/Temp/chain_quotes_full.sh",
+  "status": "DONE 2026-12-12T11:59:57 CHAIN_QFULL_DONE rc_l0=0 rc_rag=0 rc_gen=0",
+  "l0_lane": "subjects_total=7335 hit=4891 quotes=27112 + 旧台帳 33,855 行 union 復元（l0_quotes.jsonl 60,971 行）",
+  "rag_lane": "targets 164 → hit 3（RAG 近似はほぼ出し切り）",
+  "regen": "run 20261212T1159_889d written=9915（no_quotes 1531・subject_name_reject 173・quote_dedup 27162）",
+  "updated": "2026-12-12T12:29:32"
  }
 }
