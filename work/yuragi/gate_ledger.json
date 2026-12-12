@@ -533,5 +533,11 @@
   "fix": "publish_yuragi_site.py 恒久 patch: 段階C トポロジー整合（publish 生成直後に entities/works/allusion_entities/topics の root 面を content/old/ へ書き戻し root 残骸 rmdir）。放置時 root+old 二重面 18,834 件が contentIndex に乗る状態を実測（site content 51,240 文件中）。",
   "chain": "chain_nw_pub_v89.sh 起動 PID 28108: v88 DONE/ABORT 検知 -> publish_newwiki_subjects（noq regen 20261212T1600_ead8=7540p・face 和集合、全面掃除は face_only 3037 件の消失で不採用とデータ判定）-> linkfix DRY+2 -> unresolved scan -> frontmatter gate -> Start-Process ビルド -> site/work push。",
   "next": "v88 完走→v89 供給→CI/live 検証、葉ズレ監査 chain_ldrift（drift1+2 major 170/500=34% 済・ldrift1 面逐頁監査）、relocate v2（ロスター型ズレ主体名化は tongkei レーン改名後）。"
+ },
+ "noq_supply_20261212T2010": {
+  "date": "2026-12-12T20:10",
+  "exec": "publish_newwiki_subjects 実走: subjects 7540p 供給（run 20261212T1600_ead8・face 和集合 10,576p・新規 661）、root 旧 4 面 -> content/old/ 完移動（entities5744/works9127/AE3534/topics429）。全面掃除不採用データ判定: new run は face_only 3037p を含まない（置換で RAG 引用頁が消える）ため和集合供給。",
+  "gates": "linkfix pass1 remap50/textify23（tally bare23 のみ・face_missing/crossface/rel 0）-> pass2 0/0 収束、scan UNRESOLVED_MEASURE unresolved=0、check_yuragi_frontmatter 33,067 文件 PASS。site commit/push 実行中（site_add_v89c）。",
+  "content": "content .md 51,240->33,067（二重面 18,834 除去・contentIndex 水増し解消）"
  }
 }
