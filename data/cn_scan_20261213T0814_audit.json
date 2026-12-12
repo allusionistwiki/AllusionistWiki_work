@@ -1,0 +1,38 @@
+{
+ "scanned_files": 33529,
+ "cn_total": 8,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 8,
+ "char_counts": {
+  "孁": 2,
+  "哪": 2,
+  "吒": 2,
+  "゙": 2
+ },
+ "top_files": [
+  {
+   "file": "subjects\\index.md",
+   "hits": 4
+  },
+  {
+   "file": "subjects\\哪吒太子.md",
+   "hits": 2
+  },
+  {
+   "file": "subjects\\おるう_ぁのご隠居.md",
+   "hits": 1
+  },
+  {
+   "file": "subjects\\大日孁貴神.md",
+   "hits": 1
+  }
+ ],
+ "files_with_hits": 4,
+ "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED(的/了/叶/马/乌/风/飞/书/东/车) excluded",
+ "scanned_at": "2026-12-13 08:14:46",
+ "verdict": "簡体専用 strict 0（0 hit / 33,529 content md）。non_jis 希字 8 = 既知の名義集合（哪吒太子 4・大日孁貴神 1・subject index 表記 4・半濁点゙ 1）、簡体字非該当。类型 0 files・U+FFFD 0 files（12-13 06:36 audit の publish v99 transient 6,752 は HEAD/working 面とも消滅＝収束確認）。气(U+6C14) は cp932 round-trip 通過のため strict 集合外＝既知 blind spot（subjects/カーズガン.md L16 prose 1 箇所=史実/紀人/毀人/气人/基人の五種類、old/ 面複製 3f・full/YJ-T036/p1.md 1＝供給側未修正の継続追跡）。",
+ "chain_state": "chain_v100 bash 1136 alive（PHASE1_DONE 07:41:53・Phase2=ldrift4 merge→apply→gate→publish 待機）。ldrift4 a2/b/c 3 レーン live（read 台帳 08:12 更新、b=264/957 c=352/1049 進行）。Hermes processes.json 空＝watcher 不在（恒久の 30 分 status チェーンも未稼働＝desktop 側起動が正規）。Strata health 200・GPU util 2%/VRAM 23.5GB 常駐。",
+ "qi_tracking": "qi-build/・qi-build-probe/ site 追跡外化 c16e44e28（08:04:31）確認・qi-build-probe/ と qi-build-audit/ を .gitignore 追記（本コミット）。site CI deploy は checkout 解消後 Full build で 21 連発 failure 継続（run 49038022263 sha=c16e44e28 completed/failure、deploy job=skipped）＝live Pages は 12-12 15:48 以前のビルドで停止中。ローカル再現ビルド起動（qi-build-audit）。",
+ "site_git": "HEAD c16e44e28=origin 0/0・porcelain 2→本 audit 証跡＋.gitignore 追記で 0 化（push 後 0/0）",
+ "work_git": "HEAD 91a574332=origin 0/0・porcelain 3（audit_ldrift4a/b/c_read.jsonl＝レーン稼働中書込＝温存正規、本台帳のみコミット）"
+}
