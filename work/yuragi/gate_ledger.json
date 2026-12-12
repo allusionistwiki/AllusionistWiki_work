@@ -1,465 +1,488 @@
 {
-  "plan": "world-axis autonomous gate loop -> 99%",
-  "start": "2026-12-06",
-  "deadline": "2026-12-11",
-  "verdicts": 3221,
-  "current": "v26 監査完（500 件）。live 75 裁定適用＋規則 L 恒久（メタ・コミュニティ世界 drift の作中固有名 override）→ GATE_CLEAN 18781/3231/min2max20/seq0。v90 公開チェーン稼働中（2026-12-11）。",
-  "rounds": [
-    {
-      "id": "v3.5",
-      "seed": 20270123,
-      "major": 97.8,
-      "verdicts_after": 2058,
-      "pub": "v50"
-    },
-    {
-      "id": "v3.6",
-      "seed": 20270125,
-      "major": 98.0,
-      "verdicts_after": 2065,
-      "pub": "v51"
-    },
-    {
-      "id": "v3.7",
-      "seed": 20270127,
-      "major": 97.6,
-      "verdicts_after": 2070,
-      "pub": "v52"
-    },
-    {
-      "id": "v3.8",
-      "seed": 20270129,
-      "major": 98.2,
-      "verdicts_after": 2073,
-      "pub": "v53-pending"
-    },
-    {
-      "id": "v3.9",
-      "seed": 20270131,
-      "major": 99.0,
-      "frames": {
-        "kyutos": 98.0,
-        "meta": 99.3,
-        "cross": 100.0,
-        "modern": 100.0,
-        "language": 100.0
-      },
-      "verdicts_after": 2075,
-      "pub": "v54",
-      "sheet": "audit_world_v39.md"
-    },
-    {
-      "id": "v69-structure",
-      "date": "2026-12-09",
-      "type": "leaf-cluster-structure",
-      "desc": "同系N連番排除：cluster_yuragi_system_leaves 95units/14138p -> apply_leaf_clusters rename 10829/absorb 3092/split 1475/manual(人監査)305 -> 葉3821 min2 max20 GATE_CLEAN、葉ゲート2..20収束、連番・雑多系名消滅",
-      "leaf_gate": "CLEAN(2..20)",
-      "pub": "v69 (site 6e3c4e467 / work 902f3c07a pushed)"
-    },
-    {
-      "id": "v6-audit",
-      "date": "2026-12-09",
-      "type": "content-audit",
-      "desc": "v500件全件実読完了（seed 20271213）: major 123/500=25% 閾値超過。原因分類: A=leaf名連番残存46葉/529p(71姉妹・01-03/同系90-101/TCG要素・01/きゆら・ティアテラ連番, v69目標未達の実測) B=主体系group異world階層配置(きゆらgroup@キュトス/ネコノクニ/DEDAIA/建築魔術/ワールドマスター/ジパトゥ/往道敬竜 = verdict世界階層追従則なし) C=主体解決未徹底(詩・物語=メタ創作→メタworld, 種別contents主体) D=group内容不一致 E=4段パス F=ref変異形(YJ-43:1/YJ-xxx リテラル=台帳側)",
-      "major_rate": "25% (123/500)",
-      "verdict": "major>=1% -> 規則改修レーン起動: A=LLM主体系細分rename(46葉) B=verdict世界階層決定論移動 C=type主体マップ D=実読verdict登録 F=ref正規化。連番46葉は機械列挙済み"
-    },
-    {
-      "id": "v70-structure",
-      "date": "2026-12-09",
-      "type": "leaf-cluster-structure",
-      "desc": "v6監査原因A（連番葉残存46葉/529p）の完全収束: gen_seq_rename LLM主体系rename 46 -> 同系N消滅、残存13葉は同名既存グループが20件満杯でrename空振りだったため split_series_pools_v70 で同名グループごとプール化し LLM 実読分割+語幹決定論クラスタ（遺された紀憶後篇/ロズロォの懺悔後篇/魔法少女きゆら後篇/アルセス後篇/二つの遺作 合流 等）、fold_single_leaves で単件葉 7 解消、reunify_series_pages で語幹一致の散在 143 ページを主体系へ集約、fix_verdict_layers で主体グループ 4 件の世界階層是正。葉 3819・min2 max20・連番 0・18,781ページ不変 GATE_CLEAN",
-      "leaf_gate": "CLEAN(2..20) seq_left=0",
-      "ref_lane": "Lane Z ref 変異正規化（anchored=17180 entity_refs_fixed=1702）・md_linkfix 5・frontmatter 全量 PASS(22490)",
-      "pub": "v70 (publish -> linkfix x2 -> frontmatter PASS -> local quartz build -> site+work push)"
-    },
-    {
-      "id": "v71-audit",
-      "date": "2026-12-09",
-      "type": "system-axis-audit-apply",
-      "desc": "v7 監査シート 500 件全件実読（delegate 5 レーン）。major 180 件を register_v7_verdicts.py で system_verdicts へ登録（type 主体解決・世界 frontmatter 準則・G2 主要篇準則・メタ創作=メタ世界）。全面再生成（classify merge）は 835 連番葉/78% を再生産したため增量経路に切替え: v70 収束済み map へ apply_v7_verdicts.py で 179 件適用、normalize_leaf_depth.py で 4 段パス 297・2 段 6 を 3 段へ正規化、fold_single 反復で単件葉解消。GATE_CLEAN（18,781p/3,973 葉 2..20/連番 0）→ publish→linkfix 0/0→frontmatter PASS→ローカル quartz build exit 0（22,490 頁）。site dabc53169 push 済み",
-      "gate": "GATE_CLEAN pages=18781 leaves=3973 min=2 max=20 seq=0",
-      "site_commit": "dabc53169"
-    },
-    {
-      "id": "v72-audit",
-      "date": "2026-12-09",
-      "type": "system-axis-audit-apply",
-      "desc": "v10 監査シート 400 件（500 目標・4 レーン）全件実読の登録: major 136（meta 世界是正 70・連番葉主体系名 56・type 4・world 1）。増分適用（YJ_REG_VER=v10 apply_v7_verdicts）132 件、normalize+fold 反復で GATE_CLEAN（18,781p/3,959 葉 2..20/連番 0）→ publish→linkfix 54/2→frontmatter PASS→ローカル quartz build exit 0（22,490 頁）。site 95d8d7311 push 済み。次ラウンド v12（seed 20280125）シート 500 件生成済み",
-      "gate": "GATE_CLEAN pages=18781 leaves=3959 min=2 max=20 seq=0",
-      "site_commit": "95d8d7311"
-    },
-    {
-      "id": "v74-structure",
-      "date": "2026-12-09",
-      "desc": "v12 監査 500 件全件実読（major 214=42.8%: type 54/world 52/leafsubject 66/seq 23/meta 11/layer 8）、register_v12 全件登録（v12_verdict_reg 214）・増分適用 135・GATE_CLEAN。主要構造レーンとして gen 層（gen_seq_rename GEN 対象拡張: 雑多バケット葉名 断片/定義/体系/集団/用語集/関連/その他/群 193 葉 1,133p → LLM 主体名 172 件 RENAMEd、残 SKIP）を実行、収束後 GATE_CLEAN 18781p/4151 葉 2..20 連番0、publish exit 0、linkfix pass1 remapped=54 / pass2 remapped=2 / pass3 0 収束、frontmatter gate PASS、ローカル quartz build exit 0（Emitted 22705 files）、site c8f4a9381 push 済み。監査基準は v10/v12 レーン準拠（world frontmatter 最優先・G2 主要篇世界・type 主体解決・連番/雑多=_major）。次ラウンド: v13 監査は v74 収束済み map へ新 seed で 500 件生成。"
-    },
-    {
-      "id": "v75-audit",
-      "date": "2026-12-09",
-      "desc": "v13 監査 500 件全件実読（5レーン: major 214=42.8%→登録 316 件=minor 含 fix 全件、cause 内訳 leafsubject 119/world 89/type 28/seq 12/layer 12/meta 8）。register_v12（YJ_REG_VER=v13 兼用化・dict fix join 正規化）・増分適用 312・fold/normalize 反復 GATE_CLEAN 18781p/4448 葉 2..20 連番0。publish exit 0、linkfix pass1 54→pass2 2→pass3 0、frontmatter 22,491 PASS、ローカル quartz build exit 0。site b1b406cbc push。傾向: 厳格化レーン（葉主題⇄内容一致・type 主体解決）で major 率 42.8%。残構造課題: works 面（v67 一括写像）の type→L1 主体解決・世界逆流出・主題無関係葉配置。次: v14 で v75 map 実測 + works 面の生成側規則（type 主体解決・G2 世界投票）決定論レーン。"
-    },
-    {
-      "id": "v76-audit",
-      "date": "2026-12-09",
-      "type": "system-axis-audit-apply",
-      "desc": "v14 監査 500 件全件実読（delegate 5 レーン）。major 207/500=41.4%（leafsubject 92・world 61・type 15・seq/meta 少数）・minor 32・ok 261。register_v12（YJ_REG_VER=v14）で 190 件登録（skip 17=葉長>12字・連番裁定衝突→v14_verdict_review.jsonl）。apply_v7_verdicts 増分 190 件、normalize_leaf_depth/fold_single 反復で GATE_CLEAN（18,781p / 4,384 葉 2..20 / 連番 0、2 周冪等）。publish チェーン v76 起動中（publish→linkfix x2→frontmatter→local build→push）。傾向: major 率 41.4% は v12/v13（42.8%）と同等＝厳格レーン安定。残課題: review-queue 17 件（長題名葉の主体系命名）と works 面 type 主体解決の生成側規則。",
-      "major_rate": "41.4% (207/500)",
-      "gate": "GATE_CLEAN pages=18781 leaves=4384 min=2 max=20 seq=0",
-      "pub": "v76 chain running"
-    },
-    {
-      "id": "v77-review",
-      "date": "2026-12-09",
-      "type": "review-queue-adjudication",
-      "desc": "v14 review-queue 17件全件実読裁定。主体系葉へ移動7件（アビス・ゼロ/林江軍将/大寺院・院/PTA聖遺物/閾下・隔絶世界/事象・現象/武神・騎士神）、現位置正当keep10件（アリバイブレイカー=特殊能力・エイスロネ=職人と部族・MLK=歴史上の人物・夜明=歌曲歌詞スレ・高麗牛蒡=食卓界・両冥刀=七天八刀・国母閣下=ヴォア系譜・羽人=アヴロノ・地域別神話=神話設定・魔導書=魔導書と文献）。判定基準=world frontmatter最優先（閾下frontmatter world=メタ→メタL2）・type主体解決・現位置が主体群と一致するならmajor裁定を棄却。apply v14増分7移動→normalize/fold 8件収束→GATE_CLEAN 18781p/4383葉 2..20 連番0",
-      "gate": "GATE_CLEAN pages=18781 leaves=4383 min=2 max=20 seq=0",
-      "pub": "v77 chain DONE 18:28 (publish0/linkfix 54->2/frontmatter PASS/local build Emitted 22705) site b293feca7 pushed・CI success・live 7p 200 検証済",
-      "fold_note": "new leaf 7件は fold で既存主体系群へ吸収着地（ギニッシャルド/悪魔地獄/時空設定/南東の脅威/架空大陸・惑星/リーグス神話/水晶人のプリズム論）。九頭竜院=架空大陸・惑星は leafsubject 候補として v15 監査サンプルで再裁定対象"
-    },
-    {
-      "id": "v78-audit",
-      "date": "2026-12-09",
-      "type": "system-axis-audit-apply",
-      "desc": "v15 監査 500件全件実読（delegate 5 レーン・id 空間は lane2/4 が global・lane1/3/5 が local のため +200/+400 で正規化し 1..500 収束検証済）。major 125/500=25.0%（leafsubject 63・type 38・world 25・seq 8・meta 1）→ register_v12 122 登録（skip 3=v15_verdict_review.jsonl: L3 12字超 2・1字 1）。apply 増分 122、fold 84 件吸収、GATE_CLEAN 18781p/4358 葉 2..20 連番0。major 率 25% は v13/v14（42%）より低 = レーン1（14%）・レーン5（23%）が寛容側に振れた可能性、次ラウンドで基準照合。publish chain v78 起動。 review-queue 3件即裁定（同 turn）: 350/397→人物/キュトス世界/128人の魔法使い（13字葉ミアスカと128人の魔法使い を 8字へ短縮し計5件統合）、475=動物設定 現位置正当 keep（major 棄却）。apply 増分2件・GATE_CLEAN 維持 4358 葉。",
-      "major_rate": "25.0% (125/500)",
-      "gate": "GATE_CLEAN pages=18781 leaves=4358 min=2 max=20 seq=0",
-      "pub": "v78 chain running (proc_d5a4cb1505bb)"
-    },
-    {
-      "id": "v69-leaf-clusters",
-      "date": "2026-12-09",
-      "type": "system-axis-leaf-naming",
-      "desc": "cluster_leaves 全 95 unit 完走（b*.json 634・ anon 14138）。apply_leaf_clusters: rename 0 / absorb 0 / split 0 / manual 20 適用、葉ゲート GATE_CLEAN 4358 葉 2..20（min2 max20・連番0）。v68 pub chain（01:56 QBUILD ok）は SITE_COMMIT_EXIT 128 で site 面未コミット残留 → v78 pub chain（19:42）publish rc=1（PermissionError WinError 32 中間状態）→ 恒久則に従い chain_v69 で publish 全面再走 → linkfix x2 → frontmatter gate → qbuild → site/work commit/push（'L1: v69 — 同系N連番排除 主体系クラスタ適用'）。"
-    },
-    {
-      "id": "v16-audit",
-      "date": "2026-12-09",
-      "type": "system-axis-audit-apply",
-      "desc": "v16 監査 500件全件実読（delegate 5 レーン・sheet seed 20280314）。major 156/500=31.2%（seq 69・leafsubject 34・world 28・type 13・meta 12）、minor 68、ok 276。major 全件へ修復レーン A/B（delegate 2・78件ずつ）で fix 156 生成 → register_v12（YJ_REG_VER=v16）156 登録 skip 0 → apply_v7 増分 156 → normalize_leaf_depth + fold_single_leaves 159 吸収 → GATE_CLEAN 18781p/4333 葉 2..20 連番0 単件0。prev: v69 公開チェーン完（apply_leaf_clusters manual 20 反映・同系N 完全排除公開 06:18 初回→20:51 全面再走）。"
-    },
-    {
-      "id": "v17-audit",
-      "date": "2026-12-09",
-      "type": "system-axis-audit-apply",
-      "desc": "v17 監査 500件全件実読（delegate 5 レーン・sheet seed 20280316）。major 144/500=28.8%（type 65・leafsubject 45・world 28・meta 4・seq 2）、minor 124、ok 232。レーンは register 形式（audit_v17_read_N.json に id/verdict/cause/fix/reason 直書き）で出力→register_v12（YJ_REG_VER=v17）144 登録 skip 0 → apply_v7 増分 144 → normalize_leaf_depth（4段0・2段0）+ fold_single_leaves 155 吸収 → GATE_CLEAN 18781p/4307 葉 2..20 連番0。連番葉残存 0 確認（v16 seq 69→0 収束）。major 主因は type 主体解決（works 面）へ集中。publish chain v71 起動。",
-      "major_rate": "28.8% (144/500)",
-      "gate": "GATE_CLEAN pages=18781 leaves=4307 min=2 max=20 seq=0",
-      "pub": "v71 chain running"
-    },
-    {
-      "id": "v72-structure",
-      "date": "2026-12-10",
-      "type": "content-audit",
-      "desc": "v18 監査 500件全件実読（seed 20280402・delegate 5 レーン）: major 169/500=33.8%（leafsubject 82/world 53/type 24/meta 10）。register(YJ_REG_VER=v18) 167 登録/skip 2（page not in map 正当）。apply+normalize_leaf_depth+fold 164→GATE_CLEAN 4277葉 2..20 連番0 18,781p 不変。恒久教訓: 監査レーンの fix 書式は moved-> 無し（L1/L2/L3 素形）で必須 — register の L1 検証は moved-> 付きを L1 名として全件弾く（v18 初回 registered 0 の真犯人）。major 主因は雑多ラベル葉・上位語葉（leafsubject 82）→ 葉名主体系化レーンが next 構造課題。",
-      "leaf_gate": "CLEAN(2..20) seq_left=0",
-      "pub": "v72 (chain_v72 起動)"
-    },
-    {
-      "id": "v19-audit",
-      "date": "2026-12-10",
-      "type": "system-axis-audit-apply",
-      "desc": "v19 監査 500件全件実読（delegate 5 レーン・sheet seed 20280404・cron レーン直列 2+2+1）。major 165/500=33.0%（leafsubject 78・world 56・type 27・meta 3・seq 1）、minor 33、ok 302。レーン id 空間は lane2-5 global 出力→-（lane-1)*100 正規化（v15 同型、台帳は local 1..100 契約）。register_v12（YJ_REG_VER=v19）163 登録/skip 2（077 allusion 面 page not in map 正当×2）。skip 修复 2 件（lane2-072 L1 台本・脚本→メタ・創作活動、lane4-096 L3 ヒルカ・セルラ・ティ・リス 12字超→チャカ大陸の民）。apply_v7 増分 87 → normalize_leaf_depth + fold_single_leaves 89 吸収 → GATE_CLEAN 18781p/4261葉 2..20 連番0。leafsubject 78 継続 = 葉名主体系化（GEN 対象拡張）レーンが next 構造課題（v18 と同一傾向、world 56 は frontmatter 準則生成側確認）。",
-      "major_rate": "33.0% (165/500)",
-      "gate": "GATE_CLEAN pages=18781 leaves=4261 min=2 max=20 seq=0",
-      "pub": "v73 chain (起動)"
-    },
-    {
-      "id": "v20-audit",
-      "date": "2026-12-10",
-      "type": "system-axis-audit-apply",
-      "desc": "v20 監査 500件全件実読（delegate 5 レーン 2+2+1 直列・sheet seed 20280406）。major 139/500=27.8%（world 56・meta 31・leafsubject 24・type 14・subject 14）、minor 47、ok 314 — v19 33.0%・v18 33.8% から継続低下。恒久教訓: 監査レーン・register の id 契約はグローバル（sheet ヘッダ 001-500・idmap グローバル）。ローカル 1..100 に正規化して投入すると lane2-5 の page↔fix が lane1 ページへ系統ドリフト（v19 は register 163 行→reg 87 ページへ衝突圧縮、major 主因の一部はこの漂移と推定）。v20 はレーン出力をグローバル id のまま整備し register 139/0 skips・139 ページ 1:1。L3 ゲート却下 7 件（12字超・記号混在）は準拠葉名へ修复後全件登録。apply_v7 moved139 + normalize fold149 + fold_single 3 → 葉 4233 min2 max20 seq0（ローカル・chain publish merge で再確認）。",
-      "major_rate": "27.8% (139/500)",
-      "gate": "GATE_CLEAN local pages=18781 leaves=4233 min=2 max=20 seq=0 (chain_v74 publish 再確認)",
-      "pub": "v74 chain (起動)"
-    },
-    {
-      "id": "v21-audit",
-      "date": "2026-12-10",
-      "type": "system-axis-audit-apply",
-      "desc": "v21 監査 500件全件実読（delegate 5 レーン 2+2+1 直列・sheet seed 20280408・id グローバル契約）。major 162/500=32.4%（leafsubject 77・world 57・type 19・meta 7・subject 2）、minor 69（leafsubject 56 他）、ok 269 — v20 27.8% から微増（leafsubject 77 が主体群、world 57 継続）。register_v12（YJ_REG_VER=v21）156 登録/skip 6（L3 12字超・記号混在）→ 主体系葉名（メクセト血統/世界の視点/クラゲ戦争史/高位存在と権能/遺骨帰還隊/ケイオス層）へ修复後全件登録。apply_v7 増分 156 + normalize_leaf_depth 158 fold + fold_single 3 → 葉 4216 min2 max20 seq0。",
-      "major_rate": "32.4% (162/500)",
-      "gate": "GATE_CLEAN local pages=18781 leaves=4216 min=2 max=20 seq=0 depths=3 (機械検証)",
-      "pub": "v75 chain DONE（site 711065d6c / work a38b7966a push・CI run 491 success・live served /system/ 同系N 0・主体系葉見出し メクセト系譜6/ケイオス層3 反映確認）"
-    },
-    {
-      "id": "v22-audit",
-      "date": "2026-12-10",
-      "type": "system-axis-audit-apply",
-      "desc": "v22 監査 500件全件実読（sheet seed 20280410、5 レーン逐次実読）。major 216/500=43.2%（leafsubject 127・world 52・type 29・meta 8）— v21 32.4% から上昇、内訳は掲載場/作者名葉の leafsubject が最大群。register_v12(YJ_REG_VER=v22) 216/216 登録 0skip（先行 dry-check で葉長/L1 4件を read 側で是正）。apply_v7 増分 216 moved + normalize_leaf_depth 224 fold + fold_single 6 → GATE_CLEAN。",
-      "major_rate": "43.2% (216/500)",
-      "verdicts_after": 2245,
-      "gate": "GATE_CLEAN local pages=18781 leaves=4185 min=2 max=20 seq=0 depths=3 (機械検証)",
-      "pub": "v78 chain DONE 08:11（site ea532c42e / work 148642e8d push・qbuild 0・linkfix 2pass 収束 54+2/0・frontmatter 0）"
-    },
-    {
-      "id": "v23",
-      "seed": 20280411,
-      "sample": 500,
-      "major": 148,
-      "major_pct": 30.2,
-      "breakdown": {
-        "leafsubject": 135,
-        "world": 10,
-        "type": 3
-      },
-      "applied": "chain_v79 (v23 verdicts applied, 148/149 registered, 093 AE-side out of system scope)",
-      "date": "2026-12-10"
-    },
-    {
-      "ts": "2026-12-10",
-      "gate": "v6-audit",
-      "result": "major 224/500=44.8% cause L172/W41/M6/P3/S2 -> v6_majors.json lane gen->register->apply->gate"
-    },
-    {
-      "id": "v6-verdicts",
-      "date": "2026-12-10",
-      "type": "audit-verdict-registration",
-      "desc": "v6 監査 500件 major 224: register_v12 機械検証 224/224（skipped 6 は機械裁定で解消）、apply_v7 増分 180→apply_leaf_clusters 単件吸収→葉ゲート 2..20",
-      "verdicts_after": 2821,
-      "leaf_gate": "4221 leaves min2 max20 seq0 (pages 18781)",
-      "pub": "v69 (Deploy run 48468174239 success, live 概念・思想__00 new leaf verified)"
-    },
-    {
-      "id": "v24-verdicts",
-      "date": "2026-12-10",
-      "type": "audit-verdict-registration",
-      "desc": "v24 監査 500件全件実読（seed 20271215）major 114/500=22.8% cause world60/leafsubject20/meta15/type10/layer7/ae2 -> register_v12 機械検証 114/114 -> apply_v7 増分 -> apply_leaf_clusters（同系 0・manual_split 2 葉細分含む）-> 葉ゲート 2..20",
-      "verdicts_after": 2914,
-      "leaf_gate": "4262 leaves min2 max20 seq0 (pages 18781) GATE_CLEAN"
-    },
-    {
-      "id": "v25-verdicts",
-      "date": "2026-12-10",
-      "type": "audit-verdict-registration",
-      "desc": "v25 監査 500件全件実読 major 89/500=17.8% cause world/meta 主因（drift）+type/leafsubject -> classify dict形裁定不受理クラッシュ修復（now 採用）+ 規則 G3 追加（単一引用ページ篇世界 majority 一致）-> GATE_CLEAN 18781p 2309 leaves min2 max20 VERD 2963",
-      "verdicts_after": 2978,
-      "leaf_gate": "GATE_CLEAN (2..20)",
-      "pub": "v81 published (CI 48503211344 success, live verified deploy-SHA match 2026-12-10)"
-    },
-    {
-      "id": "v26-sheet",
-      "date": "2026-12-10",
-      "type": "audit-sheet-generated",
-      "desc": "v26 監査シート 500件 決定論生成（seed 20271217 連続・pools 4747/4379/5743/3513/399）、500件全件実読待ち",
-      "pub": null
-    },
-    {
-      "id": "v26-read-lane1+seq-relane",
-      "date": "2026-12-10",
-      "type": "audit-read + structural-repair-launch",
-      "desc": "v26 read lane1 完（100件実読: major 74 = leafsubject64/world4/type4/meta2）。構造原因確定: 16:35 map 再建で classify merge が 同系%02d を再生成（seq_rename.json 台帳を merge が消費しない）→ seq_left=817/14538p 再増殖、v26 sheet が捕捉。恒久課題: merge 側の seq_rename 台帳消費（次レーンで実装）。",
-      "lane": "chain_v82 起動（gen_seq_rename 全SEQ + leaf gate 2..20 seq0 + publish + linkfix×2 + fm gate + qbuild + 両repo push）detached persist。read lanes 2-5 は sheet 静的ファイルで並行続行（次 tick）。",
-      "verdicts_after": 2978
-    },
-    {
-      "id": "v26-read-lane2",
-      "date": "2026-12-10",
-      "type": "audit-read",
-      "desc": "v26 read lane2 完（101-200 全件実読: major 10/100=10% = world8/meta1/type1、leafsubject は gen_seq_rename v26 全件処理対象のため重複登録せず）。world 主因: キュトス作中設定が Meta・コミュニティ/現代系へ drift（エリクシール・高精度敵味方識別爆撃・造淵士組合）、言語魔術世界語（アヴロノ）の world 不一致（150⇄188）、外典批評→現代系混入。",
-      "verdicts_after": null
-    },
-    {
-      "id": "v6-new",
-      "seed": 20271213,
-      "major": 36.4,
-      "verdicts_after": 3036,
-      "pub": "v87(queued)"
-    },
-    {
-      "id": "v6-new-pub",
-      "date": "2026-12-11",
-      "type": "publish",
-      "desc": "v6-new 監査 500件(major182/36.4%)→register182→apply86→apply_leaf 収束→chain_v88 公開（site 4f9dfbcd5/work 61dc21ba・CI success）→ live PASS。同系葉 0・雑多 0・2..20。"
-    },
-    {
-      "id": "v89-structure",
-      "date": "2026-12-11",
-      "type": "leaf-rename-recovery",
-      "desc": "GEN 再試行キュー（41 SKIP）+ 世界観設定/設定資料/解説/総覧系バケット名の回収レーン: gen_seq_rename 緩和モード YJ_SEQ_RELAX（同名=既存主体系への吸収を許容・collision20 ゲート維持）実装、targets 90 葉/約1000p → 79 rename・11 SKIP 残り。check_leaf_gate GATE_CLEAN 18781p/3099 葉/min2/max20/seq0 → publish exit 0（embed_rag 併走は無災）→ linkfix pass1 0/pass2 0 → frontmatter 全量 PASS → ローカル qbuild exit 0。site 7447241c7 + work 8c7f552e1 push 済（remote 載入確認済）。",
-      "gate": "GATE_CLEAN pages=18781 leaves=3099 min=2 max=20 seq=0",
-      "site_commit": "7447241c7",
-      "work_commit": "8c7f552e1"
-    },
-    {
-      "id": "v89-ci-live",
-      "date": "2026-12-11",
-      "type": "ci + live verification",
-      "desc": "CI Deploy run 523(7447241c7)/524(490d45363) completed success。live 検証 PASS: 旧同系連番ファイル名 0・新主体系名ページ 306 実在・サンプル 12 件 GET 200。chain_v68/cluster_leaves 完走確認（V68_DONE・95/95）、apply_leaf 系譜は v89 まで適用済。"
-    },
-    {
-      "id": "v7new-sheet",
-      "date": "2026-12-11",
-      "type": "audit-sheet-generated",
-      "desc": "v7-new 監査シート 500 件決定論生成（seed 20271218・設定200/物語100/entities100/allusion50/topics50）、全件実読レーン開始",
-      "pub": null
-    },
-    {
-      "id": "v7new-read-lane1",
-      "date": "2026-12-11",
-      "type": "audit-read + verdict-register",
-      "desc": "v7new lane1 完（1-100 全件実読: major 12/100=12% = world6/leafsubject6、minor 境界 8）。world 主因: キュトス作中設定の Meta drift（触手なる姉妹・冬の魔女火焔竜）、現代系 drift（委員会）、言語魔術世界 drift（塩恐竜・猫殺しの剣）、主要篇 G2 準則（伝説の最強呪文 YJ-M2706511）。leafsubject 主因: 単件吸収先の主体無関係（シャイコース/Pony/トントロポロロン/霊団内宇宙意識/グリム）、女神キュトスの axis 不一致（人物/姉妹後期名簿）。register_v12 ゲート 12 registered 0 skipped。",
-      "verdicts_after": 3043
-    },
-    {
-      "id": "v7new-full",
-      "type": "audit-5lanes + register + apply + gate",
-      "desc": "v7-new 500 件全件実読（lanes1-5）。major 187（world 54/leafsubject 133 系内訳）register 187/187 skip 0。apply 187 moved 0 held。GATE_CLEAN pages=18781 leaves=3244 min=2 max=20 seq=0 depths={3:3244}。major 原因集計: world drift（作中→Meta/現代系混在）が主、総称葉主体化、深度4正規化。",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v26-full",
-      "type": "audit-5lanes + stale-filter + register + apply + rule-L + gate",
-      "date": "2026-12-11",
-      "desc": "v26 監査 500 件完読（lanes1-3 済 300 + 本ラウンド lanes4-5  delegated 全件実読 200）。生 major 256/500=51.2%。台帳照合で leafsubject 179 件は v85/v89 連番・バケット除去で既修復（シートが v85 生成前に古く、現 map 同系0/バケット0）→ 非登録。live major 75（world 52/type 15/meta 10、leaf 名は現行維持=v7 規則）register 75/75 skip0（Code：Hi-chan. 機械正規化 1）。apply_v7 増分 75 moved 0 held。規則 L 追加（title が Lane M 作中实体台帳 term と完全一致するメタ・コミュニティ flow → 台帳世界準拠、VERDED 優先・正典語彙 5728 走査）で同型残存 23 件を決定論収束。normal+fold 反復 → GATE_CLEAN pages=18781 leaves=3231 min2 max20 seq0。publish→linkfix×2→fm→qbuild→embed(RAG 増分)→両repo push チェーン起動。",
-      "verdicts_after": 3221,
-      "pub": "v90-pending"
-    }
-  ],
-  "_same": 0,
-  "status": "system axis: v6-new 監査 500件全件実読(major182/36.4%)・register182/0skip・apply86・GATE_CLEAN 3107葉 2..20・chain_v88 公開完走 + live 検証 PASS（新主体系名 3 マーカー・同系 0）2026-12-11T05:15。雑多・連番公開面 0、SEQ 完全除去からの初 v6 標本。",
-  "fine_gate": {
-    "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
-    "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
-    "commits": {
-      "yuragiwiki": "d70f9f960",
-      "work": "9e91ab95a"
-    },
-    "leaf_gate": {
-      "pages": 18781,
-      "leaves": 12893,
-      "over20": 0,
-      "max": 20
-    },
-    "next": null
+ "plan": "world-axis autonomous gate loop -> 99%",
+ "start": "2026-12-06",
+ "deadline": "2026-12-11",
+ "verdicts": 3221,
+ "current": "v26 監査完（500 件）。live 75 裁定適用＋規則 L 恒久（メタ・コミュニティ世界 drift の作中固有名 override）→ GATE_CLEAN 18781/3231/min2max20/seq0。v90 公開チェーン稼働中（2026-12-11）。",
+ "rounds": [
+  {
+   "id": "v3.5",
+   "seed": 20270123,
+   "major": 97.8,
+   "verdicts_after": 2058,
+   "pub": "v50"
   },
-  "system_gate": {
-    "status": "v63 published (LLM 全件実読反映) — 500件品質ゲート残",
-    "ver": "v17",
-    "seed": 20261223,
-    "judged_total": 500,
-    "major_count": 50,
-    "clean_rate": "90.0%",
-    "classes": "言語魔術世界 over-absorption→キュトス 12 (004/006/077/087/121/182/246/281/283/435/468 他), 実況・ゲームログ/作者空間→メタ 7 (037/097/134/363/384/478/481枠), 学校・学園フレーム→メタ 3 (190/196/409), きゆら系列境界→現代系 7 (086/095/169/355/372/436/…=5+2), 横断普遍 over-absorption→是正 3 (084/187/386), ドメイン表記(クラスG) 16 (034/043/046/239/260/262/348/357/377/380/397/458/463/469/470/479), AE面实世界性欠如 2 (287/369), 劇中ゲーム(クラスI) 2 (264/441)",
-    "verdicts_applied": "system_verdicts.json 72 entries (v15 新生成・全 key を system_map と 0-missing 照合済)",
-    "ver_next": "v17 (chain_v68 完走後再生成)",
-    "merge_gate_clean": {
-      "date": "2026-12-08",
-      "pages": 18781,
-      "leaves": 2387,
-      "min": 2,
-      "max": 20,
-      "llm_applied": 22037,
-      "verdicts_applied": 390
-    },
-    "prev_v15": "major 72/500 (85.6%)",
-    "v63": {
-      "date": "2026-12-08T19:28",
-      "llm_full_read": "complete: entities 5744 / works 12377 / allusion 3540 / topics 429 (再読含む台帳行)",
-      "merge": "system_verdicts > system_llm > deterministic",
-      "gate": "leaves 2932 min 2 max 20 — GATE_CLEAN",
-      "publish": "PUBV63_OK",
-      "commits": {
-        "yuragi": "587153325",
-        "work": "166a1623d"
-      },
-      "next": "system 500件 全件実読品質ゲート (major>=99%) 反復",
-      "note": "v63 は classify_yuragi_system.py 直出し（規則A/B/C merge 未経由）"
-    },
-    "v17_round": {
-      "date": "2026-12-08T21:03",
-      "status": "LLM 4層完遂確認（entities 5744/works 12377/allusion 3540/topics 429 目標超過）。work 台帳コミット 064a9f9ca push 済。稼働中 publish (pid 27396) の完了検知→v17 監査シート生成チェーン起動（scripts/chain_gate_v17.ps1・seed 20261225・5×100 分割）",
-      "next": "シート生成後 500件全件実読（100件×5 読了）→ 裁定適用 → マージ GATE_CLEAN → publish → 収束まで反復（major>=99%）"
-    },
-    "audit_v2": {
-      "date": "2026-12-08T23:30",
-      "sheet": "system_index/audit_sheet_v2_*.md (seed 20271209)",
-      "result": "major 46/500 = 90.8% gate 未達",
-      "cause_classes": {
-        "A_world_drift": "作中創作(設定資料/物語/韻文)が篇メタ票でmeta/現代系 27件",
-        "B_AE_prefix": "AE面 実世界参照接頭欠落 9件",
-        "C_type_rule": "works type→物語・文学 未反映 7件(v63 が merge 規則未経由で publish)"
-      },
-      "repair": "v65: merge 規則C world-conform 追加 + merge 経由 publish"
-    },
-    "audit_v3": {
-      "date": "2026-12-09T01:30",
-      "sheet": "system_index/audit_sheet_v3_*.md seed 20271210（v65b面）",
-      "result": "major 31/500 = 93.6%（全件実読完）",
-      "cause_classes": {
-        "主体解決 series 引きずり（人物/神格→物語・文学等）": "15件: 14,93,106,114,117,122,137,151,157,201,218,219,220,286,320,321,351,400,464",
-        "world 篇世界未参照（きゆら=現代系・T162=言語魔術）": "5件: 319,331,481,500,469",
-        "AE 面 type 接頭未変換": "2件: 334,427",
-        "works/topics 実世界参照接頭": "3件: 257,295,431",
-        "その他": "42"
-      },
-      "repair": "v66: verdicts 31件登録（473件へ）+ merge 恒久規則 D(entities主体=frontmatter type)/E(AE=分類type直接接頭)/F(works/topics 実世界参照接頭→メタ)/G(篇世界 現代系・言語魔術準拠)"
-    },
-    "v66": {
-      "date": "2026-12-09T01:35",
-      "status": "merge/publish/commit chain 起動 proc_dca709b3fcba",
-      "next": "v4 監査シート再生成→500件全件実読→99% 判定"
-    },
-    "audit_v4": {
-      "date": "2026-12-09T04:30",
-      "sheet": "audit_sheet_v4 (seed 20271211, 500件)",
-      "result": "major 37/500 = 92.6%",
-      "cause_classes": {
-        "4类 実況脚本/実況創作→メタ統一": "004,020,024,028,037,043,182,189,420,425,436,450",
-        "044类 メタ創作+キュトス世界": "042,044,066,199,208,246,295,319,342,359,363,386,393,463",
-        "C subject/WORK_TYPE 不足": "210,358",
-        "D 優先度バグ+type欠落(class補完)": "305",
-        "title regex 語彙(神/魔神/天使)": "137,204,229",
-        "G 閾値3厳格": "018,022,039,048,158",
-        "verdict 後続規則上書きバグ": "420"
-      },
-      "repair": "v67: 規則C縮小(横断のみ)・G篇準則拡張(メタ含む・閾値2・entities面)・I frontmatter world 能動準則・H1b/H1c/H2(実況創作=メタ統一)・D優先度(型直接写像>title regex)+class補完+語彙拡張・全規則VERDEDスキップ・type regex subtype誤読修正。verdict 420 更新(計473)"
-    },
-    "v67": {
-      "date": "2026-12-09T04:40",
-      "merge": "SYS PAGES 18781 LEAVES 2284 MIN 2 MAX 20 LLM 22037 VERD 454 GATE_CLEAN",
-      "rules": "AE-prefix 2149 type-conform 935 world-conform 232 subject 991 ae-type 347 prefix 36 unit-world 4046 frontmatter-world 2200 meta-creation-conform 1560+220+155",
-      "status": "v67 publish/commit チェーン起動（proc_06047102b999）。次: v5 監査 500件（新基準=世界軸frontmatter最優先・クラス準則で判定）"
-    },
-    "audit_v5": {
-      "date": "2026-12-09T08:30",
-      "sheet": "audit_sheet_v5_*.md seed 20271212（v67b面）500件全件実読完",
-      "result": "major 66/500 = 86.8% gate 未達",
-      "cause_classes": {
-        "type直写像未遵守（frontmatter type→domain 乖離・topics/works 面）": "14,170,240,241,249,252,255,303,343,428,464,480",
-        "world 篇世界未参照（作中創作→meta/現代系 系）": "45,105,109,133,189,232,247,251,254,261,262,267,401,407,448,452,455,461,462,466,467,474,475,482,495",
-        "メタ・創作活動葉 world 非メタ（265型）": "265,319,342,403,404,432,471,488",
-        "実況詩/実況創作→メタ統一": "18,29,83,141,200,323,381,018,029,200",
-        "主体解決（人物→技/物品等・逆）": "118,306,109",
-        "きゆら葉3世界分裂（048/373/500→現代系統一）": "373,500",
-        "AE 自己開示（220・publish 自白ゲート既備）": "220"
-      },
-      "repair": "v68: system_verdicts 68件登録（計611）+ merge 規則R1（メタ・創作活動ドメイン world=メタ・コミュニティ 機械統一）追加。chain_v68.sh = merge→publish→linkfix x2→FM gate→local qbuild→両 repo push。"
-    },
-    "last_round": "v23",
-    "applied_total": 2217,
-    "gate": "v23 applied (chain_v79)",
-    "next": "live verify -> gen_seq_rename target expansion (leaf 145)"
+  {
+   "id": "v3.6",
+   "seed": 20270125,
+   "major": 98.0,
+   "verdicts_after": 2065,
+   "pub": "v51"
   },
-  "v67b": {
-    "date": "2026-12-09T07:30",
-    "audit_v4_crosscheck": "500件全件実読を独立再実施、major 37/500=7.4% で v67 記録と一致（世界系 world 継承欠落が最大群: 001,047,076,111,158,171,204,268,348,359,363,368,383,401,405,420,423,436,447,450,455,463,494 + 069,149 retroactive）",
-    "verdicts": "+35件登録（実測 505 台中 486 適用）、主体ドメイン是正 301→物品・道具,212→人物,213→種族・生物,243/352→神格・信仰,261→言語・文字,265/417→人物,301,315→メタ 等",
-    "merge": "SYS PAGES 18781 LEAVES 2282 MIN 2 MAX 20 VERD 486 GATE_CLEAN",
-    "chain": "chain_v67b.sh 起動（publish→linkfix×2→frontmatterゲート→qbuild→site push→work push）"
+  {
+   "id": "v3.7",
+   "seed": 20270127,
+   "major": 97.6,
+   "verdicts_after": 2070,
+   "pub": "v52"
   },
-  "v6_audit_20261210": {
-    "date": "2026-12-10T22:30",
-    "result": "500件全件実読 major 19/3.8%（閾値超）→ verdict +9 登録（2084）。原因分類 4 クラス確定（works source-thread 世界継承 / R1 逸脱 / 葉 subject drift / 連番・無題・スレッドID バケツ葉残存）",
-    "chain": "chain_v82 GEN 645/778 rename 完・seq_left=172 GATE_FAIL → chain_v82r detached PID 29724 resume 再走中（完走後 gate→publish→qbuild→push 自動連鎖）"
+  {
+   "id": "v3.8",
+   "seed": 20270129,
+   "major": 98.2,
+   "verdicts_after": 2073,
+   "pub": "v53-pending"
   },
-  "next_gate": "chain 完走確認（DONE 行・rc 0）→ site/work push → CI success → live 検証 → v89 残 11 SKIP 葉 EXTRA 調整レーン。",
-  "v6new_audit_20261211": {
-    "date": "2026-12-11T11:00",
-    "sheet": "seed 20271213 ver=v6new 500件（audit_sheet_v6new_1..5.md）",
-    "lane1": "100件全件実読済 → major 45/100（leafsubject 31・world 4（実況詩/篇世界分裂）・domain 2・他）",
-    "dominant_class": "雑多・主题別葉（技術装置/都市と地区/国家連合/武装組織/魔導具/物語と世界観/実況投稿/世界観理論/言語/生物と変容/同人気スレ解析 等）と汎概念ページ→特定主体葉（049,055,081,085）",
-    "next": "lanes2-5 全件実読 → 原因分類 → verdict 登録 → 規則/葉クラスタ改修 → GATE_CLEAN → publish → commit → live 検証",
-    "note": "lane1 出力 = system_index/audit_v6new_read_1.json。v6-new は v7new 後の公開面（52eeff246）に対する独立再監査。"
+  {
+   "id": "v3.9",
+   "seed": 20270131,
+   "major": 99.0,
+   "frames": {
+    "kyutos": 98.0,
+    "meta": 99.3,
+    "cross": 100.0,
+    "modern": 100.0,
+    "language": 100.0
+   },
+   "verdicts_after": 2075,
+   "pub": "v54",
+   "sheet": "audit_world_v39.md"
+  },
+  {
+   "id": "v69-structure",
+   "date": "2026-12-09",
+   "type": "leaf-cluster-structure",
+   "desc": "同系N連番排除：cluster_yuragi_system_leaves 95units/14138p -> apply_leaf_clusters rename 10829/absorb 3092/split 1475/manual(人監査)305 -> 葉3821 min2 max20 GATE_CLEAN、葉ゲート2..20収束、連番・雑多系名消滅",
+   "leaf_gate": "CLEAN(2..20)",
+   "pub": "v69 (site 6e3c4e467 / work 902f3c07a pushed)"
+  },
+  {
+   "id": "v6-audit",
+   "date": "2026-12-09",
+   "type": "content-audit",
+   "desc": "v500件全件実読完了（seed 20271213）: major 123/500=25% 閾値超過。原因分類: A=leaf名連番残存46葉/529p(71姉妹・01-03/同系90-101/TCG要素・01/きゆら・ティアテラ連番, v69目標未達の実測) B=主体系group異world階層配置(きゆらgroup@キュトス/ネコノクニ/DEDAIA/建築魔術/ワールドマスター/ジパトゥ/往道敬竜 = verdict世界階層追従則なし) C=主体解決未徹底(詩・物語=メタ創作→メタworld, 種別contents主体) D=group内容不一致 E=4段パス F=ref変異形(YJ-43:1/YJ-xxx リテラル=台帳側)",
+   "major_rate": "25% (123/500)",
+   "verdict": "major>=1% -> 規則改修レーン起動: A=LLM主体系細分rename(46葉) B=verdict世界階層決定論移動 C=type主体マップ D=実読verdict登録 F=ref正規化。連番46葉は機械列挙済み"
+  },
+  {
+   "id": "v70-structure",
+   "date": "2026-12-09",
+   "type": "leaf-cluster-structure",
+   "desc": "v6監査原因A（連番葉残存46葉/529p）の完全収束: gen_seq_rename LLM主体系rename 46 -> 同系N消滅、残存13葉は同名既存グループが20件満杯でrename空振りだったため split_series_pools_v70 で同名グループごとプール化し LLM 実読分割+語幹決定論クラスタ（遺された紀憶後篇/ロズロォの懺悔後篇/魔法少女きゆら後篇/アルセス後篇/二つの遺作 合流 等）、fold_single_leaves で単件葉 7 解消、reunify_series_pages で語幹一致の散在 143 ページを主体系へ集約、fix_verdict_layers で主体グループ 4 件の世界階層是正。葉 3819・min2 max20・連番 0・18,781ページ不変 GATE_CLEAN",
+   "leaf_gate": "CLEAN(2..20) seq_left=0",
+   "ref_lane": "Lane Z ref 変異正規化（anchored=17180 entity_refs_fixed=1702）・md_linkfix 5・frontmatter 全量 PASS(22490)",
+   "pub": "v70 (publish -> linkfix x2 -> frontmatter PASS -> local quartz build -> site+work push)"
+  },
+  {
+   "id": "v71-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v7 監査シート 500 件全件実読（delegate 5 レーン）。major 180 件を register_v7_verdicts.py で system_verdicts へ登録（type 主体解決・世界 frontmatter 準則・G2 主要篇準則・メタ創作=メタ世界）。全面再生成（classify merge）は 835 連番葉/78% を再生産したため增量経路に切替え: v70 収束済み map へ apply_v7_verdicts.py で 179 件適用、normalize_leaf_depth.py で 4 段パス 297・2 段 6 を 3 段へ正規化、fold_single 反復で単件葉解消。GATE_CLEAN（18,781p/3,973 葉 2..20/連番 0）→ publish→linkfix 0/0→frontmatter PASS→ローカル quartz build exit 0（22,490 頁）。site dabc53169 push 済み",
+   "gate": "GATE_CLEAN pages=18781 leaves=3973 min=2 max=20 seq=0",
+   "site_commit": "dabc53169"
+  },
+  {
+   "id": "v72-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v10 監査シート 400 件（500 目標・4 レーン）全件実読の登録: major 136（meta 世界是正 70・連番葉主体系名 56・type 4・world 1）。増分適用（YJ_REG_VER=v10 apply_v7_verdicts）132 件、normalize+fold 反復で GATE_CLEAN（18,781p/3,959 葉 2..20/連番 0）→ publish→linkfix 54/2→frontmatter PASS→ローカル quartz build exit 0（22,490 頁）。site 95d8d7311 push 済み。次ラウンド v12（seed 20280125）シート 500 件生成済み",
+   "gate": "GATE_CLEAN pages=18781 leaves=3959 min=2 max=20 seq=0",
+   "site_commit": "95d8d7311"
+  },
+  {
+   "id": "v74-structure",
+   "date": "2026-12-09",
+   "desc": "v12 監査 500 件全件実読（major 214=42.8%: type 54/world 52/leafsubject 66/seq 23/meta 11/layer 8）、register_v12 全件登録（v12_verdict_reg 214）・増分適用 135・GATE_CLEAN。主要構造レーンとして gen 層（gen_seq_rename GEN 対象拡張: 雑多バケット葉名 断片/定義/体系/集団/用語集/関連/その他/群 193 葉 1,133p → LLM 主体名 172 件 RENAMEd、残 SKIP）を実行、収束後 GATE_CLEAN 18781p/4151 葉 2..20 連番0、publish exit 0、linkfix pass1 remapped=54 / pass2 remapped=2 / pass3 0 収束、frontmatter gate PASS、ローカル quartz build exit 0（Emitted 22705 files）、site c8f4a9381 push 済み。監査基準は v10/v12 レーン準拠（world frontmatter 最優先・G2 主要篇世界・type 主体解決・連番/雑多=_major）。次ラウンド: v13 監査は v74 収束済み map へ新 seed で 500 件生成。"
+  },
+  {
+   "id": "v75-audit",
+   "date": "2026-12-09",
+   "desc": "v13 監査 500 件全件実読（5レーン: major 214=42.8%→登録 316 件=minor 含 fix 全件、cause 内訳 leafsubject 119/world 89/type 28/seq 12/layer 12/meta 8）。register_v12（YJ_REG_VER=v13 兼用化・dict fix join 正規化）・増分適用 312・fold/normalize 反復 GATE_CLEAN 18781p/4448 葉 2..20 連番0。publish exit 0、linkfix pass1 54→pass2 2→pass3 0、frontmatter 22,491 PASS、ローカル quartz build exit 0。site b1b406cbc push。傾向: 厳格化レーン（葉主題⇄内容一致・type 主体解決）で major 率 42.8%。残構造課題: works 面（v67 一括写像）の type→L1 主体解決・世界逆流出・主題無関係葉配置。次: v14 で v75 map 実測 + works 面の生成側規則（type 主体解決・G2 世界投票）決定論レーン。"
+  },
+  {
+   "id": "v76-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v14 監査 500 件全件実読（delegate 5 レーン）。major 207/500=41.4%（leafsubject 92・world 61・type 15・seq/meta 少数）・minor 32・ok 261。register_v12（YJ_REG_VER=v14）で 190 件登録（skip 17=葉長>12字・連番裁定衝突→v14_verdict_review.jsonl）。apply_v7_verdicts 増分 190 件、normalize_leaf_depth/fold_single 反復で GATE_CLEAN（18,781p / 4,384 葉 2..20 / 連番 0、2 周冪等）。publish チェーン v76 起動中（publish→linkfix x2→frontmatter→local build→push）。傾向: major 率 41.4% は v12/v13（42.8%）と同等＝厳格レーン安定。残課題: review-queue 17 件（長題名葉の主体系命名）と works 面 type 主体解決の生成側規則。",
+   "major_rate": "41.4% (207/500)",
+   "gate": "GATE_CLEAN pages=18781 leaves=4384 min=2 max=20 seq=0",
+   "pub": "v76 chain running"
+  },
+  {
+   "id": "v77-review",
+   "date": "2026-12-09",
+   "type": "review-queue-adjudication",
+   "desc": "v14 review-queue 17件全件実読裁定。主体系葉へ移動7件（アビス・ゼロ/林江軍将/大寺院・院/PTA聖遺物/閾下・隔絶世界/事象・現象/武神・騎士神）、現位置正当keep10件（アリバイブレイカー=特殊能力・エイスロネ=職人と部族・MLK=歴史上の人物・夜明=歌曲歌詞スレ・高麗牛蒡=食卓界・両冥刀=七天八刀・国母閣下=ヴォア系譜・羽人=アヴロノ・地域別神話=神話設定・魔導書=魔導書と文献）。判定基準=world frontmatter最優先（閾下frontmatter world=メタ→メタL2）・type主体解決・現位置が主体群と一致するならmajor裁定を棄却。apply v14増分7移動→normalize/fold 8件収束→GATE_CLEAN 18781p/4383葉 2..20 連番0",
+   "gate": "GATE_CLEAN pages=18781 leaves=4383 min=2 max=20 seq=0",
+   "pub": "v77 chain DONE 18:28 (publish0/linkfix 54->2/frontmatter PASS/local build Emitted 22705) site b293feca7 pushed・CI success・live 7p 200 検証済",
+   "fold_note": "new leaf 7件は fold で既存主体系群へ吸収着地（ギニッシャルド/悪魔地獄/時空設定/南東の脅威/架空大陸・惑星/リーグス神話/水晶人のプリズム論）。九頭竜院=架空大陸・惑星は leafsubject 候補として v15 監査サンプルで再裁定対象"
+  },
+  {
+   "id": "v78-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v15 監査 500件全件実読（delegate 5 レーン・id 空間は lane2/4 が global・lane1/3/5 が local のため +200/+400 で正規化し 1..500 収束検証済）。major 125/500=25.0%（leafsubject 63・type 38・world 25・seq 8・meta 1）→ register_v12 122 登録（skip 3=v15_verdict_review.jsonl: L3 12字超 2・1字 1）。apply 増分 122、fold 84 件吸収、GATE_CLEAN 18781p/4358 葉 2..20 連番0。major 率 25% は v13/v14（42%）より低 = レーン1（14%）・レーン5（23%）が寛容側に振れた可能性、次ラウンドで基準照合。publish chain v78 起動。 review-queue 3件即裁定（同 turn）: 350/397→人物/キュトス世界/128人の魔法使い（13字葉ミアスカと128人の魔法使い を 8字へ短縮し計5件統合）、475=動物設定 現位置正当 keep（major 棄却）。apply 増分2件・GATE_CLEAN 維持 4358 葉。",
+   "major_rate": "25.0% (125/500)",
+   "gate": "GATE_CLEAN pages=18781 leaves=4358 min=2 max=20 seq=0",
+   "pub": "v78 chain running (proc_d5a4cb1505bb)"
+  },
+  {
+   "id": "v69-leaf-clusters",
+   "date": "2026-12-09",
+   "type": "system-axis-leaf-naming",
+   "desc": "cluster_leaves 全 95 unit 完走（b*.json 634・ anon 14138）。apply_leaf_clusters: rename 0 / absorb 0 / split 0 / manual 20 適用、葉ゲート GATE_CLEAN 4358 葉 2..20（min2 max20・連番0）。v68 pub chain（01:56 QBUILD ok）は SITE_COMMIT_EXIT 128 で site 面未コミット残留 → v78 pub chain（19:42）publish rc=1（PermissionError WinError 32 中間状態）→ 恒久則に従い chain_v69 で publish 全面再走 → linkfix x2 → frontmatter gate → qbuild → site/work commit/push（'L1: v69 — 同系N連番排除 主体系クラスタ適用'）。"
+  },
+  {
+   "id": "v16-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v16 監査 500件全件実読（delegate 5 レーン・sheet seed 20280314）。major 156/500=31.2%（seq 69・leafsubject 34・world 28・type 13・meta 12）、minor 68、ok 276。major 全件へ修復レーン A/B（delegate 2・78件ずつ）で fix 156 生成 → register_v12（YJ_REG_VER=v16）156 登録 skip 0 → apply_v7 増分 156 → normalize_leaf_depth + fold_single_leaves 159 吸収 → GATE_CLEAN 18781p/4333 葉 2..20 連番0 単件0。prev: v69 公開チェーン完（apply_leaf_clusters manual 20 反映・同系N 完全排除公開 06:18 初回→20:51 全面再走）。"
+  },
+  {
+   "id": "v17-audit",
+   "date": "2026-12-09",
+   "type": "system-axis-audit-apply",
+   "desc": "v17 監査 500件全件実読（delegate 5 レーン・sheet seed 20280316）。major 144/500=28.8%（type 65・leafsubject 45・world 28・meta 4・seq 2）、minor 124、ok 232。レーンは register 形式（audit_v17_read_N.json に id/verdict/cause/fix/reason 直書き）で出力→register_v12（YJ_REG_VER=v17）144 登録 skip 0 → apply_v7 増分 144 → normalize_leaf_depth（4段0・2段0）+ fold_single_leaves 155 吸収 → GATE_CLEAN 18781p/4307 葉 2..20 連番0。連番葉残存 0 確認（v16 seq 69→0 収束）。major 主因は type 主体解決（works 面）へ集中。publish chain v71 起動。",
+   "major_rate": "28.8% (144/500)",
+   "gate": "GATE_CLEAN pages=18781 leaves=4307 min=2 max=20 seq=0",
+   "pub": "v71 chain running"
+  },
+  {
+   "id": "v72-structure",
+   "date": "2026-12-10",
+   "type": "content-audit",
+   "desc": "v18 監査 500件全件実読（seed 20280402・delegate 5 レーン）: major 169/500=33.8%（leafsubject 82/world 53/type 24/meta 10）。register(YJ_REG_VER=v18) 167 登録/skip 2（page not in map 正当）。apply+normalize_leaf_depth+fold 164→GATE_CLEAN 4277葉 2..20 連番0 18,781p 不変。恒久教訓: 監査レーンの fix 書式は moved-> 無し（L1/L2/L3 素形）で必須 — register の L1 検証は moved-> 付きを L1 名として全件弾く（v18 初回 registered 0 の真犯人）。major 主因は雑多ラベル葉・上位語葉（leafsubject 82）→ 葉名主体系化レーンが next 構造課題。",
+   "leaf_gate": "CLEAN(2..20) seq_left=0",
+   "pub": "v72 (chain_v72 起動)"
+  },
+  {
+   "id": "v19-audit",
+   "date": "2026-12-10",
+   "type": "system-axis-audit-apply",
+   "desc": "v19 監査 500件全件実読（delegate 5 レーン・sheet seed 20280404・cron レーン直列 2+2+1）。major 165/500=33.0%（leafsubject 78・world 56・type 27・meta 3・seq 1）、minor 33、ok 302。レーン id 空間は lane2-5 global 出力→-（lane-1)*100 正規化（v15 同型、台帳は local 1..100 契約）。register_v12（YJ_REG_VER=v19）163 登録/skip 2（077 allusion 面 page not in map 正当×2）。skip 修复 2 件（lane2-072 L1 台本・脚本→メタ・創作活動、lane4-096 L3 ヒルカ・セルラ・ティ・リス 12字超→チャカ大陸の民）。apply_v7 増分 87 → normalize_leaf_depth + fold_single_leaves 89 吸収 → GATE_CLEAN 18781p/4261葉 2..20 連番0。leafsubject 78 継続 = 葉名主体系化（GEN 対象拡張）レーンが next 構造課題（v18 と同一傾向、world 56 は frontmatter 準則生成側確認）。",
+   "major_rate": "33.0% (165/500)",
+   "gate": "GATE_CLEAN pages=18781 leaves=4261 min=2 max=20 seq=0",
+   "pub": "v73 chain (起動)"
+  },
+  {
+   "id": "v20-audit",
+   "date": "2026-12-10",
+   "type": "system-axis-audit-apply",
+   "desc": "v20 監査 500件全件実読（delegate 5 レーン 2+2+1 直列・sheet seed 20280406）。major 139/500=27.8%（world 56・meta 31・leafsubject 24・type 14・subject 14）、minor 47、ok 314 — v19 33.0%・v18 33.8% から継続低下。恒久教訓: 監査レーン・register の id 契約はグローバル（sheet ヘッダ 001-500・idmap グローバル）。ローカル 1..100 に正規化して投入すると lane2-5 の page↔fix が lane1 ページへ系統ドリフト（v19 は register 163 行→reg 87 ページへ衝突圧縮、major 主因の一部はこの漂移と推定）。v20 はレーン出力をグローバル id のまま整備し register 139/0 skips・139 ページ 1:1。L3 ゲート却下 7 件（12字超・記号混在）は準拠葉名へ修复後全件登録。apply_v7 moved139 + normalize fold149 + fold_single 3 → 葉 4233 min2 max20 seq0（ローカル・chain publish merge で再確認）。",
+   "major_rate": "27.8% (139/500)",
+   "gate": "GATE_CLEAN local pages=18781 leaves=4233 min=2 max=20 seq=0 (chain_v74 publish 再確認)",
+   "pub": "v74 chain (起動)"
+  },
+  {
+   "id": "v21-audit",
+   "date": "2026-12-10",
+   "type": "system-axis-audit-apply",
+   "desc": "v21 監査 500件全件実読（delegate 5 レーン 2+2+1 直列・sheet seed 20280408・id グローバル契約）。major 162/500=32.4%（leafsubject 77・world 57・type 19・meta 7・subject 2）、minor 69（leafsubject 56 他）、ok 269 — v20 27.8% から微増（leafsubject 77 が主体群、world 57 継続）。register_v12（YJ_REG_VER=v21）156 登録/skip 6（L3 12字超・記号混在）→ 主体系葉名（メクセト血統/世界の視点/クラゲ戦争史/高位存在と権能/遺骨帰還隊/ケイオス層）へ修复後全件登録。apply_v7 増分 156 + normalize_leaf_depth 158 fold + fold_single 3 → 葉 4216 min2 max20 seq0。",
+   "major_rate": "32.4% (162/500)",
+   "gate": "GATE_CLEAN local pages=18781 leaves=4216 min=2 max=20 seq=0 depths=3 (機械検証)",
+   "pub": "v75 chain DONE（site 711065d6c / work a38b7966a push・CI run 491 success・live served /system/ 同系N 0・主体系葉見出し メクセト系譜6/ケイオス層3 反映確認）"
+  },
+  {
+   "id": "v22-audit",
+   "date": "2026-12-10",
+   "type": "system-axis-audit-apply",
+   "desc": "v22 監査 500件全件実読（sheet seed 20280410、5 レーン逐次実読）。major 216/500=43.2%（leafsubject 127・world 52・type 29・meta 8）— v21 32.4% から上昇、内訳は掲載場/作者名葉の leafsubject が最大群。register_v12(YJ_REG_VER=v22) 216/216 登録 0skip（先行 dry-check で葉長/L1 4件を read 側で是正）。apply_v7 増分 216 moved + normalize_leaf_depth 224 fold + fold_single 6 → GATE_CLEAN。",
+   "major_rate": "43.2% (216/500)",
+   "verdicts_after": 2245,
+   "gate": "GATE_CLEAN local pages=18781 leaves=4185 min=2 max=20 seq=0 depths=3 (機械検証)",
+   "pub": "v78 chain DONE 08:11（site ea532c42e / work 148642e8d push・qbuild 0・linkfix 2pass 収束 54+2/0・frontmatter 0）"
+  },
+  {
+   "id": "v23",
+   "seed": 20280411,
+   "sample": 500,
+   "major": 148,
+   "major_pct": 30.2,
+   "breakdown": {
+    "leafsubject": 135,
+    "world": 10,
+    "type": 3
+   },
+   "applied": "chain_v79 (v23 verdicts applied, 148/149 registered, 093 AE-side out of system scope)",
+   "date": "2026-12-10"
+  },
+  {
+   "ts": "2026-12-10",
+   "gate": "v6-audit",
+   "result": "major 224/500=44.8% cause L172/W41/M6/P3/S2 -> v6_majors.json lane gen->register->apply->gate"
+  },
+  {
+   "id": "v6-verdicts",
+   "date": "2026-12-10",
+   "type": "audit-verdict-registration",
+   "desc": "v6 監査 500件 major 224: register_v12 機械検証 224/224（skipped 6 は機械裁定で解消）、apply_v7 増分 180→apply_leaf_clusters 単件吸収→葉ゲート 2..20",
+   "verdicts_after": 2821,
+   "leaf_gate": "4221 leaves min2 max20 seq0 (pages 18781)",
+   "pub": "v69 (Deploy run 48468174239 success, live 概念・思想__00 new leaf verified)"
+  },
+  {
+   "id": "v24-verdicts",
+   "date": "2026-12-10",
+   "type": "audit-verdict-registration",
+   "desc": "v24 監査 500件全件実読（seed 20271215）major 114/500=22.8% cause world60/leafsubject20/meta15/type10/layer7/ae2 -> register_v12 機械検証 114/114 -> apply_v7 増分 -> apply_leaf_clusters（同系 0・manual_split 2 葉細分含む）-> 葉ゲート 2..20",
+   "verdicts_after": 2914,
+   "leaf_gate": "4262 leaves min2 max20 seq0 (pages 18781) GATE_CLEAN"
+  },
+  {
+   "id": "v25-verdicts",
+   "date": "2026-12-10",
+   "type": "audit-verdict-registration",
+   "desc": "v25 監査 500件全件実読 major 89/500=17.8% cause world/meta 主因（drift）+type/leafsubject -> classify dict形裁定不受理クラッシュ修復（now 採用）+ 規則 G3 追加（単一引用ページ篇世界 majority 一致）-> GATE_CLEAN 18781p 2309 leaves min2 max20 VERD 2963",
+   "verdicts_after": 2978,
+   "leaf_gate": "GATE_CLEAN (2..20)",
+   "pub": "v81 published (CI 48503211344 success, live verified deploy-SHA match 2026-12-10)"
+  },
+  {
+   "id": "v26-sheet",
+   "date": "2026-12-10",
+   "type": "audit-sheet-generated",
+   "desc": "v26 監査シート 500件 決定論生成（seed 20271217 連続・pools 4747/4379/5743/3513/399）、500件全件実読待ち",
+   "pub": null
+  },
+  {
+   "id": "v26-read-lane1+seq-relane",
+   "date": "2026-12-10",
+   "type": "audit-read + structural-repair-launch",
+   "desc": "v26 read lane1 完（100件実読: major 74 = leafsubject64/world4/type4/meta2）。構造原因確定: 16:35 map 再建で classify merge が 同系%02d を再生成（seq_rename.json 台帳を merge が消費しない）→ seq_left=817/14538p 再増殖、v26 sheet が捕捉。恒久課題: merge 側の seq_rename 台帳消費（次レーンで実装）。",
+   "lane": "chain_v82 起動（gen_seq_rename 全SEQ + leaf gate 2..20 seq0 + publish + linkfix×2 + fm gate + qbuild + 両repo push）detached persist。read lanes 2-5 は sheet 静的ファイルで並行続行（次 tick）。",
+   "verdicts_after": 2978
+  },
+  {
+   "id": "v26-read-lane2",
+   "date": "2026-12-10",
+   "type": "audit-read",
+   "desc": "v26 read lane2 完（101-200 全件実読: major 10/100=10% = world8/meta1/type1、leafsubject は gen_seq_rename v26 全件処理対象のため重複登録せず）。world 主因: キュトス作中設定が Meta・コミュニティ/現代系へ drift（エリクシール・高精度敵味方識別爆撃・造淵士組合）、言語魔術世界語（アヴロノ）の world 不一致（150⇄188）、外典批評→現代系混入。",
+   "verdicts_after": null
+  },
+  {
+   "id": "v6-new",
+   "seed": 20271213,
+   "major": 36.4,
+   "verdicts_after": 3036,
+   "pub": "v87(queued)"
+  },
+  {
+   "id": "v6-new-pub",
+   "date": "2026-12-11",
+   "type": "publish",
+   "desc": "v6-new 監査 500件(major182/36.4%)→register182→apply86→apply_leaf 収束→chain_v88 公開（site 4f9dfbcd5/work 61dc21ba・CI success）→ live PASS。同系葉 0・雑多 0・2..20。"
+  },
+  {
+   "id": "v89-structure",
+   "date": "2026-12-11",
+   "type": "leaf-rename-recovery",
+   "desc": "GEN 再試行キュー（41 SKIP）+ 世界観設定/設定資料/解説/総覧系バケット名の回収レーン: gen_seq_rename 緩和モード YJ_SEQ_RELAX（同名=既存主体系への吸収を許容・collision20 ゲート維持）実装、targets 90 葉/約1000p → 79 rename・11 SKIP 残り。check_leaf_gate GATE_CLEAN 18781p/3099 葉/min2/max20/seq0 → publish exit 0（embed_rag 併走は無災）→ linkfix pass1 0/pass2 0 → frontmatter 全量 PASS → ローカル qbuild exit 0。site 7447241c7 + work 8c7f552e1 push 済（remote 載入確認済）。",
+   "gate": "GATE_CLEAN pages=18781 leaves=3099 min=2 max=20 seq=0",
+   "site_commit": "7447241c7",
+   "work_commit": "8c7f552e1"
+  },
+  {
+   "id": "v89-ci-live",
+   "date": "2026-12-11",
+   "type": "ci + live verification",
+   "desc": "CI Deploy run 523(7447241c7)/524(490d45363) completed success。live 検証 PASS: 旧同系連番ファイル名 0・新主体系名ページ 306 実在・サンプル 12 件 GET 200。chain_v68/cluster_leaves 完走確認（V68_DONE・95/95）、apply_leaf 系譜は v89 まで適用済。"
+  },
+  {
+   "id": "v7new-sheet",
+   "date": "2026-12-11",
+   "type": "audit-sheet-generated",
+   "desc": "v7-new 監査シート 500 件決定論生成（seed 20271218・設定200/物語100/entities100/allusion50/topics50）、全件実読レーン開始",
+   "pub": null
+  },
+  {
+   "id": "v7new-read-lane1",
+   "date": "2026-12-11",
+   "type": "audit-read + verdict-register",
+   "desc": "v7new lane1 完（1-100 全件実読: major 12/100=12% = world6/leafsubject6、minor 境界 8）。world 主因: キュトス作中設定の Meta drift（触手なる姉妹・冬の魔女火焔竜）、現代系 drift（委員会）、言語魔術世界 drift（塩恐竜・猫殺しの剣）、主要篇 G2 準則（伝説の最強呪文 YJ-M2706511）。leafsubject 主因: 単件吸収先の主体無関係（シャイコース/Pony/トントロポロロン/霊団内宇宙意識/グリム）、女神キュトスの axis 不一致（人物/姉妹後期名簿）。register_v12 ゲート 12 registered 0 skipped。",
+   "verdicts_after": 3043
+  },
+  {
+   "id": "v7new-full",
+   "type": "audit-5lanes + register + apply + gate",
+   "desc": "v7-new 500 件全件実読（lanes1-5）。major 187（world 54/leafsubject 133 系内訳）register 187/187 skip 0。apply 187 moved 0 held。GATE_CLEAN pages=18781 leaves=3244 min=2 max=20 seq=0 depths={3:3244}。major 原因集計: world drift（作中→Meta/現代系混在）が主、総称葉主体化、深度4正規化。",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "v26-full",
+   "type": "audit-5lanes + stale-filter + register + apply + rule-L + gate",
+   "date": "2026-12-11",
+   "desc": "v26 監査 500 件完読（lanes1-3 済 300 + 本ラウンド lanes4-5  delegated 全件実読 200）。生 major 256/500=51.2%。台帳照合で leafsubject 179 件は v85/v89 連番・バケット除去で既修復（シートが v85 生成前に古く、現 map 同系0/バケット0）→ 非登録。live major 75（world 52/type 15/meta 10、leaf 名は現行維持=v7 規則）register 75/75 skip0（Code：Hi-chan. 機械正規化 1）。apply_v7 増分 75 moved 0 held。規則 L 追加（title が Lane M 作中实体台帳 term と完全一致するメタ・コミュニティ flow → 台帳世界準拠、VERDED 優先・正典語彙 5728 走査）で同型残存 23 件を決定論収束。normal+fold 反復 → GATE_CLEAN pages=18781 leaves=3231 min2 max20 seq0。publish→linkfix×2→fm→qbuild→embed(RAG 増分)→両repo push チェーン起動。",
+   "verdicts_after": 3221,
+   "pub": "v90-pending"
   }
+ ],
+ "_same": 0,
+ "status": "system axis: v6-new 監査 500件全件実読(major182/36.4%)・register182/0skip・apply86・GATE_CLEAN 3107葉 2..20・chain_v88 公開完走 + live 検証 PASS（新主体系名 3 マーカー・同系 0）2026-12-11T05:15。雑多・連番公開面 0、SEQ 完全除去からの初 v6 標本。",
+ "fine_gate": {
+  "status": "GOAL_REACHED: fine v56 LLM-authoritative, 500-row full-read gate major 99.0% (>= 99 target). Closed 2026-12-07.",
+  "method": "LLM full-read 18,818 pages -> merge (audit > LLM > deterministic) -> 500 stratified full read -> verdict fixes -> publish v56/v57",
+  "commits": {
+   "yuragiwiki": "d70f9f960",
+   "work": "9e91ab95a"
+  },
+  "leaf_gate": {
+   "pages": 18781,
+   "leaves": 12893,
+   "over20": 0,
+   "max": 20
+  },
+  "next": null
+ },
+ "system_gate": {
+  "status": "v63 published (LLM 全件実読反映) — 500件品質ゲート残",
+  "ver": "v17",
+  "seed": 20261223,
+  "judged_total": 500,
+  "major_count": 50,
+  "clean_rate": "90.0%",
+  "classes": "言語魔術世界 over-absorption→キュトス 12 (004/006/077/087/121/182/246/281/283/435/468 他), 実況・ゲームログ/作者空間→メタ 7 (037/097/134/363/384/478/481枠), 学校・学園フレーム→メタ 3 (190/196/409), きゆら系列境界→現代系 7 (086/095/169/355/372/436/…=5+2), 横断普遍 over-absorption→是正 3 (084/187/386), ドメイン表記(クラスG) 16 (034/043/046/239/260/262/348/357/377/380/397/458/463/469/470/479), AE面实世界性欠如 2 (287/369), 劇中ゲーム(クラスI) 2 (264/441)",
+  "verdicts_applied": "system_verdicts.json 72 entries (v15 新生成・全 key を system_map と 0-missing 照合済)",
+  "ver_next": "v17 (chain_v68 完走後再生成)",
+  "merge_gate_clean": {
+   "date": "2026-12-08",
+   "pages": 18781,
+   "leaves": 2387,
+   "min": 2,
+   "max": 20,
+   "llm_applied": 22037,
+   "verdicts_applied": 390
+  },
+  "prev_v15": "major 72/500 (85.6%)",
+  "v63": {
+   "date": "2026-12-08T19:28",
+   "llm_full_read": "complete: entities 5744 / works 12377 / allusion 3540 / topics 429 (再読含む台帳行)",
+   "merge": "system_verdicts > system_llm > deterministic",
+   "gate": "leaves 2932 min 2 max 20 — GATE_CLEAN",
+   "publish": "PUBV63_OK",
+   "commits": {
+    "yuragi": "587153325",
+    "work": "166a1623d"
+   },
+   "next": "system 500件 全件実読品質ゲート (major>=99%) 反復",
+   "note": "v63 は classify_yuragi_system.py 直出し（規則A/B/C merge 未経由）"
+  },
+  "v17_round": {
+   "date": "2026-12-08T21:03",
+   "status": "LLM 4層完遂確認（entities 5744/works 12377/allusion 3540/topics 429 目標超過）。work 台帳コミット 064a9f9ca push 済。稼働中 publish (pid 27396) の完了検知→v17 監査シート生成チェーン起動（scripts/chain_gate_v17.ps1・seed 20261225・5×100 分割）",
+   "next": "シート生成後 500件全件実読（100件×5 読了）→ 裁定適用 → マージ GATE_CLEAN → publish → 収束まで反復（major>=99%）"
+  },
+  "audit_v2": {
+   "date": "2026-12-08T23:30",
+   "sheet": "system_index/audit_sheet_v2_*.md (seed 20271209)",
+   "result": "major 46/500 = 90.8% gate 未達",
+   "cause_classes": {
+    "A_world_drift": "作中創作(設定資料/物語/韻文)が篇メタ票でmeta/現代系 27件",
+    "B_AE_prefix": "AE面 実世界参照接頭欠落 9件",
+    "C_type_rule": "works type→物語・文学 未反映 7件(v63 が merge 規則未経由で publish)"
+   },
+   "repair": "v65: merge 規則C world-conform 追加 + merge 経由 publish"
+  },
+  "audit_v3": {
+   "date": "2026-12-09T01:30",
+   "sheet": "system_index/audit_sheet_v3_*.md seed 20271210（v65b面）",
+   "result": "major 31/500 = 93.6%（全件実読完）",
+   "cause_classes": {
+    "主体解決 series 引きずり（人物/神格→物語・文学等）": "15件: 14,93,106,114,117,122,137,151,157,201,218,219,220,286,320,321,351,400,464",
+    "world 篇世界未参照（きゆら=現代系・T162=言語魔術）": "5件: 319,331,481,500,469",
+    "AE 面 type 接頭未変換": "2件: 334,427",
+    "works/topics 実世界参照接頭": "3件: 257,295,431",
+    "その他": "42"
+   },
+   "repair": "v66: verdicts 31件登録（473件へ）+ merge 恒久規則 D(entities主体=frontmatter type)/E(AE=分類type直接接頭)/F(works/topics 実世界参照接頭→メタ)/G(篇世界 現代系・言語魔術準拠)"
+  },
+  "v66": {
+   "date": "2026-12-09T01:35",
+   "status": "merge/publish/commit chain 起動 proc_dca709b3fcba",
+   "next": "v4 監査シート再生成→500件全件実読→99% 判定"
+  },
+  "audit_v4": {
+   "date": "2026-12-09T04:30",
+   "sheet": "audit_sheet_v4 (seed 20271211, 500件)",
+   "result": "major 37/500 = 92.6%",
+   "cause_classes": {
+    "4类 実況脚本/実況創作→メタ統一": "004,020,024,028,037,043,182,189,420,425,436,450",
+    "044类 メタ創作+キュトス世界": "042,044,066,199,208,246,295,319,342,359,363,386,393,463",
+    "C subject/WORK_TYPE 不足": "210,358",
+    "D 優先度バグ+type欠落(class補完)": "305",
+    "title regex 語彙(神/魔神/天使)": "137,204,229",
+    "G 閾値3厳格": "018,022,039,048,158",
+    "verdict 後続規則上書きバグ": "420"
+   },
+   "repair": "v67: 規則C縮小(横断のみ)・G篇準則拡張(メタ含む・閾値2・entities面)・I frontmatter world 能動準則・H1b/H1c/H2(実況創作=メタ統一)・D優先度(型直接写像>title regex)+class補完+語彙拡張・全規則VERDEDスキップ・type regex subtype誤読修正。verdict 420 更新(計473)"
+  },
+  "v67": {
+   "date": "2026-12-09T04:40",
+   "merge": "SYS PAGES 18781 LEAVES 2284 MIN 2 MAX 20 LLM 22037 VERD 454 GATE_CLEAN",
+   "rules": "AE-prefix 2149 type-conform 935 world-conform 232 subject 991 ae-type 347 prefix 36 unit-world 4046 frontmatter-world 2200 meta-creation-conform 1560+220+155",
+   "status": "v67 publish/commit チェーン起動（proc_06047102b999）。次: v5 監査 500件（新基準=世界軸frontmatter最優先・クラス準則で判定）"
+  },
+  "audit_v5": {
+   "date": "2026-12-09T08:30",
+   "sheet": "audit_sheet_v5_*.md seed 20271212（v67b面）500件全件実読完",
+   "result": "major 66/500 = 86.8% gate 未達",
+   "cause_classes": {
+    "type直写像未遵守（frontmatter type→domain 乖離・topics/works 面）": "14,170,240,241,249,252,255,303,343,428,464,480",
+    "world 篇世界未参照（作中創作→meta/現代系 系）": "45,105,109,133,189,232,247,251,254,261,262,267,401,407,448,452,455,461,462,466,467,474,475,482,495",
+    "メタ・創作活動葉 world 非メタ（265型）": "265,319,342,403,404,432,471,488",
+    "実況詩/実況創作→メタ統一": "18,29,83,141,200,323,381,018,029,200",
+    "主体解決（人物→技/物品等・逆）": "118,306,109",
+    "きゆら葉3世界分裂（048/373/500→現代系統一）": "373,500",
+    "AE 自己開示（220・publish 自白ゲート既備）": "220"
+   },
+   "repair": "v68: system_verdicts 68件登録（計611）+ merge 規則R1（メタ・創作活動ドメイン world=メタ・コミュニティ 機械統一）追加。chain_v68.sh = merge→publish→linkfix x2→FM gate→local qbuild→両 repo push。"
+  },
+  "last_round": "v23",
+  "applied_total": 2217,
+  "gate": "v23 applied (chain_v79)",
+  "next": "live verify -> gen_seq_rename target expansion (leaf 145)"
+ },
+ "v67b": {
+  "date": "2026-12-09T07:30",
+  "audit_v4_crosscheck": "500件全件実読を独立再実施、major 37/500=7.4% で v67 記録と一致（世界系 world 継承欠落が最大群: 001,047,076,111,158,171,204,268,348,359,363,368,383,401,405,420,423,436,447,450,455,463,494 + 069,149 retroactive）",
+  "verdicts": "+35件登録（実測 505 台中 486 適用）、主体ドメイン是正 301→物品・道具,212→人物,213→種族・生物,243/352→神格・信仰,261→言語・文字,265/417→人物,301,315→メタ 等",
+  "merge": "SYS PAGES 18781 LEAVES 2282 MIN 2 MAX 20 VERD 486 GATE_CLEAN",
+  "chain": "chain_v67b.sh 起動（publish→linkfix×2→frontmatterゲート→qbuild→site push→work push）"
+ },
+ "v6_audit_20261210": {
+  "date": "2026-12-10T22:30",
+  "result": "500件全件実読 major 19/3.8%（閾値超）→ verdict +9 登録（2084）。原因分類 4 クラス確定（works source-thread 世界継承 / R1 逸脱 / 葉 subject drift / 連番・無題・スレッドID バケツ葉残存）",
+  "chain": "chain_v82 GEN 645/778 rename 完・seq_left=172 GATE_FAIL → chain_v82r detached PID 29724 resume 再走中（完走後 gate→publish→qbuild→push 自動連鎖）"
+ },
+ "next_gate": "chain 完走確認（DONE 行・rc 0）→ site/work push → CI success → live 検証 → v89 残 11 SKIP 葉 EXTRA 調整レーン。",
+ "v6new_audit_20261211": {
+  "date": "2026-12-11T11:00",
+  "sheet": "seed 20271213 ver=v6new 500件（audit_sheet_v6new_1..5.md）",
+  "lane1": "100件全件実読済 → major 45/100（leafsubject 31・world 4（実況詩/篇世界分裂）・domain 2・他）",
+  "dominant_class": "雑多・主题別葉（技術装置/都市と地区/国家連合/武装組織/魔導具/物語と世界観/実況投稿/世界観理論/言語/生物と変容/同人気スレ解析 等）と汎概念ページ→特定主体葉（049,055,081,085）",
+  "next": "lanes2-5 全件実読 → 原因分類 → verdict 登録 → 規則/葉クラスタ改修 → GATE_CLEAN → publish → commit → live 検証",
+  "note": "lane1 出力 = system_index/audit_v6new_read_1.json。v6-new は v7new 後の公開面（52eeff246）に対する独立再監査。"
+ },
+ "v6new": [
+  {
+   "date": "2026-12-12",
+   "n": 500,
+   "major": 155,
+   "ratio": "31.0%",
+   "cause": [
+    "leaf 主体ズレ 約70(最大因)",
+    "葉名バケツ(一般名/連番/篇名) 約28",
+    "leaf 世界配置 約15",
+    "軸衝突/接頭誤用 約10"
+   ],
+   "verdicts_total": 3365,
+   "next": "bad_leaf_names LLM 主体系改名＋leaf 内サンプル監査→ズレページ再配置"
+  }
+ ],
+ "cleanse_noq_20261212T1600": {
+  "date": "2026-12-12T16:00",
+  "lane_llm": "gen_seq_rename 159葉 進行中（12/159・15:51〜）。chain_seq_cleanse_v87.sh 起動（DONE検知→.bak→apply_leaf_clusters→gate×2→classify(verdicts優先・v1 base退役)→publish→linkfix×2→fm→qbuild→site+work push）。",
+  "lane_audit": "v27 lane1 70/100 進行中（chain_v27_lanes12b）→ post chain 起動済み（judge_fail 除去→再判定→集計pass2）→ chain_nw_rag1 RAG再構築待機。",
+  "lane_noq": "supply path 修復: build_newwiki_subject_pages.py / extract_newwiki_l0_quotes.py の旧面読取を content/old/ へ（15:37 run 20261212T1537_619b が pages_written=0/missing=13887 で欠陥確定）。chain_nw_noq.sh 起動（決定論レーン）: extract no_quotes targets=7335（L0 逐語検索 60k posts）→ build 全面再生成（新 run 追加）。publish は主连锁完了後。",
+  "next": "rename DONE→cleanse 連鎖完走確認、noq regen 完走確認、v27 集計 pass2 → major 率判定。"
+ }
 }

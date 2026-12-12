@@ -152,7 +152,9 @@ def main():
                 continue
             if not fn.endswith(".md"):
                 fn += ".md"
-            p = gen.SITE / "content" / face / fn
+            p = gen.SITE / "content" / "old" / face / fn
+            if not p.is_file():
+                p = gen.SITE / "content" / face / fn  # 旧面移動前の位置フォールバック
             if not p.is_file():
                 continue
             for q, uid, post in gen.parse_quotes(p.read_text(encoding="utf-8", errors="ignore")):

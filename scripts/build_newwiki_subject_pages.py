@@ -276,7 +276,8 @@ def load_groups(limit):
             for x in gs[1:]:
                 union(gs[0], x)
     for face in FACES:
-        for p in sorted((SITE / "content" / face).glob("*.md")):
+        # 旧面は content/old/ へ移動済み（publish_newwiki_subjects.py と同一配置）
+        for p in sorted((SITE / "content" / "old" / face).glob("*.md")):
             add(face + "/" + p.name)
     comp = defaultdict(set)
     for x in list(parent):
@@ -328,7 +329,9 @@ def build_subject(subject, pages, a0, stats, gkey=None):
             continue
         if not fn.endswith(".md"):
             fn += ".md"
-        p = SITE / "content" / face / fn
+        p = SITE / "content" / "old" / face / fn
+        if not p.is_file():
+            p = SITE / "content" / face / fn  # 旧面が移動前の位置に残っている場合のフォールバック
         if not p.is_file():
             stats["missing_page"] += 1
             continue
