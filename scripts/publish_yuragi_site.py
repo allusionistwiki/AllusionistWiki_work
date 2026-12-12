@@ -2683,6 +2683,28 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
             _nlfix += 1
     print(f"[nlfix] crlf_comment_normalized={_nlfix}")
 
+    # 2026-12-12 段階C トポロジー恒久整合: 旧解析面（entities/works/allusion_entities/topics）の
+    # 正は content/old/<face>/（git mv 済）。publish は root へ再生成するので、生成直後に
+    # 同一面を old/ へ書き戻し root 残骸を削除する。これを怠ると root+old の二重面が
+    # contentIndex を約 19k ページ水増しし、chain 側の git add -A が root 残骸を新規追跡する。
+    _reloc = 0
+    for _face in ("entities", "allusion_entities", "works", "topics"):
+        _src = CONTENT / _face
+        _dst = CONTENT / "old" / _face
+        if not (_src.is_dir() and _dst.is_dir()):
+            continue
+        for _fp in _src.glob("*.md"):
+            _tgt = _dst / _fp.name
+            if _tgt.is_file():
+                _tgt.unlink()
+            _fp.replace(_tgt)
+            _reloc += 1
+        try:
+            _src.rmdir()  # 空になった root 面を削除（中身が残る場合は触らない）
+        except OSError:
+            pass
+    print(f"[reconcile_v89] faces_moved_to_old={_reloc}")
+
     print(json.dumps(counts, ensure_ascii=False))
     return 0
 

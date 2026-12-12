@@ -492,5 +492,46 @@
   "lane3": "noq 再生成完走 16:00（run 20261212T1600_ead8・groups=11621 written=7540・latest.txt 更新済）。publish は主连锁（v87）後。",
   "lane4": "v27 lane1 80/100（FAIL 078/080 は post chain の judge_fail 再判定で回収）。chain 監視そのまま。",
   "next": "tick ごとに lane1 DONE→v87 連鎖完走確認、ldrift probe 成否確認、v27 集計 pass2。"
+ },
+ "v27": {
+  "date": "2026-12-12",
+  "n": 300,
+  "major": 70,
+  "ratio": "23.3%",
+  "cause": {
+   "leafname": 26,
+   "leafsubject": 23,
+   "world": 11,
+   "type": 8,
+   "other": 2
+  },
+  "note": "sheet2 45/100 + resubmit 23/30 + lane1/3 2/200。v6new 31% と同因（葉名/葉主体）。",
+  "next": "rename 連鎖完了→apply→bad_leaf 再スキャン→drift sample2→移設台帳→v87"
+ },
+ "drift1": {
+  "date": "2026-12-12",
+  "leaves": 250,
+  "ok": 134,
+  "minor": 33,
+  "leafname": 67,
+  "leafsubject": 14,
+  "world": 2,
+  "note": "major相当83(33%)。内8割は一般名葉＝改名解消可。主体ズレ実害は6%。"
+ },
+ "drift2": {
+  "date": "2026-12-12",
+  "leaves": 250,
+  "ok": 155,
+  "minor": 8,
+  "leafsubject": 74,
+  "leafname": 12,
+  "world": 1,
+  "note": "major 87/250=34.8%。主因=五十音ロスター型ズレ（葉内タイトルが同音行名簿なのに葉名単一名）。drift1+2 総計 major 170/500=34%。"
+ },
+ "tick_20261212T2015": {
+  "lanes": "gen_seq_rename residual 252R/63S（TODO450）、tongkei 257R/61S（TODO425）進行中（19:48 実測・ETA ~21:10）。v27 lane2 進行（lane1 完 rc0）。Strata 3 本稼働（上限 4 内）。",
+  "fix": "publish_yuragi_site.py 恒久 patch: 段階C トポロジー整合（publish 生成直後に entities/works/allusion_entities/topics の root 面を content/old/ へ書き戻し root 残骸 rmdir）。放置時 root+old 二重面 18,834 件が contentIndex に乗る状態を実測（site content 51,240 文件中）。",
+  "chain": "chain_nw_pub_v89.sh 起動 PID 28108: v88 DONE/ABORT 検知 -> publish_newwiki_subjects（noq regen 20261212T1600_ead8=7540p・face 和集合、全面掃除は face_only 3037 件の消失で不採用とデータ判定）-> linkfix DRY+2 -> unresolved scan -> frontmatter gate -> Start-Process ビルド -> site/work push。",
+  "next": "v88 完走→v89 供給→CI/live 検証、葉ズレ監査 chain_ldrift（drift1+2 major 170/500=34% 済・ldrift1 面逐頁監査）、relocate v2（ロスター型ズレ主体名化は tongkei レーン改名後）。"
  }
 }
