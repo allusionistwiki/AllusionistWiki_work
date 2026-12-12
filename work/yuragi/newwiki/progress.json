@@ -141,14 +141,14 @@
   "log": "C:/Users/d5dx/AppData/Local/Temp/stageb_full4.log"
  },
  "watchdog_latest": {
-  "updated": "2026-12-12T13:04:57",
-  "stage_a": "DONE（subjects.jsonl 3710 バッチ・components 11231）。subjects_v3.log は pass1 系譜の旧ログ（現行は subjects_v5.log 完走）→ 再起動不要と判定",
-  "a1_flow": "DONE（flow.jsonl 1941、summary_final.json keep1715/merge500/drop1319）",
-  "stage_b": "full5 run 20261212T1159_889d 9915 頁・コミット&push 済（main==origin/main）",
-  "v27_lanes": "lane1 稼働中（PID 14412・chain_v27_lanes12b bash 11816、YJ_CTX=1 YJ_RAG=1 YJ_BATCH=6）read_1.json 25 件（13:03 書込・live）、lane3 DONE 100、lane2 は同一チェーンで lane1 完後に逐列（sheet v27_2 実在 100 件確認）。watch_v27_lanes12b_v2（PID 28288/11876・19h）稼働。Strata サーバー生存（23.5GB）。",
-  "lane_stats_partial": "read1 25 = ok17/judge_fail6/major2、read3 100 = ok76/judge_fail24 → judge_fail 率 24%（再判定レーンが必要、lane 完後に read json から judge_fail 行を除去して同一スクリプト再走で回収できる構造）",
-  "new": "scripts/aggregate_v27_verdicts.py 追加（決定論集計・lane 合成・major 配置是正一覧・judge_fail 再判定投入リスト）。dry 実行 OK（125 件合成）",
-  "next": "lane1/2 完 → aggregate_v27_verdicts 集計 → major 配置是正 → judge_fail 再判定レーン（Strata 直列）→ 段階C 公開チェーン → RAG corpus 再構築→embed 増分"
+  "updated": "2026-12-12T14:14:13",
+  "stage_a": "DONE（subjects.jsonl 3710/3710 SUBJECT_CLUSTERS_DONE）。再起動不要",
+  "a1_flow": "DONE（flow.jsonl 1941・summary_final.json keep1715/merge500/drop1319）",
+  "stage_b": "full5 run 20261212T1159_889d 9915 頁。main==origin/main",
+  "v27_lanes": "lane1 稼働 46/100（PID 14412 alive・read_1.json 14:09 書込 live）。lane3 DONE 100（ok76）。lane2 は lane1 完後 chain_v27_lanes12b で逐列。Strata /health 200。lane1 完 ~17:30・lane2 完 ~23:30 頃と推定",
+  "post_chain": "chain_v27_post.run.sh 起動 2026-12-12T14:14（bash PID 14440・detached）: CHAIN_V27_LANES12B_DONE 検知→aggregate pass1→judge_fail 行除去→lane1-3 再判定（Strata 直列）→aggregate pass2→CHAIN_V27_POST_DONE。ログ C:/Users/d5dx/AppData/Local/Temp/chain_v27_post.log",
+  "next": "CHAIN_V27_POST_DONE 後: major 配置是正（read1 major2+lane2 分）→ 段階C 公開チェーン判定 → RAG corpus 再構築→embed 増分",
+  "actions_this_tick": "chain_v27_post 起動（post レーン空闲対策）。他レーン全稼働・停止なし"
  },
  "noquotes_root_cause": {
   "measured": "1217 略称群のうち member-quote=0 が 1126（l0 台帳収録 0）。full3 の no_quotes 1534 増分は表示名変更由来ではなく、略称裁定で生成対象に昇格した群が元々面ページ引用を持たないことの実数",
