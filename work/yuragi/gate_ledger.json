@@ -484,5 +484,13 @@
   "lane_audit": "v27 lane1 70/100 進行中（chain_v27_lanes12b）→ post chain 起動済み（judge_fail 除去→再判定→集計pass2）→ chain_nw_rag1 RAG再構築待機。",
   "lane_noq": "supply path 修復: build_newwiki_subject_pages.py / extract_newwiki_l0_quotes.py の旧面読取を content/old/ へ（15:37 run 20261212T1537_619b が pages_written=0/missing=13887 で欠陥確定）。chain_nw_noq.sh 起動（決定論レーン）: extract no_quotes targets=7335（L0 逐語検索 60k posts）→ build 全面再生成（新 run 追加）。publish は主连锁完了後。",
   "next": "rename DONE→cleanse 連鎖完走確認、noq regen 完走確認、v27 集計 pass2 → major 率判定。"
+ },
+ "lane_tick_20261212T1640": {
+  "date": "2026-12-12T16:40",
+  "lane1": "gen_seq_rename 80/159 進行中（RENAME 55・SKIP(no name) 24 集積 → v87 連鎖後 bad_leaf_names 再スキャンで回収対象）。chain_seq_cleanse_v87 配線そのまま（DONE 検知→apply→gate×2→classify→publish→linkfix×2→fm→qbuild→push）。",
+  "lane2": "葉ズレ監査 ldrift1 配線完了: scripts/audit_leaf_drift.py（--build/--read/--stats・resume・YJ_CTX/YJ_RAG ゲート・resolve_page は content/ + content/old/ + content/subjects/ 三段解決）→ sheet 500 葉/2,944 ページ生成済（seed 20271214・L1 層化）。chain_ldrift.sh detached PID 26520 起動（SEQ_RENAME DONE + v27 lanes DONE + Strata 空いてから probe→本走 754 バッチ→--stats で gate_ledger['leaf_drift'] + leaf_clusters/leaf_relocate.json 書込み）。",
+  "lane3": "noq 再生成完走 16:00（run 20261212T1600_ead8・groups=11621 written=7540・latest.txt 更新済）。publish は主连锁（v87）後。",
+  "lane4": "v27 lane1 80/100（FAIL 078/080 は post chain の judge_fail 再判定で回収）。chain 監視そのまま。",
+  "next": "tick ごとに lane1 DONE→v87 連鎖完走確認、ldrift probe 成否確認、v27 集計 pass2。"
  }
 }
