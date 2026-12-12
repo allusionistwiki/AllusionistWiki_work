@@ -606,5 +606,12 @@
   "lane": "v27 監査 500 完（ok236/major46=9.2%/judge_fail 再判定済）→ register_v12 機械検証登録 29/46（lane1-3 6 + lane4/5 note→fix 導出 23: leafsubject10/world8/type4/meta1、既存葉 19・新葉 4）",
   "leafname_deferred": "major cause=leafname 17 件は葉名クレンジング（v94 gen-extra レーン稼働中）で葉単位改名により解消対象 → review-queue 記録済、relocate 適用時に照合",
   "next": "v94 完走（union3→gate→publish→linkfix→build→push）→ leaf_relocate_ledger apply → drift レーン再起動 → v28 再監査（major<1% 目標）"
+ },
+ "sheet_lane_v95_20261213T0520": {
+  "date": "2026-12-13T05:20",
+  "lane": "seq/split シート裁定レーン完走→apply: seq 29 葉裁定(rename23/relocate3/maintain3、apply 524p+6reloc、SEQ 24→0)、split 13 over 葉→399p 割当(split_verdict_5/6、268+161 行)、71姉妹群 54p 細分済。ゲート LEAVES=2805 MIN=1 MAX=20 OVER20=0 SEQ=0 → 4 単件葉は v95 apply_leaf_clusters 収束レーンへ。",
+  "v95": "chain_seq_cleanse_v95 05:20 起動(apply→gate→classify→publish→noq供給 run 20261213T0047_5ea6(7,660p)→linkfix×2→fm→qbuild→push→ledger)、完走監視 notify 武装。",
+  "noq": "regen 完 7,660 頁（+119）。publish_newwiki_subjects 供給配線（content/old 化）確認済。",
+  "next": "V95_DONE 検知→gate 全ゲート確認→live 検証→v28 再監査 500（葉ズレ drift 台帳 leaf_relocate_ledger 適用は次レーン、v27 leafname 17 件照合）。"
  }
 }
