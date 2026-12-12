@@ -600,5 +600,11 @@
   "lanes": "gen_seq_rename 全完走（tongkei93/full/bad_rename(102)/seq_final）。noq regen 完。Strata 空闲。",
   "v91": "apply 初走 GATE_NOT_CLEAN(単件葉3)→収束前状態として同一チェーン再起動（llm_cache 再走）。lock 解消済み。",
   "next": "v91 完走検知→CI/live 検証→leaf_relocate 追加レーン→v28 再監査"
+ },
+ "v27_register_20261213T0410": {
+  "date": "2026-12-13T04:10",
+  "lane": "v27 監査 500 完（ok236/major46=9.2%/judge_fail 再判定済）→ register_v12 機械検証登録 29/46（lane1-3 6 + lane4/5 note→fix 導出 23: leafsubject10/world8/type4/meta1、既存葉 19・新葉 4）",
+  "leafname_deferred": "major cause=leafname 17 件は葉名クレンジング（v94 gen-extra レーン稼働中）で葉単位改名により解消対象 → review-queue 記録済、relocate 適用時に照合",
+  "next": "v94 完走（union3→gate→publish→linkfix→build→push）→ leaf_relocate_ledger apply → drift レーン再起動 → v28 再監査（major<1% 目標）"
  }
 }
