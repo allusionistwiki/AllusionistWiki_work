@@ -1,15 +1,15 @@
 {
  "ver": "v27",
- "total": 446,
+ "total": 500,
  "verdicts": {
-  "major": 44,
-  "ok": 226,
-  "judge_fail": 58,
+  "major": 46,
+  "ok": 236,
+  "judge_fail": 100,
   "minor": 118
  },
  "major_causes": {
-  "type": 5,
-  "leafsubject": 13,
+  "type": 6,
+  "leafsubject": 14,
   "leafname": 17,
   "world": 8,
   "meta": 1
@@ -18,14 +18,16 @@
   "技・武具/キュトス世界/必殺技・大魔法": 1,
   "実世界参照・神話/現代系/仏教と神話": 1,
   "技・武具/現代系/特殊能力": 1,
+  "物品・道具/現代系/学校怪奇": 1,
+  "現象・出来事/キュトス世界/急時": 1,
   "物品・道具/キュトス世界/猫の国の嗜好品": 1,
   "": 40
  },
  "per_lane": {
   "1": {
-   "major": 3,
-   "ok": 61,
-   "judge_fail": 6
+   "major": 5,
+   "ok": 64,
+   "judge_fail": 31
   },
   "2": {
    "judge_fail": 52,
@@ -33,7 +35,8 @@
    "major": 1
   },
   "3": {
-   "ok": 76
+   "ok": 83,
+   "judge_fail": 17
   },
   "4": {
    "minor": 53,
@@ -69,6 +72,22 @@
    "cause": "leafsubject",
    "fix": "技・武具/現代系/特殊能力",
    "page": "entities/異能.md",
+   "_lane": 1
+  },
+  {
+   "id": "041",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "物品・道具/現代系/学校怪奇",
+   "page": "entities/永久欠番のトランペット.md",
+   "_lane": 1
+  },
+  {
+   "id": "056",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "現象・出来事/キュトス世界/急時",
+   "page": "entities/急時.md",
    "_lane": 1
   },
   {
@@ -432,6 +451,131 @@
    "page": "works/カレワラ.md"
   },
   {
+   "id": "030",
+   "lane": 1,
+   "page": "entities/聖母.md"
+  },
+  {
+   "id": "033",
+   "lane": 1,
+   "page": "entities/撃鉄.md"
+  },
+  {
+   "id": "042",
+   "lane": 1,
+   "page": "works/祖紀神アレ.md"
+  },
+  {
+   "id": "043",
+   "lane": 1,
+   "page": "works/虚言の王_誓言の王妃.md"
+  },
+  {
+   "id": "051",
+   "lane": 1,
+   "page": "works/スッススッス_スッススス.md"
+  },
+  {
+   "id": "053",
+   "lane": 1,
+   "page": "works/ナットウ_ネット.md"
+  },
+  {
+   "id": "057",
+   "lane": 1,
+   "page": "works/ガリヨンテ信仰.md"
+  },
+  {
+   "id": "060",
+   "lane": 1,
+   "page": "works/パデル_ヘレクトール.md"
+  },
+  {
+   "id": "064",
+   "lane": 1,
+   "page": "works/語り継ぐもの.md"
+  },
+  {
+   "id": "065",
+   "lane": 1,
+   "page": "works/ラクダと棍棒の呪い.md"
+  },
+  {
+   "id": "072",
+   "lane": 1,
+   "page": "works/四群の九刃.md"
+  },
+  {
+   "id": "073",
+   "lane": 1,
+   "page": "topics/堕納豆.md"
+  },
+  {
+   "id": "076",
+   "lane": 1,
+   "page": "works/グザン_カルの末路.md"
+  },
+  {
+   "id": "078",
+   "lane": 1,
+   "page": "works/無題_ダレッキノ語りて曰く.md"
+  },
+  {
+   "id": "080",
+   "lane": 1,
+   "page": "topics/ヌーナ.md"
+  },
+  {
+   "id": "084",
+   "lane": 1,
+   "page": "entities/魔王のお姫様.md"
+  },
+  {
+   "id": "089",
+   "lane": 1,
+   "page": "works/呪積層.md"
+  },
+  {
+   "id": "091",
+   "lane": 1,
+   "page": "works/氷炎術.md"
+  },
+  {
+   "id": "092",
+   "lane": 1,
+   "page": "topics/妹君.md"
+  },
+  {
+   "id": "093",
+   "lane": 1,
+   "page": "works/デモムヒート.md"
+  },
+  {
+   "id": "094",
+   "lane": 1,
+   "page": "works/メセルス.md"
+  },
+  {
+   "id": "095",
+   "lane": 1,
+   "page": "works/五十五(アダフィト=フィトイ)の記録.md"
+  },
+  {
+   "id": "097",
+   "lane": 1,
+   "page": "works/無題_教頭.md"
+  },
+  {
+   "id": "098",
+   "lane": 1,
+   "page": "entities/紀元槍クレープ.md"
+  },
+  {
+   "id": "099",
+   "lane": 1,
+   "page": "works/無題_ちなみに.md"
+  },
+  {
    "id": "101",
    "lane": 2,
    "page": "works/キュトス占い.md"
@@ -690,6 +834,91 @@
    "id": "199",
    "lane": 2,
    "page": "works/テンタクル_フォール.md"
+  },
+  {
+   "id": "213",
+   "lane": 3,
+   "page": "allusion_entities/狡兎死して走狗烹らる.md"
+  },
+  {
+   "id": "220",
+   "lane": 3,
+   "page": "allusion_entities/将軍.md"
+  },
+  {
+   "id": "221",
+   "lane": 3,
+   "page": "works/まるくてふくらんだふたつのもの.md"
+  },
+  {
+   "id": "228",
+   "lane": 3,
+   "page": "entities/ヤオイ族.md"
+  },
+  {
+   "id": "231",
+   "lane": 3,
+   "page": "entities/チームアルセス.md"
+  },
+  {
+   "id": "234",
+   "lane": 3,
+   "page": "works/亜羆の養殖と悪魔.md"
+  },
+  {
+   "id": "238",
+   "lane": 3,
+   "page": "entities/絶対無為.md"
+  },
+  {
+   "id": "244",
+   "lane": 3,
+   "page": "works/月光浴蝶ラータエルス.md"
+  },
+  {
+   "id": "251",
+   "lane": 3,
+   "page": "topics/高気圧.md"
+  },
+  {
+   "id": "257",
+   "lane": 3,
+   "page": "entities/金平.md"
+  },
+  {
+   "id": "261",
+   "lane": 3,
+   "page": "topics/アレ.md"
+  },
+  {
+   "id": "277",
+   "lane": 3,
+   "page": "works/天使猫兵器.md"
+  },
+  {
+   "id": "278",
+   "lane": 3,
+   "page": "entities/ゴルプスッド.md"
+  },
+  {
+   "id": "279",
+   "lane": 3,
+   "page": "entities/図書館の神様.md"
+  },
+  {
+   "id": "286",
+   "lane": 3,
+   "page": "entities/リグローサの伝承.md"
+  },
+  {
+   "id": "291",
+   "lane": 3,
+   "page": "works/大森林_2.md"
+  },
+  {
+   "id": "298",
+   "lane": 3,
+   "page": "entities/アリュまん.md"
   }
  ],
  "notes": "major=配置是正対象（apply 側へ）, judge_fail=再判定レーン（Strata 直列）投入対象"

@@ -1,25 +1,27 @@
 # v 監査集計 v27（決定論・read lanes 合成）
 
-total=446 ok=226 major=44 judge_fail=58
+total=500 ok=236 major=46 judge_fail=100
 
 ## レーン別
-- lane 1: total=70 ok=61 major=3 judge_fail=6
+- lane 1: total=100 ok=64 major=5 judge_fail=31
 - lane 2: total=100 ok=47 major=1 judge_fail=52
-- lane 3: total=76 ok=76 major=0 judge_fail=0
+- lane 3: total=100 ok=83 major=0 judge_fail=17
 - lane 4: total=100 ok=16 major=31 judge_fail=0
 - lane 5: total=100 ok=26 major=9 judge_fail=0
 
 ## major cause 内訳
 - leafname: 17
-- leafsubject: 13
+- leafsubject: 14
 - world: 8
-- type: 5
+- type: 6
 - meta: 1
 
 ## 配置是正対象（major・fix 提案）
 - lane1 id=001 topics/ゲルシェネスナ.md → 技・武具/キュトス世界/必殺技・大魔法
 - lane1 id=010 allusion_entities/仏陀.md → 実世界参照・神話/現代系/仏教と神話
 - lane1 id=069 entities/異能.md → 技・武具/現代系/特殊能力
+- lane1 id=041 entities/永久欠番のトランペット.md → 物品・道具/現代系/学校怪奇
+- lane1 id=056 entities/急時.md → 現象・出来事/キュトス世界/急時
 - lane2 id=107 entities/猫の肉球.md → 物品・道具/キュトス世界/猫の国の嗜好品
 - lane4 id=None entities/ロム族.md → 
 - lane4 id=None works/メクセオールの四十四勇士.md → 
@@ -69,6 +71,31 @@ total=446 ok=226 major=44 judge_fail=58
 - lane1 id=015 works/ハイダル_マリク.md
 - lane1 id=019 works/超猫理論.md
 - lane1 id=027 works/カレワラ.md
+- lane1 id=030 entities/聖母.md
+- lane1 id=033 entities/撃鉄.md
+- lane1 id=042 works/祖紀神アレ.md
+- lane1 id=043 works/虚言の王_誓言の王妃.md
+- lane1 id=051 works/スッススッス_スッススス.md
+- lane1 id=053 works/ナットウ_ネット.md
+- lane1 id=057 works/ガリヨンテ信仰.md
+- lane1 id=060 works/パデル_ヘレクトール.md
+- lane1 id=064 works/語り継ぐもの.md
+- lane1 id=065 works/ラクダと棍棒の呪い.md
+- lane1 id=072 works/四群の九刃.md
+- lane1 id=073 topics/堕納豆.md
+- lane1 id=076 works/グザン_カルの末路.md
+- lane1 id=078 works/無題_ダレッキノ語りて曰く.md
+- lane1 id=080 topics/ヌーナ.md
+- lane1 id=084 entities/魔王のお姫様.md
+- lane1 id=089 works/呪積層.md
+- lane1 id=091 works/氷炎術.md
+- lane1 id=092 topics/妹君.md
+- lane1 id=093 works/デモムヒート.md
+- lane1 id=094 works/メセルス.md
+- lane1 id=095 works/五十五(アダフィト=フィトイ)の記録.md
+- lane1 id=097 works/無題_教頭.md
+- lane1 id=098 entities/紀元槍クレープ.md
+- lane1 id=099 works/無題_ちなみに.md
 - lane2 id=101 works/キュトス占い.md
 - lane2 id=105 topics/桐一座.md
 - lane2 id=108 works/外半錬理書.md
@@ -121,3 +148,20 @@ total=446 ok=226 major=44 judge_fail=58
 - lane2 id=197 allusion_entities/エターナルフォースブリザード.md
 - lane2 id=198 entities/遺産.md
 - lane2 id=199 works/テンタクル_フォール.md
+- lane3 id=213 allusion_entities/狡兎死して走狗烹らる.md
+- lane3 id=220 allusion_entities/将軍.md
+- lane3 id=221 works/まるくてふくらんだふたつのもの.md
+- lane3 id=228 entities/ヤオイ族.md
+- lane3 id=231 entities/チームアルセス.md
+- lane3 id=234 works/亜羆の養殖と悪魔.md
+- lane3 id=238 entities/絶対無為.md
+- lane3 id=244 works/月光浴蝶ラータエルス.md
+- lane3 id=251 topics/高気圧.md
+- lane3 id=257 entities/金平.md
+- lane3 id=261 topics/アレ.md
+- lane3 id=277 works/天使猫兵器.md
+- lane3 id=278 entities/ゴルプスッド.md
+- lane3 id=279 entities/図書館の神様.md
+- lane3 id=286 entities/リグローサの伝承.md
+- lane3 id=291 works/大森林_2.md
+- lane3 id=298 entities/アリュまん.md
