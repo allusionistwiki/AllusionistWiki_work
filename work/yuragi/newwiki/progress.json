@@ -73,8 +73,8 @@
   "updated": "2026-12-12T07:35"
  },
  "v27_audit_lanes": {
-  "lane1_2": "sheet 生成済・read 未（lane3 完走後に同一スクリプトで逐列起動）",
-  "lane3": "running 2026-12-12（PID 15264・progress 30/90 08:20 実測・read_3.json 40 verdict まで）",
+  "lane1_2": "chains 配線済 2026-12-12T10:04: chain_v27_lanes12.sh（PID 25608・detached）が CHAIN_SHORTEN_ALL_DONE 検知→lane1→lane2 逐列（YJ_CTX=1 YJ_RAG=1 YJ_BATCH=6）。log chain_v27_lanes12.log→v27_lane1.log/v27_lane2.log。lanes12.lock 二重起動防止",
+  "lane3": "running 2026-12-12（PID 15264・read_3.json 76 verdict 10:02 実測・進行中）。watch_v27_lane3_rearm.sh + chain_shorten_lf.sh が AUDIT_LANE_DONE 検知で略称レーンへ引き継ぐ",
   "ctx_wiring": "audit_v27_lanes.py に YJ_CTX（前後10投稿 page_context）恒久接続済"
  },
  "rag_quotes_lane": {
