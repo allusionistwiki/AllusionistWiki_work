@@ -1,0 +1,35 @@
+---
+title: "Gyugoo航空ドック"
+aliases: "Gyugoo社襲撃事件、航空ドック、Gyugoo航空ドックの戦闘、Gyugoo航空ドックの襲撃"
+world: "メタ・コミュニティ"
+system: "物語・文学/キュトス世界/魍魎魔類抄"
+units: 1
+quotes: 4
+sources: "entities/Gyugoo社襲撃事件 entities/Gyugoo航空ドック entities/航空ドック works/Gyugoo航空ドックの戦闘 works/Gyugoo航空ドックの襲撃"
+---
+
+# Gyugoo航空ドック
+
+## 定義
+
+爆発・炎上した蒸気船が滑り込んだ場所。
+吹き抜け構造の施設。二階、三階の通路から一階の惨状が見える場所として登場する。
+
+## 登場の流れ（原文引用・逐語＋投稿アンカー）
+
+（1 篇・4 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+
+### YJ-T005
+
+> 「『蒸気酔い覚まし』を飲ませてGyugoo航空ドックに急行させりゃ良いんですね……」 ([YJ-T005:62](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-62))
+> 「ボロボロになりながらも航空ドックに滑り込んだのは僥倖と言えよう。」 ([YJ-T005:69](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-69))
+> 「航空ドックは吹き抜けの作りになっている。二階、三階の暗い金網の通路からは、炎上する蒸気船と一階の惨状が全て見て取れた。」 ([YJ-T005:71](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-71))
+> 「Gyugoo社襲撃事件は、こうしてハックルバック逮捕、ナインスチーム逃亡で幕を引いたのだった。」 ([YJ-T005:99](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-99))
+
+## 系譜リンク
+
+- 旧面ページ: [[entities/Gyugoo社襲撃事件|Gyugoo社襲撃事件]] ／ [[entities/Gyugoo航空ドック|Gyugoo航空ドック]] ／ [[entities/航空ドック|航空ドック]] ／ [[works/Gyugoo航空ドックの戦闘|Gyugoo航空ドックの戦闘]] ／ [[works/Gyugoo航空ドックの襲撃|Gyugoo航空ドックの襲撃]]
+- 主題索引: [[../index|主題索引]]
+
+---
+生成: 決定論組立（段階B・台帳 = 主題クラスタ × A0 価値判定 × L0 逐語照合）。

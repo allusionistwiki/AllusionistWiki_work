@@ -73,8 +73,8 @@
   "updated": "2026-12-12T07:35"
  },
  "v27_audit_lanes": {
-  "lane1_2": "chains 配線済 2026-12-12T10:04: chain_v27_lanes12.sh（PID 25608・detached）が CHAIN_SHORTEN_ALL_DONE 検知→lane1→lane2 逐列（YJ_CTX=1 YJ_RAG=1 YJ_BATCH=6）。log chain_v27_lanes12.log→v27_lane1.log/v27_lane2.log。lanes12.lock 二重起動防止",
-  "lane3": "running 2026-12-12（PID 15264・read_3.json 76 verdict 10:02 実測・進行中）。watch_v27_lane3_rearm.sh + chain_shorten_lf.sh が AUDIT_LANE_DONE 検知で略称レーンへ引き継ぐ",
+  "lane1_2": "chain_v27_lanes12.sh は PY 実体解決不備（.exe 語尾・実体なし）で lane1/2 rc=127。修正版 chain_v27_lanes12b.sh（PY=echo-glob 解決・lanes12b.lock）で 2026-12-12T11:45 起動（bash PID 11816・detached）。lane1 稼働確認済（audit_v27_read_1.json 11:49 生成・YJ_CTX=1 YJ_RAG=1 YJ_BATCH=6）。lane2 は同一チェーンで逐列。watch_v27_lanes12b.sh が CHAIN_V27_LANES12B_DONE を監視。",
+  "lane3": "DONE 2026-12-12T11:15 total=100 ok=76 judge_fail=24（cause 再判定レーン未・残課題）",
   "ctx_wiring": "audit_v27_lanes.py に YJ_CTX（前後10投稿 page_context）恒久接続済"
  },
  "rag_quotes_lane": {
@@ -91,7 +91,8 @@
   "chain": "C:/Users/d5dx/AppData/Local/Temp/chain_shorten_lf.sh (PID 25032・detached): v27 lane3 AUDIT_LANE_DONE 検知 → 略称裁定 1,390 件 → 生成器全量再生成 → CHAIN_SHORTEN_ALL_DONE",
   "guard": "data/shorten.lock mkdir + 稼働プロセス照合（desktop 側 monitor と二重起動防止）",
   "log": "C:/Users/d5dx/AppData/Local/Temp/chain_shorten.log → shorten_v1.log → stageb_full4.log",
-  "updated": "2026-12-12T08:57"
+  "updated": "2026-12-12T08:57",
+  "status": "DONE 2026-12-12T11:26 SHORTEN_NAMES_DONE ok=1217 fail=173（台帳 data/short_names.jsonl 1217 行・names_ok 全件）"
  },
  "stage_b_full2": {
   "run": "work/yuragi/newwiki/subject_pages/runs/20261212T0831_75b2",
@@ -110,5 +111,43 @@
   },
   "gap": "subject_name_reject 1,390 → 略称裁定レーン（下の shorten_chain）。no_quotes 408 は残 gap（追跡継続）",
   "log": "C:/Users/d5dx/AppData/Local/Temp/rag_quotes_chain.log + stageb_full3.log"
+ },
+ "watchdog_20261212T1110": {
+  "v27_lane3": "running 80/90 (log 11:09 fresh・PID 15264 alive)",
+  "chain_shorten": "PID 25032 alive, watching AUDIT_LANE_DONE (watch limit ~14:56)",
+  "chain_lanes12": "PID 25608 alive, watching CHAIN_SHORTEN_ALL_DONE",
+  "stage_b_full2": "DONE 9821 pages (20261212T0831_75b2)",
+  "action": "superseded by watchdog 2026-12-12T11:5x",
+  "git": "main==origin/main (lane3 台帳 作業中)"
+ },
+ "stage_b_full3": {
+  "run": "work/yuragi/newwiki/subject_pages/runs/20261212T1126_8015",
+  "status": "DONE 2026-12-12T11:28（short_name_llm 1217 反映後の全量再生成・chain_shorten 連鎖）",
+  "groups": 11621,
+  "written": 9912,
+  "stats": {
+   "quote_unverified": 5827,
+   "def_dedup": 116,
+   "short_name_llm": 1217,
+   "no_quotes": 1534,
+   "quote_unref": 2707,
+   "short_name_recover": 270,
+   "quote_dedup": 114,
+   "no_members": 2,
+   "subject_name_reject": 173
+  },
+  "delta_vs_full2": "subject_name_reject 1390→173（略称裁定反映）。no_quotes 408→1534 は表示名変更で引用照合キーが外れた増分 → 生成器の表示名⇄引用キー対応を点検する",
+  "next": "lane1/2 完 → v27 read 1-3 集計（300 裁定）→ 配置是正 → 公開チェーン判定",
+  "log": "C:/Users/d5dx/AppData/Local/Temp/stageb_full4.log"
+ },
+ "watchdog_latest": {
+  "updated": "2026-12-12T11:51:04",
+  "stage_b_full3": "DONE 9912 pages 20261212T1126_8015（latest.txt 更新済）",
+  "v27_lane3": "DONE 100 (ok=76 judge_fail=24)",
+  "v27_lane1": "running via chain_v27_lanes12b.sh (bash PID 11816)",
+  "v27_lane2": "queued same chain (逐列)",
+  "shorten_lane": "DONE ok=1217",
+  "action": "lane1/2 完走を watch で受ける。judge_fail 24 と no_quotes 増分（1534）が次レーン",
+  "git": "commit+push（この tick）"
  }
 }
