@@ -613,5 +613,41 @@
   "v95": "chain_seq_cleanse_v95 05:20 起動(apply→gate→classify→publish→noq供給 run 20261213T0047_5ea6(7,660p)→linkfix×2→fm→qbuild→push→ledger)、完走監視 notify 武装。",
   "noq": "regen 完 7,660 頁（+119）。publish_newwiki_subjects 供給配線（content/old 化）確認済。",
   "next": "V95_DONE 検知→gate 全ゲート確認→live 検証→v28 再監査 500（葉ズレ drift 台帳 leaf_relocate_ledger 適用は次レーン、v27 leafname 17 件照合）。"
+ },
+ "tick_20261213T0500_cron": {
+  "chain": "chain_seq_cleanse_v95 稼働中（04:23 起動・pid28232/4272、GEN_EXTRA=pid30188 進行）: GATE1 GATE_CLEAN・classify 0・SEQ_AFTER_CLASSIFY 31 -> gen_seq_rename extra 進行（04:58 実測 RENAME 0/SKIP(no name) 26、31 葉対象）",
+  "risk": "SKIP(no name)=call 失敗/無名応答（スロット飽和症状）。全 SKIP なら gate2 SEQ 31 残で CHAIN_ABORT gate2 予想 -> 連番葉 31（同系91/93/102x2・キュトス71姉妹・二つの遺作 系）は主体クラスタ読取レーン（leaf-naming 手順）で改名台帳化する必要",
+  "watch": "watch_v95.sh background+persist 起動（proc_90a8185361f4、V91_DONE/CHAIN_ABORT 検知、次 tick で poll）",
+  "site": "HEAD 9a536425f（cn_scan 0442・CN 0/33067）。subjects 供給 commit c48703340 は run 1600 版；regen run 20261213T0047_5ea6（7,659p +119）は v95 チェーン subjects 供給ステップで反映予定",
+  "lanes_other": "v27 register 29/46 済（leafname 17 は cleanse レーン送り）。v26live 324 verdicts 登録済。Strata 2 server 稼働・GPU 0%（I/O 律速正常）"
+ },
+ "tick_20261213T0540_cron": {
+  "state": "v97 gen-relax 完走(72 RENAME・20 SKIP)→union→apply 済→gate2 安全停止(SEQ 葉 14+ASCII 3 残留・over20 6 葉)。",
+  "lane": "v98 修復チェーン起動 05:37 (persist): absorb(0)→gen_leaf_repair_v98 Phase A 17 葉 LLM 新名リネーム(新名のみ=衝突不可)+Phase B over20 6 葉 LLM 分割→gate 2..20 SEQ0→rescan→publish→noq 供給→linkfix×2→fm→build→site/work push→V98_DONE。watch_v95/nw_pub_v89 stale chain kill 済。Strata health 200。",
+  "next": "次 tick: V98_DONE 確認→live 検証→v28 再監査 500 (major<1% 目標)。REPAIR_NOT_CLEAN/GATE_FAIL 時は bad_leaf_names_after_v98.json 内訳からシート裁定レーン。"
+ },
+ "tick_20261213T0620_cron": {
+  "chain": "v98 稼働中（Phase A 17 葉 - SKIP12 実測、SKIP は飽和でなく collision/一般名拒否: probe 1.5s 即応で確認）。完走/CHAIN_ABORT 検知 watchdog 武装。",
+  "sheet_lane": "SEQ シート 1-2 再生成（現行 map・18 葉）→ subagent 全件実読裁定 18/18 → seq_verdict_v98_1/2.json 配置済。機械事前照合全 PASS（rename17・relocate1葉11ページ・maintain1、移設先実在・葉名ゲート 0 違反）。",
+  "next": "watchdog 検知 → (chain 完走時) leaf_relocate_ledger/apply_relocate_proposals + over20 細分 → v28 再監査 500 / (chain gate abort 時) apply_sheet_verdicts seq → 機械収束 3 段 → gate 2..20 SEQ0 → publish→linkfix×2→fm→qbuild→push。",
+  "stale": "旧 seq_sheet_4-34+3 を leaf_clusters/stale_v95/ へ隔離。Strata 2 server 稼働・probe 即応。"
+ },
+ "tick_20261213T0645_cron": {
+  "gate": "GATE_CLEAN 18781p 2811葉 MIN2 MAX20 SEQ0 SINGLE0 — 連番/ASCII/一般名桶葉 全除去（シート裁定 18 葉+ASCII 2 葉実読裁定+TRPG ロスター細分）。",
+  "chain": "v99 publish チェーン 06:4X 起動(detached PID30488): rescan→publish→subjects 供給(run 5ea6 冪等)→linkfix DRY+×2→scan→fm→qbuild→site push→work push→ledger。watchdog(90s 間隔)武装。",
+  "accident": "apply_sheet_verdicts split が旧 split_verdict_1/2/5/6 を glob 再適用→2362 散布 103 単件葉→bak_sheetapply 復元+旧裁定 stale_v95/ 隔離→再走 7 assign で GATE_CLEAN。恒久化: verdict 隔離は apply 前。",
+  "next": "V99_DONE→live 検証→leaf_relocate_ledger(999 葉 drift major337) apply→over20 細分→v28 再監査 500(major<1%)。"
+ },
+ "tick_20261213T0710_cron": {
+  "v99": "publish tail 06:30 起動→rescan SEQ/ASCII 0→publish→subjects5ea6→linkfix DRY+2pass remap1728→0→unresolved 0→fm PASS→qbuild 稼働。本体は set -u $S/$GITID 未定義で site push 前停止予定→chain_v100 Phase1 が回収 push+V99_DONE 印字。恒久則: source 系 tail の親は S/GITID 自前定義。",
+  "ldrift4": "500 葉 sheet 生成→3 shard(167/167/166) 読取レーン起動(PID16096/11856/28872)。合計 825 バッチ、fastembed CPU 律速で 1レーン≈1batch/分→約5時間見積。Strata 4スロット中3使用。",
+  "chain_v100": "detached PID1136: Phase1 v99 回収→Phase2 merge→stats(leaf_relocate.json)→apply_relocate(verdict 優先スキップ・over20 キュー)→gate→publish tail→push。apply_relocate.py 新規(compile 済)。",
+  "noq": "regen 完(7540)・publish 供給は v99 tail NOQ_PUBLISH 段で冪等反映済み(5ea6 供給行確認済)。",
+  "next": "ldrift4 stats 収束→apply→gate→v28 再監査判定(major<1% 目標)→live 検証(site push 後)。leaf_relocate_ledger(旧 337)は ldrift4 再生成版が置換(現行 map 検証済 target のみ適用)。"
+ },
+ "tick_20261213T0740_cron": {
+  "rag_fix": "yuragi_rag.RagIndex.load の `r['id'] in set(ids)` が行ごとに 60k 集合を再造成する O(N²) でレーン全滅（load で 20 分ハング、py-spy 実測）。idset 逸外しで修復→3 レーン再起動(PID13756/27676/13016)。恒久則: RAG 証拠レーンは load 完了確認（初 BATCH_OK 3 分以内）まで起動を信用しない。",
+  "ldrift4": "レーン稼働確認 ok=2..7/3.5min・fail バッチは resume 回収対象（DONE 後に同一 ver 再走で空欄充填→merge/stats）。",
+  "chain": "v100(PID1136) Phase1=v99 回収 push（v99 は $S/$GITID 未定義で qbuild 後停止予定）、Phase2=merge→stats→apply_relocate→gate→publish tail→push 自走。"
  }
 }

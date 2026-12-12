@@ -33,7 +33,8 @@ class RagIndex:
                 ln = ln.strip()
                 if ln:
                     rows.append(json.loads(ln))
-        rowset = [r for r in rows if r["id"] in set(ids)]
+        idset = set(ids)
+        rowset = [r for r in rows if r["id"] in idset]
         # ベクトルとレコードの対応を id で整列
         rowmap = {r["id"]: r for r in rowset}
         order = [i for i in ids if i in rowmap]
