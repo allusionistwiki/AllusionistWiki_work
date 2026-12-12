@@ -649,5 +649,16 @@
   "rag_fix": "yuragi_rag.RagIndex.load の `r['id'] in set(ids)` が行ごとに 60k 集合を再造成する O(N²) でレーン全滅（load で 20 分ハング、py-spy 実測）。idset 逸外しで修復→3 レーン再起動(PID13756/27676/13016)。恒久則: RAG 証拠レーンは load 完了確認（初 BATCH_OK 3 分以内）まで起動を信用しない。",
   "ldrift4": "レーン稼働確認 ok=2..7/3.5min・fail バッチは resume 回収対象（DONE 後に同一 ver 再走で空欄充填→merge/stats）。",
   "chain": "v100(PID1136) Phase1=v99 回収 push（v99 は $S/$GITID 未定義で qbuild 後停止予定）、Phase2=merge→stats→apply_relocate→gate→publish tail→push 自走。"
+ },
+ "cleanse_v99_20261213": {
+  "date": "2026-12-13T07:xx",
+  "lane": "v99 publish tail (rescan SEQ/ASCII 0 -> publish -> subjects 5ea6 -> linkfix DRY+2pass remap1728->0 -> unresolved 0 -> fm PASS -> qbuild -> push)。v99 本体は set -u $S/$GITID 未定義で site push 前に停止 -> chain_v100 Phase1 が回収 push。恒久則: source 系 pub_tail を呼ぶ親チェーンは S/GITID を必ず自前で定義。",
+  "next": "ldrift4(500葉 3レーン) 完 -> merge/stats -> apply_relocate -> gate -> publish tail -> push"
+ },
+ "tick_20261213T0810_cron": {
+  "cleanse": "v99 公開完走確認（chain_v100 PHASE1_DONE 07:41: site commit/push 09e9467fd・work 8ff6e3953・GATE_CLEAN 2811葉 2..20 SEQ/ASCII 0・linkfix unresolved 0・fm PASS）。item1 収束。",
+  "ci_blocker": "site CI deploy 15:48〜連続 failure の真犯人=qi-build/・qi-build-probe/（ローカル qbuild 検証産物 3,506f）が git 追跡済みで、カンマ連結 260字超ファイル名を CI checkout(Windows) が作れず checkout step 死。恒久修復: git rm --cached + .gitignore qi-build/（c16e44e28 push）。恒久則: qbuild --output 検証ビルドは site repo 追跡外に置く（content/ と同扱い）。",
+  "ldrift4": "レーン a 全滅 FAILBATCH の犯人=台帳 id 0-padded 000:N とプロンプト例 0:1 の書式不一致→モデル逐語模写→parse_rows len<ids 全滅（b/c は偶然通過）。parse 正規化＋プロンプト例逐語化で修復、a2 再起動(PID28336)。b=264/957 c=352/1049 進行。",
+  "lanes": "ldrift4 a2/b/c 3 本（Strata 上限内）。deploy watcher 起動（c16e44e28 完了検知）。"
  }
 }

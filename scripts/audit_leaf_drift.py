@@ -187,6 +187,12 @@ def parse_rows(txt, ids):
         else:
             continue
         if rid not in ids:
+            # sheet ids are zero-padded ("%03d:%d"); the model copies the prompt
+            # example "0:1" verbatim -> normalize int parts to the sheet's format
+            c = rid.split(":")
+            if len(c) == 2 and c[0].strip().isdigit() and c[1].strip().isdigit():
+                rid = "%s:%s" % ("%03d" % int(c[0]), int(c[1]))
+        if rid not in ids:
             continue
         if v not in ("ok", "drift"):
             continue
@@ -240,7 +246,7 @@ def read(ver, maxn):
     PROMPT_HEAD = (
         "あなたは『ゆらぎの神話』system 軸の葉監査裁定者です。葉 LEAF の主体集団に"
         "各ページが一致するか 1 件ずつ判定し、JSON オブジェクト 1 行だけ出力（説明文不要）。\n"
-        '形式: {"rows":["0:1|ok","0:2|drift|L1/L2/葉名"]}\n'
+        '形式: {"rows":["000:1|ok","000:2|drift|L1/L2/葉名"]}（id は対象行の id= を逐語で使う）\n'
         "基準:\n"
         "1. 葉名（L3）が指す主体集団とページ主題が一致するなら ok。\n"
         "2. 不一致なら drift とし、3 番目にそのページが属すべき既存葉フルパス（L1/L2/L3）を提示。"
