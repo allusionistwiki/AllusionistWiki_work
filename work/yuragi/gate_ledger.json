@@ -539,5 +539,24 @@
   "exec": "publish_newwiki_subjects 実走: subjects 7540p 供給（run 20261212T1600_ead8・face 和集合 10,576p・新規 661）、root 旧 4 面 -> content/old/ 完移動（entities5744/works9127/AE3534/topics429）。全面掃除不採用データ判定: new run は face_only 3037p を含まない（置換で RAG 引用頁が消える）ため和集合供給。",
   "gates": "linkfix pass1 remap50/textify23（tally bare23 のみ・face_missing/crossface/rel 0）-> pass2 0/0 収束、scan UNRESOLVED_MEASURE unresolved=0、check_yuragi_frontmatter 33,067 文件 PASS。site commit/push 実行中（site_add_v89c）。",
   "content": "content .md 51,240->33,067（二重面 18,834 除去・contentIndex 水増し解消）"
+ },
+ "drift3": {
+  "date": "2026-12-12",
+  "leaves": 499,
+  "major": 167,
+  "ratio": "33.5%",
+  "note": "3a 98/250 + 3b 69/249。大宗=同系N 連番葉（rename 台帳未 apply 分）。leafsubject 実害 19/499=3.8%、world 0。drift 累計 999 葉: major 337(33.7%)、改名解消可 85%。"
+ },
+ "leaf_drift": {
+  "source": "drift1+2+3 (999 leaves LLM 実読, 2026-12-12)",
+  "major_total": 337,
+  "major_rate": "33.7%",
+  "breakdown": "leafname(改名で解消可) 約85% / leafsubject 実害 69/999=6.9% / world 3 / 連番桶ズレ rename 収束待ち",
+  "relocate_ledger": "leaf_clusters/leaf_relocate_ledger.json (suggested_leaf 付き) -> 葉名クレンジング完走後に apply 対象"
+ },
+ "tick_20261212T2145": {
+  "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",
+  "leaf_state": "system_map 18,781p/2,402葉 min2 max20・SEQ 443(うち 374 はレーン和集合で rename 済・union 未適用分、69 がフルレーン再生成)->完走時 SEQ 0 見込。ascii 18。",
+  "noq": "供給完(f71df8eb5/c48703340): subjects 7540p 供給・新規 661・linkfix 0・fm PASS。"
  }
 }

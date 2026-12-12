@@ -38,6 +38,11 @@ def clean_name(s: str) -> str:
     s = re.sub(r"[・(]\d{1,3}[)]?$", "", s)
     s = re.sub(r"^同系(対)?\d+", "", s)
     s = s[:20]
+    # 英語語（4 字以上の ASCII 連続）を葉名から除去・除去後に弱すぎたら棄却
+    s2 = re.sub(r"[A-Za-z]{4,}", "", s)
+    s2 = re.sub(r"[・/\s]+$", "", s2)
+    if s2 != s:
+        s = s2
     if len(s) < 2:
         return ""
     if find_cn(s)[0]:
@@ -60,7 +65,7 @@ def main():
     targets = [lv for lv in leaves if (SEQ_RE.search(lv.split("/")[-1]) or (os.environ.get("YJ_SEQ_EXTRA") and (GEN_RE.search(lv.split("/")[-1]) or EXTRA.search(lv.split("/")[-1])))) and lv not in done]
     print("SEQ LEAVES TODO:", len(targets), flush=True)
     renamed = 0
-    for lv in sorted(targets, key=lambda x: len(leaves[x])):
+    for lv in sorted(targets, key=lambda x: len(leaves[x]), reverse=bool(os.environ.get("YJ_SEQ_DESC"))):
         titles = sorted(set(Path(p).stem.replace("_", " ").split(".md")[0] for p in leaves[lv]))
         titles = [t for t in titles if t][:24]
         parent = "/".join(lv.split("/")[:-1])

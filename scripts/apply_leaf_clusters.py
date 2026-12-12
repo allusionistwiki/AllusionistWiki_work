@@ -299,18 +299,8 @@ def main():
             if moved2 == 0:
                 break
 
-    for _round in range(5):
-        deterministic_fallback()
-        absorb_singles()
-        split_groups()
-        lc_chk = Counter(v for v in sysmap.values())
-        if not lc_chk:
-            break
-        if min(lc_chk.values()) >= 2 and max(lc_chk.values()) <= 20:
-            break
-
-
     # 人監査マッピング manual_split.json（splits/moves/singles）— rename 直後・決定論
+    # （吸収ループより前に適用: manual が生む単一葉を deterministic_fallback/absorb で回収する）
     n_manual = 0
     if MANUAL.is_file():
         man = json.loads(MANUAL.read_text(encoding="utf-8"))
@@ -341,6 +331,16 @@ def main():
                 sysmap[p] = leaf
                 n_manual += 1
         print("manual mapping applied:", n_manual, flush=True)
+
+    for _round in range(5):
+        deterministic_fallback()
+        absorb_singles()
+        split_groups()
+        lc_chk = Counter(v for v in sysmap.values())
+        if not lc_chk:
+            break
+        if min(lc_chk.values()) >= 2 and max(lc_chk.values()) <= 20:
+            break
 
     # stubborn sheet: groups that LLM split could not resolve, for manual subdivision
     lc = Counter(v for v in sysmap.values())
