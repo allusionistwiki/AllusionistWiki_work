@@ -141,13 +141,24 @@
   "log": "C:/Users/d5dx/AppData/Local/Temp/stageb_full4.log"
  },
  "watchdog_latest": {
-  "updated": "2026-12-12T11:51:04",
-  "stage_b_full3": "DONE 9912 pages 20261212T1126_8015（latest.txt 更新済）",
-  "v27_lane3": "DONE 100 (ok=76 judge_fail=24)",
-  "v27_lane1": "running via chain_v27_lanes12b.sh (bash PID 11816)",
-  "v27_lane2": "queued same chain (逐列)",
+  "updated": "2026-12-12T11:55:16",
+  "v27_lane1": "running (chain_v27_lanes12b bash PID 11816) read_1.json 1件〜逐次生成",
+  "v27_lane2": "queued 同一チェーン逐列",
+  "quotes_full_chain": "running (bash PID 25452) L0 7335 群 → RAG → 全量再生成",
+  "stage_b_full3": "DONE 9912 pages 20261212T1126_8015（次の再生成で上書き、run 追加専用）",
   "shorten_lane": "DONE ok=1217",
-  "action": "lane1/2 完走を watch で受ける。judge_fail 24 と no_quotes 増分（1534）が次レーン",
-  "git": "commit+push（この tick）"
+  "action": "両チェーン完走を watch で受ける → v27 read 集計 → 配置是正 → 公開チェーン",
+  "git": "commit+push 済"
+ },
+ "noquotes_root_cause": {
+  "measured": "1217 略称群のうち member-quote=0 が 1126（l0 台帳収録 0）。full3 の no_quotes 1534 増分は表示名変更由来ではなく、略称裁定で生成対象に昇格した群が元々面ページ引用を持たないことの実数",
+  "evidence": "scripts 検査 check_noquotes_cause（short_names 1217 群を生成器同一ゲートで再走査）"
+ },
+ "quotes_full_chain": {
+  "chain": "C:/Users/d5dx/AppData/Local/Temp/chain_quotes_full.sh (bash PID 25452・detached 2026-12-12T11:54)",
+  "flow": "L0 逐語検索レーン（targets 7335 再計算・台帳 union 復元付き: l0 lane は open('w') なので旧 33,855 行を backup→append で和集合）→ RAG 近似レーン → build_newwiki_subject_pages 全量再生成 → CHAIN_QFULL_DONE",
+  "logs": "chain_quotes_full.log / l0_quotes_v2.log / rag_quotes_v2.log / stageb_full5.log",
+  "lane_note": "決定論・非 Strata（v27 監査レーンと並走可）",
+  "updated": "2026-12-12T11:55:16"
  }
 }
