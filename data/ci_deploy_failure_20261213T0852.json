@@ -1,0 +1,13 @@
+{
+ "ts": "2026-12-13T08:52+09:00",
+ "item": "site CI deploy failure root cause (local repro)",
+ "ci": "21 連発 failure。checkout blocker（qi-build* 260字超 comma 名）は c16e44e28 untrack で解消・checkout step=success 確認。失敗は Full build step へ移動（run 49038022263 sha=c16e44e28）。",
+ "local_repro": "npx quartz build --output qi-build-audit（site HEAD 417dc6263・content 33,528 f）→ QBUILD_EXIT=1: AliasRedirects emitter ENOENT 'qi-build-audit\\星祭り<<魔王解脱の儀>>、魔王解脱の儀.html'。Windows はファイル名に <> 不可 → emitter が frontmatter title/alias 生文字で出力するため死亡（CI windows runner と同一症状）。Emitting files フェーズで停止＝upload/deploy job=skipped。",
+ "blast": "content 非old 面 title/alias に Windows 禁止字 <>|?* を含む = 6 f（authors/妖精は口を噤んだ.md title <<妖精は口を噤んだ>>・widx_authors/.md・widx_authors/846.md >>846・widx_authors/858=アルセス.md >>858＝アルセス・widx_authors/___..md ???・widx_authors/星祭り.md 星祭り<<魔王解脱の儀>>）。",
+ "resubmit_chain": [
+  "publish 生成側（work/publish_yuragi_site.py）で widx_authors/authors 層の title/alias 文件名 sanitize: 恒久則 slugify 文字クラス [\\/:*?\"<>|&%#] を title 値（文件名起源）へも適用し全角化（＜＞？）、再生成→publish→push→deploy 成功確認（live /subjects 200・/entities 301 化で v99 公開確認）",
+  "恒久化: CI は Full build 失敗時にログを証跡公開（403 log_url）→ ローカル再現手順を AUDIT_TRAIL 側に固定（済）。qbuild --output は site 追跡外（済）"
+ ],
+ "live": "https://allusionistwiki.github.io/YuragiWiki/subjects=404・/entities=301 → live は 12-12 15:48 以前ビルドで停止（v99 未公開）",
+ "lanes": "ldrift4 a2/b/c 稼働継続（08:12 read live）、chain_v100 bash 1136 生存"
+}
