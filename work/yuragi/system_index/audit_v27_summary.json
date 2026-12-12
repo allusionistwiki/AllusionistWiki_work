@@ -1,28 +1,49 @@
 {
  "ver": "v27",
- "total": 125,
+ "total": 446,
  "verdicts": {
-  "major": 2,
-  "judge_fail": 30,
-  "ok": 93
+  "major": 44,
+  "ok": 226,
+  "judge_fail": 58,
+  "minor": 118
  },
  "major_causes": {
-  "type": 1,
-  "leafsubject": 1
+  "type": 5,
+  "leafsubject": 13,
+  "leafname": 17,
+  "world": 8,
+  "meta": 1
  },
  "fix_targets": {
   "技・武具/キュトス世界/必殺技・大魔法": 1,
-  "実世界参照・神話/現代系/仏教と神話": 1
+  "実世界参照・神話/現代系/仏教と神話": 1,
+  "技・武具/現代系/特殊能力": 1,
+  "物品・道具/キュトス世界/猫の国の嗜好品": 1,
+  "": 40
  },
  "per_lane": {
   "1": {
-   "major": 2,
-   "judge_fail": 6,
-   "ok": 17
+   "major": 3,
+   "ok": 61,
+   "judge_fail": 6
+  },
+  "2": {
+   "judge_fail": 52,
+   "ok": 47,
+   "major": 1
   },
   "3": {
-   "judge_fail": 24,
    "ok": 76
+  },
+  "4": {
+   "minor": 53,
+   "major": 31,
+   "ok": 16
+  },
+  "5": {
+   "minor": 65,
+   "major": 9,
+   "ok": 26
   }
  },
  "majors": [
@@ -41,6 +62,342 @@
    "fix": "実世界参照・神話/現代系/仏教と神話",
    "page": "allusion_entities/仏陀.md",
    "_lane": 1
+  },
+  {
+   "id": "069",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "技・武具/現代系/特殊能力",
+   "page": "entities/異能.md",
+   "_lane": 1
+  },
+  {
+   "id": "107",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "物品・道具/キュトス世界/猫の国の嗜好品",
+   "page": "entities/猫の肉球.md",
+   "_lane": 2
+  },
+  {
+   "row": 303,
+   "page": "entities/ロム族.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "葉「夜行性種族」は一般名。実内容チャット閲覧者の集合＝メタコミュニティで葉名違反",
+   "_lane": 4
+  },
+  {
+   "row": 304,
+   "page": "works/メクセオールの四十四勇士.md",
+   "verdict": "major",
+   "cause": "type",
+   "note": "小説コンテンツが現行L1=人物/メクセト系譜。物語・文学へ。企画リレーでworldも要検討",
+   "_lane": 4
+  },
+  {
+   "row": 317,
+   "page": "entities/日和見教.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "内容は紀神聖教の別称。葉「猫三千連合」とは全く別主体で明らかな誤配置",
+   "_lane": 4
+  },
+  {
+   "row": 319,
+   "page": "topics/ガリヨンテ.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "紀神の一柱が現行system人物/キュトス世界/名前の記録。一般名葉＋L1神格の明らかな誤り",
+   "_lane": 4
+  },
+  {
+   "row": 321,
+   "page": "entities/感動的シーンディモールトよし.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系96・01」。シート側葉「虚日帝国」が主体名として適切",
+   "_lane": 4
+  },
+  {
+   "row": 322,
+   "page": "works/シャイコース.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "生物シャイコースの性質記述が現行system人物/ペレ。L1・葉ともに主体不一致",
+   "_lane": 4
+  },
+  {
+   "row": 327,
+   "page": "works/星見の塔.md",
+   "verdict": "major",
+   "cause": "type",
+   "note": "短編小説が現行system世界観・宇宙論/斬滅世界線。物語・文学/星見の塔（シート側）が正しい",
+   "_lane": 4
+  },
+  {
+   "row": 331,
+   "page": "works/蒸気船爆発とヴィブロギアブレード.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系106」。小説の主体葉（蒸気船事件等）が必要",
+   "_lane": 4
+  },
+  {
+   "row": 341,
+   "page": "allusion_entities/民明書房.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "架空出版社のパロディ出典が現行system実世界参照・社会/公的機関。出版社と公的機関は明らかに別主体",
+   "_lane": 4
+  },
+  {
+   "row": 345,
+   "page": "allusion_entities/ピクルス.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系96」。実在食品は主体名葉が必要（シート側バルサミコ酢も内容不一致）",
+   "_lane": 4
+  },
+  {
+   "row": 346,
+   "page": "works/セラティス詩篇(テリス韻).md",
+   "verdict": "major",
+   "cause": "type",
+   "note": "詩篇が現行system言語・文字/テリス韻。物語・文学/セラティス詩篇（シート側）が正しい",
+   "_lane": 4
+  },
+  {
+   "row": 347,
+   "page": "works/真神_マガミ.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系111」。真神関連の主体葉が必要（シート側「神々の系譜」も一般名）",
+   "_lane": 4
+  },
+  {
+   "row": 348,
+   "page": "works/確定記述とゆらぎ記述の定義.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系94」。wikiルール定義のメタ概念でworld横断・普遍も怪しい",
+   "_lane": 4
+  },
+  {
+   "row": 350,
+   "page": "entities/幸せの定義.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "作中人物瞑の概念が現行system物語・文学/言理の契約。L1も葉も明らかな誤配置",
+   "_lane": 4
+  },
+  {
+   "row": 352,
+   "page": "allusion_entities/セカンドライフ.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "仮想世界ゲームの参照が葉「スポーツ」。ゲーム種別として明らかな葉主体不一致",
+   "_lane": 4
+  },
+  {
+   "row": 353,
+   "page": "works/グレイトフル_ブラザー_仮.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系141」。宵伝関連の主体葉（シート側）へ是正対象",
+   "_lane": 4
+  },
+  {
+   "row": 356,
+   "page": "works/プロセスド種族.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "葉が裸の一般名「種族」。プロセスド種族の主体葉が必要",
+   "_lane": 4
+  },
+  {
+   "row": 357,
+   "page": "works/統学者クセノスの猫描写.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "猫と竜の戯れの猫描写脚本が葉「納豆と耳鳴りの神話」。葉主体が全く別で明らかな誤配置",
+   "_lane": 4
+  },
+  {
+   "row": 362,
+   "page": "entities/アリス.md",
+   "verdict": "major",
+   "cause": "world",
+   "note": "魔女ザリスの娘の作中人物が現行system実世界参照・文学/現代系/童話文学。作中主体の実世界面配置は明白なworld違反",
+   "_lane": 4
+  },
+  {
+   "row": 365,
+   "page": "topics/社会.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系90」。多義一般語の索引的ページで主体葉なし",
+   "_lane": 4
+  },
+  {
+   "row": 366,
+   "page": "works/ティアテラと永劫線.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「ティアテラ・01」。シート側葉「ティアテラ物語」が主体名として適切",
+   "_lane": 4
+  },
+  {
+   "row": 370,
+   "page": "entities/デーデェイア_ペレケテンヌル.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系103」。飛来神群人物はシート側葉「デーデェイア」が主体名",
+   "_lane": 4
+  },
+  {
+   "row": 372,
+   "page": "allusion_entities/流水大賞.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系113」。実在文学賞は主体葉が必要（シート側「実在文学作品」も一般名）",
+   "_lane": 4
+  },
+  {
+   "row": 375,
+   "page": "topics/反逆.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系99」。多義概念の索引的ページで主体葉なし",
+   "_lane": 4
+  },
+  {
+   "row": 376,
+   "page": "works/寝言士.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "寝言士の設定定義が現行system人物/メタ・コミュニティ/天使猫。葉もworldも内容と無関係で明らかな誤り",
+   "_lane": 4
+  },
+  {
+   "row": 380,
+   "page": "topics/成体.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系102」。成長段階の一般語に主体葉なし",
+   "_lane": 4
+  },
+  {
+   "row": 384,
+   "page": "works/友達の価値を数値化する.md",
+   "verdict": "major",
+   "cause": "world",
+   "note": "魔法少女きゆら系は規則上キュトス世界。現行systemのworld現代的（現代系）配置は明白な違反",
+   "_lane": 4
+  },
+  {
+   "row": 390,
+   "page": "works/思い出せ草野郎.md",
+   "verdict": "major",
+   "cause": "type",
+   "note": "劇中作品文(TCGカード)が現行system物品・道具/生物。劇中文献・メタ面（シート側心羅万象）が正しい",
+   "_lane": 4
+  },
+  {
+   "row": 395,
+   "page": "entities/『猫の国』.md",
+   "verdict": "major",
+   "cause": "meta",
+   "note": "old面frontmatterにsystem配置が存在しない（欠落）。地理・場所/猫の国（シート側）への補完が必要",
+   "_lane": 4
+  },
+  {
+   "row": 397,
+   "page": "allusion_entities/ペニー_ファージング.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系97」。実在ブランドの主体葉が必要",
+   "_lane": 4
+  },
+  {
+   "row": 398,
+   "page": "allusion_entities/東京ガス.md",
+   "verdict": "major",
+   "cause": "leafname",
+   "note": "old面葉が連番「同系98」。実在企業CM参照でシート側葉「架空の企業」もworld種別不一致",
+   "_lane": 4
+  },
+  {
+   "row": 405,
+   "page": "allusion_entities/ビヤーキー.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "ビヤーキーはクトゥルー神話（ラブクラフト）の参照。葉「フィリップ・K・ディック」は明らかな主体誤り",
+   "_lane": 5
+  },
+  {
+   "row": 424,
+   "page": "topics/永劫線図書館.md",
+   "verdict": "major",
+   "cause": "world",
+   "note": "作中の図書館（永劫線図書館）をメタ・コミュニティ/幻想世界に配置。世界明誤",
+   "_lane": 5
+  },
+  {
+   "row": 427,
+   "page": "topics/バベル.md",
+   "verdict": "major",
+   "cause": "world",
+   "note": "作中世界観の核（大バベル・紀元槍中枢）を現代系/中東神話に配置。現代系明誤",
+   "_lane": 5
+  },
+  {
+   "row": 433,
+   "page": "works/メラノノア_墨の箱船.md",
+   "verdict": "major",
+   "cause": "world",
+   "note": "飛来神群の設定文を現代系/実世界参照・神話に配置。作中神格なので世界明誤",
+   "_lane": 5
+  },
+  {
+   "row": 468,
+   "page": "topics/アルセス.md",
+   "verdict": "major",
+   "cause": "world",
+   "note": "世界の始原・槍の英雄神を人物/メタ・コミュニティ/ウィータスティカの三兄弟に配置",
+   "_lane": 5
+  },
+  {
+   "row": 470,
+   "page": "entities/竜葬.md",
+   "verdict": "major",
+   "cause": "world",
+   "note": "作中の竜葬俗信を生活・文化/メタ・コミュニティ/同人気スレ解析に配置。世界明誤",
+   "_lane": 5
+  },
+  {
+   "row": 481,
+   "page": "works/音楽魔法.md",
+   "verdict": "major",
+   "cause": "world",
+   "note": "作中魔法設定（音楽魔法）を実世界参照・芸能/現代系/メタ音楽に配置。世界明誤",
+   "_lane": 5
+  },
+  {
+   "row": 482,
+   "page": "entities/サルマタ.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "system空かつ葉「サイボーグプーチン」。サルマタ（現代キャラ+紀械神）と主体が別人",
+   "_lane": 5
+  },
+  {
+   "row": 497,
+   "page": "topics/精霊賜教.md",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "note": "宗教組織の頁を人物/主アルセスに配置。筋は組織・勢力/精霊賜教連合",
+   "_lane": 5
   }
  ],
  "judge_fail_ids": [
@@ -48,11 +405,6 @@
    "id": "002",
    "lane": 1,
    "page": "works/諸星_獄星.md"
-  },
-  {
-   "id": "004",
-   "lane": 1,
-   "page": "works/紀元槍_紀元錘.md"
   },
   {
    "id": "013",
@@ -75,124 +427,269 @@
    "page": "works/超猫理論.md"
   },
   {
-   "id": "201",
-   "lane": 3,
-   "page": "works/メヂ草.md"
+   "id": "027",
+   "lane": 1,
+   "page": "works/カレワラ.md"
   },
   {
-   "id": "203",
-   "lane": 3,
-   "page": "works/キュトスの分裂理由考察.md"
+   "id": "101",
+   "lane": 2,
+   "page": "works/キュトス占い.md"
   },
   {
-   "id": "204",
-   "lane": 3,
-   "page": "works/ウィアドの呪い.md"
+   "id": "105",
+   "lane": 2,
+   "page": "topics/桐一座.md"
   },
   {
-   "id": "208",
-   "lane": 3,
-   "page": "entities/カーイン.md"
+   "id": "108",
+   "lane": 2,
+   "page": "works/外半錬理書.md"
   },
   {
-   "id": "213",
-   "lane": 3,
-   "page": "allusion_entities/狡兎死して走狗烹らる.md"
+   "id": "110",
+   "lane": 2,
+   "page": "works/ツェレレレレ.md"
   },
   {
-   "id": "220",
-   "lane": 3,
-   "page": "allusion_entities/将軍.md"
+   "id": "114",
+   "lane": 2,
+   "page": "entities/Ωバースト.md"
   },
   {
-   "id": "221",
-   "lane": 3,
-   "page": "works/まるくてふくらんだふたつのもの.md"
+   "id": "116",
+   "lane": 2,
+   "page": "entities/王女さま土竜.md"
   },
   {
-   "id": "228",
-   "lane": 3,
-   "page": "entities/ヤオイ族.md"
+   "id": "117",
+   "lane": 2,
+   "page": "allusion_entities/フェルナンド_デ_サアベドラ.md"
   },
   {
-   "id": "231",
-   "lane": 3,
-   "page": "entities/チームアルセス.md"
+   "id": "118",
+   "lane": 2,
+   "page": "entities/ザ_ロード.md"
   },
   {
-   "id": "234",
-   "lane": 3,
-   "page": "works/亜羆の養殖と悪魔.md"
+   "id": "119",
+   "lane": 2,
+   "page": "works/ラヤロップの教育活動.md"
   },
   {
-   "id": "238",
-   "lane": 3,
-   "page": "entities/絶対無為.md"
+   "id": "121",
+   "lane": 2,
+   "page": "topics/マロゾロンド.md"
   },
   {
-   "id": "244",
-   "lane": 3,
-   "page": "works/月光浴蝶ラータエルス.md"
+   "id": "122",
+   "lane": 2,
+   "page": "works/原罪官僚_味蕾官僚_火虎官僚.md"
   },
   {
-   "id": "247",
-   "lane": 3,
-   "page": "works/ケートスとアベンローク.md"
+   "id": "123",
+   "lane": 2,
+   "page": "works/御仕舞いの物語の設定.md"
   },
   {
-   "id": "249",
-   "lane": 3,
-   "page": "topics/大神院.md"
+   "id": "126",
+   "lane": 2,
+   "page": "works/ノシュトリ.md"
   },
   {
-   "id": "251",
-   "lane": 3,
-   "page": "topics/高気圧.md"
+   "id": "127",
+   "lane": 2,
+   "page": "allusion_entities/フェニックス.md"
   },
   {
-   "id": "257",
-   "lane": 3,
-   "page": "entities/金平.md"
+   "id": "131",
+   "lane": 2,
+   "page": "entities/128人の年金納税者.md"
   },
   {
-   "id": "261",
-   "lane": 3,
-   "page": "topics/アレ.md"
+   "id": "137",
+   "lane": 2,
+   "page": "works/状態異常とペレケテンヌル.md"
   },
   {
-   "id": "277",
-   "lane": 3,
-   "page": "works/天使猫兵器.md"
+   "id": "139",
+   "lane": 2,
+   "page": "works/納豆戦士.md"
   },
   {
-   "id": "278",
-   "lane": 3,
-   "page": "entities/ゴルプスッド.md"
+   "id": "141",
+   "lane": 2,
+   "page": "entities/パラデムルクスクルスクスル.md"
   },
   {
-   "id": "279",
-   "lane": 3,
-   "page": "entities/図書館の神様.md"
+   "id": "144",
+   "lane": 2,
+   "page": "works/紀元槍と女神キュトス.md"
   },
   {
-   "id": "286",
-   "lane": 3,
-   "page": "entities/リグローサの伝承.md"
+   "id": "145",
+   "lane": 2,
+   "page": "works/図書館迷宮の構造と特性.md"
   },
   {
-   "id": "291",
-   "lane": 3,
-   "page": "works/大森林_2.md"
+   "id": "146",
+   "lane": 2,
+   "page": "entities/タイムバゼットアゴーゴー.md"
   },
   {
-   "id": "295",
-   "lane": 3,
-   "page": "works/グラナリア語の特徴.md"
+   "id": "150",
+   "lane": 2,
+   "page": "topics/英雄.md"
   },
   {
-   "id": "298",
-   "lane": 3,
-   "page": "entities/アリュまん.md"
+   "id": "152",
+   "lane": 2,
+   "page": "works/四季の蛇.md"
+  },
+  {
+   "id": "153",
+   "lane": 2,
+   "page": "works/牛の魔神アトラス.md"
+  },
+  {
+   "id": "154",
+   "lane": 2,
+   "page": "topics/息を飲む猛威_ギニッシャルド.md"
+  },
+  {
+   "id": "158",
+   "lane": 2,
+   "page": "works/a_5.md"
+  },
+  {
+   "id": "159",
+   "lane": 2,
+   "page": "works/死神シェロン_居酒屋がりよんての設定資料.md"
+  },
+  {
+   "id": "161",
+   "lane": 2,
+   "page": "entities/ゆげげるよ.md"
+  },
+  {
+   "id": "163",
+   "lane": 2,
+   "page": "works/姉妹たちの配列.md"
+  },
+  {
+   "id": "164",
+   "lane": 2,
+   "page": "works/揚羽醇.md"
+  },
+  {
+   "id": "166",
+   "lane": 2,
+   "page": "works/スカイドライブ.md"
+  },
+  {
+   "id": "167",
+   "lane": 2,
+   "page": "topics/納豆.md"
+  },
+  {
+   "id": "168",
+   "lane": 2,
+   "page": "entities/プリン.md"
+  },
+  {
+   "id": "170",
+   "lane": 2,
+   "page": "allusion_entities/アースシェイカー.md"
+  },
+  {
+   "id": "172",
+   "lane": 2,
+   "page": "allusion_entities/マンターゲット.md"
+  },
+  {
+   "id": "173",
+   "lane": 2,
+   "page": "works/ラナ信仰の祈り.md"
+  },
+  {
+   "id": "174",
+   "lane": 2,
+   "page": "works/世界地理_勢力図(北南配置).md"
+  },
+  {
+   "id": "175",
+   "lane": 2,
+   "page": "works/ジャッフハリム語の母音記述.md"
+  },
+  {
+   "id": "179",
+   "lane": 2,
+   "page": "works/ライデフ.md"
+  },
+  {
+   "id": "181",
+   "lane": 2,
+   "page": "works/キュトス姉妹人気投票.md"
+  },
+  {
+   "id": "182",
+   "lane": 2,
+   "page": "topics/運営船.md"
+  },
+  {
+   "id": "184",
+   "lane": 2,
+   "page": "works/魔界拳法九条と護拳派_魔教派の対立.md"
+  },
+  {
+   "id": "185",
+   "lane": 2,
+   "page": "works/独眼竜スライム.md"
+  },
+  {
+   "id": "189",
+   "lane": 2,
+   "page": "entities/ヘブドマス.md"
+  },
+  {
+   "id": "190",
+   "lane": 2,
+   "page": "topics/幼女剣.md"
+  },
+  {
+   "id": "191",
+   "lane": 2,
+   "page": "works/大統一数理.md"
+  },
+  {
+   "id": "194",
+   "lane": 2,
+   "page": "works/命脈の呪石.md"
+  },
+  {
+   "id": "195",
+   "lane": 2,
+   "page": "entities/狭利屋鮮魚店.md"
+  },
+  {
+   "id": "196",
+   "lane": 2,
+   "page": "topics/人間.md"
+  },
+  {
+   "id": "197",
+   "lane": 2,
+   "page": "allusion_entities/エターナルフォースブリザード.md"
+  },
+  {
+   "id": "198",
+   "lane": 2,
+   "page": "entities/遺産.md"
+  },
+  {
+   "id": "199",
+   "lane": 2,
+   "page": "works/テンタクル_フォール.md"
   }
  ],
  "notes": "major=配置是正対象（apply 側へ）, judge_fail=再判定レーン（Strata 直列）投入対象"

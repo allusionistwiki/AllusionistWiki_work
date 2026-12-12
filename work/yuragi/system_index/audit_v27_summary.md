@@ -1,47 +1,123 @@
 # v 監査集計 v27（決定論・read lanes 合成）
 
-total=125 ok=93 major=2 judge_fail=30
+total=446 ok=226 major=44 judge_fail=58
 
 ## レーン別
-- lane 1: total=25 ok=17 major=2 judge_fail=6
-- lane 3: total=100 ok=76 major=0 judge_fail=24
+- lane 1: total=70 ok=61 major=3 judge_fail=6
+- lane 2: total=100 ok=47 major=1 judge_fail=52
+- lane 3: total=76 ok=76 major=0 judge_fail=0
+- lane 4: total=100 ok=16 major=31 judge_fail=0
+- lane 5: total=100 ok=26 major=9 judge_fail=0
 
 ## major cause 内訳
-- type: 1
-- leafsubject: 1
+- leafname: 17
+- leafsubject: 13
+- world: 8
+- type: 5
+- meta: 1
 
 ## 配置是正対象（major・fix 提案）
 - lane1 id=001 topics/ゲルシェネスナ.md → 技・武具/キュトス世界/必殺技・大魔法
 - lane1 id=010 allusion_entities/仏陀.md → 実世界参照・神話/現代系/仏教と神話
+- lane1 id=069 entities/異能.md → 技・武具/現代系/特殊能力
+- lane2 id=107 entities/猫の肉球.md → 物品・道具/キュトス世界/猫の国の嗜好品
+- lane4 id=None entities/ロム族.md → 
+- lane4 id=None works/メクセオールの四十四勇士.md → 
+- lane4 id=None entities/日和見教.md → 
+- lane4 id=None topics/ガリヨンテ.md → 
+- lane4 id=None entities/感動的シーンディモールトよし.md → 
+- lane4 id=None works/シャイコース.md → 
+- lane4 id=None works/星見の塔.md → 
+- lane4 id=None works/蒸気船爆発とヴィブロギアブレード.md → 
+- lane4 id=None allusion_entities/民明書房.md → 
+- lane4 id=None allusion_entities/ピクルス.md → 
+- lane4 id=None works/セラティス詩篇(テリス韻).md → 
+- lane4 id=None works/真神_マガミ.md → 
+- lane4 id=None works/確定記述とゆらぎ記述の定義.md → 
+- lane4 id=None entities/幸せの定義.md → 
+- lane4 id=None allusion_entities/セカンドライフ.md → 
+- lane4 id=None works/グレイトフル_ブラザー_仮.md → 
+- lane4 id=None works/プロセスド種族.md → 
+- lane4 id=None works/統学者クセノスの猫描写.md → 
+- lane4 id=None entities/アリス.md → 
+- lane4 id=None topics/社会.md → 
+- lane4 id=None works/ティアテラと永劫線.md → 
+- lane4 id=None entities/デーデェイア_ペレケテンヌル.md → 
+- lane4 id=None allusion_entities/流水大賞.md → 
+- lane4 id=None topics/反逆.md → 
+- lane4 id=None works/寝言士.md → 
+- lane4 id=None topics/成体.md → 
+- lane4 id=None works/友達の価値を数値化する.md → 
+- lane4 id=None works/思い出せ草野郎.md → 
+- lane4 id=None entities/『猫の国』.md → 
+- lane4 id=None allusion_entities/ペニー_ファージング.md → 
+- lane4 id=None allusion_entities/東京ガス.md → 
+- lane5 id=None allusion_entities/ビヤーキー.md → 
+- lane5 id=None topics/永劫線図書館.md → 
+- lane5 id=None topics/バベル.md → 
+- lane5 id=None works/メラノノア_墨の箱船.md → 
+- lane5 id=None topics/アルセス.md → 
+- lane5 id=None entities/竜葬.md → 
+- lane5 id=None works/音楽魔法.md → 
+- lane5 id=None entities/サルマタ.md → 
+- lane5 id=None topics/精霊賜教.md → 
 
 ## 再判定対象（judge_fail）
 - lane1 id=002 works/諸星_獄星.md
-- lane1 id=004 works/紀元槍_紀元錘.md
 - lane1 id=013 entities/コキュル_アーテス.md
 - lane1 id=014 entities/ドクのヌマチ.md
 - lane1 id=015 works/ハイダル_マリク.md
 - lane1 id=019 works/超猫理論.md
-- lane3 id=201 works/メヂ草.md
-- lane3 id=203 works/キュトスの分裂理由考察.md
-- lane3 id=204 works/ウィアドの呪い.md
-- lane3 id=208 entities/カーイン.md
-- lane3 id=213 allusion_entities/狡兎死して走狗烹らる.md
-- lane3 id=220 allusion_entities/将軍.md
-- lane3 id=221 works/まるくてふくらんだふたつのもの.md
-- lane3 id=228 entities/ヤオイ族.md
-- lane3 id=231 entities/チームアルセス.md
-- lane3 id=234 works/亜羆の養殖と悪魔.md
-- lane3 id=238 entities/絶対無為.md
-- lane3 id=244 works/月光浴蝶ラータエルス.md
-- lane3 id=247 works/ケートスとアベンローク.md
-- lane3 id=249 topics/大神院.md
-- lane3 id=251 topics/高気圧.md
-- lane3 id=257 entities/金平.md
-- lane3 id=261 topics/アレ.md
-- lane3 id=277 works/天使猫兵器.md
-- lane3 id=278 entities/ゴルプスッド.md
-- lane3 id=279 entities/図書館の神様.md
-- lane3 id=286 entities/リグローサの伝承.md
-- lane3 id=291 works/大森林_2.md
-- lane3 id=295 works/グラナリア語の特徴.md
-- lane3 id=298 entities/アリュまん.md
+- lane1 id=027 works/カレワラ.md
+- lane2 id=101 works/キュトス占い.md
+- lane2 id=105 topics/桐一座.md
+- lane2 id=108 works/外半錬理書.md
+- lane2 id=110 works/ツェレレレレ.md
+- lane2 id=114 entities/Ωバースト.md
+- lane2 id=116 entities/王女さま土竜.md
+- lane2 id=117 allusion_entities/フェルナンド_デ_サアベドラ.md
+- lane2 id=118 entities/ザ_ロード.md
+- lane2 id=119 works/ラヤロップの教育活動.md
+- lane2 id=121 topics/マロゾロンド.md
+- lane2 id=122 works/原罪官僚_味蕾官僚_火虎官僚.md
+- lane2 id=123 works/御仕舞いの物語の設定.md
+- lane2 id=126 works/ノシュトリ.md
+- lane2 id=127 allusion_entities/フェニックス.md
+- lane2 id=131 entities/128人の年金納税者.md
+- lane2 id=137 works/状態異常とペレケテンヌル.md
+- lane2 id=139 works/納豆戦士.md
+- lane2 id=141 entities/パラデムルクスクルスクスル.md
+- lane2 id=144 works/紀元槍と女神キュトス.md
+- lane2 id=145 works/図書館迷宮の構造と特性.md
+- lane2 id=146 entities/タイムバゼットアゴーゴー.md
+- lane2 id=150 topics/英雄.md
+- lane2 id=152 works/四季の蛇.md
+- lane2 id=153 works/牛の魔神アトラス.md
+- lane2 id=154 topics/息を飲む猛威_ギニッシャルド.md
+- lane2 id=158 works/a_5.md
+- lane2 id=159 works/死神シェロン_居酒屋がりよんての設定資料.md
+- lane2 id=161 entities/ゆげげるよ.md
+- lane2 id=163 works/姉妹たちの配列.md
+- lane2 id=164 works/揚羽醇.md
+- lane2 id=166 works/スカイドライブ.md
+- lane2 id=167 topics/納豆.md
+- lane2 id=168 entities/プリン.md
+- lane2 id=170 allusion_entities/アースシェイカー.md
+- lane2 id=172 allusion_entities/マンターゲット.md
+- lane2 id=173 works/ラナ信仰の祈り.md
+- lane2 id=174 works/世界地理_勢力図(北南配置).md
+- lane2 id=175 works/ジャッフハリム語の母音記述.md
+- lane2 id=179 works/ライデフ.md
+- lane2 id=181 works/キュトス姉妹人気投票.md
+- lane2 id=182 topics/運営船.md
+- lane2 id=184 works/魔界拳法九条と護拳派_魔教派の対立.md
+- lane2 id=185 works/独眼竜スライム.md
+- lane2 id=189 entities/ヘブドマス.md
+- lane2 id=190 topics/幼女剣.md
+- lane2 id=191 works/大統一数理.md
+- lane2 id=194 works/命脈の呪石.md
+- lane2 id=195 entities/狭利屋鮮魚店.md
+- lane2 id=196 topics/人間.md
+- lane2 id=197 allusion_entities/エターナルフォースブリザード.md
+- lane2 id=198 entities/遺産.md
+- lane2 id=199 works/テンタクル_フォール.md

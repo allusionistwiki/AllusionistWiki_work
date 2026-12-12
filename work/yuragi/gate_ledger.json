@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-12 17:15: 葉名クレンジング 145/159 消化（rename94/skip51、単一ライター残・重複起動 PID15584 kill 済 system_map 書換レース防止）→ chain_seq_cleanse_v87 が DONE 検知で apply→gate→classify→publish→linkfix×2→frontmatter→qbuild→push 自走。v27: lane3 完 ok76/major0、lane1 90/100、lane2 随時起動、post チェーン集計待機。no_quotes 回収 regen 完（run 20261212T1600_ead8 groups11621/written7540、publish は v87 側で合流）。chain_ldrift（葉ズレ 500 葉監査）は Strata 空闲待ち待機。",
+ "current": "2026-12-12 23:00 watchdog: v87d 完→gate FAIL(seq330/max180, drift 提案 2608p 適用・over20=27葉)。full-SEQ レーンは 21:48 古スナップショット + Slot 飽和で 27/27 SKIP(no name) → last-writer-wins 書換レース危険として kill(22:41 実証)。v88 チェーン 22:47 再起動(apply_leaf_clusters 稼働中→gate1 失敗予定で安全停止)。chain_genrelaunch_v92: apply 完走後に gen_seq_rename 現行 map 基準で再起動(seq leaves 50・state resume)→DONE 検知→v91 チェーンが union→apply→gate→classify→publish→linkfix×2→frontmatter→build→push 自走。v27: lane1 DONE ok60/major3、judge_fail 87/258 除去→rejudge 稼働。noq regen 完(7540)。ldrift/inject チェーン武装済。",
  "rounds": [
   {
    "id": "v3.5",
@@ -495,18 +495,17 @@
  },
  "v27": {
   "date": "2026-12-12",
-  "n": 300,
-  "major": 70,
-  "ratio": "23.3%",
+  "n": 500,
+  "major": 110,
+  "ratio": "22.0%",
   "cause": {
-   "leafname": 26,
-   "leafsubject": 23,
-   "world": 11,
-   "type": 8,
-   "other": 2
+   "leafname": 92,
+   "leafsubject": 53,
+   "world": 25,
+   "type": 22,
+   "meta": 6
   },
-  "note": "sheet2 45/100 + resubmit 23/30 + lane1/3 2/200。v6new 31% と同因（葉名/葉主体）。",
-  "next": "rename 連鎖完了→apply→bad_leaf 再スキャン→drift sample2→移設台帳→v87"
+  "note": "sheet2 45 + resubmit 23 + sheet4 31 + sheet5 9 + lane1 2。99% 未達。大宗=連番/一般名葉名（rename 1000+ 葉適用で改善見込み）→ v28 再監査を rename 完遂後に実施。"
  },
  "drift1": {
   "date": "2026-12-12",
@@ -558,5 +557,48 @@
   "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",
   "leaf_state": "system_map 18,781p/2,402葉 min2 max20・SEQ 443(うち 374 はレーン和集合で rename 済・union 未適用分、69 がフルレーン再生成)->完走時 SEQ 0 見込。ascii 18。",
   "noq": "供給完(f71df8eb5/c48703340): subjects 7540p 供給・新規 661・linkfix 0・fm PASS。"
+ },
+ "cleanse_lane_saturation_20261212": {
+  "date": "2026-12-12 22:41",
+  "finding": "gen_seq_rename の SKIP(no name) は call_llm 内部 5 試行全失敗(404=Slot 飽和)の無音結果。retry 行 0 + probe 即応で切り分け可能。古スナップショット レーンは map 全体を last-writer-wins で書換するため apply 後のレーンは即 kill 対象。"
+ },
+ "tick_20261212T2359_cron": {
+  "lanes": "gen_seq_rename x2 稼働（23512=同系 residual→seq_rename_full.log 3R/25S、26480=seq_final TODO66 2R/5S・23:41 起動=post-apply 基準）。v27 rejudge lane1 20/37（FAIL 12=Slot 飽和、resume 回収）。Strata 生存（401 probe）。LLM レーン 3/4。",
+  "gate": "check_leaf_gate 18781p leaves2339 min2 max60 seq_left24（同系N 大宗・running レーン対象と一致）。v88 apply(350R/64A/736S/35manual) は GATE_NOT_CLEAN(3 singles/max44) で停止→split_sheet_32-38 + apply_split_verdicts 介入中（23:40-43）。",
+  "races": "SM/STATE/MAPF last-writer-wins 二レーン交差は既知。renamed 台帳は LOGS union（v91 連鎖）で保全される設計。apply 完走後の stale-snapshot レーンは即 kill 対象（22:41 教訓）。",
+  "chains": "chain_seq_cleanse_v91 稼働（i=120 tongkei13/full3 procs2→完走検知で union→apply→gate x2→classify→publish→linkfix x2→fm→qbuild→push）。chain_genrelaunch_v92 i=50 gen=2。chain_v27_post/inject/ldrift 稼働。",
+  "done": "noq subjects supply 完（f71df8eb5・linkfix 0 収束・content 33067・cn_scan 0 hits x3）。priority3 完了確認。",
+  "next": "rename DONE→v91 自動連鎖完走監視。v28 再監査は rename 完遂後。drift relocate（337/999 major、85% 改名解消可）は leaf_relocate_ledger 準拠でクレンジング後 apply。"
+ },
+ "tick_20261213T0045_cron": {
+  "processes": "awiki2 レーン 4 本生存（pid 21120=chain_seq_cleanse_v91 21:50、29980=chain_v27_inject 21:50、2748=chain_genrelaunch_v92 23:07、26680=gen_seq_rename seq_final 23:41）。最終成果物更新 00:17（split_verdict_2/sheet_38/single_sheet_1/over_leaves2）→ 停滞なし。",
+  "strata": "health ok・swift-1.5-iq3_xxs loaded（401 probe OK）。",
+  "cn_scan": "site content 再スキャン 33067f：CN strict 0、既知 JIS-外字 哪吒/輭/孁 4字8hit のみ（subject 名義・22:52 台帳基準と一致）。site audit json commit 8e7b889f2（1 ahead→push）。",
+  "git": "site=clean（audit commit 後）。work=main 同期、in-flight 変更 17 件＋untracked（genrelaunch_v92/cleanse_v91/v27 レーン書き込み中・23:59 tick 含む）→ 完走コミット委任、異常なし。"
+ },
+ "v26live_20261213": {
+  "date": "2026-12-13T01:10",
+  "lane": "subagent 全件実読 500/500（read_2..4 追加 425 件）",
+  "unique": "500 件: ok 141 / minor 50 / major 309 (61.8%)",
+  "causes": {
+   "leafname": 293,
+   "world": 53,
+   "type": 14,
+   "leafsubject": 14,
+   "meta": 10
+  },
+  "note": "major 大宗=シート生成時(12-11)の連番/一般名バケツ葉。v87 rename 台帳 apply 収束で解消対象。",
+  "registered": "v26live_verdict_state 324 件（register_v12 機械検証通過、SKIP 1=幽霊頁）",
+  "next": "v91 チェーン classify(verdicts 優先)→publish→GATE_CLEAN 検証→v28 再監査"
+ },
+ "cleanse_noq_20261213T0048": {
+  "date": "2026-12-13T00:48",
+  "exec": "chain_nw_noq_r2 完走: extract(l0_quotes 追記)+build 全面再生成 run 20261213T0047_5ea6（groups 11,621・7,659 ページ、+119 対 1600 run）",
+  "next": "publish 供給は v91 チェーン NOQ_PUBLISH 段（冪等）に回収"
+ },
+ "tick_20261213T0110_cron": {
+  "lanes": "gen_seq_rename 全完走（tongkei93/full/bad_rename(102)/seq_final）。noq regen 完。Strata 空闲。",
+  "v91": "apply 初走 GATE_NOT_CLEAN(単件葉3)→収束前状態として同一チェーン再起動（llm_cache 再走）。lock 解消済み。",
+  "next": "v91 完走検知→CI/live 検証→leaf_relocate 追加レーン→v28 再監査"
  }
 }
