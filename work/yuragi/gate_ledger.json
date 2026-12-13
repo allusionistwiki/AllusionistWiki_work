@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-13 23:1x: chain_v90(leaf+v28 収束 publish・qbuild 収束中 ETA23:00) -> chain_v91(pid27940: 主題面全面再生成+publish 連鎖) -> chain_v92(pid21140: subj2 500件再監査 seed20271221)。subj1 major36.3% 定義源 patch で構造的除去、subj2 で <1% 検証。",
+ "current": "2026-12-14 00:15: chain_v91 qbuild 稼働(23:54〜)。v90 公開済(major 0.56%)。leaf_cleanse_res 完走。chain_v92 待受(subj2 500件 ETA~05:00)。次: V91_DONE 確認→push 検証→subj2 進捗→drift5 レーン。",
  "rounds": [
   {
    "id": "v3.5",
@@ -787,5 +787,32 @@
   "chain_v91": "pid27940 起動: V90_DONE待ち->主題全面再生成->publish->subj supply->linkfixx2->fm->qbuild->push(v91)",
   "chain_v92": "pid21140 起動: V91_DONE待ち->subj2 sheet(seed20271221 500件)->audit lane1..5(CTX/RAG/B6)->major率検証 <1% 目標",
   "next": "次 tick: V90/V91_DONE 確認->live 反映検証(content 主題面定義更新)。SUBJ2_LANES_DONE->major 内訳実読->規則改修 or verdict 登録->GATE_CLEAN->v93 publish"
+ },
+ "leaf_cleanse_res_20261213T2340": {
+  "date": "2026-12-13T23:40",
+  "lane": "葉名クレンジング残留レーン（gen_seq_rename YJ_SEQ_EXTRA='^'・pid21004・log $TMP/leaf_cleanse_res.log）",
+  "cause": "v94 収束後に leaf_relocate(15:43)・overflow 分割(18:00) が新葉を量産し雑多系葉名が再流入（check_leaf_gate の SEQ/size には出ない）。全葉走査で GEN_RE/SEQ 残留 32 葉 241p 検出（例: 現象・出来事/キュトス世界/その他 8p、物語・文学/キュトス世界/遺された紀憶群 13p）",
+  "gate_before": "check_leaf_gate 18781p 3113葉 min2 max20 SEQ0 GATE_CLEAN・SEQ 葉名 0",
+  "next": "次 tick: DONE 確認->check_leaf_gate 再検証->残留葉名 0 再スキャン->work commit 'system: leaf-name cleanse residual 32'->v93 publish で公開反映",
+  "accident": "初回起動 YJ_SEQ_EXTRA='^' は EXTRA.search(全葉名) が全葉に当たり TODO 3092 葉に暴走（4 改名後に kill・REMAIN 0 検証）。再起動 EXTRA='zzzQ'（不マッチ）で GEN_RE 残留 32 葉のみ確定。教訓: EXTRA は葉名 search 語なので GEN 専用レーンは不マッチ語で渡す",
+  "done_so_far": "kill まで 4 改名（Air->Key 社会運動->現代の人物 MMORPG->MMO モロレク->MTG・すべて GEN 対象で正当）。kill 後 gate 再確認 GATE_CLEAN 18781p/3113葉/2..20/SEQ0"
+ },
+ "tick_20261213T2340_cron": {
+  "date": "2026-12-13T23:40",
+  "chain_v90": "DONE 23:22:56 — qbuild exit0(40456 emit 48m)・site/work push 済。CI deploy 反映は v91 push 後にまとめて検証",
+  "chain_v91": "主題再生成 SUBJ_REBUILD_EXIT 0(23:23:30) groups=11621 written=7659 run=20261213T2323_a6fa(stats: quote_unverified 3402/no_quotes 3787/short_name_llm 1217)。publish_yuragi_site 稼働中(pid28924・content 書出し 23:29 確認)。完了で linkfix2/fm/qbuild/push 自動",
+  "chain_v92": "V91_DONE 待受稼働(pid21140)。subj2 sheet seed20271221 500件->lane1-5(CTX/RAG/B6)->major<1% 検証->v93 ラウンド",
+  "leaf_gate": "GATE_CLEAN 18781p/3113葉/2..20/SEQ0 再確認済",
+  "leaf_cleanse_res": "起動->EXTRA='^' 暴走(TODO3092)検知->ツリー kill(REMAIN 0)->EXTRA='zzzQ' で再起動 23:37・TODO 32 葉確定->完了次 tick 処理",
+  "items": "item1 完+残留レーン稼働・item2 ldrift4 完・item3 noq 完・item4 v28 0.56% 完・item5 subj1 完(定義源 patch)->subj2 検証レーンqueued",
+  "next": "次 tick: leaf_cleanse_res DONE 確認+gate 再検証+work commit。V91_DONE 確認(publish->qbuild 全 EXIT 0)。SUBJ2 進捗(wc judged)。Strata: leaf rename 1call 直列->subj2 レーン直列、publish は決定論並列"
+ },
+ "tick_20261214T0015_cron": {
+  "v91": "qbuild running 23:54:25(node 13964); publish/supply/linkfix1+2(2nd 0/0)/fm gate 全 PASS 23:50-23:54; site+work commit/push 自動後 V91_DONE",
+  "v92": "armed 待受(V91_DONE->subj2 500件 5lane seed20271221)",
+  "leaf_cleanse_res": "DONE 23:51:44 renamed22 seq_left0 min2 max20 (EXTRA 事故回収完了)",
+  "chain_v91_dup": "第2起動(23:54) は baseline watch 式设计で V91_WATCH_TIMEOUT ~00:24 自己消滅・無害",
+  "v28": "major 2/358=0.56% <1% 目標達成済 v90 publish(push 済)",
+  "strata": "server 稼働(pid26632); unsloth Qwen4-35B GGUF dl 中(磁盘レーン、GPU 非競合)"
  }
 }
