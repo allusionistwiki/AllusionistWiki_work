@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-13 19:4x watchdog: v28 監査レーン稼働（lane1 ok62/major0/fail38、lane2 ok67/major0 完、lane3 57/100 live）。chain_v28_post/chain_subj_v1 直列監視稼働。GATE_CLEAN 18781p 3114葉 2..20 SEQ0 再確認。",
+ "current": "2026-12-13 21:2x watchdog: v28 lane5 90/100 live（lane1-4 完 ok280/major2/fail122）。chain_v28_post 稼働（完走検知→agg→strip→rejudge<=2周→register v28）、chain_subj_v1 武装（V28_POST_DONE→subj lane1-5・sheet subj1 5枚済）。Strata 401 probe 生存。",
  "rounds": [
   {
    "id": "v3.5",
@@ -745,5 +745,12 @@
   "v28": "レーン完走進行: lane1-4 完 100/100 each（ok 62/67/72/75・major 0/0/0/2・judge_fail 38/33/28/23=122）、lane5 pid16104 20:49 起動 4/100。累計 400 判定 ok280/major2/judge_fail122（30.5%→post chain strip+rejudge<=2 周で回収）。",
   "chains": "chain_v28_post pid25272 稼働（POST_TICK 20:30 検知・V28_LANES_DONE→agg→strip→rejudge→register_v12 v28）、chain_subj_v1 pid28840 稼働（SUBJ_TICK 20:39・v28 登録後に subj1 500 件監査起動）。Strata pid26632/3144 生存。",
   "items": "item1 leaf cleanse 完（GATE_CLEAN 3114葉 2..20 SEQ0 18781p）、item2 ldrift4 完、item3 noq 完。item4=v28 監査（major 2/400=0.5% 暫定・<1% 目標）。item5 subj 監査はチェーン直列待ち。"
+ },
+ "tick_20261213T2125_cron": {
+  "date": "2026-12-13T21:25",
+  "v28": "lane5 90/100 live（ETA ~21:35・pid16104）。累計 lane1-4 ok280/major2/judge_fail122（FAIL 総計 140 集積中）。完走後 chain_v28_post: agg pass1 -> strip -> rejudge 直列<=2周 -> register_v12 v28 -> V28_POST_DONE。",
+  "subj_item5": "chain_subj_v1 稼働（19:09 起動・baseline 0・SUBJ_TICK 21:09 正常）。V28_POST_DONE 差分検知で subj lane1-5 直列起動（YJ_CTX/YJ_RAG/BATCH6 配線済）。sheet subj1 1..5 生成済（work/yuragi/newwiki/）。",
+  "items": "item1-3 収束維持（GATE_CLEAN 18781p/3114葉/2..20/SEQ0・tick1945 検証済）。item4=v26 完読 500/500 済→v27 9.2%→v28 進行で追跡中。item5 は subj レーン起動待ち。",
+  "git": "work main==origin（audit_v28_read_5.json 進行中産出は untracked のまま＝稼働レーン産出）。site main==origin（monitor bot commit 3 本載入・cn_scan strict 0）。"
  }
 }
