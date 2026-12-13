@@ -174,7 +174,12 @@ def main():
         if os.environ.get("YJ_CTX") == "1":
             ctx = ""
             try:
-                s = (SITE / "content" / it["page"]).read_text(encoding="utf-8", errors="ignore")
+                _pf = SITE / "content" / it["page"]
+                if not _pf.is_file():
+                    _pf_old = SITE / "content" / "old" / it["page"]
+                    if _pf_old.is_file():
+                        _pf = _pf_old
+                s = _pf.read_text(encoding="utf-8", errors="ignore")
                 ctx = page_context(s, span=10, per_post=110, max_anchors=1) or ""
             except Exception:
                 ctx = ""

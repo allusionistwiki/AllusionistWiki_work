@@ -426,7 +426,21 @@ def build_subject(subject, pages, a0, stats, gkey=None):
     units_sorted = sorted(flow, key=lambda u: -len(flow[u]))
     fm = ["---"]
     fm.append("title: %s" % yq(subject))
-    fm.append("aliases: %s" % yq("、".join(dict.fromkeys(aliases))[:300]))
+    # alias は AliasRedirects がそのまま <alias>.html に emit する。連結・超長 alias は
+    # FS basename 上限超えの ultra-long filename を生む（CI Full build ENAMETOOLONG 実測）。
+    # 個別 alias 列表・バイト長上限 180（alias+".html" ≤ 200）・最大 12 件に制限する。
+    al = []
+    for tt in dict.fromkeys(aliases):
+        tt = tt.strip()
+        if not tt or norm(tt) == norm(subject):
+            continue
+        if len(tt.encode("utf-8")) > 180:
+            continue
+        al.append(tt)
+        if len(al) >= 12:
+            break
+    if al:
+        fm.append("aliases: [%s]" % ", ".join(yq(t) for t in al))
     fm.append("world: %s" % yq(world))
     if leaf:
         fm.append("system: %s" % yq(leaf))

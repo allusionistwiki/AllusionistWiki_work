@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-13 09:5x watchdog: v99  Cleansed leaf name published + push済み(site 3ac6d68ce/work 2e02701e2)。CI Deploy 21+1 連発の犯人 2 段: ①checkout long-name(qi-build untrack 済) ②Full build AliasRedirects title <>/|?* 死 → engine+generator+fm gate sanitize 配線。ローカル再現 qbuild_alias = rc0 emitfail0 44782f PASS(09:41) → CI rerun-failed-jobs(run 49043303135) 起動・watch proc_603b3083dd9e(persist)。ldrift4: b/c READ DONE、a は FAILBATCH 全滅→a2 再走 280OK/1fail 稼働、完走時 DONE 伝播 watch proc_dc1cd229904c → chain_v100 phase2(merge→stats→apply_relocate→gate→publish tail)自動。v27 監査 500 件完: major46→rejudge300 で major 残6(2.0%)、verdict 登録済(system_verdicts 3,896 件)、next v28 監査で <1% 確認。noq regen 7540 完・subjects 供給は chain tail 配線済。",
+ "current": "2026-12-13 10:3x watchdog: v102 = ldrift4 完走(464葉/3062p drift55.3%) -> apply_relocate moved16(verdict跸251/same746/overflow325) -> 単件23 -> manual_split 登誌(キュトスの姉妹 12+12分割+ガンダムOO 吸収) -> apply_leaf_clusters APPLY_LEAVES_OK(absorb18 split84 manual28 leaves2849 min2 max20 単件0 over0)。chain_v102 自走: gate->v28 監芷500件レーヱ起動(v28_lanes.log)->publish tail(linkfix2pass/fm/qbuild)->両 repo push。CI #566(dd2d4725c v99 デプロイ) watch proc_567c845a8311。v27 完: major 残6(2.0%) verdict 3,896件登録済。next: v28 verdict 登録->apply->gate->publish、newwiki 主題面内容監計(item5)。noq regen 7540 完。",
  "rounds": [
   {
    "id": "v3.5",
@@ -547,11 +547,14 @@
   "note": "3a 98/250 + 3b 69/249。大宗=同系N 連番葉（rename 台帳未 apply 分）。leafsubject 実害 19/499=3.8%、world 0。drift 累計 999 葉: major 337(33.7%)、改名解消可 85%。"
  },
  "leaf_drift": {
-  "source": "drift1+2+3 (999 leaves LLM 実読, 2026-12-12)",
-  "major_total": 337,
-  "major_rate": "33.7%",
-  "breakdown": "leafname(改名で解消可) 約85% / leafsubject 実害 69/999=6.9% / world 3 / 連番桶ズレ rename 収束待ち",
-  "relocate_ledger": "leaf_clusters/leaf_relocate_ledger.json (suggested_leaf 付き) -> 葉名クレンジング完走後に apply 対象"
+  "ver": "ldrift4",
+  "date": "2026-12-13T09:52",
+  "leaves_audited": 464,
+  "pages_audited": 3062,
+  "drift_pages": 1693,
+  "drift_page_ratio": 55.3,
+  "drift_leaves_ge30pct": 275,
+  "relocate_pages": 1350
  },
  "tick_20261212T2145": {
   "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",

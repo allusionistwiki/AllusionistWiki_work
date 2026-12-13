@@ -31,6 +31,10 @@ def pool(dirrel, pred=None):
             continue
         p = CONTENT / rel
         if not p.is_file():
+            p_old = CONTENT / "old" / rel
+            if p_old.is_file():
+                p = p_old
+        if not p.is_file():
             continue
         s = p.read_text(encoding="utf-8", errors="ignore")
         t = fm_get("type", s[:600])
