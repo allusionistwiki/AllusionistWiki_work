@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-12 23:00 watchdog: v87d 完→gate FAIL(seq330/max180, drift 提案 2608p 適用・over20=27葉)。full-SEQ レーンは 21:48 古スナップショット + Slot 飽和で 27/27 SKIP(no name) → last-writer-wins 書換レース危険として kill(22:41 実証)。v88 チェーン 22:47 再起動(apply_leaf_clusters 稼働中→gate1 失敗予定で安全停止)。chain_genrelaunch_v92: apply 完走後に gen_seq_rename 現行 map 基準で再起動(seq leaves 50・state resume)→DONE 検知→v91 チェーンが union→apply→gate→classify→publish→linkfix×2→frontmatter→build→push 自走。v27: lane1 DONE ok60/major3、judge_fail 87/258 除去→rejudge 稼働。noq regen 完(7540)。ldrift/inject チェーン武装済。",
+ "current": "2026-12-13 09:5x watchdog: v99  Cleansed leaf name published + push済み(site 3ac6d68ce/work 2e02701e2)。CI Deploy 21+1 連発の犯人 2 段: ①checkout long-name(qi-build untrack 済) ②Full build AliasRedirects title <>/|?* 死 → engine+generator+fm gate sanitize 配線。ローカル再現 qbuild_alias = rc0 emitfail0 44782f PASS(09:41) → CI rerun-failed-jobs(run 49043303135) 起動・watch proc_603b3083dd9e(persist)。ldrift4: b/c READ DONE、a は FAILBATCH 全滅→a2 再走 280OK/1fail 稼働、完走時 DONE 伝播 watch proc_dc1cd229904c → chain_v100 phase2(merge→stats→apply_relocate→gate→publish tail)自動。v27 監査 500 件完: major46→rejudge300 で major 残6(2.0%)、verdict 登録済(system_verdicts 3,896 件)、next v28 監査で <1% 確認。noq regen 7540 完・subjects 供給は chain tail 配線済。",
  "rounds": [
   {
    "id": "v3.5",
