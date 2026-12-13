@@ -739,5 +739,11 @@
   "v28": "監査レーン稼働: lane1-3 完(100/100 each・lane3 ok72)、lane4 31/100 進行(pid23348 20:04 起動)、lane5 queued。chain_v28_post 監視稼働(POST_TICK 20:00 progress28)→V28_POST_DONE 検知で agg→strip→rejudge→register_v12。lane1 judge_fail38 は post chain で回収予定",
   "subj_item5": "chain_subj_v1 watch 稼働(19:09〜)・V28_POST_DONE 受領後に subj1 lane1..5 直列起動(lock 付き)",
   "infra": "Strata swift-iq3 稼働(8080)、Y site cn_scan strict 0 継続(20:08)、両 repo origin 同期"
+ },
+ "tick_20261213T2050_cron": {
+  "date": "2026-12-13T20:50",
+  "v28": "レーン完走進行: lane1-4 完 100/100 each（ok 62/67/72/75・major 0/0/0/2・judge_fail 38/33/28/23=122）、lane5 pid16104 20:49 起動 4/100。累計 400 判定 ok280/major2/judge_fail122（30.5%→post chain strip+rejudge<=2 周で回収）。",
+  "chains": "chain_v28_post pid25272 稼働（POST_TICK 20:30 検知・V28_LANES_DONE→agg→strip→rejudge→register_v12 v28）、chain_subj_v1 pid28840 稼働（SUBJ_TICK 20:39・v28 登録後に subj1 500 件監査起動）。Strata pid26632/3144 生存。",
+  "items": "item1 leaf cleanse 完（GATE_CLEAN 3114葉 2..20 SEQ0 18781p）、item2 ldrift4 完、item3 noq 完。item4=v28 監査（major 2/400=0.5% 暫定・<1% 目標）。item5 subj 監査はチェーン直列待ち。"
  }
 }
