@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-14 00:15: chain_v91 qbuild 稼働(23:54〜)。v90 公開済(major 0.56%)。leaf_cleanse_res 完走。chain_v92 待受(subj2 500件 ETA~05:00)。次: V91_DONE 確認→push 検証→subj2 進捗→drift5 レーン。",
+ "current": "2026-12-14 01:05: v91 完走(V91_DONE 00:54:20・site a58f1eb52/work 21eacd423 origin 載済・CI 監視 watch_v92tick)。v92 subj2 500件 lane1 稼働(ETA~05:00)。leaf gate GATE_CLEAN 18781p/3113葉 2..20 SEQ0。verbatim 監査 requeue 起動(verify_l1_full+works・log verbatim_audit_v91.log)。次: subj2 進捗→SUBJ2_LANES_DONE→drift5 レーン(audit_leaf_drift --build/--read --ver ldrift5)→verbatim 結果処理。",
  "rounds": [
   {
    "id": "v3.5",
@@ -814,5 +814,14 @@
   "chain_v91_dup": "第2起動(23:54) は baseline watch 式设计で V91_WATCH_TIMEOUT ~00:24 自己消滅・無害",
   "v28": "major 2/358=0.56% <1% 目標達成済 v90 publish(push 済)",
   "strata": "server 稼働(pid26632); unsloth Qwen4-35B GGUF dl 中(磁盘レーン、GPU 非競合)"
+ },
+ "tick_20261214T0100_cron": {
+  "v91": "V91_DONE 00:54:20; site push a58f1eb52 origin 頭; work push 21eacd423 origin 載済(merge-base 検証); qbuild 0(33745p/41085f); CI 監視 watch_v92tick(persisted proc_3497d78b284e: work検証→v92 再起動ガード→CI→subj2 完了)",
+  "v92": "V91_DONE 検知成功(~00:55 deadline 内)・subj2 lane1 稼働 500件 5lane seed20271221 ETA~05:00",
+  "chain_v91_dup": "00:49 第2起動は baseline watch 式で V91_WATCH_TIMEOUT 自己消滅・無害(27940 本走は完走)",
+  "leaf_cleanse_res": "適用済確認: gen_seq_rename.py は system_map 書換 in-place(STATE/MAPF 同時書込)。22 改名 23:37-23:51。site content 旧葉名残存 0(実測 grep)。葉名は work 台帳側のみ・site 伝播面なし → v93 publish 必須ならず",
+  "leaf_gate": "GATE_CLEAN 18781p 3113葉 min2 max20 SEQ0 (exp 18781 引数必須・既定 exp0 で GATE_FAIL 印字に注意)",
+  "verbatim_requeue": "verify_yuragi_l1_full.py + verify_yuragi_works.py 起動 proc_ea2ba47bf935 (log $TMP/verbatim_audit_v91.log・Strata 非競合)。b445fef7a 検出 踟蹰→踟変/化 sanitization 破損の全量照合",
+  "next": "subj2 完了後 drift5 (audit_leaf_drift --build --ver ldrift5 / --read / stats→leaf_drift 更新→relocate 台帳→apply_relocate) + noq 1,531 群再走 + v26 残 200"
  }
 }
