@@ -177,6 +177,9 @@ def parse_quotes(md: str):
 
 def desc_lines(md: str, limit=6):
     body = re.sub(r"^---.*?---", "", md, count=1, flags=re.S)
+    # LLM 概要セクションは定義源から恒久除外（subj1 監査 500 件で major 36.3%＝
+    # fabricate 145/quote_mismatch 26 の主発生源。概要は引用逐語に束縛されない）
+    body = re.sub(r"^## 概要.*?(?=^## |\Z)", "", body, flags=re.S | re.M)
     keep = []
     for ln in body.splitlines():
         t = ln.strip()
@@ -375,8 +378,13 @@ def build_subject(subject, pages, a0, stats, gkey=None):
     if total_q == 0:
         stats["no_quotes"] += 1
         return None
-    # 定義 = 最大引用数の_members の記述行（CN 正規化）
-    prim = max(members, key=lambda m: sum(1 for v in flow.values() for _ in parse_quotes(m[1].read_text(encoding="utf-8", errors="ignore"))))
+    # 定義 = 最大引用数の_members の記述行（CN 正規化）。
+    # subj1 監査収束: grounded prose（使用状況記述行）を最優先で選び、
+    # 概要除去後に記述行が無い面は決定論 fallback 行で定義を埋める。
+    def _prov(m):
+        md = m[1].read_text(encoding="utf-8", errors="ignore")
+        return (len(desc_lines(md, 99)), sum(1 for v in flow.values() for _ in parse_quotes(md)))
+    prim = max(members, key=_prov)
     prim_md = prim[1].read_text(encoding="utf-8", errors="ignore")
     def_txt = []
     seen_def = set()
@@ -388,6 +396,9 @@ def build_subject(subject, pages, a0, stats, gkey=None):
             continue
         seen_def.add(k)
         def_txt.append(x)
+    if not def_txt:
+        def_txt = ["作中 %d 篇・%d 件の逐語引用で確認される対象。" % (len(flow), total_q)]
+        stats["def_fallback"] += 1
     # 由来 = allusion メンバの keep/merge 判定
     ylai = []
     for face, p in members:

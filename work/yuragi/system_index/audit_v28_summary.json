@@ -1,0 +1,54 @@
+{
+ "ver": "v28",
+ "total": 358,
+ "verdicts": {
+  "ok": 356,
+  "major": 2
+ },
+ "major_causes": {
+  "type": 1,
+  "leafsubject": 1
+ },
+ "fix_targets": {
+  "人物/キュトス世界/ゲゼリン": 1,
+  "世界観・宇宙論/キュトス世界/世界の構造": 1
+ },
+ "per_lane": {
+  "1": {
+   "ok": 62
+  },
+  "2": {
+   "ok": 67
+  },
+  "3": {
+   "ok": 72
+  },
+  "4": {
+   "ok": 75,
+   "major": 2
+  },
+  "5": {
+   "ok": 80
+  }
+ },
+ "majors": [
+  {
+   "id": "367",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "人物/キュトス世界/ゲゼリン",
+   "page": "works/ゲゼリンの使者.md",
+   "_lane": 4
+  },
+  {
+   "id": "379",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "世界観・宇宙論/キュトス世界/世界の構造",
+   "page": "topics/存在素.md",
+   "_lane": 4
+  }
+ ],
+ "judge_fail_ids": [],
+ "notes": "major=配置是正対象（apply 側へ）, judge_fail=再判定レーン（Strata 直列）投入対象"
+}

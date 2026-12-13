@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-13 21:2x watchdog: v28 lane5 90/100 live（lane1-4 完 ok280/major2/fail122）。chain_v28_post 稼働（完走検知→agg→strip→rejudge<=2周→register v28）、chain_subj_v1 武装（V28_POST_DONE→subj lane1-5・sheet subj1 5枚済）。Strata 401 probe 生存。",
+ "current": "2026-12-13 23:1x: chain_v90(leaf+v28 収束 publish・qbuild 収束中 ETA23:00) -> chain_v91(pid27940: 主題面全面再生成+publish 連鎖) -> chain_v92(pid21140: subj2 500件再監査 seed20271221)。subj1 major36.3% 定義源 patch で構造的除去、subj2 で <1% 検証。",
  "rounds": [
   {
    "id": "v3.5",
@@ -752,5 +752,40 @@
   "subj_item5": "chain_subj_v1 稼働（19:09 起動・baseline 0・SUBJ_TICK 21:09 正常）。V28_POST_DONE 差分検知で subj lane1-5 直列起動（YJ_CTX/YJ_RAG/BATCH6 配線済）。sheet subj1 1..5 生成済（work/yuragi/newwiki/）。",
   "items": "item1-3 収束維持（GATE_CLEAN 18781p/3114葉/2..20/SEQ0・tick1945 検証済）。item4=v26 完読 500/500 済→v27 9.2%→v28 進行で追跡中。item5 は subj レーン起動待ち。",
   "git": "work main==origin（audit_v28_read_5.json 進行中産出は untracked のまま＝稼働レーン産出）。site main==origin（monitor bot commit 3 本載入・cn_scan strict 0）。"
+ },
+ "tick_20261213T2210_cron": {
+  "date": "2026-12-13T22:10",
+  "v28_item4": "完結: v28 500 件全件実読 ok356/major2/judge_fail142→post chain strip+rejudge REMAIN=0→major 2/358=0.56%（<1% 目標達成）。register_v12 v28 2 件登録（type/leafsubject 各1）。YJ_REG_VER=v28 apply_v7_verdicts 増分適用 moved1+noop1、normalize_leaf_depth 4段78 件 3段化、fold 0、check_leaf_gate 18781 GATE_CLEAN 3113 葉 2..20 SEQ0（.bak-v28apply 付き）",
+  "chain_v90": "publish 連鎖起動 22:08（detached bash pid6888・chain_v90_lf.sh）: gate→publish→linkfixx2→fm→qbuild→site/work commit+push（メッセージ 'system: v90'）。ETA ~23:00。V90_DONE 確認で次 tick 反映検証（live+cn_scan）",
+  "subj_item5": "chain_subj 稼働: lane1-3 完 100/100 each（lane2 FAIL 076 1 件）、lane4 40/100 進行 21:55 起動、lane5 queued。ETA SUBJ_LANES_DONE ~22:20。完走後 major 内訳実読→定義修復レーン（捏造 major 例: subjects/2ちゃんねる fabricate）",
+  "items": "item1 leaf cleanse 完・item2 ldrift4 完・item3 noq 完（tick2020 確認済）・item4 v28 完（0.56%）・item5 subj 監査レーン稼働中",
+  "next": "次 tick: V90_DONE 確認→site live 反映検証（cn_scan strict・Emitted 照合）。SUBJ_LANES_DONE 確認→subj major 内訳全件実読→定義修復レーン設計。Strata: subj レーンのみ直列、publish 連鎖は決定論並列レーン"
+ },
+ "subj1_audit_20261213": {
+  "date": "2026-12-13T22:18",
+  "lane": "item5 newwiki 主題面 内容監査 subj1 500件（5lane x100・CTX/RAG/BATCH6）",
+  "rows": 500,
+  "ok": 317,
+  "major": 181,
+  "judge_fail": 2,
+  "major_rate": "181/498=36.3%",
+  "major_breakdown": {
+   "fabricate": 145,
+   "quote_mismatch": 26,
+   "external": 6,
+   "meta": 4
+  },
+  "root_cause": "主題ページ定義が member 面の LLM 概要セクション（K5/K6・引用非束縛散文）を desc_lines で転載していた",
+  "fix": "build_newwiki_subject_pages.py 恒久patch: desc_lines から ##概要 セクション除去＋grounded prose 優先 prim 選択＋記述行ゼロは決定論 fallback 行（作中 N 篇・M 引用）。 smoke: 2ちゃんねる 定義=台帳 usage 1行 確認済",
+  "next": "全面再生成 run -> publish 連鎖(v91・V90_DONE 待ち直列) -> subj2 500件再監査 -> major<1% 目標 -> verdict 登録"
+ },
+ "tick_20261213T2315_cron": {
+  "date": "2026-12-13T23:15",
+  "chain_v90": "publish 連鎖収束中（gate/publish/linkfixx2/fm 全PASS・qbuild 22:34起動・site+work commit/push 含む・V90_DONE 検知待ち）",
+  "subj1": "item5 監査完 500件: ok317/major181(36.3%: fabricate145/quote_mismatch26/external6/meta4)/judge_fail2。犯人=主題定義が member 面 LLM 概要セクションを転載（引用非束縛）。",
+  "fix_patch": "build_newwiki_subject_pages.py: desc_lines 概要セクション恒久除去 + grounded prose 優先 prim + 記述行ゼロは決定論 fallback。smoke PASS(2ちゃんねる)。",
+  "chain_v91": "pid27940 起動: V90_DONE待ち->主題全面再生成->publish->subj supply->linkfixx2->fm->qbuild->push(v91)",
+  "chain_v92": "pid21140 起動: V91_DONE待ち->subj2 sheet(seed20271221 500件)->audit lane1..5(CTX/RAG/B6)->major率検証 <1% 目標",
+  "next": "次 tick: V90/V91_DONE 確認->live 反映検証(content 主題面定義更新)。SUBJ2_LANES_DONE->major 内訳実読->規則改修 or verdict 登録->GATE_CLEAN->v93 publish"
  }
 }
