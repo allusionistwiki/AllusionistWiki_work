@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-13 11:4x watchdog: CI Full build 犯人=AliasRedirects 連結 alias ENAMETOOLONG(22x)。修復三層: 生成器個別alias列表化+bytes cap / content sweep(11,037 頁・旧 sweep frontmatter 破損は git 復元後 CRLF 対応版で再走) / エンジン patch alias-redirect-guard(>200B・禁止文字 skip)。overflow レーン v103 起動: ovf シート 67 生成、関連人物 2 ブロック 50 件 subagent 全件実読裁定(keep18/relocate31/reject1)→apply_relocate moved89→単件12→apply_leaf_clusters 吸収→GATE_CLEAN 2861葉 2..20 SEQ0 18781p。overflow 残 271(sheet 03-67 次 tick レーン)。",
+ "current": "2026-12-13 12:3x watchdog: CI 22x 連発終結（run567 success・alias 三層修復）+ live PASS。overflow v103 レーン 12 シート消化（197 残）、GATE_CLEAN 2969 葉。",
  "rounds": [
   {
    "id": "v3.5",
@@ -675,5 +675,11 @@
   "overflow": "v103: ovf_sheet 67 枚、subagent 50 件裁定(ovf_verdict_v103_01/02)、apply_overflow_verdicts 機械照合(軸一致・葉名 2..12・SEQ/CN/ASCII4 ゲート)、old verdict 全隔離 stale_v103/。残 271。",
   "gate": "GATE_CLEAN 18781p 2861葉 min2 max20 SEQ0。",
   "next": "restore 完→sweep 再走→yaml 全量ゲート→qbuild→site push→CI→live。overflow 残り 58 シートは次 tick の subagent レーン。"
+ },
+ "tick_20261213T1230_cron": {
+  "ci": "run567 c5508035 SUCCESS（22x 連発終結）。deploy sha 一致・live 検証 PASS（/subjects/Night_John 200・猫の国 200・full 200・about 200）。",
+  "alias": "三層恒久（生成器列表化+sweep 11,037 頁+engine guard）。自演 sweep 破損 11,037 頁は git 全復元→修正版再走→yaml 全量 0。教訓 skill 登録済。",
+  "overflow": "v103: シート 12 枚 208 件裁定済（keep98/reloc 以降 cumulative）。overflow_left 197（うち ledger 103）。GATE_CLEAN 2969 葉 18781p。",
+  "next": "次 tick: ovf_sheet_13 以降（197 件）の subagent 裁定レーン継続→apply→publish チェーン（subjects 面更新は system_map 収束後に一括供給）。qbuild ローカル検証は ci_watch 成功で不要。drift55.3% 台帳は leaf_relocate 適用継続で低下中。"
  }
 }
