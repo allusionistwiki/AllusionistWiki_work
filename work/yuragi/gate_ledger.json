@@ -858,5 +858,12 @@
   "chains": "chain_ldrift5_post（READ 待機 11:08 締切）に対し chain_ldrift5_post3（READ_TIMEOUT 回収・LOCK 直列）起動 PID5044。chain_v108（LPOST/LPOST3 DONE -> classify(verdicts 権威) -> gate -> SUBJ3_LANES_DONE 待ち -> publish 連鎖 -> push -> CI）起動 PID8508。chain_subj3 は LPOST_DONE 待ち配線済（priority5 主題面監査 500 件 5レーン）。chain_subj_v106 は CI 監視中（poll 25/60、V106_DONE 未焼）。",
   "next": "ldrift5 完走 -> post/post3 tail（stats->apply_relocate->gate->publish->push->CI）自走 -> v108 classify 適用 -> live 検証。READ_TIMEOUT 時 post3 が回収。12:30 頃 tick で READ_DONE 検知・post3 発火確認要。",
   "ci_v106": "deploy job failure (build success, Pages cold-start pattern) -> rerun-failed-jobs 201 fire (run 49156265114)、ci_rerun_v106.py 監視 detached 起動（次 tick で poll）。"
+ },
+ "tick_2026-12-14T06:14_cron": {
+  "date": "2026-12-14T06:14",
+  "lanes": "ldrift5 a/b/c live rows={'ldrift5a': 2476, 'ldrift5b': 2476, 'ldrift5c': 2464} (target ~3300 each, ETA ~07:15). subj3 armed(SEQ gate after lanes free). v108 armed(gate: LPOST_DONE -> classify -> leaf gate -> SUBJ3 done -> publish tail -> push -> CI).",
+  "leaf_gate": "GATE_CLEAN re-verified this tick: 18781p/3113leaves min2 max20 seq0; cleanse 1461 renames applied, 同系/SEQ 0.",
+  "no_quotes": "収束済: run 20261213T0047_5ea6(l0_quotes 追記) 全面再生成 11,621 群/7,659p、v106/v107 supply 公開済。",
+  "v26": "v26live 500 完読・register_v12 383 登録済(04:10)。major 大宗 leafname は rename 解消済み。次ゲート=subj3 500(armed)。"
  }
 }
