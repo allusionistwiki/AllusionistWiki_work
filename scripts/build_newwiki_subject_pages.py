@@ -418,6 +418,8 @@ def build_subject(subject, pages, a0, stats, gkey=None):
         if sy:
             leaves[sy] += 1
         if tt and norm(tt) != norm(subject):
+            # alias はそのまま HTML ファイル名になる（AliasRedirects）: Windows FS 禁止文字を除去
+            tt = tt.replace("<", "").replace(">", "").replace(":", "：").replace("|", "｜").replace("?", "？").replace("*", "＊").replace("/", "／").replace("\\", "＼").replace('"', "”")
             aliases.append(tt)
     world = worlds.most_common(1)[0][0] if worlds else "横断・普遍"
     leaf = leaves.most_common(1)[0][0] if leaves else ""

@@ -660,5 +660,11 @@
   "ci_blocker": "site CI deploy 15:48〜連続 failure の真犯人=qi-build/・qi-build-probe/（ローカル qbuild 検証産物 3,506f）が git 追跡済みで、カンマ連結 260字超ファイル名を CI checkout(Windows) が作れず checkout step 死。恒久修復: git rm --cached + .gitignore qi-build/（c16e44e28 push）。恒久則: qbuild --output 検証ビルドは site repo 追跡外に置く（content/ と同扱い）。",
   "ldrift4": "レーン a 全滅 FAILBATCH の犯人=台帳 id 0-padded 000:N とプロンプト例 0:1 の書式不一致→モデル逐語模写→parse_rows len<ids 全滅（b/c は偶然通過）。parse 正規化＋プロンプト例逐語化で修復、a2 再起動(PID28336)。b=264/957 c=352/1049 進行。",
   "lanes": "ldrift4 a2/b/c 3 本（Strata 上限内）。deploy watcher 起動（c16e44e28 完了検知）。"
+ },
+ "tick_20261213T0910_cron": {
+  "ci_root": "CI Full build 連続 failure 最終犯人 = AliasRedirects: frontmatter aliases 生値（星祭り<<魔王解脱の儀>> 型 4 + |?* 型 42 = 50 頁）をそのまま <alias>.html に emit → Windows 禁止文字で ENOENT。恒久修復: build_newwiki_subject_pages.py alias 写像 sanitization + check_yuragi_frontmatter.py ALIAS-FILENAME-CHARS ゲート追加 + site 50 頁機械 sanitization (site 3ac6d68ce push)。ローカル qbuild 検証稼働 (qi-build-audit・ログ qbuild_alias.log)。",
+  "ldrift4": "レーン a 旧版は FAILBATCH22 で停止→書式修復版 a2 で回収稼働 (BATCH_OK118)。b=140OK/c=170OK 稼働中 (08:44 実測)。完走後に --stats → gate_ledger['leaf_drift'] 更新 + leaf_relocate.json 生成。",
+  "noq": "item3 収束済（run 20261213T0047_5ea6・subjects 面 v99 で公開済）",
+  "v27": "item4: v27 監査 500 完 ok236/major46=9.2%→register 29/46 済。major<1% 未達 → 次レーンは葉ズレ (ldrift4) 収束後の再監査順"
  }
 }
