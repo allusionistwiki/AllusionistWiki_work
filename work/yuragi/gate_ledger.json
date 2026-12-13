@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-13 10:3x watchdog: v102 = ldrift4 完走(464葉/3062p drift55.3%) -> apply_relocate moved16(verdict跸251/same746/overflow325) -> 単件23 -> manual_split 登誌(キュトスの姉妹 12+12分割+ガンダムOO 吸収) -> apply_leaf_clusters APPLY_LEAVES_OK(absorb18 split84 manual28 leaves2849 min2 max20 単件0 over0)。chain_v102 自走: gate->v28 監芷500件レーヱ起動(v28_lanes.log)->publish tail(linkfix2pass/fm/qbuild)->両 repo push。CI #566(dd2d4725c v99 デプロイ) watch proc_567c845a8311。v27 完: major 残6(2.0%) verdict 3,896件登録済。next: v28 verdict 登録->apply->gate->publish、newwiki 主題面内容監計(item5)。noq regen 7540 完。",
+ "current": "2026-12-13 11:4x watchdog: CI Full build 犯人=AliasRedirects 連結 alias ENAMETOOLONG(22x)。修復三層: 生成器個別alias列表化+bytes cap / content sweep(11,037 頁・旧 sweep frontmatter 破損は git 復元後 CRLF 対応版で再走) / エンジン patch alias-redirect-guard(>200B・禁止文字 skip)。overflow レーン v103 起動: ovf シート 67 生成、関連人物 2 ブロック 50 件 subagent 全件実読裁定(keep18/relocate31/reject1)→apply_relocate moved89→単件12→apply_leaf_clusters 吸収→GATE_CLEAN 2861葉 2..20 SEQ0 18781p。overflow 残 271(sheet 03-67 次 tick レーン)。",
  "rounds": [
   {
    "id": "v3.5",
@@ -669,5 +669,11 @@
   "ldrift4": "レーン a 旧版は FAILBATCH22 で停止→書式修復版 a2 で回収稼働 (BATCH_OK118)。b=140OK/c=170OK 稼働中 (08:44 実測)。完走後に --stats → gate_ledger['leaf_drift'] 更新 + leaf_relocate.json 生成。",
   "noq": "item3 収束済（run 20261213T0047_5ea6・subjects 面 v99 で公開済）",
   "v27": "item4: v27 監査 500 完 ok236/major46=9.2%→register 29/46 済。major<1% 未達 → 次レーンは葉ズレ (ldrift4) 収束後の再監査順"
+ },
+ "tick_20261213T1140_cron": {
+  "ci_root": "ENAMETOOLONG long-joined alias (job log 取得成功: curl -L で 302 追跡、API 401 は redirect 先署名 URL)。engine patch + 生成器 + sweep 三層恒久。",
+  "overflow": "v103: ovf_sheet 67 枚、subagent 50 件裁定(ovf_verdict_v103_01/02)、apply_overflow_verdicts 機械照合(軸一致・葉名 2..12・SEQ/CN/ASCII4 ゲート)、old verdict 全隔離 stale_v103/。残 271。",
+  "gate": "GATE_CLEAN 18781p 2861葉 min2 max20 SEQ0。",
+  "next": "restore 完→sweep 再走→yaml 全量ゲート→qbuild→site push→CI→live。overflow 残り 58 シートは次 tick の subagent レーン。"
  }
 }
