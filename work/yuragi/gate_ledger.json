@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-14T08:00 tick: SEQ_RENAME 完走(102改名/seq0)。ldrift5 完走 stats 登録(500葉/9273頁 drift55.8% relocate1767/適用943 overflow411 残)。適用後 min=1 39単一葉 → apply_leaf_clusters 吸収(+deterministic fallback) → stubborn 2葉(TCG用語22/変異体21) subagent 全件実読裁定 37 moves → manual_split 登録 → 再適用 → GATE_CLEAN 18781p/3159leaves min2 max20 seq0。subject no_quotes 回収: l0_quotes 3736 subject 台帳で全面再生成 run 20261214T0729_ad52 (groups11621 written7660, no_quotes 3786 残=回収不能群)。post3 空振りチェーン kill。LPOST_DONE マーカー手書きで subj3(500件 CTX/RAG 監査 5レーン)・v108(classify→gate→subj3待ち→publish→push→CI) 発火済。v106 deploy は redispatch 49160356335 success・live 799b8d45 確認済。残タスク: overflow411 収束(ovf シートレーン)、v26 監査残り200件、no_quotes 残り3786 群の L0 抽出拡大。",
+ "current": "2026-12-14T09:20 tick2: 葉収束ループ進行中。classify→gen_seq_rename→union→apply 連鎖で連番 793→8→7 葉、axisless 事故葉(split_v98 連結葉 2・/同人気スレ解析・/悪魔の唄・/-. の 5 葉 131 頁) を subagent 全件実読裁定 (gen_stub_convergence.py シート 30 件ブロック + apply_stubborn_verdicts.py 機械ゲート: 軸/葉名 2..12/容量 20/新葉>=2) で解消済 4 葉（manual_split.moves 登録 166 移動）。残 13 葉 178 頁: 連番 7(ゲーム同系97/103=40、芸能同系102/104=11、キュトス71姉妹・02/・04=36、メタ同系102=15)+over20 5(食文化26/科学の雑学24/紀竜の記述22/呪文21/同人気?)+単一 1。次 tick: gen_stub_convergence 再生成→subagent 2 件/batch→apply→ゲート→GATE_CLEAN 後に publish チェーン(v109 手順)起動。恒久教訓: subagent は phantom 兄弟葉(台帳由来 leaf 名・live count 0)へ割り当てる→機械ゲートが検出し決定論 remap で回収。v106 deploy は redispatch success・live 反映済。subj3 500 監査レーンは chain_subj3 で稼働(レーン 1 進行)。",
  "rounds": [
   {
    "id": "v3.5",
