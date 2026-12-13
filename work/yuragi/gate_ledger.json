@@ -850,5 +850,13 @@
   "lanes": "ldrift5 a/b/c=341-350/797・0 FAILBATCH・ETA~07:40 / chain_ldrift5_post 起動 / chain_subj3 起動（v107 後に subj3 500 件）",
   "v26_item4": "v26 500 件 read 完（uniq 500）・v27 500・v28 500 major 0.56%<1% 目標達成済 → 残タスクなし",
   "next": "v106 DONE→CI/live、ldrift5 stats→apply_relocate→v107 publish→subj3 500 監査→major 率判定"
+ },
+ "tick_20261214T0535_cron": {
+  "lanes": "ldrift5 a/b/c 稼働（05:2x 実測: 各 ~299 葉/row 1863-1867、ETA 完走 ~12:30 JST）。Strata 3 スロット占有（--batch4 内）。",
+  "leaf_gate": "GATE_CLEAN 実測確認: pages=18781 leaves=3113 min=2 max=20 seq_left=0（v91 abort 状態 seq24/max40 は完走後の収束で解消済み）。クレンジング 1461 リネーム台帳 apply 済・同系 0。",
+  "v26live_register": "register_v12_verdicts YJ_REG_VER=v26live 実走: major 384 -> registered 383 / skip 1(page not in map)。verdicts 台帳 3918->更新。work commit cfdbd05b7 push 載済確認。",
+  "chains": "chain_ldrift5_post（READ 待機 11:08 締切）に対し chain_ldrift5_post3（READ_TIMEOUT 回収・LOCK 直列）起動 PID5044。chain_v108（LPOST/LPOST3 DONE -> classify(verdicts 権威) -> gate -> SUBJ3_LANES_DONE 待ち -> publish 連鎖 -> push -> CI）起動 PID8508。chain_subj3 は LPOST_DONE 待ち配線済（priority5 主題面監査 500 件 5レーン）。chain_subj_v106 は CI 監視中（poll 25/60、V106_DONE 未焼）。",
+  "next": "ldrift5 完走 -> post/post3 tail（stats->apply_relocate->gate->publish->push->CI）自走 -> v108 classify 適用 -> live 検証。READ_TIMEOUT 時 post3 が回収。12:30 頃 tick で READ_DONE 検知・post3 発火確認要。",
+  "ci_v106": "deploy job failure (build success, Pages cold-start pattern) -> rerun-failed-jobs 201 fire (run 49156265114)、ci_rerun_v106.py 監視 detached 起動（次 tick で poll）。"
  }
 }
