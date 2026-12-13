@@ -47,6 +47,11 @@ def main():
             if cur is None:
                 rejects.append({"page": page, "tgt": tgt, "why": "page_absent_map"})
                 continue
+            if tgt == cur:
+                # keep は no-op：軸・葉名ゲート不要（現葉維持の宣言）
+                ovf.pop(page)
+                stats["keep"] += 1
+                continue
             if not isinstance(tgt, str) or tgt.count("/") != 2:
                 rejects.append({"page": page, "tgt": tgt, "why": "bad_path"})
                 continue
@@ -56,10 +61,6 @@ def main():
             name = tgt.split("/")[-1]
             if not name_ok(name):
                 rejects.append({"page": page, "tgt": tgt, "why": "leaf_name_gate"})
-                continue
-            if tgt == cur:
-                ovf.pop(page)
-                stats["keep"] += 1
                 continue
             if tgt in leaves and len([p for p, s in sm.items() if s == tgt]) >= 20 and tgt not in rel:
                 rejects.append({"page": page, "tgt": tgt, "why": "target_full20"})
