@@ -865,5 +865,14 @@
   "leaf_gate": "GATE_CLEAN re-verified this tick: 18781p/3113leaves min2 max20 seq0; cleanse 1461 renames applied, 同系/SEQ 0.",
   "no_quotes": "収束済: run 20261213T0047_5ea6(l0_quotes 追記) 全面再生成 11,621 群/7,659p、v106/v107 supply 公開済。",
   "v26": "v26live 500 完読・register_v12 383 登録済(04:10)。major 大宗 leafname は rename 解消済み。次ゲート=subj3 500(armed)。"
+ },
+ "tick_2026-12-14T0650_cron": {
+  "date": "2026-12-14T06:50",
+  "lanes": "ldrift5 a/b/c rows 2877/2877/2859 of 3101 sheets (92.5%) READ_DONE ETA~07:50; Strata 3 slots busy (--batch4)",
+  "leaf_gate": "GATE CLEAN 確認済（18781p/3113leaves min2 max20 seq0、1461 リネーム apply 済）— クレンジング item1 完",
+  "chains": "armed 稼働: chain_ldrift5_post(+post3 rescue)/chain_subj3(subj3 500件 5lane)/chain_v108(classify→leaf gate→SUBJ3→publish→push→CI)",
+  "v106": "V106_DONE 05:24; CI 49156265114 一過 failure→redispatch 49160356335 success; 49164793046 (efef41dbb) success — 全緑、live=799b8d453 deployment",
+  "v26live": "383 registered (skip1)",
+  "next": "lanes 完走→leaf_drift 更新（ldrift4 55.3%→5 実測）→relocate 適用→subj3 監査→v108 publish 連鎖→no_quotes 回収レーン"
  }
 }
