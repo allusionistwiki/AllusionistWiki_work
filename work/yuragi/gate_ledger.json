@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "%s: subj defs 収束レーン完走・供給面完全化。subj2 major 199 群の再生成（捏造抑制 prompt）は 159 群のみ latest run に適用され 40 群は run 不在（publish は latest run のみ配るため未供給）→ scripts/build_subject_defs_supplement.py で site 面由来の定義置換 40 頁を同梱した追加 run 20261214T0413_5075（7,700 頁）を作成。さらに scripts/normalize_subject_defs.py の自己開示ゲート（「逐語引用が供給されていないため…定義を記述することができません」型 6 頁）で決定論フォールバック化し latest=20261214T0433_nf0722。publish_newwiki_subjects.py へ同一ゲートを恒久配線（生成側+publish 側二重ゲート、defgate カウンタ追加）。実読 12 件：定義は逐語引用準拠に収束（微レ存/岐阜元光健 型の未照合主張は残るが 捏造の大宗は解消方向）。機械接地率 scan_subject_def_grounding.py 導入（regen199: claims 167 中 grounding<0.25 は 27、その大半は「引用なしを明示する正直な記述」＝低接地はすなわち捏造ではない）。chain_v106 qbuild 稼働（publish/linkfix2/UNRESOLVED 0/FM PASS まで確認済）。chain_ldrift5_post（READ_DONE→stats→v106 待ち→apply_relocate→gate→publish→push→CI watch）と chain_subj3（v107 公開後に subj3 500 件 CTX/RAG 監査）を起動。ldrift5 341/797x3（0 FAILBATCH）。",
+ "current": "2026-12-14T08:00 tick: SEQ_RENAME 完走(102改名/seq0)。ldrift5 完走 stats 登録(500葉/9273頁 drift55.8% relocate1767/適用943 overflow411 残)。適用後 min=1 39単一葉 → apply_leaf_clusters 吸収(+deterministic fallback) → stubborn 2葉(TCG用語22/変異体21) subagent 全件実読裁定 37 moves → manual_split 登録 → 再適用 → GATE_CLEAN 18781p/3159leaves min2 max20 seq0。subject no_quotes 回収: l0_quotes 3736 subject 台帳で全面再生成 run 20261214T0729_ad52 (groups11621 written7660, no_quotes 3786 残=回収不能群)。post3 空振りチェーン kill。LPOST_DONE マーカー手書きで subj3(500件 CTX/RAG 監査 5レーン)・v108(classify→gate→subj3待ち→publish→push→CI) 発火済。v106 deploy は redispatch 49160356335 success・live 799b8d45 確認済。残タスク: overflow411 収束(ovf シートレーン)、v26 監査残り200件、no_quotes 残り3786 群の L0 抽出拡大。",
  "rounds": [
   {
    "id": "v3.5",
@@ -563,15 +563,14 @@
   "note": "3a 98/250 + 3b 69/249。大宗=同系N 連番葉（rename 台帳未 apply 分）。leafsubject 実害 19/499=3.8%、world 0。drift 累計 999 葉: major 337(33.7%)、改名解消可 85%。"
  },
  "leaf_drift": {
-  "ver": "ldrift4",
-  "date": "2026-12-13T09:52",
-  "leaves_audited": 464,
-  "pages_audited": 3062,
-  "drift_pages": 1693,
-  "drift_page_ratio": 55.3,
-  "drift_leaves_ge30pct": 275,
-  "relocate_pages": 1350,
-  "ldrift5_running": "2026-12-14T02:01 lanes=a,b,c batches=770 each"
+  "ver": "ldrift5",
+  "date": "2026-12-14T07:08",
+  "leaves_audited": 500,
+  "pages_audited": 9273,
+  "drift_pages": 5171,
+  "drift_page_ratio": 55.8,
+  "drift_leaves_ge30pct": 321,
+  "relocate_pages": 1767
  },
  "tick_20261212T2145": {
   "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",
