@@ -112,14 +112,20 @@ CN2JP = {
 }
 
 
-def jp_fix(text: str) -> str:
-    """CN 混入を日本語標準字体へ置換し、地図外の JIS 圏外文字は除去する。"""
+def jp_fix(text: str, drop_nonjis: bool = True) -> str:
+    """CN 混入を日本語標準字体へ置換し、地図外の JIS 圏外文字は除去する。
+
+    drop_nonjis=False（verbatim 層用・恒久 2026-12-14）: 除去分岐を走らせず
+    CN2JP 置換のみ行う。full/・old/・units/ の原文逐語層で 踟蹰→踟 のような
+    正規日本語グリフ欠損を起こさないための層別化。
+    """
     out = []
     for ch in text:
         if ch in CN2JP:
             out.append(CN2JP[ch])
-        elif _non_jis(ch) and not ch.isascii() and ch not in JP_SHARED and ch not in "「」『』・、。ー":
-            continue  # 変換先のない JIS 圏外文字は落ちる
+        elif (drop_nonjis and _non_jis(ch) and not ch.isascii()
+              and ch not in JP_SHARED and ch not in "「」『』・、。ー"):
+            continue  # 変換先のない JIS 圏外文字は落ちる（prose 層のみ）
         else:
             out.append(ch)
     return "".join(out)

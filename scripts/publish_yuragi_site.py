@@ -2440,13 +2440,33 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
     counts["md_linkfix"] = _mdfix
 
     # 恒久 CN 安全網: 生成された全コンテンツページを日本語標準字体へ正規化（簡体字混入 0 を保証）。
+    # 恒久 2026-12-14 層別化: 原文逐語層（full/・old/・units/・free/・flicker/）と引用「」内は
+    # 除去分岐を適用せず CN2JP 置換のみ（踟蹰→踟 型の正規グリフ欠損を根絶）。prose 層のみ除去。
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from cn_gate import jp_fix as _jp
-    for _p in CONTENT.rglob("*.md"):
+    _VERB_PREFIX = ("full/", "old/", "units/", "free/", "flicker/")
+    def _jp_layer(_p):
+        _rel = _p.relative_to(CONTENT).as_posix()
+        _verb = _rel.startswith(_VERB_PREFIX)
+        def _fix_seg(s, drop):
+            return _jp(s, drop_nonjis=drop)
         _t0 = _p.read_text(encoding="utf-8", errors="replace")
-        _t1 = _jp(_t0)
+        if _verb:
+            _t1 = _fix_seg(_t0, False)
+        else:
+            # 引用「」内は除去しない（逐語引用保護）
+            _parts = _t0.split("「")
+            _t1 = _fix_seg(_parts[0], True)
+            for _seg in _parts[1:]:
+                _close = _seg.find("」")
+                if _close < 0:
+                    _t1 += "「" + _fix_seg(_seg, True)
+                else:
+                    _t1 += "「" + _fix_seg(_seg[:_close], False) + _fix_seg(_seg[_close:], True)
         if _t1 != _t0:
-            _p.write_text(_t1, encoding="utf-8")
+            _p.write_text(_t1, encoding="utf-8", newline="")
+    for _jp_p in CONTENT.rglob("*.md"):
+        _jp_layer(_jp_p)
 
     # 恒久 リンク修復網: 全 wiki リンクを現実ファイルへ検証・remap（slug 旧来流残留を根絶）
     import unicodedata as _udx
