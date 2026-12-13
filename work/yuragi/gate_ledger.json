@@ -714,5 +714,13 @@
   "v28": "監査レーン稼働（pid14136 18:15 ps1 直列 lane1..5・sheet 531件）: lane1 ok62/major0+judge_fail38、lane2 15ok/5fail 進行。Strata 200 生存。",
   "armed": "chain_v28_post 起動(pid25272 persist): V28_LANES_DONE 検知→agg1→judge_fail strip→再判定最大2周→agg2→register_v12(YJ_REG_VER=v28)-> 次 tick で major 率照合→publish 連鎖",
   "next": "post 完走後: major>=1% なら verdict 反映 publish（classify→publish→linkfix×2→fm→qbuild→push）、GATE_CLEAN 検証"
+ },
+ "tick_20261213T1915_cron": {
+  "date": "2026-12-13T19:15",
+  "v28": "监査レーン稼働: lane1 完 ok62/major0/fail38、lane2 80/100 進行（ps1 直列 lane1..5・pid14136）。chain_v28_post 監視稼働（V28_POST_DONE 検知→agg→strip→rejudge<=2周→register_v12 v28）。",
+  "subj1_item5": "準備完: build_subject_audit_sheet.py（subjects 11,038 頁→quotes バケツ層化 500 件・seed 20271214・sheet 5x100 生成済）+ audit_subject_lanes.py（定義と原文流れの捏造監査・CTX/RAG 注入）。1 件生 probe PASS: subjects/2ちゃんねる -> major/fabricate（RSS対比・6篇参照等が原文に不在）=レーン実戦有効。",
+  "armed": "chain_subj_v1 起動（pid28840 persist・V28_POST_DONE 差分検知→subj lane1..5 直列→SUBJ_LANES_DONE）。Strata 直列遵守（v28 完走まで subj 起動しない）。",
+  "gate": "GATE_CLEAN 3114 葉 2..20 SEQ0 18781p（overflow v103 完・v101 公開済・live 200 確認済）",
+  "next": "次 tick: V28_POST_DONE 確認→major 率照合（>=1% なら verdict 反映 publish 連鎖: classify→publish→linkfixx2→fm→qbuild→push→CI→live）。SUBJ_LANES_DONE 確認→subj major 内訳実読→定義修復レーン（LLM 再生成 or 削除台帳）。"
  }
 }
