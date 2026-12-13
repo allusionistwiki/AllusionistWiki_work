@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-13 13:1x watchdog: overflow v103 r4（シート 01-02 消化、GATE_CLEAN 2976 葉、残 157）。glob 再適用事故→bak 復元で収束。CI 22x 終結・live PASS は 12:30 tick 参照。",
+ "current": "2026-12-13 19:4x watchdog: v28 監査レーン稼働（lane1 ok62/major0/fail38、lane2 ok67/major0 完、lane3 57/100 live）。chain_v28_post/chain_subj_v1 直列監視稼働。GATE_CLEAN 18781p 3114葉 2..20 SEQ0 再確認。",
  "rounds": [
   {
    "id": "v3.5",
@@ -722,5 +722,13 @@
   "armed": "chain_subj_v1 起動（pid28840 persist・V28_POST_DONE 差分検知→subj lane1..5 直列→SUBJ_LANES_DONE）。Strata 直列遵守（v28 完走まで subj 起動しない）。",
   "gate": "GATE_CLEAN 3114 葉 2..20 SEQ0 18781p（overflow v103 完・v101 公開済・live 200 確認済）",
   "next": "次 tick: V28_POST_DONE 確認→major 率照合（>=1% なら verdict 反映 publish 連鎖: classify→publish→linkfixx2→fm→qbuild→push→CI→live）。SUBJ_LANES_DONE 確認→subj major 内訳実読→定義修復レーン（LLM 再生成 or 削除台帳）。"
+ },
+ "tick_20261213T1945_cron": {
+  "date": "2026-12-13T19:45",
+  "gate": "check_leaf_gate 再検証 GATE_CLEAN 18781p / 3114葉 / 2..20 / SEQ0（leaf cleanse 102R+overflow v103 完 収束維持）",
+  "v28": "lane1 ok62/major0/fail38、lane2 ok67/major0 完、lane3 57/100 進行（pid29636）。FAIL 行=judge_fail→post chain strip+rejudge(<=2周) で回収予定。lane4-5 残、完走見積 22:30 頃。chain_v28_post(pid25272)+chain_subj_v1(pid28840) baseline 差分監視稼働、V28_POST_DONE→register_v12(v28)→subj lane1..5 自動起動。",
+  "leaf_drift": "ldrift4 台帳維持: 464葉/3062p 監査 drift55.3%→relocate 1350p 適用済（leaf_relocate 継続収束）。publish 連鎖は V28_POST_DONE 後の major 率照合で発火判定。",
+  "git": "work main==origin（audit read 産出は run 途中・次 tick 完結時コミット）、site main==origin・cn_scan strict 0 (19:33)・live 200 確認済。",
+  "next": "次 tick: lane4-5 完走/V28_LANES_DONE 確認→post chain 完走監視→major>=1% なら verdict 反映 publish 連鎖（classify→publish→linkfixx2→fm→qbuild→push→CI→live）。SUBJ_LANES_DONE 確認→subj major 内訳実読。"
  }
 }
