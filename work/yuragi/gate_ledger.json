@@ -707,5 +707,12 @@
   "date": "2026-12-13T18:00",
   "lane": "overflow v103 完: r5-r9 subagent 全件実読 + stubborn 決定論分割(不在の語り手/ロズゴール/反教王庁同盟) + absorb 恒久修復(verdict 追従・吸収先 19 未満・abort 保存) + classify v1-base 汚染は replay 回収(bak1531->relocate->verdict 限定適用->absorb) -> overflow 0 GATE_CLEAN 3114 葉 2..20 SEQ0 18781p -> publish+subjects+linkfix2+alias sweep 7659 -> qbuild 40456 -> deploy run567 系 success(1b68d4260) live 200。v28 監査 500 件レーン起動(lane1 進行)。",
   "next": "v28 5 レーン完走 -> verdict 登録 -> item5 newwiki 主題面内容監査"
+ },
+ "tick_20261213T1855_cron": {
+  "date": "2026-12-13T18:55",
+  "state": "item1-3 収束確認（leaf cleanse=bad_rename DONE 102R seq0 + v104b GATE_CLEAN 3114 / ldrift4 464葉 apply 1350p + v101 publish 公開済 / noq regen 5ea6 supply 済）",
+  "v28": "監査レーン稼働（pid14136 18:15 ps1 直列 lane1..5・sheet 531件）: lane1 ok62/major0+judge_fail38、lane2 15ok/5fail 進行。Strata 200 生存。",
+  "armed": "chain_v28_post 起動(pid25272 persist): V28_LANES_DONE 検知→agg1→judge_fail strip→再判定最大2周→agg2→register_v12(YJ_REG_VER=v28)-> 次 tick で major 率照合→publish 連鎖",
+  "next": "post 完走後: major>=1% なら verdict 反映 publish（classify→publish→linkfix×2→fm→qbuild→push）、GATE_CLEAN 検証"
  }
 }
