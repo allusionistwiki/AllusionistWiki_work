@@ -1,32 +1,32 @@
-# overflow 裁定シート 43（対象葉: 生活・文化/現代系/同人気スレ・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 43（対象葉: 技・武具/メタ・コミュニティ/格闘技・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- entities/RONDО.md
-- entities/お財布ケータイ.md
-- entities/ふにぬの.md
-- entities/タカシマヅ.md
-- entities/個別スペース.md
-- entities/監獄居酒屋.md
-- entities/社交.md
-- topics/会社.md
-- topics/社会.md
-- works/お団子.md
-- works/ぐれんてるひさまの伝説.md
-- works/みなさまのもつなべをいただこう.md
-- works/エンジェル制度(スール制度).md
-- works/カラオケ練習の歌.md
-- works/グリモアの作り方.md
-- works/ジャパドロイド.md
-- works/ズラ外し告白.md
-- works/テロリスト喫茶.md
-- works/トイレの寸劇.md
-- works/ペレケテンヌル厄年.md
+- entities/Bind.md
+- entities/ぼうぎゃくにあらぶるてんち.md
+- entities/イアテム.md
+- entities/ガロヨーマー.md
+- entities/サイバーカラテ.md
+- entities/シャイニングレボリューション.md
+- entities/スーパーダイナストサンダーシャドウブリット.md
+- entities/ティルヴィング.md
+- entities/ノーモーションファイヤー.md
+- entities/パンゲオストライク.md
+- entities/ヒュドラボルテージ.md
+- entities/フュージョンジャック.md
+- entities/レスト.md
+- entities/報復.md
+- entities/報復〔アベンジャー〕.md
+- entities/夜鳴き刃.md
+- entities/妨害系.md
+- entities/楽園の抱擁.md
+- entities/沙羅双樹.md
+- entities/沙羅双樹二重起動.md
 
-## 兄弟葉一覧（同軸 生活・文化/現代系・束合先候補・件数 20 未満のみ有効）
-- 同人気スレ設定集 (11)
-- 私立ゆらぎ学園 (2)
-- 慣用句解説 (2)
+## 兄弟葉一覧（同軸 技・武具/メタ・コミュニティ・束合先候補・件数 20 未満のみ有効）
+- TCG要素 (11)
+- 闇突 (3)
+- ファイアクラッカー (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### entities/ノゼー.md [現葉: 生活・文化/キュトス世界/128人の年金納税者]
- # ノゼー(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T165|YJ-T165]] 辺見が退室挨拶として使用した造語・スラング。nivやスロウ・リーもこれに反応しており、チャット内での別れの合図として機能している。 > 「ノゼー」 [[full/YJ-T165|YJ-T165]] > 「のぜsのぜs」 [[full/YJ-T165|YJ-T165]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/触手仮面マロゾロンの一撃|触手仮面マロゾロンの一撃]] 
+### works/モヒカンスラッガー.md [現葉: 技・武具/キュトス世界/特殊な武器]
+ # モヒカンスラッガー (作者: 模倣者エンピツ / 類型: 伝承文 / 出典: [YJ-T051:27](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/051_ポニーにならいて/p0027-0028.md)) ## 冒頭(原文逐語・機械抽出) > 【モヒカンスラッガー】 > > モヒカンを極めた者のみが使用できるという伝説の飛び道具。 > > 伝説の背教者ニワ・ト・リーテッドは「ガガガガッ」と叫びながら > > 数多の執行者をこの業で血の海に沈めたという。 → 投稿元: [[full/YJ-T051/p1#post-27|YJ-T051:27]] ※ 本頁は Lane P(無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034)による創作索引の増分。 

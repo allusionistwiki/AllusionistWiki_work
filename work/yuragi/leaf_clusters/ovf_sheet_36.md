@@ -1,50 +1,43 @@
-# overflow 裁定シート 36（対象葉: 実世界参照・神話/現代系/聖典と伝承の魔・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 36（対象葉: 実世界参照・ブランド/現代系/ソフト・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/コヘレト.md
-- allusion_entities/コーラン.md
-- allusion_entities/ゴエティア.md
-- allusion_entities/ゴルゴダ.md
-- allusion_entities/ゴルゴン.md
-- allusion_entities/ゴーレム.md
-- allusion_entities/サイの神.md
-- allusion_entities/サイクロプス.md
-- allusion_entities/サオシュヤント.md
-- allusion_entities/サタン.md
-- allusion_entities/サトゥルヌス.md
-- allusion_entities/サトリ.md
-- allusion_entities/サバト.md
-- allusion_entities/サマエル.md
-- allusion_entities/サンタクロース.md
-- allusion_entities/サンダルフォン.md
-- allusion_entities/ザッハーク.md
-- allusion_entities/ザラスシュトラ.md
-- allusion_entities/シャイターン.md
-- allusion_entities/シャダイ_カイ.md
+- allusion_entities/NTT.md
+- allusion_entities/Netscape Navigator.md
+- allusion_entities/Niconico.md
+- allusion_entities/OpenJane.md
+- allusion_entities/Opera.md
+- allusion_entities/PBBS.md
+- allusion_entities/PaintBBS.md
+- allusion_entities/QWAGATA.md
+- allusion_entities/SAI.md
+- allusion_entities/SeeStars.md
+- allusion_entities/Skype.md
+- allusion_entities/Sleipnir.md
+- allusion_entities/Sting.md
+- allusion_entities/TSUTAYA.md
+- allusion_entities/TikTok.md
+- allusion_entities/Typepad.md
+- allusion_entities/Ustream.md
+- allusion_entities/WACOM.md
+- allusion_entities/WinAmp.md
+- allusion_entities/Windows Media Player.md
 
-## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
-- 神話伝承の存在 (19)
-- 宗教と神秘学 (19)
-- 神話と宗教の存在 (17)
-- 神話の系譜 (16)
-- 日本神話 (11)
-- 仏教 (6)
-- 妖怪 (5)
-- 神話と神秘学 (5)
-- 宇宙観 (4)
-- 象徴 (4)
-- 天照大神 (4)
-- 神々 (4)
-- 北欧神話 (3)
-- ヨハネの黙示録 (3)
-- 異教 (3)
-- 呪術 (3)
-- ケルト神話 (2)
-- ノートゥング (2)
+## 兄弟葉一覧（同軸 実世界参照・ブランド/現代系・束合先候補・件数 20 未満のみ有効）
+- 企業・ブランド (13)
+- Webサービス (9)
+- 生活用品 (9)
+- スマホ (7)
+- 食品 (7)
+- インターネットサービス (6)
+- 電子機器 (5)
+- ゲーム (5)
+- ウェブサービス (4)
+- 実在の企業・商品 (4)
+- テック企業 (3)
+- SNS・コミュニティ (3)
+- ブラウザ (3)
+- アップル製品 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/釈迦如来.md [現葉: 実世界参照・神話/現代系/宗教と神秘学]
- # 釈迦如来(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T026) 実在の仏教の教主・釈迦牟尼仏を指す尊号「釈迦如来」を、異世界仏の信仰対象として明示的に列挙している。 ## 使用状況(引用逐語・ref 付き) > 「入滅後は仏として、異世界仏の釈迦如来、楽師如来、猫面明王などとともに」 [[full/YJ-T026/p4#post-385|YJ-T026:385]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/鬼子母神.md [現葉: 実世界参照・神話/現代系/宗教と神秘学]
- # 鬼子母神(実世界参照 実体) 分類: 神話・宗教 / 篇横断: 3 篇 ゲーム内のキャラクター名(アンリ)に関連するスキル・条件として「鬼子母神」が言及されている。 ## 概要 「鬼子母神」は、キャラクターアンリに関連するゲーム内のスキルや条件として言及される実世界参照の宗教的対象です。この名称は単なる固有名詞としての提示にとどまらず、翻訳の是非を問う文脈や、特定の相(状態)の最終的な帰結を示す記述の中で使用されています。 篇によってその使われ方には明確な変転が見られます。ある篇では「悪鬼羅刹」と並列して単独で言及される一方、別の篇では英語の語彙を日本語訳する際の比喩的表現として登場し、さらに別の篇ではキャラクターの防御行動と組み合わせた具体的なゲームプレイ上の選択肢として議論されています。また、物語の結末において「最期の相」として定義されるなど、単なる用語の羅列から劇的な状態の記述へと意味が深化する傾向があります。 この対象名は、[[allusion_entities/イフリート|イフリート]]や[[allusion_entities/ギリシャ神話|ギリシャ神話]]、[[allusion_entities/北欧神話|北欧神話]]といった他の実世界参照の宗教・神話体系と同一篇内で共起することが確認されています。これにより、「鬼子母神」は単独で存在するのではなく、多様な神話的要
+### allusion_entities/マイコンピュータ.md [現葉: 実世界参照・ブランド/現代系/企業・ブランド]
+ # マイコンピュータ(実世界参照 実体) 分類: ブランド・商品 / 出現: 1 篇(YJ-T095) OS(Windows)の標準機能・メニュー項目名として実在のシステム用語を明示的に記述している ## 使用状況(引用逐語・ref 付き) > 「マイコンピュータ→コントロールパネル→サウンドとオーディオデバイス」 [[full/YJ-T095/p3#post-201|YJ-T095:201]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

@@ -1,30 +1,47 @@
-# overflow 裁定シート 48（対象葉: 技・武具/言語魔術世界/言理・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 48（対象葉: 実世界参照・神話/現代系/世界神話・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- entities/キモッ.md
-- entities/ヨミトバシ.md
-- entities/安息の日.md
-- entities/情報変性.md
-- entities/時空回帰点.md
-- entities/珍空法.md
-- entities/砂糖魔法.md
-- entities/論理記述.md
-- entities/遠隔投話.md
-- works/スウェーデンボルグ.md
-- works/デルシーク.md
-- works/デーデェイアの必殺技.md
-- works/バクスチュア_2.md
-- works/レフ_強化_調整後.md
-- works/大地に根を張る盾.md
-- works/大菜根の大剣槍.md
-- works/糞四剣の設定資料.md
-- works/言技.md
-- works/言理の妖精の必殺技.md
-- works/記乗.md
+- allusion_entities/アマテラスオオミカミ.md
+- allusion_entities/アリアドネの糸.md
+- allusion_entities/アルセス.md
+- allusion_entities/アンゴルモア.md
+- allusion_entities/アンシャル.md
+- allusion_entities/アンドラステ.md
+- allusion_entities/アンブロシア.md
+- allusion_entities/アーリマン.md
+- allusion_entities/イエス.md
+- allusion_entities/イエス_キリスト.md
+- allusion_entities/イザナギ.md
+- allusion_entities/イシス.md
+- allusion_entities/イシュタル.md
+- allusion_entities/イナンナ.md
+- allusion_entities/イヌヴ神話.md
+- allusion_entities/イパフィト.md
+- allusion_entities/イフリート.md
+- allusion_entities/イブリース.md
+- allusion_entities/イペテウス.md
+- allusion_entities/イヴ.md
 
-## 兄弟葉一覧（同軸 技・武具/言語魔術世界・束合先候補・件数 20 未満のみ有効）
-- 魔法少女必殺鎖鎌 (2)
+## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
+- 神話伝承の存在 (19)
+- 宗教と神秘学 (19)
+- 神話と宗教の存在 (17)
+- 神話の系譜 (16)
+- 日本神話 (11)
+- 仏教 (6)
+- 妖怪 (5)
+- 神話と神秘学 (5)
+- 宇宙観 (4)
+- 象徴 (4)
+- 天照大神 (4)
+- 神々 (4)
+- 北欧神話 (3)
+- ヨハネの黙示録 (3)
+- 異教 (3)
+- 呪術 (3)
+- ケルト神話 (2)
+- ノートゥング (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### works/封魔手裏剣.md [現葉: 技・武具/キュトス世界/特殊な武器]
- # 封魔手裏剣 (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 収録群: 1) ## 武具・道具・祭具(YJ-T001) 群 g116 - 話題: 封魔手裏剣 - 掲載文脈: 作者が封魔手裏剣がクチクラ草で魔力を分解し、闇市で流通する記述をする。 **333** 言理の妖精語りて曰く、 2007-12-21T13:50:46+09:00 [#333](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/p4#post-333) 【封魔手裏剣】 封魔の符を武器形態にしたもの。対象を傷つけることが条件となる。 封魔の毒が塗り込んであり、傷口から全身を駆けめぐる。原料はキューティクルストライプに自生するクチクラ草。 対象の内在魔力を大量に分解できるが、相手に命中させなければならないという点から実用性に難ありということで研究は凍結された。 製造分は闇市に流しているが、売れ行きが良いようであれば資金源としての開発は続けられる予定。 開発はトトパン研究員。検証はマングーステイマー渡瀬が行った。 
+### allusion_entities/哪吒太子.md [現葉: 実世界参照・神話/現代系/神話と宗教の存在]
+ # 太子(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T001) ナタク制作のモデルとなる実在神話人物として明示されている。 ## 使用状況(引用逐語・ref 付き) > 「中国神話の「太子」を再現すべく造られた」 [[full/YJ-T001/p5#post-453|YJ-T001:453]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

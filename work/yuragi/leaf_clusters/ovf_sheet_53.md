@@ -1,47 +1,53 @@
-# overflow 裁定シート 53（対象葉: 実世界参照・神話/現代系/聖書・神話・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 53（対象葉: 実世界参照・文学/現代系/西洋神話・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/ヘラクレスの12の仕事.md
-- allusion_entities/ヘルマヌビス.md
-- allusion_entities/ヘルメス.md
-- allusion_entities/ヘルメス_トリスメギストス.md
-- allusion_entities/ヘルメース.md
-- allusion_entities/ベヒモス.md
-- allusion_entities/ベフォニス.md
-- allusion_entities/ベヘモス.md
-- allusion_entities/ベルゼブブ.md
-- allusion_entities/ペルクーナス.md
-- allusion_entities/ペルセウス.md
-- allusion_entities/ホルス.md
-- allusion_entities/マフディー.md
-- allusion_entities/マヤ神話.md
-- allusion_entities/マリア.md
-- allusion_entities/マルドゥク.md
-- allusion_entities/マンドラゴラ.md
-- allusion_entities/マーラ.md
-- allusion_entities/ミカエル.md
-- allusion_entities/ミノタウロス.md
+- allusion_entities/ラノベ作家.md
+- allusion_entities/ラプンツェル.md
+- allusion_entities/ラヴクラフト.md
+- allusion_entities/リグ_ヴェーダ.md
+- allusion_entities/リリエンタール.md
+- allusion_entities/リングにかけろ.md
+- allusion_entities/ルサルカ.md
+- allusion_entities/ルポタージュ.md
+- allusion_entities/レーヴェ_ケーニッヒ.md
+- allusion_entities/レーヴェン_ケーニッヒ.md
+- allusion_entities/ロクシア.md
+- allusion_entities/ロスト_ユニバース.md
+- allusion_entities/ロバート_A_ハインライン.md
+- allusion_entities/ロミオとジュリエット.md
+- allusion_entities/ロリータ.md
+- allusion_entities/ローエングリン.md
+- allusion_entities/ローゼンメイデン.md
+- allusion_entities/ロートレアモン伯爵.md
+- allusion_entities/ロード_オブ_オーバーロード.md
+- allusion_entities/ロードス島戦記.md
 
-## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
-- 神話伝承の存在 (19)
-- 宗教と神秘学 (19)
-- 神話と宗教の存在 (17)
-- 神話の系譜 (16)
-- 日本神話 (11)
-- 仏教 (6)
-- 妖怪 (5)
-- 神話と神秘学 (5)
-- 宇宙観 (4)
-- 象徴 (4)
-- 天照大神 (4)
-- 神々 (4)
-- 北欧神話 (3)
-- ヨハネの黙示録 (3)
-- 異教 (3)
-- 呪術 (3)
-- ケルト神話 (2)
-- ノートゥング (2)
+## 兄弟葉一覧（同軸 実世界参照・文学/現代系・束合先候補・件数 20 未満のみ有効）
+- 同人作品 (17)
+- 魔界都市 (17)
+- 文学・SF・思想 (14)
+- 板垣恵介 (12)
+- 星座と時代 (11)
+- 80年代SF (10)
+- 現代異世界 (10)
+- 名探偵と謎 (10)
+- 現代小説 (9)
+- 架空世界 (9)
+- クトゥルフ神話 (7)
+- 神話 (5)
+- 漫画・アニメ (5)
+- 日本古典 (4)
+- SF・ファンタジー (4)
+- 異世界とSFの系譜 (3)
+- 近代文学 (3)
+- 神話体系 (3)
+- クトゥルー神話 (3)
+- 欧米文学名作 (3)
+- 灼眼のシャナ (2)
+- 週刊少年ジャンプ (2)
+- ハリー・ポッター (2)
+- 幻想再帰 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/大天使.md [現葉: 実世界参照・神話/現代系/神話と宗教の存在]
- # 大天使(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T041) ウリエルの階級・種別として「大天使級」という用語が使用されている。 ## 使用状況(引用逐語・ref 付き) > 「なんでこういう時に限って大天使級と出くわすハメになるんだよって話。」 [[full/YJ-T041/p2#post-156|YJ-T041:156]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/アロンダイト.md [現葉: 実世界参照・文学/現代系/架空世界]
+ # アロンダイト(実世界参照 実体) 分類: 文学 / 篇横断: 2 篇 人鉄の魔剣の名前として、実在する伝説の剣名が明示的に参照されている。 ## 概要 アロンダイトは、人鉄の魔剣の名前として実在する伝説の剣名が明示的に参照される対象である。この名称は二つの篇にまたがって登場し、いずれも[[allusion_entities/エクスカリバー|エクスカリバー]]との共起関係の中で機能している。 [[units/YJ-T002|YJ-T002]]では、エクスカリバーやアスカロンといった他の伝説的剣名と並列して言及されており、特定の物語的文脈における象徴的な存在として提示されている。一方、[[units/YJ-T135|YJ-T135]]では、エクスカリバーに対する呼びかけや命令の文脈の中でアロンダイトという名称が使用されており、単なる名前としての参照を超えた対話的な要素を含んでいる。 これらの篇において、アロンダイトは常にエクスカリバーと密接に結びつけられて現れる。また、[[allusion_entities/岐阜本光健|岐阜本光健]]という対象名とも共起しており、特定のキャラクターや実体との関連性が示唆されている。このように、アロンダイトは単独で語られることはなく、他の伝説的剣名や特定の人物との関係性の中でその意味を構成している。 ## 使用状況(引用逐語・ref 付き) ###

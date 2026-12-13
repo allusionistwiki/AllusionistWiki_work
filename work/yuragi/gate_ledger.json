@@ -689,5 +689,13 @@
   "gate": "GATE_CLEAN 18781p / 2976 葉 / 2..20 / SEQ0",
   "overflow_left": 157,
   "next": "次 tick: ovf_sheet_03.. 消化（2 子×25 件/tick）。overflow 0 収束後に publish 連鎖（publish→subjects→linkfix×2→fm→qbuild→push→CI→live）。"
+ },
+ "tick_20261213T1440_cron": {
+  "date": "2026-12-13T14:40",
+  "lane": "overflow v103 r5: subagent 2 子×2 レーン（シート 03-12 74 件 + 再生成後 01-12 72 件 = 146 件全件実読裁定）、apply_overflow_verdicts 機械照合（keep99/relocate44/new13、axis/葉名/満杯ゲート稼働）、apply_relocate 3 周、absorb 2 周。",
+  "incident": "absorb_singles の LLM が単件新葉を満杯葉側へ吸収しきゆら学園 21 / 紀竜の記述 21 の over20 が反復発生。決定論修復: 慈愛少女アテナ_6 -> メタ・創作活動/メタ・コミュニティ/慈愛少女アテナ（既存シリーズ葉・relocate 台帳記載）、北方帝国檄文 -> 同軸 北方帝国 葉。恒久示唆: absorb 吸収先は 19 件未満葉のみが安全。",
+  "gate": "GATE_CLEAN 18781p / 3017 葉 / 2..20 / SEQ0",
+  "overflow_left": 104,
+  "next": "次 tick: 残 ovf シート 13-54（104 件）の subagent 裁定レーン→apply→gate。overflow 0 収束後に publish 連鎖（publish→subjects→linkfix×2→fm→qbuild→push→CI→live）。"
  }
 }
