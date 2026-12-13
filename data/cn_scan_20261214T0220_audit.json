@@ -1,0 +1,65 @@
+{
+ "ts": "2026-12-14 02:20",
+ "scanned_files": 33746,
+ "cn_total": 0,
+ "files_with_hits": 0,
+ "char_counts": {},
+ "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
+ "verbatim_counts": {
+  "蹰": {
+   "raw": 4,
+   "site": 3
+  },
+  "嶰": {
+   "raw": 587,
+   "site": 0
+  },
+  "褦": {
+   "raw": 62,
+   "site": 0
+  },
+  "变": {
+   "raw": 4,
+   "site": 0
+  }
+ },
+ "subj2_audit": {
+  "rows": 500,
+  "ok": 296,
+  "major": 199,
+  "judge_fail": 5,
+  "major_rate": "39.8%",
+  "ver": "subj2",
+  "seed": 20271221
+ },
+ "ci": {
+  "runs": [
+   [
+    586,
+    "924b43264",
+    "completed",
+    "success"
+   ],
+   [
+    585,
+    "a58f1eb52",
+    "completed",
+    "success"
+   ],
+   [
+    584,
+    "b445fef7a",
+    "completed",
+    "success"
+   ]
+  ]
+ },
+ "strata": "127.0.0.1:8080 /health status=ok swift-1.5-iq3_xxs loaded",
+ "git": {
+  "site_head": "924b43264 =origin 0/0",
+  "work_head": "0d759925c =origin 0/0",
+  "site_porcelain": "1 (cn_scan_latest 本証跡)",
+  "work_porcelain": "10 (subj2 sheets5+audit5 完走台帳 温存)"
+ },
+ "chain_state": "SUBJ2_LANES_DONE 01:55:58 (chain_v92.out)・v93 round 未起動・jp_fix 層別化 未起動・watch_v92tick DONE 01:56:46"
+}
