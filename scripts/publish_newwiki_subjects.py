@@ -17,6 +17,8 @@ W = Path(r"C:\Users\d5dx\Downloads\Code\AllusionistWiki_work")
 SITE = Path(r"C:/Users/d5dx/Downloads/Code/YuragiWiki")
 SP = W / "work" / "yuragi" / "newwiki" / "subject_pages"
 DRY = bool(__import__("os").environ.get("YJ_NW_DRY"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from normalize_subject_defs import SELF_RE, section_span, fallback_line  # noqa: E402
 
 
 def main():
@@ -26,11 +28,20 @@ def main():
     dest = SITE / "content" / "subjects"
     dest.mkdir(exist_ok=True)
     n_copy = 0
+    n_gate = 0
     for p in files:
         if DRY:
             n_copy += 1
             continue
-        shutil.copy2(p, dest / p.name)
+        txt = p.read_text(encoding="utf-8", newline="")
+        sp = section_span(txt, "定義")
+        if sp[0] is not None:
+            core = txt[sp[0]:sp[1]].strip()
+            if SELF_RE.search(core):
+                nl = "\r\n" if "\r\n" in txt[sp[0]:sp[1]] else "\n"
+                txt = txt[:sp[0]] + fallback_line(txt) + nl + txt[sp[1]:]
+                n_gate += 1
+        (dest / p.name).write_text(txt, encoding="utf-8", newline="")
         n_copy += 1
     if not DRY:
         shutil.copy2(rundir / "index.md", dest / "index.md")
@@ -49,8 +60,8 @@ def main():
         for p in src.glob("*.md"):
             shutil.move(str(p), str(dst / p.name))
         moved.append((face, "moved"))
-    print("NEWWIKI_PUB run=%s subjects=%d moved=%s dry=%s ts=%s" % (
-        lat, n_copy, moved, DRY, time.time()), flush=True)
+    print("NEWWIKI_PUB run=%s subjects=%d moved=%s defgate=%d dry=%s ts=%s" % (
+        lat, n_copy, moved, n_gate, DRY, time.time()), flush=True)
 
 
 if __name__ == "__main__":

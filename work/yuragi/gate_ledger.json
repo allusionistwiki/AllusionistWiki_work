@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-14 03:30: subj-def 再生成レーン起動(scripts/rebuild_subject_defs.py・PID21716・TODO197・batch6・捏造抑制 prompt(兄弟名義帰属禁止+監査 fix 注入+引用供給限定)・resume data/subj2_rebuild_done.jsonl・probe 全滅の犯人=find_cn タプル truthy→[0] 参照へ修復後 PASS・ETA~05:00)。chain_subj_v106 armed(PID31932・subj_def LANEDONE+v105 lock 解放待ち→--apply 新 run→publish_newwiki_subjects→linkfix DRY+×2→UNRESOLVED=0→FM→qbuild→push→CI watch)。v105: PUBLISH0/linkfix×2/UNRESOLVED 0(23,467f)/FM 0/VERBATIM zuchu=1 回復済(03:00)・build→push→CI 進行中。drift5a/b/c 797/lane(03:25・ETA~07:30)。no_quotes 回収は l0_quotes 19,727 群→run 20261213T2323 全面再生成で完了(11,621 群中 7,834 群引用化・残 3,787 群=L0 ヒット皆無)、旧 target 1,531 は失効。次: v105/v106 完走確認→CI/live 検証、drift5 完走→--stats→leaf_relocate 適用→GATE_CLEAN、works_v2b 残存(踟蹰型 古 jp_fix 破損候補)実読回収。subj1 major36.3%→subj2 39.8% の残は本再生成レーンが回答(完走後に subj3 監査で再測定)。",
+ "current": "%s: subj defs 収束レーン完走・供給面完全化。subj2 major 199 群の再生成（捏造抑制 prompt）は 159 群のみ latest run に適用され 40 群は run 不在（publish は latest run のみ配るため未供給）→ scripts/build_subject_defs_supplement.py で site 面由来の定義置換 40 頁を同梱した追加 run 20261214T0413_5075（7,700 頁）を作成。さらに scripts/normalize_subject_defs.py の自己開示ゲート（「逐語引用が供給されていないため…定義を記述することができません」型 6 頁）で決定論フォールバック化し latest=20261214T0433_nf0722。publish_newwiki_subjects.py へ同一ゲートを恒久配線（生成側+publish 側二重ゲート、defgate カウンタ追加）。実読 12 件：定義は逐語引用準拠に収束（微レ存/岐阜元光健 型の未照合主張は残るが 捏造の大宗は解消方向）。機械接地率 scan_subject_def_grounding.py 導入（regen199: claims 167 中 grounding<0.25 は 27、その大半は「引用なしを明示する正直な記述」＝低接地はすなわち捏造ではない）。chain_v106 qbuild 稼働（publish/linkfix2/UNRESOLVED 0/FM PASS まで確認済）。chain_ldrift5_post（READ_DONE→stats→v106 待ち→apply_relocate→gate→publish→push→CI watch）と chain_subj3（v107 公開後に subj3 500 件 CTX/RAG 監査）を起動。ldrift5 341/797x3（0 FAILBATCH）。",
  "rounds": [
   {
    "id": "v3.5",
@@ -840,5 +840,15 @@
   "leaf_gate": "GATE_CLEAN 18781p 3113葉 min2 max20 SEQ0 (exp 18781 引数必須・既定 exp0 で GATE_FAIL 印字に注意)",
   "verbatim_requeue": "verify_yuragi_l1_full.py + verify_yuragi_works.py 起動 proc_ea2ba47bf935 (log $TMP/verbatim_audit_v91.log・Strata 非競合)。b445fef7a 検出 踟蹰→踟変/化 sanitization 破損の全量照合",
   "next": "subj2 完了後 drift5 (audit_leaf_drift --build --ver ldrift5 / --read / stats→leaf_drift 更新→relocate 台帳→apply_relocate) + noq 1,531 群再走 + v26 残 200"
+ },
+ "tick_2026-12-14T0435_cron": {
+  "date": "2026-12-14T0435",
+  "v106": "publish(7659p)+linkfix DRY/1/2(remap49/textify23→0)+UNRESOLVED 0+FM PASS、qbuild 03:59 起動→push→CI watch",
+  "subj_defs": "40 頁 supply ギャップ修復 run 20261214T0413_5075 → 自己開示 6 頁フォールバック run 20261214T0433_nf0722（latest）",
+  "publish_gate": "publish_newwiki_subjects.py へ self-narration→決定論フォールバックゲート恒久化（defgate 印字）",
+  "grounding": "scan_subject_def_grounding.py：regen199 claims167 中 low(<0.25)=27（大半は正直な不在記述）、面全体 7699 頁の分布も台帳化 subject_def_grounding.json",
+  "lanes": "ldrift5 a/b/c=341-350/797・0 FAILBATCH・ETA~07:40 / chain_ldrift5_post 起動 / chain_subj3 起動（v107 後に subj3 500 件）",
+  "v26_item4": "v26 500 件 read 完（uniq 500）・v27 500・v28 500 major 0.56%<1% 目標達成済 → 残タスクなし",
+  "next": "v106 DONE→CI/live、ldrift5 stats→apply_relocate→v107 publish→subj3 500 監査→major 率判定"
  }
 }
