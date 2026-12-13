@@ -697,5 +697,15 @@
   "gate": "GATE_CLEAN 18781p / 3017 葉 / 2..20 / SEQ0",
   "overflow_left": 104,
   "next": "次 tick: 残 ovf シート 13-54（104 件）の subagent 裁定レーン→apply→gate。overflow 0 収束後に publish 連鎖（publish→subjects→linkfix×2→fm→qbuild→push→CI→live）。"
+ },
+ "overflow_v103_done_20261213": {
+  "date": "2026-12-13T16:5x",
+  "lane": "overflow v103 完: r5-r9 subagent 全件実読 + stubborn 決定論分割(不在の語り手/ロズゴール/反教王庁同盟/紀竜) + absorb 恒久修復(verdict 追従・吸収先 19 未満・abort 保存) + classify v1-base 再導入事故を replay 回収(bak_1531->relocate->verdict 限定適用->absorb) -> overflow 0 GATE_CLEAN 3114 葉 2..20 SEQ0 18781p -> publish tail(分類ステップ抜き)。",
+  "next": "CI success -> live 検証 -> v28 監査 sheet pool 再生成(leaf 構造収束後) -> item5 newwiki 主題面内容監査"
+ },
+ "overflow_v103_done_20261213T1800": {
+  "date": "2026-12-13T18:00",
+  "lane": "overflow v103 完: r5-r9 subagent 全件実読 + stubborn 決定論分割(不在の語り手/ロズゴール/反教王庁同盟) + absorb 恒久修復(verdict 追従・吸収先 19 未満・abort 保存) + classify v1-base 汚染は replay 回収(bak1531->relocate->verdict 限定適用->absorb) -> overflow 0 GATE_CLEAN 3114 葉 2..20 SEQ0 18781p -> publish+subjects+linkfix2+alias sweep 7659 -> qbuild 40456 -> deploy run567 系 success(1b68d4260) live 200。v28 監査 500 件レーン起動(lane1 進行)。",
+  "next": "v28 5 レーン完走 -> verdict 登録 -> item5 newwiki 主題面内容監査"
  }
 }
