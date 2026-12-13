@@ -1,32 +1,47 @@
-# overflow 裁定シート 54（対象葉: 技・武具/メタ・コミュニティ/格闘技・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 54（対象葉: 実世界参照・神話/現代系/神話伝承・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- entities/Bind.md
-- entities/ぼうぎゃくにあらぶるてんち.md
-- entities/イアテム.md
-- entities/ガロヨーマー.md
-- entities/サイバーカラテ.md
-- entities/シャイニングレボリューション.md
-- entities/スーパーダイナストサンダーシャドウブリット.md
-- entities/ティルヴィング.md
-- entities/ノーモーションファイヤー.md
-- entities/パンゲオストライク.md
-- entities/ヒュドラボルテージ.md
-- entities/フュージョンジャック.md
-- entities/レスト.md
-- entities/報復.md
-- entities/報復〔アベンジャー〕.md
-- entities/夜鳴き刃.md
-- entities/妨害系.md
-- entities/楽園の抱擁.md
-- entities/沙羅双樹.md
-- entities/沙羅双樹二重起動.md
+- allusion_entities/ギリシア神話.md
+- allusion_entities/ギリシャ神話.md
+- allusion_entities/クサナギノツルギ.md
+- allusion_entities/クレイヴ_ソリッシュ.md
+- allusion_entities/クロム_クルアハ.md
+- allusion_entities/グノーシス.md
+- allusion_entities/グノーシス主義.md
+- allusion_entities/グル_グラント_サーヒブ.md
+- allusion_entities/グール.md
+- allusion_entities/グーングニル.md
+- allusion_entities/ケツァルコアトル.md
+- allusion_entities/ケラウノス.md
+- allusion_entities/ケルト伝承.md
+- allusion_entities/ケルヌンノス.md
+- allusion_entities/ケルベロス.md
+- allusion_entities/ケンタウロス.md
+- allusion_entities/ケートス.md
+- allusion_entities/コカクチョウ.md
+- allusion_entities/コカトリス.md
+- allusion_entities/コキュートス.md
 
-## 兄弟葉一覧（同軸 技・武具/メタ・コミュニティ・束合先候補・件数 20 未満のみ有効）
-- TCG要素 (11)
-- 闇突 (3)
-- ファイアクラッカー (2)
+## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
+- 神話伝承の存在 (19)
+- 宗教と神秘学 (19)
+- 神話と宗教の存在 (17)
+- 神話の系譜 (16)
+- 日本神話 (11)
+- 仏教 (6)
+- 妖怪 (5)
+- 神話と神秘学 (5)
+- 宇宙観 (4)
+- 象徴 (4)
+- 天照大神 (4)
+- 神々 (4)
+- 北欧神話 (3)
+- ヨハネの黙示録 (3)
+- 異教 (3)
+- 呪術 (3)
+- ケルト神話 (2)
+- ノートゥング (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### works/モヒカンスラッガー.md [現葉: 技・武具/キュトス世界/特殊な武器]
- # モヒカンスラッガー (作者: 模倣者エンピツ / 類型: 伝承文 / 出典: [YJ-T051:27](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/051_ポニーにならいて/p0027-0028.md)) ## 冒頭(原文逐語・機械抽出) > 【モヒカンスラッガー】 > > モヒカンを極めた者のみが使用できるという伝説の飛び道具。 > > 伝説の背教者ニワ・ト・リーテッドは「ガガガガッ」と叫びながら > > 数多の執行者をこの業で血の海に沈めたという。 → 投稿元: [[full/YJ-T051/p1#post-27|YJ-T051:27]] ※ 本頁は Lane P(無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034)による創作索引の増分。 
+### allusion_entities/天使と悪魔.md [現葉: 実世界参照・神話/現代系/神話と宗教の存在]
+ # 天使と悪魔(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T029) 良心の呵責を擬人化する定番の比喩表現として使用 ## 使用状況(引用逐語・ref 付き) > 「頭の上に天使と悪魔が出てきて、悪魔が「ナイナイ。絶対アリエナイ」と首を振った。」 [[full/YJ-T029/p1#post-34|YJ-T029:34]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

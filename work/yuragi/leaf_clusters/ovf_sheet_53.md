@@ -1,48 +1,47 @@
-# overflow 裁定シート 53（対象葉: 実世界参照・社会/現代系/公的機関・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 53（対象葉: 実世界参照・神話/現代系/聖書・神話・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/ネズミ講.md
-- allusion_entities/ノーベル賞.md
-- allusion_entities/ハローワーク.md
-- allusion_entities/ハンガーストライキ.md
-- allusion_entities/バスケットボール.md
-- allusion_entities/バリアフリー.md
-- allusion_entities/バリアフリー規格法.md
-- allusion_entities/バルムンク隊.md
-- allusion_entities/パチンコ.md
-- allusion_entities/パトカー.md
-- allusion_entities/パラミリタリー.md
-- allusion_entities/パラリンピック.md
-- allusion_entities/ヒッピー.md
-- allusion_entities/ヒンディー語.md
-- allusion_entities/フィンランド語.md
-- allusion_entities/フェイクニュース.md
-- allusion_entities/フェミニズム.md
-- allusion_entities/フランス語.md
-- allusion_entities/フリーシェアワールド.md
-- allusion_entities/フリーメーソン.md
+- allusion_entities/ヘラクレスの12の仕事.md
+- allusion_entities/ヘルマヌビス.md
+- allusion_entities/ヘルメス.md
+- allusion_entities/ヘルメス_トリスメギストス.md
+- allusion_entities/ヘルメース.md
+- allusion_entities/ベヒモス.md
+- allusion_entities/ベフォニス.md
+- allusion_entities/ベヘモス.md
+- allusion_entities/ベルゼブブ.md
+- allusion_entities/ペルクーナス.md
+- allusion_entities/ペルセウス.md
+- allusion_entities/ホルス.md
+- allusion_entities/マフディー.md
+- allusion_entities/マヤ神話.md
+- allusion_entities/マリア.md
+- allusion_entities/マルドゥク.md
+- allusion_entities/マンドラゴラ.md
+- allusion_entities/マーラ.md
+- allusion_entities/ミカエル.md
+- allusion_entities/ミノタウロス.md
 
-## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
-- 政治・社会 (16)
-- 現代日本 (12)
-- 社会現象 (11)
-- タロット (8)
-- 社会制度 (7)
-- 宗教・思想 (7)
-- 司法制度 (6)
-- 政治体制 (6)
-- 犯罪者 (5)
-- 同人イベント (4)
-- 金融 (4)
-- ゲーム (4)
-- 社会運動 (4)
-- 行政機関 (4)
-- 教育制度 (4)
-- 著作権 (3)
-- コピー文化 (2)
-- 公務員 (2)
-- 生活インフラ (2)
+## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
+- 神話伝承の存在 (19)
+- 宗教と神秘学 (19)
+- 神話と宗教の存在 (17)
+- 神話の系譜 (16)
+- 日本神話 (11)
+- 仏教 (6)
+- 妖怪 (5)
+- 神話と神秘学 (5)
+- 宇宙観 (4)
+- 象徴 (4)
+- 天照大神 (4)
+- 神々 (4)
+- 北欧神話 (3)
+- ヨハネの黙示録 (3)
+- 異教 (3)
+- 呪術 (3)
+- ケルト神話 (2)
+- ノートゥング (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/国会図書館.md [現葉: 実世界参照・社会/現代系/現代日本]
- # 国会図書館(実世界参照 実体) 分類: 社会・制度 / 出現: 1 篇(YJ-T031) 実在する国立図書館。作中では漫画作品の83話が破り取られた事件の舞台として言及される。 ## 使用状況(引用逐語・ref 付き) > 「国会図書館に所蔵されていたとある雑誌の過去号から」 [[full/YJ-T031/p1#post-37|YJ-T031:37]] > 「国会図書館に所蔵されていたとある雑誌の過去号から」 [[full/YJ-T031/p1#post-43|YJ-T031:43]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/大天使.md [現葉: 実世界参照・神話/現代系/神話と宗教の存在]
+ # 大天使(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T041) ウリエルの階級・種別として「大天使級」という用語が使用されている。 ## 使用状況(引用逐語・ref 付き) > 「なんでこういう時に限って大天使級と出くわすハメになるんだよって話。」 [[full/YJ-T041/p2#post-156|YJ-T041:156]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

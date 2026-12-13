@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-13 12:3x watchdog: CI 22x 連発終結（run567 success・alias 三層修復）+ live PASS。overflow v103 レーン 12 シート消化（197 残）、GATE_CLEAN 2969 葉。",
+ "current": "2026-12-13 13:1x watchdog: overflow v103 r4（シート 01-02 消化、GATE_CLEAN 2976 葉、残 157）。glob 再適用事故→bak 復元で収束。CI 22x 終結・live PASS は 12:30 tick 参照。",
  "rounds": [
   {
    "id": "v3.5",
@@ -681,5 +681,13 @@
   "alias": "三層恒久（生成器列表化+sweep 11,037 頁+engine guard）。自演 sweep 破損 11,037 頁は git 全復元→修正版再走→yaml 全量 0。教訓 skill 登録済。",
   "overflow": "v103: シート 12 枚 208 件裁定済（keep98/reloc 以降 cumulative）。overflow_left 197（うち ledger 103）。GATE_CLEAN 2969 葉 18781p。",
   "next": "次 tick: ovf_sheet_13 以降（197 件）の subagent 裁定レーン継続→apply→publish チェーン（subjects 面更新は system_map 収束後に一括供給）。qbuild ローカル検証は ci_watch 成功で不要。drift55.3% 台帳は leaf_relocate 適用継続で低下中。"
+ },
+ "overflow_v103_r4_20261213T1310": {
+  "date": "2026-12-13T13:10",
+  "lane": "gen_overflow_sheets 再生成 58 シート/197 件（新台帳基準）。シート01-02 subagent 全件実読 39 件裁定（keep18/relocate21+14/new_leaf14/reject1: topics/アレ→神 葉名ゲート）。",
+  "incident": "leaf_relocate 累積台帳の glob 再適用で吸収済み葉幽霊 96 辺が再生成され max30/min1 に振動（glob 再適用事故の再現）。system_map.bak_ovf103r4 へ復元 + 幽霊辺 prune + 単発チェーンで収束。check_leaf_gate は expected_pages 引数必須（既定 0 だと全件 pages FAIL 表示）。",
+  "gate": "GATE_CLEAN 18781p / 2976 葉 / 2..20 / SEQ0",
+  "overflow_left": 157,
+  "next": "次 tick: ovf_sheet_03.. 消化（2 子×25 件/tick）。overflow 0 収束後に publish 連鎖（publish→subjects→linkfix×2→fm→qbuild→push→CI→live）。"
  }
 }

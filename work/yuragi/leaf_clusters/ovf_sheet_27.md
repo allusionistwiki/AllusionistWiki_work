@@ -1,53 +1,56 @@
-# overflow 裁定シート 27（対象葉: 実世界参照・神話/現代系/神秘学・このブロック 3 件・葉全体 3 件）
+# overflow 裁定シート 27（対象葉: 実世界参照・文学/現代系/ダークファンタジー・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/イースター.md
-- allusion_entities/ウェヌス.md
-- allusion_entities/ウェーラナッハ.md
-- allusion_entities/ウコンバサラ.md
-- allusion_entities/ウトナピシュティム.md
-- allusion_entities/ウリエル.md
-- allusion_entities/ウロボロス.md
-- allusion_entities/エオストレ.md
-- allusion_entities/エトラメトラトン.md
-- allusion_entities/エペソの書.md
-- allusion_entities/エリ_エリ_レマ_サバクタニ.md
-- allusion_entities/エリュシオン.md
-- allusion_entities/エンジェル.md
-- allusion_entities/エール.md
-- allusion_entities/オアンネス.md
-- allusion_entities/オケアノス.md
-- allusion_entities/オシリス.md
-- allusion_entities/オメガ.md
-- allusion_entities/オヤシロさま.md
-- allusion_entities/オヤシロ様.md
+- allusion_entities/キリギリス.md
+- allusion_entities/ギガスレイブ_ブレード.md
+- allusion_entities/ギルガメッシュ叙事詩.md
+- allusion_entities/クトゥルフ.md
+- allusion_entities/クトゥルー.md
+- allusion_entities/クラフト_エヴィング商会.md
+- allusion_entities/クラムボン.md
+- allusion_entities/クラーケン.md
+- allusion_entities/クロスハンター.md
+- allusion_entities/グイン_サーガ.md
+- allusion_entities/グラム隊.md
+- allusion_entities/グリム童話.md
+- allusion_entities/グリモア.md
+- allusion_entities/グリモワール.md
+- allusion_entities/グローランサ.md
+- allusion_entities/ケイオスヘキサ三部作.md
+- allusion_entities/ゲイシャスパイラル.md
+- allusion_entities/ゲド戦記 (Earthsea).md
+- allusion_entities/ゲルダ.md
+- allusion_entities/コクーン_ワールド.md
 
-## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
-- 神話伝承の存在 (19)
-- 宗教と神秘学 (19)
-- 神話と宗教の存在 (17)
-- 神話の系譜 (16)
-- 日本神話 (11)
-- 仏教 (6)
-- 妖怪 (5)
-- 神話と神秘学 (5)
-- 宇宙観 (4)
-- 象徴 (4)
-- 天照大神 (4)
-- 神々 (4)
-- 北欧神話 (3)
-- ヨハネの黙示録 (3)
-- 異教 (3)
-- 呪術 (3)
-- ケルト神話 (2)
-- ノートゥング (2)
+## 兄弟葉一覧（同軸 実世界参照・文学/現代系・束合先候補・件数 20 未満のみ有効）
+- 同人作品 (17)
+- 魔界都市 (17)
+- 板垣恵介 (16)
+- 文学・SF・思想 (12)
+- 星座と時代 (11)
+- 80年代SF (10)
+- 現代異世界 (10)
+- 名探偵と謎 (10)
+- 架空世界 (9)
+- 現代小説 (8)
+- クトゥルフ神話 (7)
+- 漫画・アニメ (5)
+- 神話 (4)
+- 日本古典 (4)
+- SF・ファンタジー (4)
+- 異世界とSFの系譜 (3)
+- 近代文学 (3)
+- 神話体系 (3)
+- クトゥルー神話 (3)
+- 欧米文学名作 (3)
+- 灼眼のシャナ (2)
+- 週刊少年ジャンプ (2)
+- ハリー・ポッター (2)
+- 幻想再帰 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/カミサマ.md [現葉: 実世界参照・神話/現代系/神話の系譜]
- # カミサマ(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T122) 因果を説明できる存在として神話の核心に位置づけられている ## 使用状況(引用逐語・ref 付き) > 「証明できるのはカミサマだけ!」 [[full/YJ-T122/p2#post-183|YJ-T122:183]] > 「「因果を説明できるのは神(神話)だけである」からに違いないですものさ!」 [[full/YJ-T122/p2#post-189|YJ-T122:189]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/パッショーネ.md [現葉: 実世界参照・文学/現代系/板垣恵介]
+ # パッショーネ(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T059) 少年マンガに詳しい人物が想起するギャングのボスの名前として実在作品名が明示されている。 ## 使用状況(引用逐語・ref 付き) > 「きゆらがもし、少年マンガに詳しければ、情熱(パッショーネ)という名前のギャングのボスを思わず想起したであろう」 [[full/YJ-T059/p6#post-599|YJ-T059:599]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
 
-### allusion_entities/金剛界.md [現葉: 実世界参照・神話/現代系/宗教と神秘学]
- # 金剛界(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T002) 魔術庭園「整然園」の性質を説明する際、密教の概念「金剛界」と比較されている。 ## 使用状況(引用逐語・ref 付き) > 「密教における「金剛界」と」 [[full/YJ-T002/p5#post-418|YJ-T002:418]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/黄道十二天使.md [現葉: 実世界参照・神話/現代系/宗教と神秘学]
- # 黄道十二天使(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T086) レプティリアンの最高位集団として登場 ## 使用状況(引用逐語・ref 付き) > 「レプティリアンの最高位集団である「黄道十二天使」を邪魔に感じ」 [[full/YJ-T086/p1#post-51|YJ-T086:51]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 対応する作中実体 - [[entities/黄道十二天使|黄道十二天使]](同義の作中実体ページ) ## 同一名(別面) 作中実体面に同一名の独立記事: [[entities/黄道十二天使|黄道十二天使]] 
+### allusion_entities/アンデッド.md [現葉: 実世界参照・文学/現代系/架空世界]
+ # アンデッド(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T041) 所属変更後の状態を一般的な不死生物の概念で説明している ## 使用状況(引用逐語・ref 付き) > 「アンデットって奴か・・・」 [[full/YJ-T041/p3#post-218|YJ-T041:218]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

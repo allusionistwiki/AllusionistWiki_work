@@ -1,68 +1,43 @@
-# overflow 裁定シート 41（対象葉: 実世界参照・ゲーム/現代系/ゲーム雑纂・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 41（対象葉: 実世界参照・ブランド/現代系/ソフト・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/ストZERO.md
-- allusion_entities/スライム.md
-- allusion_entities/スーパーロボット大戦.md
-- allusion_entities/セカンドライフ.md
-- allusion_entities/ソシャゲ.md
-- allusion_entities/ソリッド_スネーク.md
-- allusion_entities/ソリティア.md
-- allusion_entities/ソード_ワールドRPG.md
-- allusion_entities/ソードワールド.md
-- allusion_entities/タクティクスオウガ.md
-- allusion_entities/タロットカード.md
-- allusion_entities/ダルシム.md
-- allusion_entities/ダンジョンマスター.md
-- allusion_entities/ダークネス_オブ_ザ_ワールド.md
-- allusion_entities/チェス.md
-- allusion_entities/チンチロリン.md
-- allusion_entities/ティドロソフ.md
-- allusion_entities/ティルズ.md
-- allusion_entities/テイル_オブ_サーキット.md
-- allusion_entities/テイルズ オブ サーカス.md
+- allusion_entities/NTT.md
+- allusion_entities/Netscape Navigator.md
+- allusion_entities/Niconico.md
+- allusion_entities/OpenJane.md
+- allusion_entities/Opera.md
+- allusion_entities/PBBS.md
+- allusion_entities/PaintBBS.md
+- allusion_entities/QWAGATA.md
+- allusion_entities/SAI.md
+- allusion_entities/SeeStars.md
+- allusion_entities/Skype.md
+- allusion_entities/Sleipnir.md
+- allusion_entities/Sting.md
+- allusion_entities/TSUTAYA.md
+- allusion_entities/TikTok.md
+- allusion_entities/Typepad.md
+- allusion_entities/Ustream.md
+- allusion_entities/WACOM.md
+- allusion_entities/WinAmp.md
+- allusion_entities/Windows Media Player.md
 
-## 兄弟葉一覧（同軸 実世界参照・ゲーム/現代系・束合先候補・件数 20 未満のみ有効）
-- マジック：ザ・ギャザリング (18)
-- 同人ゲーム (18)
-- コンピュータゲーム (13)
-- RPG (13)
-- ファイア (13)
-- サイバーカラテ (12)
-- ゲーム (10)
-- テーブルトーク (8)
-- ファイナルファンタジー (7)
-- ボードゲーム (7)
-- アクション・シューティング (7)
-- シミュレーションゲーム (7)
-- リアルバウト (6)
-- テーブルトークRPG (6)
-- ギャル系 (5)
-- サガシリーズ (5)
-- RPGシステム (5)
-- TRPG (4)
-- トレーディングカードゲーム (4)
-- 魔法使い (4)
-- 格闘・対戦 (4)
-- アドベンチャー・恋愛 (4)
-- パズル・カード (4)
-- シリーズ (3)
-- 戦略シミュレーション (3)
-- トランプ (3)
-- シミュレーション (3)
-- 同人社団 (3)
-- 横スクロール (3)
-- Air (2)
-- MMORPG (2)
-- カードゲーム (2)
-- アドベンチャーゲーム (2)
-- メタルギアソリッド (2)
-- トラップ (2)
-- ストリートファイター (2)
+## 兄弟葉一覧（同軸 実世界参照・ブランド/現代系・束合先候補・件数 20 未満のみ有効）
+- 企業・ブランド (13)
+- Webサービス (9)
+- 生活用品 (9)
+- スマホ (7)
+- 食品 (7)
+- インターネットサービス (6)
+- 電子機器 (5)
+- ゲーム (5)
+- ウェブサービス (4)
+- 実在の企業・商品 (4)
+- テック企業 (3)
+- SNS・コミュニティ (3)
+- ブラウザ (3)
+- アップル製品 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### entities/武艘大戦.md [現葉: 実世界参照・ゲーム/メタ・コミュニティ/同人ゲーム]
- # 武艘大戦(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T012|YJ-T012]] カーズガン・バン・シルアシュ・ファザ・カフラが事前登録特典として提供されるソーシャルゲームの名称。 > 「ソーシャルゲーム『武艘大戦』の事前登録特典。」 [[full/YJ-T012/p1#post-69|YJ-T012:69]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/カーズガン_バン_シルアシュ_ファザ_カフラ|カーズガン・バン・シルアシュ・ファザ・カフラ]] - [[works/武艘大戦|武艘大戦]] 
-
-### entities/猫そぎオンライン.md [現葉: 実世界参照・ゲーム/メタ・コミュニティ/同人ゲーム]
- # 猫そぎオンライン(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T132|YJ-T132]] 作中のMMORPGタイトル。βテスター募集や3周年記念、Ver.4.0へのアップデートなど、ゲーム内イベントや運営状況が議論されている。 > 「猫そぎオンラインのβテスターに合格したお(^ω^)」 [[full/YJ-T132|YJ-T132]] > 「猫そぎオンラインも3周年か 長い付き合いになったナァ・・・」 [[full/YJ-T132|YJ-T132]] 作中のMMORPGゲームの名称。βテスター募集や3周年記念、バージョンアップなどの話題がスレッド内で展開されている。 > 「猫そぎオンラインも3周年か」 [[full/YJ-T132|YJ-T132]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] 
+### allusion_entities/マイコンピュータ.md [現葉: 実世界参照・ブランド/現代系/企業・ブランド]
+ # マイコンピュータ(実世界参照 実体) 分類: ブランド・商品 / 出現: 1 篇(YJ-T095) OS(Windows)の標準機能・メニュー項目名として実在のシステム用語を明示的に記述している ## 使用状況(引用逐語・ref 付き) > 「マイコンピュータ→コントロールパネル→サウンドとオーディオデバイス」 [[full/YJ-T095/p3#post-201|YJ-T095:201]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
