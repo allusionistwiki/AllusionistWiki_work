@@ -149,11 +149,12 @@ def main():
                 if len(parts) == 3 and parts[0] + "__" + parts[1] == unit and lc[parts[2]] == 1:
                     singles.append(p)
             singles += [p for p in dat["unassigned"] if sysmap.get(p, "").split("/")[-1].startswith("同系")]
-            singles = [p for p in dict.fromkeys(singles) if p not in VERDED]
+            singles = list(dict.fromkeys(singles))
             if not singles:
                 continue
             names = unit_group_names(unit)
-            names = [n for n in names if len(n) >= 2][:200]
+            # 恒久則(2026-12-13): 吸収先は 19 件未満葉のみ安全（満杯葉への吸収が over20 を反復発生させる）
+            names = [n for n in names if len(n) >= 2 and lc.get(n, 0) < 19][:200]
             for i in range(0, len(singles), 10):
                 chunk = singles[i:i+10]
                 lines = []
@@ -190,7 +191,17 @@ def main():
                         tgt = nm
                     p = chunk[idx - 1]
                     parts = sysmap[p].split("/")
-                    sysmap[p] = parts[0] + "/" + parts[1] + "/" + tgt
+                    newleaf = parts[0] + "/" + parts[1] + "/" + tgt
+                    if lc.get(tgt, 0) >= 20:
+                        continue
+                    old = sysmap[p]
+                    sysmap[p] = newleaf
+                    lc[old.split("/")[-1]] -= 1
+                    lc[tgt] += 1
+                    if p in VERDED:
+                        prev = verd[p].get("now", "") if isinstance(verd[p], dict) else str(verd[p])
+                        verd[p] = {"was": prev, "now": newleaf,
+                                   "cause": "absorb", "src": "absorb_singles 2026-12-13"}
                     n_absorb += 1
 
 
@@ -198,8 +209,10 @@ def main():
     def split_groups():
         nonlocal n_split, n_absorb
         # split over-20 groups via LLM into meaningful subgroups
+        lc2 = Counter(sysmap.values())
         for _ in range(6):
             lc = Counter(v for v in sysmap.values())
+            lc2 = lc
             over = [leaf for leaf, c in lc.items() if c > 20]
             if not over:
                 break
@@ -264,9 +277,18 @@ def main():
                             continue
                         p = chunk[idx - 1]
                         parts = sysmap[p].split("/")
-                        sysmap[p] = parts[0] + "/" + parts[1] + "/" + tgt
+                        newleaf = parts[0] + "/" + parts[1] + "/" + tgt
+                        if lc2[tgt] >= 20:
+                            continue
+                        lc2[sysmap[p]] -= 1
+                        lc2[tgt] += 1
+                        sysmap[p] = newleaf
+                        if p in VERDED:
+                            prev = verd[p].get("now", "") if isinstance(verd[p], dict) else str(verd[p])
+                            verd[p] = {"was": prev, "now": newleaf,
+                                       "cause": "absorb", "src": "split_groups 2026-12-13"}
                         n_absorb += 1
-            print("split round, remaining over:", len([l for l, c in Counter(sysmap.values()).items() if c > 20]), flush=True)
+                        print("split round, remaining over:", len([l for l, c in Counter(sysmap.values()).items() if c > 20]), flush=True)
 
     def deterministic_fallback():
         # single leaves -> most-populated valid group in same unit (no LLM)
@@ -364,8 +386,11 @@ def main():
           "manual", n_manual, "leaves", len(lc), "min", mn, "max", mx, flush=True)
     if mn < 2:
         print("GATE_NOT_CLEAN_ABORT (single leaves:", sum(1 for c in lc.values() if c < 2), ")", flush=True)
+        SYSMAP.write_text(json.dumps(sysmap, ensure_ascii=False), encoding="utf-8")
+        VERD.write_text(json.dumps(verd, ensure_ascii=False), encoding="utf-8")
         sys.exit(1)
     SYSMAP.write_text(json.dumps(sysmap, ensure_ascii=False), encoding="utf-8")
+    VERD.write_text(json.dumps(verd, ensure_ascii=False), encoding="utf-8")
     LEDGER.write_text(json.dumps({"applied": True, "rename": n_rename, "absorb": n_absorb,
                                   "split": n_split, "leaves": len(lc)}, ensure_ascii=False), encoding="utf-8")
     print("APPLY_LEAVES_OK", flush=True)

@@ -1,42 +1,43 @@
-# overflow 裁定シート 06（対象葉: 概念・思想/言語魔術世界/魔術体系・このブロック 4 件・葉全体 4 件）
+# overflow 裁定シート 06（対象葉: 実世界参照・ブランド/現代系/ソフト・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- entities/アクバル_アズラ.md
-- entities/オーバーケイオス.md
-- entities/キュラギ.md
-- entities/コランダムの要素.md
-- entities/ファイアマインド.md
-- entities/ヴァルヴァレッタ.md
-- entities/二分法.md
-- entities/俺がお前で、お前が俺で!_要素.md
-- entities/写像.md
-- entities/呪文の座.md
-- entities/呪術四体系の概念.md
-- entities/形而下.md
-- entities/有向線分.md
-- entities/精霊の数字.md
-- entities/絵に描いた餅.md
-- entities/言理.md
-- entities/言語.md
-- entities/言語魔術(概念としての言語).md
-- entities/運命(作中概念).md
-- entities/魔の法.md
+- allusion_entities/NTT.md
+- allusion_entities/Netscape Navigator.md
+- allusion_entities/Niconico.md
+- allusion_entities/OpenJane.md
+- allusion_entities/Opera.md
+- allusion_entities/PBBS.md
+- allusion_entities/PaintBBS.md
+- allusion_entities/QWAGATA.md
+- allusion_entities/SAI.md
+- allusion_entities/SeeStars.md
+- allusion_entities/Skype.md
+- allusion_entities/Sleipnir.md
+- allusion_entities/Sting.md
+- allusion_entities/TSUTAYA.md
+- allusion_entities/TikTok.md
+- allusion_entities/Typepad.md
+- allusion_entities/Ustream.md
+- allusion_entities/WACOM.md
+- allusion_entities/WinAmp.md
+- allusion_entities/Windows Media Player.md
 
-## 兄弟葉一覧（同軸 概念・思想/言語魔術世界・束合先候補・件数 20 未満のみ有効）
-- 言語生態系 (14)
-- 魔法少女きゆら (4)
-- 地の文字 (2)
-- 言理の妖精 (2)
+## 兄弟葉一覧（同軸 実世界参照・ブランド/現代系・束合先候補・件数 20 未満のみ有効）
+- 企業・ブランド (11)
+- Webサービス (10)
+- 生活用品 (9)
+- スマホ (7)
+- 食品 (7)
+- インターネットサービス (6)
+- 電子機器 (5)
+- ゲーム (5)
+- 実在の企業・商品 (5)
+- ウェブサービス (4)
+- テック企業 (3)
+- SNS・コミュニティ (3)
+- ブラウザ (3)
+- アップル製品 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### works/uma.md [現葉: 概念・思想/横断・普遍/存在論]
- # UMA (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 収録群: 1) ## ゆらぎ用語でしりとり(YJ-T062) 群 g019 - 話題: UMA - 掲載文脈: UMAを未確認神話性異常としてMA・nMAと分類する記述投稿 **25** 言理の妖精語りて曰く、 2008-08-14T20:08:46+09:00 [#25](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T062/#post-25) 【UMA】 Unindentified Mythological Anormaly 未確認神話性異常 何らかの異常な現象が、神話の記述に一致しているとおもわれる時に分類される。 あまりに現実からかけ離れた現象一般に対してつけられ、 相当する記述が神話に見つかった場合はMAと呼ばれ、そうでなかった場合はnMAと呼ばれる。 ## 実世界参照 実体 - 本作名と同一の対象名が実世界参照として解析されています: [[allusion_entities/UMA|UMA]] 
-
-### entities/懲悪の原理.md [現葉: 概念・思想/キュトス世界/無徳]
- # 懲悪の原理(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T020|YJ-T020]] 「悪」の属性を付加された相手を自動的に追跡し、懲らしめを与える仕組み。 > 「あとは懲悪の原理が自動的に相手を追跡し、懲らしめを与える。」 [[full/YJ-T020/p1#post-8|YJ-005:8]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/悪果を被る呪術|悪果を被る呪術]] 
-
-### works/四魔女の対立構造(杖と呪文、融血呪と氷血呪).md [現葉: 概念・思想/キュトス世界/小哲学時代]
- # 四魔女の対立構造(杖と呪文、融血呪と氷血呪) (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 出典: [YJ-T056:459](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/056_【最近の】幻想再帰のアリュージョニスト【ライトノベル】/p0339-0581.md)) ## 冒頭(原文逐語・機械抽出) > そうか、トリシューラとコルセスカが双子の関係にあるから見落としがちだったけど、四魔女に「対」の関係は他にもあるんだ > > 杖と呪文が、価値の零落と昇格で「対」 > > 融血呪と氷血呪も、個我の拡大と維持で「対」になっているんだ > > ラズリさん天国? → 投稿元: [[full/YJ-T056/p5#post-459|YJ-T056:459]] ※ 本頁は Lane P(無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034)による創作索引の増分。 
-
-### works/シモン_マグス.md [現葉: 概念・思想/キュトス世界/言語生態系]
- # シモン・マグス (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 収録群: 1) ## 人物に関する記述スレッド(YJ-T026) 群 g100 - 話題: シモン・マグス - 掲載文脈: 記述投稿: シモン・マグスが師とした思想が呪われた言葉へ転じた由来を書く **250** 言理の妖精語りて曰く、 2007-07-16T00:06:13+09:00 [#250](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/p3#post-250) 【シモン・マグス】 『シモン・マグス』が師と仰いだ何か。 のちに「呪われた思想」「忌まわしい企み」 「大それた考え」そのものを指す言葉となった。 ## 実世界参照 実体 - 本作名と同一の対象名が実世界参照として解析されています: [[allusion_entities/シモン_マグス|シモン・マグス]] 
+### allusion_entities/マイコンピュータ.md [現葉: 実世界参照・ブランド/現代系/企業・ブランド]
+ # マイコンピュータ(実世界参照 実体) 分類: ブランド・商品 / 出現: 1 篇(YJ-T095) OS(Windows)の標準機能・メニュー項目名として実在のシステム用語を明示的に記述している ## 使用状況(引用逐語・ref 付き) > 「マイコンピュータ→コントロールパネル→サウンドとオーディオデバイス」 [[full/YJ-T095/p3#post-201|YJ-T095:201]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

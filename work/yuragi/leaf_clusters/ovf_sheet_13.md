@@ -1,40 +1,39 @@
-# overflow 裁定シート 13（対象葉: 実世界参照・神話/現代系/神秘学・このブロック 3 件・葉全体 3 件）
+# overflow 裁定シート 13（対象葉: 実世界参照・神話/現代系/神話の怪物・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/イースター.md
-- allusion_entities/ウェヌス.md
-- allusion_entities/ウェーラナッハ.md
-- allusion_entities/ウコンバサラ.md
-- allusion_entities/ウトナピシュティム.md
-- allusion_entities/ウリエル.md
-- allusion_entities/ウロボロス.md
-- allusion_entities/エオストレ.md
-- allusion_entities/エトラメトラトン.md
-- allusion_entities/エペソの書.md
-- allusion_entities/エリ_エリ_レマ_サバクタニ.md
-- allusion_entities/エリュシオン.md
-- allusion_entities/エンジェル.md
-- allusion_entities/エール.md
-- allusion_entities/オアンネス.md
-- allusion_entities/オケアノス.md
-- allusion_entities/オシリス.md
-- allusion_entities/オメガ.md
-- allusion_entities/オヤシロさま.md
-- allusion_entities/オヤシロ様.md
+- allusion_entities/ソロモンの七十二柱の悪魔.md
+- allusion_entities/ソロモンの霊.md
+- allusion_entities/ソロモン王の72の悪魔.md
+- allusion_entities/ソロモン王の鍵（72柱の魔神）.md
+- allusion_entities/ゾート.md
+- allusion_entities/タニト.md
+- allusion_entities/タルタロス.md
+- allusion_entities/チャクラ.md
+- allusion_entities/ティアマト.md
+- allusion_entities/テウルギア.md
+- allusion_entities/テスカトリポカ.md
+- allusion_entities/テセウスとミノタウロス.md
+- allusion_entities/テトラ_エクウス.md
+- allusion_entities/テュフォン.md
+- allusion_entities/ディオスクロイ.md
+- allusion_entities/デモゴルグ.md
+- allusion_entities/デューク_レメゲトン.md
+- allusion_entities/トゥアハ_デ_ダナーン.md
+- allusion_entities/トリシューラ.md
+- allusion_entities/トリックスター.md
 
 ## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
-- 神話伝承の存在 (19)
-- 宗教と神秘学 (19)
-- 神話と宗教の存在 (17)
-- 神話の系譜 (16)
+- 神話と宗教の存在 (18)
+- 宗教と神秘学 (15)
+- 神話の系譜 (13)
 - 日本神話 (11)
-- 仏教 (6)
+- 仏教 (9)
+- 神々 (5)
 - 妖怪 (5)
+- 象徴 (5)
 - 神話と神秘学 (5)
 - 宇宙観 (4)
-- 象徴 (4)
 - 天照大神 (4)
-- 神々 (4)
 - 北欧神話 (3)
 - ヨハネの黙示録 (3)
 - 異教 (3)
@@ -43,11 +42,5 @@
 - ノートゥング (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/カミサマ.md [現葉: 実世界参照・神話/現代系/神話の系譜]
- # カミサマ(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T122) 因果を説明できる存在として神話の核心に位置づけられている ## 使用状況(引用逐語・ref 付き) > 「証明できるのはカミサマだけ!」 [[full/YJ-T122/p2#post-183|YJ-T122:183]] > 「「因果を説明できるのは神(神話)だけである」からに違いないですものさ!」 [[full/YJ-T122/p2#post-189|YJ-T122:189]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/金剛界.md [現葉: 実世界参照・神話/現代系/宗教と神秘学]
- # 金剛界(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T002) 魔術庭園「整然園」の性質を説明する際、密教の概念「金剛界」と比較されている。 ## 使用状況(引用逐語・ref 付き) > 「密教における「金剛界」と」 [[full/YJ-T002/p5#post-418|YJ-T002:418]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/黄道十二天使.md [現葉: 実世界参照・神話/現代系/宗教と神秘学]
- # 黄道十二天使(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T086) レプティリアンの最高位集団として登場 ## 使用状況(引用逐語・ref 付き) > 「レプティリアンの最高位集団である「黄道十二天使」を邪魔に感じ」 [[full/YJ-T086/p1#post-51|YJ-T086:51]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 対応する作中実体 - [[entities/黄道十二天使|黄道十二天使]](同義の作中実体ページ) ## 同一名(別面) 作中実体面に同一名の独立記事: [[entities/黄道十二天使|黄道十二天使]] 
+### allusion_entities/吸血鬼.md [現葉: 実世界参照・神話/現代系/神話と宗教の存在]
+ # 吸血鬼(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T003) 実在の伝承生物として定義され、作中種族「バンパイア」の分類基準に用いる ## 使用状況(引用逐語・ref 付き) > 「バンパイアとは吸血鬼の中でも所謂「デイ・ウォーカー(昼間に出歩く者)」に区分される種族である。」 [[full/YJ-T003/p4#post-311|YJ-T003:311]] > 「バンパイアとは吸血鬼の中でも所謂「デイ・ウォーカー(昼間に出歩く者)」に区分される種族である。」 [[full/YJ-T003/p4#post-311|YJ-T003:311]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 作中で参照される創作 - 同名の創作ページ: [[works/吸血鬼|吸血鬼]](作中の創作作品としての言及。実世界参照としての解析は本ページ参照) 

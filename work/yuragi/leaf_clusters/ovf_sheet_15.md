@@ -1,40 +1,46 @@
-# overflow 裁定シート 15（対象葉: 組織・勢力/現代系/ゆらぎ市・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 15（対象葉: 実世界参照・神話/現代系/聖書・神話・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- entities/じゃが共和国.md
-- entities/ひみつ大学付属幼稚園の砂場付属大学.md
-- entities/ゆらぎ市特許審査部.md
-- entities/ゆらぎ省.md
-- entities/アークベルモンド探偵会社.md
-- entities/ウツセミサービス.md
-- entities/ガンマチーム.md
-- entities/ケイヴ_アンド_ロック.md
-- entities/ゲッヘーナ.md
-- entities/ゲルンジ_サロン.md
-- entities/デバック組織.md
-- entities/ヌ市民議会_対外渉部.md
-- entities/ビシャマル書房.md
-- entities/ベータチーム.md
-- entities/ミコト教.md
-- entities/リーグシル.md
-- entities/偽_赤軍.md
-- entities/先代魔法少女戦隊GOYURA.md
-- entities/入市管理課.md
-- entities/全世界相互情報交流網.md
+- allusion_entities/ヘラクレスの12の仕事.md
+- allusion_entities/ヘルマヌビス.md
+- allusion_entities/ヘルメス.md
+- allusion_entities/ヘルメス_トリスメギストス.md
+- allusion_entities/ヘルメース.md
+- allusion_entities/ベヒモス.md
+- allusion_entities/ベフォニス.md
+- allusion_entities/ベヘモス.md
+- allusion_entities/ベルゼブブ.md
+- allusion_entities/ペルクーナス.md
+- allusion_entities/ペルセウス.md
+- allusion_entities/ホルス.md
+- allusion_entities/マフディー.md
+- allusion_entities/マヤ神話.md
+- allusion_entities/マリア.md
+- allusion_entities/マルドゥク.md
+- allusion_entities/マンドラゴラ.md
+- allusion_entities/マーラ.md
+- allusion_entities/ミカエル.md
+- allusion_entities/ミノタウロス.md
 
-## 兄弟葉一覧（同軸 組織・勢力/現代系・束合先候補・件数 20 未満のみ有効）
-- 国家保安機構 (3)
-- 観測庁 (3)
-- スズメバチ・グループ (2)
-- 国家捜査局 (2)
-- 災駆龍 (2)
-- 現代犯罪係 (2)
-- 防衛省諜報対策本部 (2)
-- 暫定政府 (2)
+## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
+- 神話と宗教の存在 (18)
+- 宗教と神秘学 (15)
+- 神話の系譜 (13)
+- 日本神話 (11)
+- 仏教 (9)
+- 神々 (5)
+- 妖怪 (5)
+- 象徴 (5)
+- 神話と神秘学 (5)
+- 宇宙観 (4)
+- 天照大神 (4)
+- 北欧神話 (3)
+- ヨハネの黙示録 (3)
+- 異教 (3)
+- 呪術 (3)
+- ケルト神話 (2)
+- ノートゥング (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### entities/チームゆらぎ中学.md [現葉: 組織・勢力/キュトス世界/ムサド帝国]
- # チームゆらぎ中学(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T014|YJ-T014]] コルセスカが所属する、キシンサッカーの対戦相手チーム。 --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/キシンサッカー対決開始|キシンサッカー対決開始]] - [[works/神の誤算_明日のサッカー|神の誤算、明日のサッカー]] 
-
-### entities/ツッパリジャーニー.md [現葉: 組織・勢力/キュトス世界/ムサド帝国]
- # ツッパリジャーニー(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T081|YJ-T081]] 蛮族★狩男が対峙する、ツッパリ学生から構成される軍団の名称。その最前に立つフラミン吾が統べる存在として言及されている。 > 「ツッパリジャーニーをひた走る軍団の最前に立ち統べるその姿」 [[full/YJ-T081/p6#post-583|YJ-T081:583]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/蛮族★狩男とフラミン吾の邂逅|蛮族★狩男とフラミン吾の邂逅]] 
+### allusion_entities/大天使.md [現葉: 実世界参照・神話/現代系/神話と宗教の存在]
+ # 大天使(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T041) ウリエルの階級・種別として「大天使級」という用語が使用されている。 ## 使用状況(引用逐語・ref 付き) > 「なんでこういう時に限って大天使級と出くわすハメになるんだよって話。」 [[full/YJ-T041/p2#post-156|YJ-T041:156]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
