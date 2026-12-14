@@ -1,36 +1,40 @@
-# overflow 裁定シート 43（対象葉: 実世界参照・社会/現代系/ネット文化・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 43（対象葉: 実世界参照・社会/現代系/政治・社会・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/おーぷん2ちゃんねる.md
-- allusion_entities/お祈りメール.md
-- allusion_entities/きのこたけのこ戦争.md
-- allusion_entities/したらば.md
-- allusion_entities/したらばBBS.md
-- allusion_entities/したらば掲示板.md
-- allusion_entities/なりきり板.md
-- allusion_entities/なろう.md
-- allusion_entities/ねとらじ.md
-- allusion_entities/はてな暗黒会.md
-- allusion_entities/ふたば.md
-- allusion_entities/やくざ.md
-- allusion_entities/ゆとり教育.md
-- allusion_entities/アカデミー.md
-- allusion_entities/アジ演説.md
-- allusion_entities/アップロー.md
-- allusion_entities/アラビア語.md
-- allusion_entities/アルファブロガー.md
-- allusion_entities/アンサイクロペディア.md
-- allusion_entities/イスラム語.md
+- allusion_entities/爵位.md
+- allusion_entities/狐につままれる.md
+- allusion_entities/独乙語.md
+- allusion_entities/独裁.md
+- allusion_entities/独裁者.md
+- allusion_entities/現代.md
+- allusion_entities/現代詩フォーラム.md
+- allusion_entities/異端.md
+- allusion_entities/痛いニュース.md
+- allusion_entities/白人優位主義.md
+- allusion_entities/百科事典.md
+- allusion_entities/知的財産権.md
+- allusion_entities/研修医.md
+- allusion_entities/社会主義国家.md
+- allusion_entities/神道.md
+- allusion_entities/秘密結社.md
+- allusion_entities/税法.md
+- allusion_entities/立憲君主制.md
+- allusion_entities/節制 (Temperance).md
+- allusion_entities/米軍.md
 
 ## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
-- 社会制度 (12)
-- 社会現象 (11)
+- 公的機関 (19)
+- 社会・文化 (15)
+- 社会制度 (14)
+- 社会現象 (14)
+- 社会階層 (8)
 - コピー＆ペースト (5)
+- 組織・階級 (4)
+- 文化集団 (4)
+- 社会問題 (3)
+- ネット住民 (3)
 - 公務員 (3)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/ユーストリーム.md [現葉: 実世界参照・社会/現代系/miscellaneous用語]
- # ユーストリーム(実世界参照 実体) 分類: 科学・技術 / 出現: 1 篇(YJ-T161) 実況のプラットフォームとして「ユースト」「ユーストチャット」という略称で明示的に参照されている。 ## 使用状況(引用逐語・ref 付き) > 「状況:チャットとユーストとユーストチャットと・・・ええと。」 [[full/YJ-T161/p4#post-368|YJ-T161:368]] > 「だってあって、ユーストチャットでしょ。」 [[full/YJ-T161/p4#post-379|YJ-T161:379]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/フリーシェアワールド.md [現葉: 実世界参照・社会/現代系/公的機関]
- # フリーシェアワールド(実世界参照 実体) 分類: 社会・制度 / 出現: 1 篇(YJ-T161) 実在する共同創作プロジェクトの名称として明示されている ## 使用状況(引用逐語・ref 付き) > 「ゆらぎの神話ってそういえばフリーシェアワールドだったのですよな。忘れてた。」 [[full/YJ-T161/p5#post-456|YJ-T161:456]] > 「とりあえずFSWいちらん」 [[full/YJ-T161/p5#post-457|YJ-T161:457]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/総裁選.md [現葉: 実世界参照・社会/現代系/社会・文化]
+ # 総裁選(実世界参照 実体) 分類: 歴史・人物 / 出現: 1 篇(YJ-M2557927) 参加者の日常の関心事として、実在の政治イベントが挙げられている。 ## 使用状況(引用逐語・ref 付き) > 「目前に迫った総裁選についてチャットで論議しあいながら」 [[full/YJ-M2557927/p2#post-102|YJ-M2557927:102]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

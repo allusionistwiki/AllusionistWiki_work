@@ -1,39 +1,40 @@
-# overflow 裁定シート 40（対象葉: 実世界参照・社会/現代系/miscellaneous用語・このブロック 3 件・葉全体 3 件）
+# overflow 裁定シート 40（対象葉: 実世界参照・社会/現代系/社会概念・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/ブラウジング.md
-- allusion_entities/ブレインストーミング.md
-- allusion_entities/ヘブライ語.md
-- allusion_entities/ベースボール.md
-- allusion_entities/ペセタ.md
-- allusion_entities/ホスト.md
-- allusion_entities/ホワイトサーペント.md
-- allusion_entities/ポリティカルコレクトネス.md
-- allusion_entities/マッチョイムズ.md
-- allusion_entities/マフィア.md
-- allusion_entities/マルク.md
-- allusion_entities/マンモス学校.md
-- allusion_entities/ミッキーマウス保護法.md
-- allusion_entities/メキシコ人.md
-- allusion_entities/モヒカン族.md
-- allusion_entities/ヤクザ.md
-- allusion_entities/ユーストリーム.md
-- allusion_entities/ヨハン_ヤンセン賞.md
-- allusion_entities/ライブドア.md
-- allusion_entities/ライブドアブログ.md
+- allusion_entities/ラエリアン.md
+- allusion_entities/ラッダイト運動.md
+- allusion_entities/リアルバウト.md
+- allusion_entities/ルチアーノ一家.md
+- allusion_entities/ルッキズム.md
+- allusion_entities/レ_コスミコミケ.md
+- allusion_entities/レイシズム.md
+- allusion_entities/レギュレーション.md
+- allusion_entities/レプティリアン.md
+- allusion_entities/ロマンス諸語.md
+- allusion_entities/ローマ法王.md
+- allusion_entities/ロールプレイング.md
+- allusion_entities/ワシントン条約.md
+- allusion_entities/ワーキングプア.md
+- allusion_entities/一神教.md
+- allusion_entities/七不思議.md
+- allusion_entities/七大罪.md
+- allusion_entities/世界史の人物を数値化してみるスレ.md
+- allusion_entities/両性愛者.md
+- allusion_entities/中産階級.md
 
 ## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
-- 社会制度 (12)
-- 社会現象 (11)
+- 公的機関 (19)
+- 社会・文化 (15)
+- 社会制度 (14)
+- 社会現象 (14)
+- 社会階層 (8)
 - コピー＆ペースト (5)
+- 組織・階級 (4)
+- 文化集団 (4)
+- 社会問題 (3)
+- ネット住民 (3)
 - 公務員 (3)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/バスケットボール.md [現葉: 実世界参照・社会/現代系/公的機関]
- # バスケットボール(実世界参照 実体) 分類: ゲーム・遊戯 / 出現: 1 篇(YJ-T031) アーサー・マクドナルドが運動神経の悪さから締め出されたスポーツ ## 使用状況(引用逐語・ref 付き) > 「彼をバスケットボールからも、ベースボールからも締め出した。」 [[full/YJ-T031/p5#post-402|YJ-T031:402]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/パチンコ.md [現葉: 実世界参照・社会/現代系/公的機関]
- # パチンコ(実世界参照 実体) 分類: ゲーム・遊戯 / 篇横断: 2 篇 実在の遊技「パチンコ」の玉の挙動を、過去の不確実性(ゆらぎ)の説明における具体例として参照している。 ## 概要 「パチンコ」は、実世界に存在する遊技の挙動を、過去の不確実性であるゆらぎを説明するための具体例として参照される対象名です。この用語は二つの篇にまたがって登場し、それぞれ異なる文脈で機能しています。 第一篇では、穴に入ったパチンコ玉を観測した瞬間という事象が言及され、観測行為と物理的な結果の関連性を示す比喩的要素として用いられています。これにより、不確実な状態から確定した状態へ移行する過程を、日常的な遊技のメカニズムを通じて可視化する意図が見受けられます。 第二篇では、木の枝が既にパチンコになっているという記述があり、自然物や無機物が遊技具へと変容する様子が描かれています。ここでは単なる物理現象の説明を超え、対象の性質が書き換わるような異質な変転が提示されており、第一篇での観測に基づく説明とは対照的に、存在そのものの不安定さや変質を暗示する文脈で使われています。 また、この対象名は「[[allusion_entities/ガラケー|ガラケー]]」および「[[allusion_entities/特撮|特撮]]」といった他の実世界参照実体と共起しており、これら複数の要素が同一の篇内で結びつくことで
-
-### allusion_entities/臨兵闘者皆陣列在前.md [現葉: 実世界参照・社会/現代系/社会・文化]
- # 臨兵闘者皆陣列在前(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T165) 九字切り(呪文)として、小学生が覚えるものとして漢字表記を交えて言及 ## 使用状況(引用逐語・ref 付き) > 「臨・兵・闘・しゃ・皆・陣・烈・在・前 一個だけ分からない・・・」 [[full/YJ-T165/p1#post-28|YJ-T165:28]] > 「なむだいじだいひきゅうぐきゅうなんこうだいれいかんびゃくえかんぜおん」 [[full/YJ-T165/p1#post-28|YJ-T165:28]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/フェミニズム.md [現葉: 実世界参照・社会/現代系/公的機関]
+ # フェミニズム(実世界参照 実体) 分類: 社会・制度 / 出現: 1 篇(YJ-T015) 社会運動や思想の名称として「フェミニズム」が列挙され、実在する女性解放運動・思想を参照している。 ## 使用状況(引用逐語・ref 付き) > 「マッチョイムズにフェミニズムにレイシズムにルッキズムにエイジズム」 [[full/YJ-T015/p2#post-154|YJ-T015:154]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

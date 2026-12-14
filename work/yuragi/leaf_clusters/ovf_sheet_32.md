@@ -1,63 +1,66 @@
-# overflow 裁定シート 32（対象葉: 実世界参照・神話/現代系/神秘学・このブロック 4 件・葉全体 4 件）
+# overflow 裁定シート 32（対象葉: 実世界参照・生活/現代系/食品・このブロック 2 件・葉全体 2 件）
 
-## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/イースター.md
-- allusion_entities/ウェヌス.md
-- allusion_entities/ウェーラナッハ.md
-- allusion_entities/ウコンバサラ.md
-- allusion_entities/ウトナピシュティム.md
-- allusion_entities/ウリエル.md
-- allusion_entities/ウロボロス.md
-- allusion_entities/エオストレ.md
-- allusion_entities/エトラメトラトン.md
-- allusion_entities/エペソの書.md
-- allusion_entities/エリ_エリ_レマ_サバクタニ.md
-- allusion_entities/エリュシオン.md
-- allusion_entities/エンジェル.md
-- allusion_entities/エール.md
-- allusion_entities/オアンネス.md
-- allusion_entities/オケアノス.md
-- allusion_entities/オシリス.md
-- allusion_entities/オメガ.md
-- allusion_entities/オヤシロさま.md
-- allusion_entities/オヤシロ様.md
+## 対象葉の現行メンバー（19 件・満杯=20、これ以上受入不可）
+- allusion_entities/おもち.md
+- allusion_entities/イカそうめん.md
+- allusion_entities/ウインナー.md
+- allusion_entities/ウメスター.md
+- allusion_entities/カレー (料理).md
+- allusion_entities/カレー.md
+- allusion_entities/カレーパン.md
+- allusion_entities/ガムシロップ.md
+- allusion_entities/キャベツ.md
+- allusion_entities/キャロットケーキ.md
+- allusion_entities/クサヤ.md
+- allusion_entities/ケフィア.md
+- allusion_entities/スパイス.md
+- allusion_entities/三枝.md
+- allusion_entities/回転寿司.md
+- allusion_entities/月見団子.md
+- allusion_entities/水煙草.md
+- allusion_entities/海苔.md
+- entities/ケフィア.md
 
-## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
-- 神話伝承の存在 (19)
-- ギリシャ・エジプト神話 (17)
-- 雷霆の神 (7)
-- 呪術符印 (6)
-- 仏教概念 (5)
-- 天界と神域 (5)
-- 仏教の守護と世界 (5)
-- 特異な現象 (4)
-- 宇宙と神秘 (4)
-- 宇宙象徴 (4)
-- 日本神話と妖怪 (3)
-- ケルト神話 (3)
-- 異教信仰 (3)
-- 異形の存在 (3)
-- 陰陽と雷の力 (3)
-- 終末と啓示 (3)
-- 悪魔と堕天使 (2)
-- アテン (2)
-- アポロン (2)
-- ノートゥング (2)
-- ヨハネの黙示録 (2)
-- 北欧神話 (2)
-- 妖怪 (2)
-- 天狗妖怪 (2)
-- 冥界と死後の道 (2)
+## 兄弟葉一覧（同軸 実世界参照・生活/現代系・束合先候補・件数 20 未満のみ有効）
+- 食品 (19)
+- 生活の道具 (19)
+- 動物 (18)
+- 日本の食文化 (11)
+- 雑食生物 (8)
+- 遊びと芸 (8)
+- 大豆製品 (8)
+- 日本文化 (7)
+- 年中行事 (6)
+- 生活 (6)
+- 遊戯 (6)
+- 文化現象 (6)
+- 食材・料理 (5)
+- サブカルチャー用語 (5)
+- 伝統行事と信仰 (5)
+- 和菓子 (5)
+- 特異な事象 (4)
+- ことわざ (4)
+- 運動・遊戯群 (4)
+- 生活道具 (4)
+- 食 (3)
+- 生活様式 (3)
+- 伝統料理 (3)
+- 装身・道具小物 (3)
+- ことわざ・語源 (3)
+- 生活の知恵 (3)
+- 麺類 (2)
+- 酒類 (2)
+- 実在生物 (2)
+- バルサミコ酢 (2)
+- 衣 (2)
+- 遊びと遊戯 (2)
+- 修行 (2)
+- 分身 (2)
+- 猫 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/太極図.md [現葉: 実世界参照・神話/現代系/宇宙象徴]
- # 太極図(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T005) 陰陽思想の象徴として、存在と非存在の調停を説明する比喩に用いる ## 使用状況(引用逐語・ref 付き) > 「太極図における黒の中の白点、白の中の黒点のように」 [[full/YJ-T005/p3#post-290|YJ-T005:290]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/タケノコ.md [現葉: 実世界参照・生活/現代系/生活の道具]
+ # タケノコ(実世界参照 実体) 分類: 生活 / 出現: 1 篇(YJ-T003) 足が速い生物の例として実在の野菜を挙げている ## 使用状況(引用逐語・ref 付き) > 「サバ類やホウレンソウ、タケノコは足が速いことで知られ」 [[full/YJ-T003/p5#post-420|YJ-T003:420]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
 
-### allusion_entities/ゾート.md [現葉: 実世界参照・神話/現代系/神話の怪物]
- # ゾート(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T016) 「大いなる」ゾートとして、魔法の定義(成長)を語る存在として言及 ## 使用状況(引用逐語・ref 付き) > 「「大いなる」ゾート語りて曰く」 [[full/YJ-T016/p5#post-410|YJ-T016:410]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 対応する作中実体 - [[entities/ゾート|ゾート]](同義の作中実体ページ) ## 同一名(別面) 作中実体面に同一名の独立記事: [[entities/ゾート|ゾート]] 
-
-### allusion_entities/チャクラ.md [現葉: 実世界参照・神話/現代系/神話の怪物]
- # チャクラ(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T021) 投稿387において、ヒンドゥー教や仏教の概念である「チャクラ」を、サイバー宗教の教義(強化外骨格による外付け)の基盤用語として明示的に使用している。 ## 使用状況(引用逐語・ref 付き) > 「強化外骨格によるチャクラの外付けを主要教義とする」 [[full/YJ-T021/p4#post-387|YJ-T021:387]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/テウルギア.md [現葉: 実世界参照・神話/現代系/神話の怪物]
- # テウルギア(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T056) 投稿322で、実在の魔術体系・概念「テウルギア」が検索結果として言及され、「神働術」の読みや概念の参照対象として機能している。 ## 使用状況(引用逐語・ref 付き) > 「ググったら普通に出てきた「テウルギア」か」 [[full/YJ-T056/p4#post-322|YJ-T056:322]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/チキン.md [現葉: 実世界参照・生活/現代系/生活の道具]
+ # チキン(実世界参照 実体) 分類: 生活 / 出現: 1 篇(YJ-T003) 英語由来の俗語(臆病者)として、ウサギの気質を説明する比喩として使用 ## 使用状況(引用逐語・ref 付き) > 「その気質は臆病(チキン)と同じなのだ」 [[full/YJ-T003/p4#post-355|YJ-T003:355]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

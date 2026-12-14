@@ -564,13 +564,13 @@
  },
  "leaf_drift": {
   "ver": "ldrift6",
-  "date": "2026-12-15T00:51",
+  "date": "2026-12-15T06:43",
   "leaves_audited": 500,
   "pages_audited": 3326,
   "drift_pages": 1829,
   "drift_page_ratio": 55.0,
   "drift_leaves_ge30pct": 281,
-  "relocate_pages": 1441
+  "relocate_pages": 1440
  },
  "tick_20261212T2145": {
   "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",
@@ -949,5 +949,14 @@
   "overflow": "sheet 05/06/07 裁定 75 件適用済・残 ~181（relocate_overflow 台帳）",
   "verdicts_applied": "applied_v103/ に r10a..f + r11a/b/c + r11d 隔離",
   "next": "次 tick: chain_v117 完走検知（watch poll）→ live 検証 / overflow sheet 08.. 継続 / v26 監査残り 200 件 / no_quotes 回収 / SEQ_RENAME レーン（連番葉名 0 維持の gen_seq_rename 残 159 葉分）"
+ },
+ "tick_20261215T0650_cron": {
+  "date": "2026-12-15T06:50",
+  "gate": "GATE_CLEAN 18781p / 2952 leaves / 2..20 / SEQ0 / scan_bad_leaf_names bad=0（GAME 一般名葉・魔法 一般名葉を LLM+決定論 rename 収束: gen_seq_rename EXTRA 17 件 + 魔法→魔術運用と秩序 manual）",
+  "overflow_lane": "ovf 181→122: subagent 全件実読 4 レーン（sheet01..04・97 件裁定 keep46/relocate32/new7/manual1）。tick08a-d verdicts applied_v103/ 隔離済。apply_relocate 累计 +118。fold singles 30 収束（frontmatter 権威レーン: よあけ→アザミ/怪盗withナインス→カーズガン/武艘大戦・猫そぎ→同人ゲーム 台帳登録）",
+  "ldrift6": "--stats 完: 500 葉/3326p drift 1829=55.0%（ldrift4 55.3%→横ばい、制約=束合先満杯=overflow 122 収束が律速）relocate 1440 登録適用済",
+  "v117": "chain_v117 publish/linkfixx2/unresolved0/fm 全 PASS(05:53)、qbuild(node --output qi-build) 稼働中 PID16080 -> site/work commit push CI watch 自動 tail。台帳変更は次 publish(v118) で伝播",
+  "v26_item4": "残 200 件=完（v26 500 完読 + v26live 383 registered）対象なし恒久",
+  "next": "次 tick: overflow sheet 05..（残 122 件 subagent 4-5 レーン）-> apply -> 収束 -> 葉名クレンジング恒久完了宣言 -> chain_v117 完走検知+live 検証。SEQ 再発スキャンは gen_seq_rename YJ_SEQ_EXTRA 常設で随時"
  }
 }
