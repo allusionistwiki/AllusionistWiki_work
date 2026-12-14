@@ -1,60 +1,40 @@
-# overflow 裁定シート 35（対象葉: 実世界参照・芸能/現代系/アニメ・音楽・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 35（対象葉: 組織・勢力/現代系/ゆらぎ市・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/Nice Boat.md
-- allusion_entities/OVА.md
-- allusion_entities/PSYCHO-PASS サイコパス.md
-- allusion_entities/Packaged.md
-- allusion_entities/Phantom Heaven Parallel.md
-- allusion_entities/PiCNiC.md
-- allusion_entities/Red Hot Chili Peppers.md
-- allusion_entities/SISMIC.md
-- allusion_entities/SKILL.md
-- allusion_entities/Samurai Champloo.md
-- allusion_entities/Sound Horizon.md
-- allusion_entities/Symphony.md
-- allusion_entities/TPぼん.md
-- allusion_entities/TRICK.md
-- allusion_entities/Torii Miyuki.md
-- allusion_entities/Twilight Stage.md
-- allusion_entities/YMO.md
-- allusion_entities/ufotable.com.md
-- allusion_entities/あずまんが大王.md
-- allusion_entities/あんなに一緒だったのに.md
+- entities/じゃが共和国.md
+- entities/ひみつ大学付属幼稚園の砂場付属大学.md
+- entities/ゆらぎ市特許審査部.md
+- entities/ゆらぎ省.md
+- entities/アークベルモンド探偵会社.md
+- entities/ウツセミサービス.md
+- entities/ガンマチーム.md
+- entities/ケイヴ_アンド_ロック.md
+- entities/ゲッヘーナ.md
+- entities/ゲルンジ_サロン.md
+- entities/デバック組織.md
+- entities/ヌ市民議会_対外渉部.md
+- entities/ビシャマル書房.md
+- entities/ベータチーム.md
+- entities/ミコト教.md
+- entities/リーグシル.md
+- entities/偽_赤軍.md
+- entities/先代魔法少女戦隊GOYURA.md
+- entities/入市管理課.md
+- entities/全世界相互情報交流網.md
 
-## 兄弟葉一覧（同軸 実世界参照・芸能/現代系・束合先候補・件数 20 未満のみ有効）
-- ニコマス (17)
-- アニメ作品 (16)
-- アニメ・特撮 (15)
-- 日本文化 (14)
-- 声優 (12)
-- アニメ (10)
-- クラシック・伝統 (7)
-- 音楽 (7)
-- 映画音楽 (7)
-- 楽器・舞踊芸 (6)
-- 芸能人物・芸人 (6)
-- 音楽・アート (4)
-- 芸能キャラクター (4)
-- ウルトラシリーズ (4)
-- エヴァンゲリオン (4)
-- 文化 (4)
-- 芸種文化 (4)
-- ガンダムOO (4)
-- 現代ポップス (3)
-- 芸人 (3)
-- 映画 (3)
-- ネット (3)
-- 特撮 (3)
-- ぼくらの (2)
-- アンディーメンテ (2)
-- ウルトラマンメビウス (2)
-- メタル (2)
-- ラップ (2)
-- 伝統 (2)
-- 漫画 (2)
-- ギャグ (2)
+## 兄弟葉一覧（同軸 組織・勢力/現代系・束合先候補・件数 20 未満のみ有効）
+- 国家保安機構 (3)
+- 観測庁 (3)
+- スズメバチ・グループ (2)
+- 国家捜査局 (2)
+- 災駆龍 (2)
+- 現代犯罪係 (2)
+- 防衛省諜報対策本部 (2)
+- 暫定政府 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/保志総一朗.md [現葉: 実世界参照・芸能/現代系/日本文化]
- # 保志総一朗(実世界参照 実体) 分類: 歴史・人物 / 出現: 1 篇(YJ-T095) 実在の声優の名前を挙げ、その声で台詞を再生するという行為の主体として参照 ## 使用状況(引用逐語・ref 付き) > 「保志総一朗の声で再生しました。」 [[full/YJ-T095/p6#post-535|YJ-T095:535]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### entities/七十二人委員会(Committeeof72).md [現葉: 組織・勢力/キュトス世界/反教王庁同盟]
+ # 七十二人委員会(Committee of 72)(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T024|YJ-T024]] エイベル・ハモンドらを含む組織の名称。 > 「七十二人委員会(Committee of 72)」 [[full/YJ-T024|YJ-T024]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] 
+
+### entities/公察.md [現葉: 組織・勢力/キュトス世界/反教王庁同盟]
+ # 公察(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T005|YJ-T005]] Gyugoo社の航空ドックに居並ぶ精鋭揃いの人員の一部として言及されている組織・役職名。 高圧重装甲で身を固めた精鋭が存在する組織・集団。ナインスチームに切り裂かれた。 > 「高圧重装甲で身を固めた公察や軍察の精鋭を、」 [[full/YJ-T005/p1#post-69|YJ-T005:69]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/Gyugoo航空ドックの襲撃|Gyugoo航空ドックの襲撃]] - [[works/地下鉄道_スチームスパム|地下鉄道・スチームスパム]] - [[works/文明|文明]] - [[works/潰走する戦場|潰走する戦場]] 

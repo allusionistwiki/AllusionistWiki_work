@@ -1,26 +1,26 @@
-# overflow 裁定シート 43（対象葉: 実世界参照・社会/現代系/政治・社会・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 43（対象葉: 実世界参照・社会/現代系/社会概念・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/爵位.md
-- allusion_entities/狐につままれる.md
-- allusion_entities/独乙語.md
-- allusion_entities/独裁.md
-- allusion_entities/独裁者.md
-- allusion_entities/現代.md
-- allusion_entities/現代詩フォーラム.md
-- allusion_entities/異端.md
-- allusion_entities/痛いニュース.md
-- allusion_entities/白人優位主義.md
-- allusion_entities/百科事典.md
-- allusion_entities/知的財産権.md
-- allusion_entities/研修医.md
-- allusion_entities/社会主義国家.md
-- allusion_entities/神道.md
-- allusion_entities/秘密結社.md
-- allusion_entities/税法.md
-- allusion_entities/立憲君主制.md
-- allusion_entities/節制 (Temperance).md
-- allusion_entities/米軍.md
+- allusion_entities/ラエリアン.md
+- allusion_entities/ラッダイト運動.md
+- allusion_entities/リアルバウト.md
+- allusion_entities/ルチアーノ一家.md
+- allusion_entities/ルッキズム.md
+- allusion_entities/レ_コスミコミケ.md
+- allusion_entities/レイシズム.md
+- allusion_entities/レギュレーション.md
+- allusion_entities/レプティリアン.md
+- allusion_entities/ロマンス諸語.md
+- allusion_entities/ローマ法王.md
+- allusion_entities/ロールプレイング.md
+- allusion_entities/ワシントン条約.md
+- allusion_entities/ワーキングプア.md
+- allusion_entities/一神教.md
+- allusion_entities/七不思議.md
+- allusion_entities/七大罪.md
+- allusion_entities/世界史の人物を数値化してみるスレ.md
+- allusion_entities/両性愛者.md
+- allusion_entities/中産階級.md
 
 ## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
 - 公的機関 (19)
@@ -30,11 +30,11 @@
 - 社会階層 (8)
 - コピー＆ペースト (5)
 - 組織・階級 (4)
-- 文化集団 (4)
+- 現代文化 (4)
 - 社会問題 (3)
 - ネット住民 (3)
 - 公務員 (3)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/総裁選.md [現葉: 実世界参照・社会/現代系/社会・文化]
- # 総裁選(実世界参照 実体) 分類: 歴史・人物 / 出現: 1 篇(YJ-M2557927) 参加者の日常の関心事として、実在の政治イベントが挙げられている。 ## 使用状況(引用逐語・ref 付き) > 「目前に迫った総裁選についてチャットで論議しあいながら」 [[full/YJ-M2557927/p2#post-102|YJ-M2557927:102]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/フェミニズム.md [現葉: 実世界参照・社会/現代系/公的機関]
+ # フェミニズム(実世界参照 実体) 分類: 社会・制度 / 出現: 1 篇(YJ-T015) 社会運動や思想の名称として「フェミニズム」が列挙され、実在する女性解放運動・思想を参照している。 ## 使用状況(引用逐語・ref 付き) > 「マッチョイムズにフェミニズムにレイシズムにルッキズムにエイジズム」 [[full/YJ-T015/p2#post-154|YJ-T015:154]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

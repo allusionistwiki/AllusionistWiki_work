@@ -1,40 +1,60 @@
-# overflow 裁定シート 40（対象葉: 実世界参照・社会/現代系/社会概念・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 40（対象葉: 実世界参照・芸能/現代系/海外作品・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/ラエリアン.md
-- allusion_entities/ラッダイト運動.md
-- allusion_entities/リアルバウト.md
-- allusion_entities/ルチアーノ一家.md
-- allusion_entities/ルッキズム.md
-- allusion_entities/レ_コスミコミケ.md
-- allusion_entities/レイシズム.md
-- allusion_entities/レギュレーション.md
-- allusion_entities/レプティリアン.md
-- allusion_entities/ロマンス諸語.md
-- allusion_entities/ローマ法王.md
-- allusion_entities/ロールプレイング.md
-- allusion_entities/ワシントン条約.md
-- allusion_entities/ワーキングプア.md
-- allusion_entities/一神教.md
-- allusion_entities/七不思議.md
-- allusion_entities/七大罪.md
-- allusion_entities/世界史の人物を数値化してみるスレ.md
-- allusion_entities/両性愛者.md
-- allusion_entities/中産階級.md
+- allusion_entities/シアーハートアタック.md
+- allusion_entities/シグルイ.md
+- allusion_entities/シックス_センス.md
+- allusion_entities/シャドウハンターズ.md
+- allusion_entities/シャミセン.md
+- allusion_entities/ショパン.md
+- allusion_entities/ショーシャンクの空に.md
+- allusion_entities/ジャスティスリーグ.md
+- allusion_entities/ジャニーズ.md
+- allusion_entities/ジャミラ.md
+- allusion_entities/ジャングル大帝.md
+- allusion_entities/スクールデイズ.md
+- allusion_entities/スク水ウォーズ.md
+- allusion_entities/スタンド.md
+- allusion_entities/スタンド_バイ_ミー.md
+- allusion_entities/スター_ウォーズ.md
+- allusion_entities/スナッフビデオ.md
+- allusion_entities/スパイダーマン.md
+- allusion_entities/スパイポッド.md
+- allusion_entities/スパロボ.md
 
-## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
-- 公的機関 (19)
-- 社会・文化 (15)
-- 社会制度 (14)
-- 社会現象 (14)
-- 社会階層 (8)
-- コピー＆ペースト (5)
-- 組織・階級 (4)
-- 文化集団 (4)
-- 社会問題 (3)
-- ネット住民 (3)
-- 公務員 (3)
+## 兄弟葉一覧（同軸 実世界参照・芸能/現代系・束合先候補・件数 20 未満のみ有効）
+- ニコマス (17)
+- アニメ作品 (16)
+- アニメ・特撮 (15)
+- 日本文化 (14)
+- 声優 (12)
+- アニメ (10)
+- クラシック・伝統 (7)
+- 音楽 (7)
+- 映画音楽 (7)
+- 楽器・舞踊芸 (6)
+- 芸能人物・芸人 (6)
+- 音楽・アート (4)
+- 芸能キャラクター (4)
+- ウルトラシリーズ (4)
+- エヴァンゲリオン (4)
+- 文化 (4)
+- 芸種文化 (4)
+- ガンダムOO (4)
+- 現代ポップス (3)
+- 芸人 (3)
+- 映画 (3)
+- ネット (3)
+- 特撮 (3)
+- ぼくらの (2)
+- アンディーメンテ (2)
+- ウルトラマンメビウス (2)
+- メタル (2)
+- ラップ (2)
+- 伝統 (2)
+- 漫画 (2)
+- ギャグ (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/フェミニズム.md [現葉: 実世界参照・社会/現代系/公的機関]
- # フェミニズム(実世界参照 実体) 分類: 社会・制度 / 出現: 1 篇(YJ-T015) 社会運動や思想の名称として「フェミニズム」が列挙され、実在する女性解放運動・思想を参照している。 ## 使用状況(引用逐語・ref 付き) > 「マッチョイムズにフェミニズムにレイシズムにルッキズムにエイジズム」 [[full/YJ-T015/p2#post-154|YJ-T015:154]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/冬ソナ.md [現葉: 実世界参照・芸能/現代系/日本文化]
+ # 冬ソナ(実世界参照 実体) 分類: 芸能 / 出現: 1 篇(YJ-T162) ドラマ『冬のソナタ』の略称として使用され、視聴対象を指している。 ## 使用状況(引用逐語・ref 付き) > 「冬ソナなのかー。」 [[full/YJ-T162/p3#post-216|YJ-T162:216]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

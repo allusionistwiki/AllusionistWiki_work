@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-14T23:40 tick5: host reboot ~23:19 (Strata 再起動・全レーン消失) -> 回収再走: ldrift6_read 再開(2832/3332 済->残129バッチ・log ldrift6_read2.log)、subj3_regen39 完走(160/160 DONE)、chain_v113 起動(A: regen39 apply+supplement -> B: ldrift6 stats->apply_relocate->absorb->gate -> publish tail v113)、no_quotes 再回収レーン v113 配線(l0_quotes 19727 行 backup->extract 再走->merge_l0q_v113)、chain_v114 起動(C: l0q merge -> D: 主題全面 regen -> supply -> publish tail v114)。",
+ "current": "2026-12-15T08:00 tick: 葉名クレンジング完(SEQ0/葉名违反0/GATE_CLEAN 3014 葉)。tick15 オーバーフロー+stub 150 件収束適用。v117 CI success 済・v118 連鎖稼働中。残: overflow ~300(sheet 05..)、no_quotes 3786 群補充、(1-3 完了後)主題面内容監査",
  "rounds": [
   {
    "id": "v3.5",
@@ -958,5 +958,16 @@
   "v117": "chain_v117 publish/linkfixx2/unresolved0/fm 全 PASS(05:53)、qbuild(node --output qi-build) 稼働中 PID16080 -> site/work commit push CI watch 自動 tail。台帳変更は次 publish(v118) で伝播",
   "v26_item4": "残 200 件=完（v26 500 完読 + v26live 383 registered）対象なし恒久",
   "next": "次 tick: overflow sheet 05..（残 122 件 subagent 4-5 レーン）-> apply -> 収束 -> 葉名クレンジング恒久完了宣言 -> chain_v117 完走検知+live 検証。SEQ 再発スキャンは gen_seq_rename YJ_SEQ_EXTRA 常設で随時"
+ },
+ "tick_20261215T0800_cron": {
+  "date": "2026-12-15T08:00",
+  "item1_leaf_cleanse": "完: gen_seq_rename 159 葉完走(renamed102/SEQ0)→v116b 11葉→tick15 魔法→魔術体系・キャラクター→キャラクター設計 決定論 rename 2 葉。scan_bad_leaf_names bad=0 恒久確認",
+  "gate": "GATE_CLEAN 18781p / 3014 leaves / 2..20 / SEQ0",
+  "item2_drift": "ldrift6 完: 500葉/3326p drift 55.0% 登録済(gate_ledger.leaf_drift)、relocate 累計 1694 適用。律速=overflow 収束",
+  "overflow_lane": "tick15: 2 子×50 件 sheet01-04 裁定(keep89/reloc11/new4/rej0) + stub 3 葉(地底異種族 22 消滅/呪文 21/魔術体系 57→9)+バルタロフ 1 件=stub 50 件。STUB_VERIFY 恒久教訓: keep も source 葉を involved 扱い→over20 現葉は keep 全滅(移設変換)。repair スクリプト scratch_tick15_stub_repair.py 導入(over20 再割当+under2 keep 化)",
+  "apply": "ovf 100 件適用 + stub 49 件登録適用 + rename 11p。overflow 残 ~300(次 tick sheet 05..)",
+  "v117": "chain 完走 CI success(07:17)。v118 公開連鎖起動 07:55(gate2→scan→regen→publish→linkfix2→fm→qbuild→push→CI)",
+  "item4_v26": "完(恒久・対象なし)",
+  "next": "次 tick: overflow sheet 05.. 収束レーン継続(2 子×25)/v118 CI 完了→live 検証/no_quotes 3786 群の引用補充"
  }
 }
