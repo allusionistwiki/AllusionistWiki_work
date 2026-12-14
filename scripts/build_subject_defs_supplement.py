@@ -106,10 +106,10 @@ def main():
         "tool": "build_subject_defs_supplement.py",
         "derived_from": {
             "subject_pages_run": lat,
-            "audit": "subj2",
-            "list": "data/subj2_rebuild_done.jsonl",
+            "audit": AUD,
+            "list": "data/%s_rebuild_done.jsonl" % AUD,
         },
-        "params": {"scope": "subj2 majors missing from latest run"},
+        "params": {"scope": "%s majors missing from latest run" % AUD},
         "base_pages": len(run_stems),
         "defs_patched": applied,
         "skipped": len(skipped),
@@ -123,7 +123,7 @@ def main():
         bucket = idx.setdefault("runs", {})
         bucket[rid] = {"layer": "newwiki/subject_pages", "kind": "regen",
                        "path": "newwiki/subject_pages/runs/" + rid,
-                       "note": "subj2 major 再定義のうち latest run 不在 40 頁の定義補充（site 面由来）"}
+                       "note": "%s major 再定義のうち latest run 不在頁の定義補充（site 面由来）" % AUD}
         idxp.write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
     print("SUPP_WRITTEN run=%s pages=%d" % (rid, len(list(dst.glob("*.md")))))
     return 0

@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-14T13:05 tick4 完: 葉ゲート clean 公開済 (v111)、subj3 定義供給 live 済 (v112)、ldrift6 再監査レーン稼働中。次 tick: ldrift6 poll→stats→relocate apply→publish、subj3 ゲート不通過 39 件回収。",
+ "current": "2026-12-14T23:40 tick5: host reboot ~23:19 (Strata 再起動・全レーン消失) -> 回収再走: ldrift6_read 再開(2832/3332 済->残129バッチ・log ldrift6_read2.log)、subj3_regen39 完走(160/160 DONE)、chain_v113 起動(A: regen39 apply+supplement -> B: ldrift6 stats->apply_relocate->absorb->gate -> publish tail v113)、no_quotes 再回収レーン v113 配線(l0_quotes 19727 行 backup->extract 再走->merge_l0q_v113)、chain_v114 起動(C: l0q merge -> D: 主題全面 regen -> supply -> publish tail v114)。",
  "rounds": [
   {
    "id": "v3.5",
@@ -903,5 +903,14 @@
   "date": "2026-12-14T13:05",
   "summary": "v111 葉クレンジング収束完 (stub 27 moves・GATE_CLEAN 2844 葉・CI success・live 確認) + subj3 500 監査→160 再生成→供給→live 9/9 + v112 supplement CI success。稼働レーン: ldrift6_read (503 バッチ済・~34%・persist 稼働)。",
   "next": "ldrift6 完走→audit_leaf_drift.py --stats --ver ldrift6→leaf_relocate 生成→apply→再ゲート→publish。flagged 残: subj3 rebuild ゲート不通過 39 件 (done 160−patched 121) の再生成、36世紀/裁定鏡盾型 quote 不足群の no_quotes 再回収。"
+ },
+ "tick_20261214T2340_cron": {
+  "date": "2026-12-14T23:40",
+  "reboot_recovery": "23:19 host reboot で ldrift6_read/regen39/全 chain 消失確認 -> 全て detached 再起動（resume 性確認済: read.jsonl 2832 行スキップ再起動・regen done=139+21 完 160）。",
+  "regen39": "21/21 完走 23:35 SUBJ_DEF_LANEDONE -> chain_v113 Phase A が --apply + supplement 自動。",
+  "ldrift6": "read 再開 BATCHES=129 残（target 3332 行）ETA ~04:00。完走後 --stats -> leaf_relocate -> apply_relocate -> absorb -> gate（chain 自動化）、overflow>0 なら gen_overflow_sheets 印字 -> 次 tick subagent 裁定レーン。",
+  "noq": "cause 実測: 短名受理 1217 群 = member 引用 0 かつ l0_ledger 不在 -> extract_newwiki_l0_quotes 再走（対象=no_quotes 群自動選択、disp+成員 stem 総称索引）+ merge_l0q_v113.py（prescan バックアップと和集合）。extractor は OUT を open('w') で上書きするため prescan バックアップ必須（恒久注意）。",
+  "lanes": "chain_v113 (PID bash・A/B/publish tail->V113_DONE) / chain_v114 (C: L0Q_DONE->merge、D: V113_DONE->regen 全面->supply->linkfixx2->fm->build->push->CI->V114_DONE)。Strata: ldrift6+regen39(消) -> regen 単レーン直列。決定論レーン（l0q/publish）並列可。",
+  "next": "次 tick: chain_v113.out poll（A/B/GATE/push/CI）、chain_v114.out poll（MERGE/REGEN/SUBJ_PUB）、ldrift6 stats 後の leaf_drift 更新値確認（ldrift5 55.8% 比）、overflow シート出たら subagent 収束レーン、v114 regen 後 live 検証。"
  }
 }
