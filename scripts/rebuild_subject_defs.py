@@ -28,9 +28,10 @@ from build_yuragi_l1_gen import call_llm  # noqa: E402
 W = Path(r"C:/Users/d5dx/Downloads/Code/AllusionistWiki_work")
 SITE = Path(r"C:/Users/d5dx/Downloads/Code/YuragiWiki")
 SUBJ = SITE / "content" / "subjects"
-LISTF = W / "work" / "yuragi" / "newwiki" / "subj2_rebuild.txt"
+AUD = os.environ.get("YJ_RSD_AUDIT", "subj2")  # 監査接頭（audit_<AUD>_read_N.json / <AUD>_rebuild.txt）
+LISTF = W / "work" / "yuragi" / "newwiki" / ("%s_rebuild.txt" % AUD)
 OUTROOT = W / "work" / "yuragi" / "newwiki" / "subject_pages"
-DONE = W / "data" / "subj2_rebuild_done.jsonl"
+DONE = W / "data" / ("%s_rebuild_done.jsonl" % AUD)
 BATCH = int(os.environ.get("YJ_RSD_BATCH", "6"))
 LIMIT = int(os.environ.get("YJ_RSD_LIMIT", "0"))
 
@@ -64,7 +65,7 @@ def jl(p: Path):
 def load_fixes():
     fx = {}
     for i in range(1, 6):
-        p = W / "work" / "yuragi" / "newwiki" / ("audit_subj2_read_%d.json" % i)
+        p = W / "work" / "yuragi" / "newwiki" / ("audit_%s_read_%d.json" % (AUD, i))
         if not p.is_file():
             continue
         try:
@@ -270,7 +271,7 @@ def apply_run():
         npatch += 1
     run = {"run_id": newid, "layer": "newwiki/subject_pages", "ts": time.time(),
            "tool": "rebuild_subject_defs.py",
-           "derived_from": {"subject_pages_run": latest, "audit": "subj2", "list": "subj2_rebuild.txt"},
+           "derived_from": {"subject_pages_run": latest, "audit": AUD, "list": "%s_rebuild.txt" % AUD},
            "params": {"batch": BATCH},
            "pages_copied": nlink, "defs_replaced": npatch}
     (dst / "run.json").write_text(json.dumps(run, ensure_ascii=False, indent=1), encoding="utf-8")

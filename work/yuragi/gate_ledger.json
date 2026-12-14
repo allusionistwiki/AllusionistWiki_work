@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-14T10:15 tick3: 葉収束完了 → GATE_CLEAN 18781p/2847leaves min2 max20 seq0。tick2 以来の subagent 全件実読シート 9 枚（ゲーム同系97/103+TRPG 45頁、71姉妹・02/・04 36頁、紀竜22、呪文21、食文化26、大災厄21、科学の雑学24、メタ同系102 15、芸能同系104/102 11、/芸能人物名寄せ 2、単一葉 2）計 ~220 頁移動、manual_split.singles/moves 登録→apply_leaf_clusters→ゲート。事故回収: TRPG=ASCII4 葉→卓上RPG 改名(5頁)、単件新葉 6 件は既存兄弟葉へ決定論合体、apply_leaf_clusters moves スキーマ({src_leaf:{title:target}})直書き事故は singles 形式へ整形回収。SUBJ3 500監査レーン完走(08:37)。chain_v110 発火: classify→gen_seq_rename→union→apply→gate→publish(yuragi_site+newwiki_subjects)→linkfix DRY+2pass→unresolved 0→frontmatter gate→buildsite→site push→work push→CI watch。次 tick: chain_v110.out poll、CI success 確認、live 検証。",
+ "current": "2026-12-14T10:30 tick4: 葉ゲート GATE_CLEAN(2844 葉)確定 → chain_v111 publish 連鎖稼働中。subj3 定義再生成 160 件レーン+ldrift6 再監査レーン併走。次 tick: 3 レーン poll→CI/live 仕上げ→subj3 --apply 供給。",
  "rounds": [
   {
    "id": "v3.5",
@@ -877,5 +877,15 @@
  "leaf_convergence_v110": {
   "sheets": 9,
   "moves_registered": "manual_split ~290 (moves+singles)"
+ },
+ "tick_2026-12-14T1030_cron": {
+  "date": "2026-12-14T10:30",
+  "lanes": "3 稼働: chain_v111(proc_715b63c4d14c: publish→subjpub→linkfixDRY+2→unresolved0→fm→build→site/work push→CI watch)/ subj3_rebuild(proc_cb92fac12746: 160 定義再生成 YJ_RSD_AUDIT=subj3, checkpoint data/subj3_rebuild_done.jsonl)/ ldrift6_read(proc_2a60f3442f6e: 同一 seed 500 葉再監査 YJ_CTX/YJ_RAG)",
+  "leaf_gate": "stub 3 シート subagent 全件実読裁定 27 moves 適用 → GATE_CLEAN 18781p/2844leaves min2 max20 seq0（呪文20/固有名称の武具9・猫と竜の対立21→2+19 収束・軸なし /同人気スレ解析 7 全解消: 心理テスト/架空作品宣伝/応答実況 新葉+往道竜啓社→信仰体系 単件新葉は min2 ゲートで既存葉へ）。旧 stub_sheet_01_verdicts は .tick2.json 隔離。",
+  "subj3_audit": "subj3 500 件実読完: ok 340 / major 159(31.8%) / judge_fail 1 → subj3_rebuild.txt 160 登録。cause 主=fabricate/quote_mismatch/external。rebuild 完走後に --apply（新 run=latest 複写+160 置換+latest.txt 更新）→ publish_newwiki_subjects 供給。",
+  "noq": "noq regen 20261214T0729_ad52 完走（groups 11621・written 7660・latest.txt 設定済）→ chain_v111 subjpub で供給。",
+  "v26": "v26 監査 500 完（lanes4-5 200 含む）+ v26live 383 registered 済み → 该项完。",
+  "seq_rename": "gen_seq_rename 102 renames 完・seq_left 0（v110 union+apply 適用済、min2 max20）。",
+  "next": "chain_v111 DONE→CI success→live 検証、subj3_rebuild→--apply→供給レーン（chain 通過後なら publish+linkfix 再走）、ldrift6 完走→--stats→leaf_relocate 適用。"
  }
 }
