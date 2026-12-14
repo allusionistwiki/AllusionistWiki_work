@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-14T09:20 tick2: 葉収束ループ進行中。classify→gen_seq_rename→union→apply 連鎖で連番 793→8→7 葉、axisless 事故葉(split_v98 連結葉 2・/同人気スレ解析・/悪魔の唄・/-. の 5 葉 131 頁) を subagent 全件実読裁定 (gen_stub_convergence.py シート 30 件ブロック + apply_stubborn_verdicts.py 機械ゲート: 軸/葉名 2..12/容量 20/新葉>=2) で解消済 4 葉（manual_split.moves 登録 166 移動）。残 13 葉 178 頁: 連番 7(ゲーム同系97/103=40、芸能同系102/104=11、キュトス71姉妹・02/・04=36、メタ同系102=15)+over20 5(食文化26/科学の雑学24/紀竜の記述22/呪文21/同人気?)+単一 1。次 tick: gen_stub_convergence 再生成→subagent 2 件/batch→apply→ゲート→GATE_CLEAN 後に publish チェーン(v109 手順)起動。恒久教訓: subagent は phantom 兄弟葉(台帳由来 leaf 名・live count 0)へ割り当てる→機械ゲートが検出し決定論 remap で回収。v106 deploy は redispatch success・live 反映済。subj3 500 監査レーンは chain_subj3 で稼働(レーン 1 進行)。",
+ "current": "2026-12-14T10:15 tick3: 葉収束完了 → GATE_CLEAN 18781p/2847leaves min2 max20 seq0。tick2 以来の subagent 全件実読シート 9 枚（ゲーム同系97/103+TRPG 45頁、71姉妹・02/・04 36頁、紀竜22、呪文21、食文化26、大災厄21、科学の雑学24、メタ同系102 15、芸能同系104/102 11、/芸能人物名寄せ 2、単一葉 2）計 ~220 頁移動、manual_split.singles/moves 登録→apply_leaf_clusters→ゲート。事故回収: TRPG=ASCII4 葉→卓上RPG 改名(5頁)、単件新葉 6 件は既存兄弟葉へ決定論合体、apply_leaf_clusters moves スキーマ({src_leaf:{title:target}})直書き事故は singles 形式へ整形回収。SUBJ3 500監査レーン完走(08:37)。chain_v110 発火: classify→gen_seq_rename→union→apply→gate→publish(yuragi_site+newwiki_subjects)→linkfix DRY+2pass→unresolved 0→frontmatter gate→buildsite→site push→work push→CI watch。次 tick: chain_v110.out poll、CI success 確認、live 検証。",
  "rounds": [
   {
    "id": "v3.5",
@@ -873,5 +873,9 @@
   "v106": "V106_DONE 05:24; CI 49156265114 一過 failure→redispatch 49160356335 success; 49164793046 (efef41dbb) success — 全緑、live=799b8d453 deployment",
   "v26live": "383 registered (skip1)",
   "next": "lanes 完走→leaf_drift 更新（ldrift4 55.3%→5 実測）→relocate 適用→subj3 監査→v108 publish 連鎖→no_quotes 回収レーン"
+ },
+ "leaf_convergence_v110": {
+  "sheets": 9,
+  "moves_registered": "manual_split ~290 (moves+singles)"
  }
 }
