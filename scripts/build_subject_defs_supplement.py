@@ -22,7 +22,8 @@ from cn_gate import find_cn  # noqa: E402
 W = Path(r"C:/Users/d5dx/Downloads/Code/AllusionistWiki_work")
 SITE = Path(r"C:/Users/d5dx/Downloads/Code/YuragiWiki")
 SP = W / "work" / "yuragi" / "newwiki" / "subject_pages"
-DONE = W / "data" / "subj2_rebuild_done.jsonl"
+AUD = os.environ.get("YJ_SUPP_AUDIT", "subj2")
+DONE = W / "data" / ("%s_rebuild_done.jsonl" % AUD)
 DRY = bool(os.environ.get("YJ_SUPP_DRY"))
 
 

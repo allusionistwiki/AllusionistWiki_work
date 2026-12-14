@@ -1,0 +1,17 @@
+{
+ "run_id": "20261214T1225_d506",
+ "layer": "newwiki/subject_pages",
+ "ts": 1797218763.9029024,
+ "tool": "build_subject_defs_supplement.py",
+ "derived_from": {
+  "subject_pages_run": "20261214T1040_a181",
+  "audit": "subj2",
+  "list": "data/subj2_rebuild_done.jsonl"
+ },
+ "params": {
+  "scope": "subj2 majors missing from latest run"
+ },
+ "base_pages": 7661,
+ "defs_patched": 39,
+ "skipped": 0
+}
