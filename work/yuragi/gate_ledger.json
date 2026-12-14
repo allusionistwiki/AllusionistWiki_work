@@ -931,5 +931,13 @@
   "gate": "GATE_CLEAN pages=18781 leaves=2774 min=2 max=20 seq=0",
   "chain_v87d": "publish 0 / linkfix1 0 / linkfix2 0 / fm_gate 0 / qbuild(qi-build) running -> site+work commit/push (chain auto)",
   "no_quotes": "l0_quotes.jsonl supply wiring confirmed in generator; latest subject_pages run 20261214T2333_23d0 (7753 pages, defs_patched 53)"
+ },
+ "tick_20261215T0500_cron": {
+  "date": "2026-12-15T05:00",
+  "gate": "GATE_CLEAN 18781p / 2885 leaves / 2..20 / SEQ0（v116 overflow 収束レーン: subagent 裁定 50+47 件 + split 裁定 22+23 件 + manual singles 22 収束）",
+  "drift_lane": "ldrift6 relocate 1441 登録中 apply 累計 1694 moved（727+786+159+122）, overflow 残 252（sheet 05.. 次 tick）",
+  "cleanse": "TCG要素29→19+雑多な構想断片10 決定論分割 / 姉妹23→split 裁定 / 獣人22→split 裁定 / 単件葉22→同軸束合登録 / 人狼→同人ゲーム",
+  "verdict_isolation": "applied_v103/ 隔離恒久（r10a..f）",
+  "next": "chain_v116 公開連鎖（classify→gate2→scan→regen→publish→linkfix×2→fm→qbuild→push→CI）起動 / 次 tick: overflow sheet 05- 継続"
  }
 }
