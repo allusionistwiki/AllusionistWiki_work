@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-14T10:30 tick4: 葉ゲート GATE_CLEAN(2844 葉)確定 → chain_v111 publish 連鎖稼働中。subj3 定義再生成 160 件レーン+ldrift6 再監査レーン併走。次 tick: 3 レーン poll→CI/live 仕上げ→subj3 --apply 供給。",
+ "current": "2026-12-14T13:05 tick4 完: 葉ゲート clean 公開済 (v111)、subj3 定義供給 live 済 (v112)、ldrift6 再監査レーン稼働中。次 tick: ldrift6 poll→stats→relocate apply→publish、subj3 ゲート不通過 39 件回収。",
  "rounds": [
   {
    "id": "v3.5",
@@ -887,5 +887,21 @@
   "v26": "v26 監査 500 完（lanes4-5 200 含む）+ v26live 383 registered 済み → 该项完。",
   "seq_rename": "gen_seq_rename 102 renames 完・seq_left 0（v110 union+apply 適用済、min2 max20）。",
   "next": "chain_v111 DONE→CI success→live 検証、subj3_rebuild→--apply→供給レーン（chain 通過後なら publish+linkfix 再走）、ldrift6 完走→--stats→leaf_relocate 適用。"
+ },
+ "subj3_audit_20261214": {
+  "date": "2026-12-14",
+  "n": 500,
+  "ok": 340,
+  "major": 159,
+  "major_pct": 31.8,
+  "judge_fail": 1,
+  "rebuild": "subj3_rebuild.txt 160 → rebuild_subject_defs(YJ_RSD_AUDIT=subj3) 160/160 → apply run 20261214T1040_a181 (121 定義置換) → supplement run 20261214T1225_d506 (run 不在 39 頁、site 面定義置換) → publish+linkfix×2+fm+CI 49205738748 success → live 9/9 マッチ",
+  "gate": "chain_v111 GATE_CLEAN 18781p/2844leaves min2 max20 seq0 → site 1a936cf631 CI 49201652594 success (unresolved 0・frontmatter 33877 PASS・linkfix pass2 0/0)",
+  "subj2_rebuild": "199 done 159 置換適用済 (run 20261214T0356_567f+supplement 0413_5075)"
+ },
+ "tick_2026-12-14T1305_cron": {
+  "date": "2026-12-14T13:05",
+  "summary": "v111 葉クレンジング収束完 (stub 27 moves・GATE_CLEAN 2844 葉・CI success・live 確認) + subj3 500 監査→160 再生成→供給→live 9/9 + v112 supplement CI success。稼働レーン: ldrift6_read (503 バッチ済・~34%・persist 稼働)。",
+  "next": "ldrift6 完走→audit_leaf_drift.py --stats --ver ldrift6→leaf_relocate 生成→apply→再ゲート→publish。flagged 残: subj3 rebuild ゲート不通過 39 件 (done 160−patched 121) の再生成、36世紀/裁定鏡盾型 quote 不足群の no_quotes 再回収。"
  }
 }
