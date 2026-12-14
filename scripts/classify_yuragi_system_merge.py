@@ -745,6 +745,20 @@ for _round in range(8):
           "single:", sum(1 for c in leaf_count.values() if c == 1), flush=True)
 
 leaf_count = _recount()
+# v87 恒久: 連番葉名 → 主体系名（leaf_clusters/seq_rename.json 権威写替）。
+# verdict/LLM 台帳は旧連番名を供給しうるため、書出し直前に写替し公開面の連番を 0 に保つ。
+try:
+    RN = json.loads((OUT / "leaf_clusters" / "seq_rename.json").read_text(encoding="utf-8"))
+except Exception:
+    RN = {}
+if RN:
+    n_rn = 0
+    for _p, _leaf in list(sys_map.items()):
+        if _leaf in RN:
+            sys_map[_p] = RN[_leaf]
+            n_rn += 1
+    leaf_count = Counter(sys_map.values())
+    print("SEQ_RENAME_APPLIED", n_rn, flush=True)
 mn, mx = min(leaf_count.values()), max(leaf_count.values())
 (OUT / "system_map.json").write_text(json.dumps(sys_map, ensure_ascii=False, indent=1), encoding="utf-8")
 gate = {"total_pages": len(sys_map), "leaves": len(leaf_count),

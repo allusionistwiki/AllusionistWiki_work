@@ -563,14 +563,14 @@
   "note": "3a 98/250 + 3b 69/249。大宗=同系N 連番葉（rename 台帳未 apply 分）。leafsubject 実害 19/499=3.8%、world 0。drift 累計 999 葉: major 337(33.7%)、改名解消可 85%。"
  },
  "leaf_drift": {
-  "ver": "ldrift5",
-  "date": "2026-12-14T07:08",
+  "ver": "ldrift6",
+  "date": "2026-12-15T00:51",
   "leaves_audited": 500,
-  "pages_audited": 9273,
-  "drift_pages": 5171,
-  "drift_page_ratio": 55.8,
-  "drift_leaves_ge30pct": 321,
-  "relocate_pages": 1767
+  "pages_audited": 3326,
+  "drift_pages": 1829,
+  "drift_page_ratio": 55.0,
+  "drift_leaves_ge30pct": 281,
+  "relocate_pages": 1441
  },
  "tick_20261212T2145": {
   "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",
@@ -912,5 +912,24 @@
   "noq": "cause 実測: 短名受理 1217 群 = member 引用 0 かつ l0_ledger 不在 -> extract_newwiki_l0_quotes 再走（対象=no_quotes 群自動選択、disp+成員 stem 総称索引）+ merge_l0q_v113.py（prescan バックアップと和集合）。extractor は OUT を open('w') で上書きするため prescan バックアップ必須（恒久注意）。",
   "lanes": "chain_v113 (PID bash・A/B/publish tail->V113_DONE) / chain_v114 (C: L0Q_DONE->merge、D: V113_DONE->regen 全面->supply->linkfixx2->fm->build->push->CI->V114_DONE)。Strata: ldrift6+regen39(消) -> regen 単レーン直列。決定論レーン（l0q/publish）並列可。",
   "next": "次 tick: chain_v113.out poll（A/B/GATE/push/CI）、chain_v114.out poll（MERGE/REGEN/SUBJ_PUB）、ldrift6 stats 後の leaf_drift 更新値確認（ldrift5 55.8% 比）、overflow シート出たら subagent 収束レーン、v114 regen 後 live 検証。"
+ },
+ "tick_20261215T0030": {
+  "state": "leaf cleanse v87 収束チェーン v115 起動 00:26",
+  "item1": "gen_seq_rename 159 葉完走(renamed 102+apply absorb17/split19, SEQ0 18781p 2852葉)。bad leaf 再スキャン恒久化 scripts/scan_bad_leaf_names.py(固定违反名+連番+篇ID)-> 违反9葉検出 -> REレーン(YJ_SEQ_EXTRA exact-suffix) 00:21 起動 33葉 TODO -> v115 E 段で GEN_EXIT 待ち",
+  "item2": "ldrift6 read 3326/3332(1 FAILBATCH: 神格・信仰/キュトス世界/他教団と紀元神)-> v115 で resume 回収 -> --stats(gate_ledger['leaf_drift'] + leaf_relocate.json)-> apply_relocate -> absorb -> gate",
+  "item3": "no_quotes: l0q harvest DONE 19727 行 merge 済(v114 C 完)-> subject regen(build_newwiki_subject_pages supply=content/old 修復済)を v115 に組込",
+  "item4": "v26 残 200: gate_ledger 既存記録どおり完(v26 500 完+v26live 383 registered) -> 対象なし",
+  "chain": "chain_v113/v114(23:33 起動)は poll 6 行欠番で固着+gen lane スナップショットレース -> kill+lock 除去 -> chain_v115.sh 単一直列(RE->ldrift resume->stats->relocate->overflow->absorb->gate->classify merge->gate2->bad scan gate->subject regen->publish->subjpub->linkfix DRY+2->unresolved0->fm->qbuild(qi-build)->site/work push->CI watch)",
+  "publish_note": "publish 連鎖は chain_v115 一本（二重 publish レース回避）。葉ゲート=直列化点"
+ },
+ "tick_2026-12-15T0240_leaf_cleanse_v87": {
+  "seq_rename_done": "gen_seq_rename v87 complete: renamed 102, seq_left 0, SKIP(no name) 57",
+  "merge_rename_layer": "classify_yuragi_system_merge.py patched: seq_rename.json applied pre-write (SEQ_RENAME_APPLIED 14305)",
+  "apply_leaf_v87c": "apply_leaf_clusters on merged map: rename 13 absorb 11 split 574 manual 272",
+  "stub_sheets": "subagent full-read verdicts: sheet01 呪文21 + sheet02 魔術体系57 + sheet03 地底異種族22 (モロレク族 keep 補正) => 90 moves registered + applied to system_map",
+  "single_fold": "人狼->テーブルゲーム manual; 累卵の記述項 fold-in 紀竜の人物",
+  "gate": "GATE_CLEAN pages=18781 leaves=2774 min=2 max=20 seq=0",
+  "chain_v87d": "publish 0 / linkfix1 0 / linkfix2 0 / fm_gate 0 / qbuild(qi-build) running -> site+work commit/push (chain auto)",
+  "no_quotes": "l0_quotes.jsonl supply wiring confirmed in generator; latest subject_pages run 20261214T2333_23d0 (7753 pages, defs_patched 53)"
  }
 }

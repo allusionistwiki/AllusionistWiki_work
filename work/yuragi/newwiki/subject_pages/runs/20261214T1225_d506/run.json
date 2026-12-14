@@ -1,17 +1,16 @@
 {
- "run_id": "20261214T1225_d506",
+ "run_id": "20261214T2333_a181",
  "layer": "newwiki/subject_pages",
- "ts": 1797218763.9029024,
- "tool": "build_subject_defs_supplement.py",
+ "ts": 1797258788.5187705,
+ "tool": "rebuild_subject_defs.py",
  "derived_from": {
-  "subject_pages_run": "20261214T1040_a181",
-  "audit": "subj2",
-  "list": "data/subj2_rebuild_done.jsonl"
+  "subject_pages_run": "20261214T1225_d506",
+  "audit": "subj3",
+  "list": "subj3_rebuild.txt"
  },
  "params": {
-  "scope": "subj2 majors missing from latest run"
+  "batch": 6
  },
- "base_pages": 7661,
- "defs_patched": 39,
- "skipped": 0
+ "pages_copied": 7701,
+ "defs_replaced": 121
 }

@@ -1,0 +1,56 @@
+START 01:42:32
+tax overlay applied: {'entities': 5523, 'works': 9092, 'topics': 399, 'allusion_entities': 0} runs: 23
+fine index generated: 40 pages
+system index generated: 28 domains, unresolved-stripped: 3513
+START 01:57:32
+tax overlay applied: {'entities': 5523, 'works': 9092, 'topics': 399, 'allusion_entities': 3453} runs: 23
+fine index generated: 40 pages
+system index generated: 28 domains, unresolved-stripped: 0
+laneT topics-cross: 358
+laneT cross-links: 501
+[linkfix] remapped=3579 dropped=2193
+[laneZ] anchored=17180 entity_refs_fixed=1702
+[nlfix] crlf_comment_normalized=16688
+[reconcile_v89] faces_moved_to_old=18834
+{"units": 185, "full": 186, "topics": 429, "authors": 96, "linked_refs": 48891, "laneW_terms_linked": 162, "laneY2_ae_cooc": 266, "laneZ_cross": 502, "laneZ2_qdup": 1202, "laneK5_summaries": 578, "laneK6_summaries": 482, "allusions": 180, "flicker": 19, "flicker_posts": 387, "laneV_crosslink": 113, "md_linkfix": 5}
+PUBLISH_EXIT 0 02:17:00
+[linkfix-standalone] remapped=1701 textified=162 dry=False targets=23598 tally={'face_missing': 0, 'topics': 0, 'crossface': 25, 'bare': 137, 'rel': 0}
+[nlfix-standalone] crlf_normalized=0
+LINKFIX1_EXIT 0 02:18:16
+[linkfix-standalone] remapped=0 textified=0 dry=False targets=23598 tally={'face_missing': 0, 'topics': 0, 'crossface': 0, 'bare': 0, 'rel': 0}
+[nlfix-standalone] crlf_normalized=0
+LINKFIX2_EXIT 0 02:18:28
+checked 33877
+PASS
+FM_GATE_EXIT 0 02:18:44
+
+ Quartz v4.5.2  
+
+(node:28840) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Cleaned output directory `qi-build` in 4s
+Found 33876 input files from `content` in 191ms
+Parsing input files using 4 threads
+(node:28840) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:28840) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:28840) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:28840) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+LaTeX-incompatible input and strict mode is set to 'warn': Unicode text character "＝" used in math mode [unicodeTextInMathMode]
+LaTeX-incompatible input and strict mode is set to 'warn': Unicode text character "ア" used in math mode [unicodeTextInMathMode]
+LaTeX-incompatible input and strict mode is set to 'warn': Unicode text character "ル" used in math mode [unicodeTextInMathMode]
+LaTeX-incompatible input and strict mode is set to 'warn': Unicode text character "＝" used in math mode [unicodeTextInMathMode]
+LaTeX-incompatible input and strict mode is set to 'warn': Unicode text character "ア" used in math mode [unicodeTextInMathMode]
+LaTeX-incompatible input and strict mode is set to 'warn': Unicode text character "ル" used in math mode [unicodeTextInMathMode]
+Parsed 33876 Markdown files in 48m
+Filtered out 0 files in 7ms
+Emitting files
+Emitted 41584 files to `qi-build` in 7m
+diff: state written pages=33876
+Done processing 33876 files in 56m
+QBUILD_EXIT 0 03:14:33
+SITE_COMMIT_EXIT 0 03:15:17
+SITE_PUSH_EXIT 0 03:15:38
