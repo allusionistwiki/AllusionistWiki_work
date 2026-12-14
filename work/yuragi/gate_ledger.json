@@ -939,5 +939,15 @@
   "cleanse": "TCG要素29→19+雑多な構想断片10 決定論分割 / 姉妹23→split 裁定 / 獣人22→split 裁定 / 単件葉22→同軸束合登録 / 人狼→同人ゲーム",
   "verdict_isolation": "applied_v103/ 隔離恒久（r10a..f）",
   "next": "chain_v116 公開連鎖（classify→gate2→scan→regen→publish→linkfix×2→fm→qbuild→push→CI）起動 / 次 tick: overflow sheet 05- 継続"
+ },
+ "tick_20261215T0530_cron": {
+  "date": "2026-12-15T05:30",
+  "gate": "GATE_CLEAN 18781p / 2929 leaves / 2..20 / SEQ0 / scan_bad_leaf_names EXIT0（葉名违反 0）",
+  "v116_abort": "chain_v116 gate2 ABORT: classify merge が v1 base 汚染で SEQ5葉/80件葉再導入 → map を bak_relocate_20261215T0454 へ復元（恒久教訓: publish 連鎖から classify merge を除外、台帳収束済み map を直接使う）",
+  "v117": "chain_v117 起動（classify merge 抜き: gate2→scan→regen→publish→linkfix×2→unresolved0→fm→qbuild→push→CI）。ALIVE 確認済",
+  "cleanse_v116b": "一般名詞葉 11 葉改名（works集/語りの投稿群集/魔法技術群/二大祖国思想/アルセスキャラクター/世界観タイトル/平たい大地の世界/世界観の輪郭/ゲームと遊戯/ゲームメーカー/歴史上の人物→歴史上の人物8+実在人物/歴史・政治/歴史/文化史/時代小説/寓話/名作文学/疑似科学 への 15 件収束分割）",
+  "overflow": "sheet 05/06/07 裁定 75 件適用済・残 ~181（relocate_overflow 台帳）",
+  "verdicts_applied": "applied_v103/ に r10a..f + r11a/b/c + r11d 隔離",
+  "next": "次 tick: chain_v117 完走検知（watch poll）→ live 検証 / overflow sheet 08.. 継続 / v26 監査残り 200 件 / no_quotes 回収 / SEQ_RENAME レーン（連番葉名 0 維持の gen_seq_rename 残 159 葉分）"
  }
 }
