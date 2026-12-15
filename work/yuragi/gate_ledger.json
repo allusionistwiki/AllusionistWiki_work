@@ -563,14 +563,14 @@
   "note": "3a 98/250 + 3b 69/249。大宗=同系N 連番葉（rename 台帳未 apply 分）。leafsubject 実害 19/499=3.8%、world 0。drift 累計 999 葉: major 337(33.7%)、改名解消可 85%。"
  },
  "leaf_drift": {
-  "ver": "ldrift6",
-  "date": "2026-12-15T06:43",
+  "ver": "ldrift7",
+  "date": "2026-12-15T17:36",
   "leaves_audited": 500,
-  "pages_audited": 3326,
-  "drift_pages": 1829,
-  "drift_page_ratio": 55.0,
-  "drift_leaves_ge30pct": 281,
-  "relocate_pages": 1440
+  "pages_audited": 3076,
+  "drift_pages": 1595,
+  "drift_page_ratio": 51.9,
+  "drift_leaves_ge30pct": 310,
+  "relocate_pages": 1345
  },
  "tick_20261212T2145": {
   "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",
@@ -1068,5 +1068,15 @@
   "no_quotes": "subject_pages 増分レーン継続（runs 05:33/07:52/08:58/12:27/13:40・latest 20261215T1340_1ff9 pages=7760 groups=11621 no_quotes 残 3686→減少中）。subjects 面 publish 反映済（site content/subjects 11,657 頁 15:47）。",
   "site": "CN rescan baseline 維持（strict 2 rare 141=原文逐語、v120 CN_GATE 0）。site clean・work push 溜まり解消。",
   "lanes_gpu": "Strata 2 併走（v30 lane1 + ldrift7 fix）≤4 スロット枠内。"
+ },
+ "tick_2026-12-15T1815_cron": {
+  "date": "2026-12-15T18:15",
+  "ldrift7_stats": "500 葉 3076 頁実読: drift 1595 頁(51.9%)・30%超葉 310・leaf_relocate 1345 登録。apply_relocate 適用: moved770 / verdict 権威スキップ301 / overflow270（満杯葉行き）/ leaves3189 min1 max20 seq0（GATE_FAIL=min1 単件葉、absorb 対象）",
+  "absorb": "apply_leaf_clusters レーン起動 PID2488 18:10（manual78/det57 進行）。単件葉吸収+over 分割→GATE_CLEAN 狙い。完了検知 chain_tick23_watch（persist 稼働、次 tick poll）",
+  "overflow_next": "overflow 270 件 → absorb 完後に gen_overflow_sheets（system_map 最終形基準）→ subagent 2×25 裁定レーン（恒久 v103 型）",
+  "v120_ci": "Deploy success 3 連（0e54e377/81fb5a48f/dd0d0c552 16:24 まで）。site 最新デプロイ確認済",
+  "v30": "run2 lane1 DONE ok=79 major=6（judge_fail 約 21%）・lane2 稼働中 PID28108。chain_v121 完走時 aggregate 自動",
+  "noq": "subject_pages 増分レーン再起動 PID3756 18:10（latest 13:40 run・no_quotes 残 3686 から）。完了時 publish 連鎖で subjects 面へ",
+  "ldrift7_recover": "FAILBATCH 2 葉残（古神の系譜/バルタロフ神群）は次 tick で再回収（12 頁）"
  }
 }
