@@ -2470,6 +2470,13 @@ mixi コミュ規約は記述の再利用・分散を明示的に許容してい
             _p.write_text(_t1, encoding="utf-8", newline="")
     for _jp_p in CONTENT.rglob("*.md"):
         _jp_layer(_jp_p)
+        # 恒久 2026-12-16 (t32): 非逐語面の素の html コメントマーカー駆逐
+        # （esbuild html goroutine deadlock 防御・CI run 49590575052 実測）
+        _jp_rel = _jp_p.relative_to(CONTENT).as_posix()
+        if not _jp_rel.startswith(_VERB_PREFIX):
+            _jt = _jp_p.read_text(encoding="utf-8", errors="replace")
+            if "<!--" in _jt or "-->" in _jt:
+                _jp_p.write_text(_jt.replace("<!--", "").replace("-->", ""), encoding="utf-8", newline="")
 
     # 恒久 リンク修復網: 全 wiki リンクを現実ファイルへ検証・remap（slug 旧来流残留を根絶）
     import unicodedata as _udx

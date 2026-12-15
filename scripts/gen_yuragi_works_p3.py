@@ -88,6 +88,10 @@ def main():
         dt = str(rec.get("date") or rec.get("posted") or "").strip()[:32]
         pn = pno.strip()
         head = "\n".join(body.strip().split("\n")[:12])[:900]
+        # 恒久 2026-12-16 (t32): BBS マークアップの html コメントマーカーは原文テキストではない
+        # → 引用描画から機械除去（素の `<!--` が esbuild html パーサを goroutine deadlock で死守させる:
+        # CI 49590575052 実測「Failed to process html null data」）
+        head = head.replace("<!--", "").replace("-->", "")
         slug = ex.norm(title).replace("・", "_").replace("＝", "=").replace("「", "").replace("」", "")
         slug = re.sub(r'[\\/:*?"<>|]', "_", slug)[:120]
         if not slug:
