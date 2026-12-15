@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-16T07:10 tick: 葉名クレンジング完遂 — gen_seq_rename DONE(renamed 102, seq_left 0)、check_leaf_gate GATE_CLEAN 18781p/3325leaf min2 max20 SEQ0（v87、system_map 直接適用済・.bak_seqrename_v87 同梱）。v128 lane1-4 完(各100)→lane5 10/27 稼働。v129 publish 連鎖 armed（V127+V128 DONE 待ち、gate 全配線確認済）。v131/v132 armed（Strata 直列順守）。次: v128 完→v129 自動 publish→CI→v131→v132。",
+ "current": "2026-12-16T07:45 tick: v127 DONE(05:27 gate+cn_sweep) v128 DONE(07:24 GATE_CLEAN 18781p/3325leaf bad_leaf 0)。v31 監査 500 完読: major 50(10%、meta48/type2)・judge_fail 81(次ラウンド回収対象)・verdict reg 2。v129 publish 連鎖 07:25 起動・publish 稼働中(PID 27480)。v131(subj4 regen 168→apply→publish→subj5 監査)・v132(no_quotes L0 引用回収→主題面再生成→マージ→publish) armed 待機。leaf_drift ldrift7(500葉/3076p 実読、drift 51.9%→relocate 1345 台帳化済)。次: v129 完→CI→v131→v132。",
  "rounds": [
   {
    "id": "v3.5",
@@ -1217,5 +1217,14 @@
   "leaf_cleanse_v87": "gen_seq_rename DONE renamed=102 seq_left=0 min2 max20（ログ bad_rename.log）。system_map 直接適用・check_leaf_gate GATE_CLEAN 18781p/3325leaf。bak=system_map.json.bak_seqrename_v87。公開は v129 publish 連鎖に合流（追加 publish 起動なし — Strata/ publish 併走回避）。",
   "chains": "v128 稼働: lane1 05:53完/lane2 06:23完/lane3 06:44完/lane4 06:56完/lane5 83/100 read 進行(10/27)。完了後自動: aggregate_v27→register_v12→apply_v30_majors→check_leaf_gate→scan_bad_leaf_names(→fold_generic)。v129 armed(publish→subj→cn_sweep→linkfix dry+2x→unres=0→html comment balance→CN→frontmatter→qbuild→push→CI watch)。v131 armed(subj4 major168→subj5)。v132 armed(no_quotes L0 回収、V131_DONE 待ち)。",
   "site": "site 3 cats unstaged=稼働 build レーン側（意図的放置）、work audit_v31_read 5 dirty=稼働レーン。ステージしない。"
+ },
+ "tick_2026-12-16T0745_cron": {
+  "v127": "DONE 05:27 (GATE_CLEAN + CN_SWEEP fixed 242/3, cn_gate_bad 0)",
+  "v128": "DONE 07:24 (GATE_CLEAN 18781p/3325leaf min2 max20 SEQ0, bad_leaf 0)",
+  "v31_audit": "500 完読 ok=369 major=50(10%) judge_fail=81; causes meta48/type2; reg 2 (v31_verdict_reg)",
+  "v129_publish": "armed fired 07:25 publish 稼働中 (publish→subj→cn_sweep→linkfix2→unres0→htmlgate→CN→fm→qbuild→push→CI watch)",
+  "v131": "waiting V129_DONE (subj4 major168 regen→apply→publish→subj5 audit)",
+  "v132": "waiting V131_DONE (no_quotes 1531 群 L0 引用回収→主題面再生成→修復 def マージ→publish)",
+  "leaf_drift": "ldrift7 500葉/3076p drift 51.9% relocate 1345 台帳済 (apply 継続レーン)"
  }
 }

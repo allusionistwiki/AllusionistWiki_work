@@ -1,41 +1,62 @@
-# overflow 裁定シート 18（対象葉: 実世界参照・社会/現代系/組織・団体・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 18（対象葉: 実世界参照・神話/現代系/神秘学・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/@BBS.md
-- allusion_entities/@wiki.md
-- allusion_entities/BBS.md
-- allusion_entities/CC-BY-SA 4.0.md
-- allusion_entities/CGM.md
-- allusion_entities/CIA.md
-- allusion_entities/DIA.md
-- allusion_entities/Engrish.md
-- allusion_entities/FBI.md
-- allusion_entities/FSW.md
-- allusion_entities/GNU Free Documentation License.md
-- allusion_entities/GNU GPL.md
-- allusion_entities/Happy New Year.md
-- allusion_entities/JBBS.md
-- allusion_entities/MSNメッセンジャー.md
-- allusion_entities/Mixi.md
-- allusion_entities/NATO.md
-- allusion_entities/NGO.md
-- allusion_entities/NHK-FM.md
-- allusion_entities/NHK.md
+- allusion_entities/イースター.md
+- allusion_entities/ウェヌス.md
+- allusion_entities/ウェーラナッハ.md
+- allusion_entities/ウコンバサラ.md
+- allusion_entities/ウトナピシュティム.md
+- allusion_entities/ウリエル.md
+- allusion_entities/ウロボロス.md
+- allusion_entities/エオストレ.md
+- allusion_entities/エトラメトラトン.md
+- allusion_entities/エペソの書.md
+- allusion_entities/エリ_エリ_レマ_サバクタニ.md
+- allusion_entities/エリュシオン.md
+- allusion_entities/エンジェル.md
+- allusion_entities/エール.md
+- allusion_entities/オアンネス.md
+- allusion_entities/オケアノス.md
+- allusion_entities/オシリス.md
+- allusion_entities/オメガ.md
+- allusion_entities/オヤシロさま.md
+- allusion_entities/オヤシロ様.md
 
-## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
-- miscellaneous用語 (19)
-- 社会制度 (17)
-- 社会現象 (15)
-- 公的機関 (13)
-- 現代文化 (11)
-- 社会階層 (9)
-- 組織・階級 (6)
-- 社会・文化 (6)
-- コピー＆ペースト (5)
-- 社会問題 (5)
-- ネット住民 (3)
-- 公務員 (3)
+## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
+- ギリシャ・エジプト神話 (19)
+- 悪魔と堕天使 (13)
+- 神話と宗教の存在 (12)
+- 神話の怪物 (11)
+- 神話伝承の存在 (9)
+- 仏教概念 (9)
+- 日本神話と妖怪 (7)
+- 雷霆の神 (7)
+- 宇宙と神秘 (7)
+- 神話伝承 (7)
+- 呪術符印 (7)
+- ケルト神話 (6)
+- 特異な現象 (5)
+- 太陽崇拝 (5)
+- 仏教の守護と世界 (5)
+- 終末と啓示 (4)
+- 陰陽と雷の力 (4)
+- 死と再生 (3)
+- 北欧神話 (3)
+- 異教信仰 (3)
+- 異形の存在 (3)
+- アテン (2)
+- アポロン神話 (2)
+- アポロン (2)
+- ノートゥング (2)
+- ヨハネの黙示録 (2)
+- 妖怪 (2)
+- 天狗妖怪 (2)
+- 天界と神域 (2)
+- 冥界と死後の道 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/講談社BOX.md [現葉: 実世界参照・社会/現代系/社会・文化]
- # 講談社BOX(実世界参照 実体) 分類: 文学 / 篇横断: 2 篇 『きゆら』のノベライズ出版レーベルとして実在の書誌情報を参照している ## 概要 講談社BOXは、作中において実在の出版レーベルとして参照される実世界対象であり、主に小説作品のノベライズ出版や雑誌創刊といったメディア展開の文脈で登場する。この名称は単なる固有名詞の提示にとどまらず、物語内のコンテンツが現実世界の商業的枠組みへ接続されることを示す記号として機能している。 篇ごとの使用状況には明確な変転が見られる。ある場面では特定の作品のノベライズ出版元として直接的に言及され、別の場面では秋に創刊予定の新雑誌への掲載媒体として紹介されるなど、出版活動の具体的なプロセスやスケジュールに関連する情報源として扱われている。 これらの記述は、作中の創作活動が実世界の出版業界の動向と密接に結びついていることを示唆しており、関連する作品やメディア展開の実在性を補強する役割を担っている。 ## 使用状況(引用逐語・ref 付き) ### [[allusions/YJ-T163|YJ-T163]] > 「講談社BOXだってさ<ノベライズ」 [[full/YJ-T163/p3#post-203|YJ-T163:203]] ### [[allusions/YJ-T171|YJ-T171]] > 「この秋講談社BOXから創刊される新
+### allusion_entities/グノーシス.md [現葉: 実世界参照・神話/現代系/神話伝承]
+ # グノーシス(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T031) 実在の宗教思想体系であり、投稿80でアルテマイスの出自や文脈の説明に用いられている。 ## 使用状況(引用逐語・ref 付き) > 「とあるグノーシス文書に登場する「天使になった男」。」 [[full/YJ-T031/p1#post-80|YJ-T031:80]] > 「グノーシス系ではよくあること。」 [[full/YJ-T031/p1#post-80|YJ-T031:80]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+
+### allusion_entities/グノーシス主義.md [現葉: 実世界参照・神話/現代系/神話伝承]
+ # グノーシス主義(実世界参照 実体) 分類: 神話・宗教 / 篇横断: 2 篇 ヤルダバオートという名称がグノーシス教義の神名由来であるとの指摘 ## 概要 グノーシス主義は、作中において神名由来の指摘や世界観の記述といった形で参照される実世界概念です。特定の篇では、ヤルダバオートという名称がグノーシス教義の神名に由来するとの指摘を通じて、キャラクター命名の背景やメタ的なネタとして言及されています。また別の篇では、宇宙そのものがグノーシス的であるという記述や、グノーシス的世界の創造行為に対する罰を受けたという発言が見られ、物語内の世界構造や因果関係の説明において重要な役割を果たしています。このように、単なる用語の引用にとどまらず、作中の神話体系や世界の成り立ちを規定する要素として機能しており、篇ごとに名称由来の検証から世界観の定義へと使われ方が変転している点が特徴です。 ## 使用状況(引用逐語・ref 付き) ### [[allusions/YJ-T003|YJ-T003]] > 「以前からグノーシス名ネタで書き込みしてる人がいるし、こっち由来なら平気か。」 [[full/YJ-T003/p3#post-216|YJ-T003:216]] > 「以前からグノーシス名ネタで書き込みしてる人がいるし、」 [[full/YJ-T003/p3#post-216|YJ-T003:216

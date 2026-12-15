@@ -2,44 +2,44 @@
  "ver": "v31",
  "total": 500,
  "verdicts": {
-  "ok": 351,
-  "major": 43,
-  "judge_fail": 106
+  "ok": 369,
+  "major": 50,
+  "judge_fail": 81
  },
  "major_causes": {
-  "meta": 41,
+  "meta": 48,
   "type": 2
  },
  "fix_targets": {
-  "META": 41,
+  "META": 48,
   "物品・道具/キュトス世界/武器": 1,
   "世界観・宇宙論/キュトス世界/パンゲオン世界": 1
  },
  "per_lane": {
   "1": {
    "ok": 71,
-   "major": 8,
-   "judge_fail": 21
+   "major": 9,
+   "judge_fail": 20
   },
   "2": {
-   "major": 13,
-   "judge_fail": 26,
-   "ok": 61
-  },
-  "3": {
-   "ok": 75,
-   "major": 4,
+   "major": 16,
+   "ok": 63,
    "judge_fail": 21
   },
+  "3": {
+   "ok": 82,
+   "major": 5,
+   "judge_fail": 13
+  },
   "4": {
-   "ok": 80,
-   "judge_fail": 11,
-   "major": 9
+   "ok": 82,
+   "major": 10,
+   "judge_fail": 8
   },
   "5": {
-   "judge_fail": 27,
-   "ok": 64,
-   "major": 9
+   "ok": 71,
+   "major": 10,
+   "judge_fail": 19
   }
  },
  "majors": [
@@ -105,6 +105,14 @@
    "cause": "meta",
    "fix": "META",
    "page": "entities/コールット.md",
+   "_lane": 1
+  },
+  {
+   "id": "076",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/冬の魔女とコルセスカの伝承.md",
    "_lane": 1
   },
   {
@@ -212,6 +220,30 @@
    "_lane": 2
   },
   {
+   "id": "176",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/テッラ_デラ_ベリタ(真実の国).md",
+   "_lane": 2
+  },
+  {
+   "id": "187",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/ポータルキワード.md",
+   "_lane": 2
+  },
+  {
+   "id": "190",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ツツミコ_マレタ_魔女狩り.md",
+   "_lane": 2
+  },
+  {
    "id": "204",
    "verdict": "major",
    "cause": "meta",
@@ -241,6 +273,14 @@
    "cause": "meta",
    "fix": "META",
    "page": "works/tュビtュ.md",
+   "_lane": 3
+  },
+  {
+   "id": "246",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/無題_第1回8番_18_時空刑事ナプラサフラス.md",
    "_lane": 3
   },
   {
@@ -316,6 +356,14 @@
    "_lane": 4
   },
   {
+   "id": "375",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/a_4.md",
+   "_lane": 4
+  },
+  {
    "id": "403",
    "verdict": "major",
    "cause": "meta",
@@ -385,6 +433,14 @@
    "cause": "meta",
    "fix": "META",
    "page": "works/二題噺_三題噺の物語版として使えそう.md",
+   "_lane": 5
+  },
+  {
+   "id": "499",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/伝説の猫騎士.md",
    "_lane": 5
   }
  ],
@@ -480,11 +536,6 @@
    "page": "works/魔法少女と委員会の契約システム.md"
   },
   {
-   "id": "076",
-   "lane": 1,
-   "page": "works/冬の魔女とコルセスカの伝承.md"
-  },
-  {
    "id": "077",
    "lane": 1,
    "page": "topics/憲兵騎士団.md"
@@ -513,11 +564,6 @@
    "id": "118",
    "lane": 2,
    "page": "entities/原始ハイミラ教団.md"
-  },
-  {
-   "id": "130",
-   "lane": 2,
-   "page": "allusion_entities/チャット.md"
   },
   {
    "id": "131",
@@ -570,11 +616,6 @@
    "page": "works/紀神設定_2.md"
   },
   {
-   "id": "157",
-   "lane": 2,
-   "page": "entities/食人性のもの.md"
-  },
-  {
    "id": "161",
    "lane": 2,
    "page": "works/欠けた足の王.md"
@@ -595,24 +636,9 @@
    "page": "topics/十二氏三国時代.md"
   },
   {
-   "id": "176",
-   "lane": 2,
-   "page": "works/テッラ_デラ_ベリタ(真実の国).md"
-  },
-  {
    "id": "177",
    "lane": 2,
    "page": "topics/永劫線図書館.md"
-  },
-  {
-   "id": "187",
-   "lane": 2,
-   "page": "entities/ポータルキワード.md"
-  },
-  {
-   "id": "190",
-   "lane": 2,
-   "page": "works/ツツミコ_マレタ_魔女狩り.md"
   },
   {
    "id": "197",
@@ -645,49 +671,14 @@
    "page": "works/白銀の指.md"
   },
   {
-   "id": "228",
-   "lane": 3,
-   "page": "entities/ヒナタボッコ.md"
-  },
-  {
-   "id": "232",
-   "lane": 3,
-   "page": "works/フォグラント戦死経緯.md"
-  },
-  {
-   "id": "234",
-   "lane": 3,
-   "page": "works/猫神教.md"
-  },
-  {
    "id": "236",
    "lane": 3,
    "page": "topics/トゥルサのカーズガン.md"
   },
   {
-   "id": "239",
-   "lane": 3,
-   "page": "entities/ﾃﾞｨｼﾙ.md"
-  },
-  {
-   "id": "240",
-   "lane": 3,
-   "page": "entities/プリエステラ.md"
-  },
-  {
    "id": "243",
    "lane": 3,
    "page": "works/サンズ.md"
-  },
-  {
-   "id": "246",
-   "lane": 3,
-   "page": "works/無題_第1回8番_18_時空刑事ナプラサフラス.md"
-  },
-  {
-   "id": "265",
-   "lane": 3,
-   "page": "works/ドルネスタンルフとセルラ_テリスの設定.md"
   },
   {
    "id": "267",
@@ -703,11 +694,6 @@
    "id": "279",
    "lane": 3,
    "page": "works/魔界拳法九条と護拳派_魔教派の対立.md"
-  },
-  {
-   "id": "280",
-   "lane": 3,
-   "page": "works/紀神殿建立の記述.md"
   },
   {
    "id": "281",
@@ -733,16 +719,6 @@
    "id": "306",
    "lane": 4,
    "page": "works/バエルの起源と地位.md"
-  },
-  {
-   "id": "319",
-   "lane": 4,
-   "page": "entities/カタコンベ.md"
-  },
-  {
-   "id": "332",
-   "lane": 4,
-   "page": "entities/竜と猫.md"
   },
   {
    "id": "340",
@@ -775,11 +751,6 @@
    "page": "works/地球の扉.md"
   },
   {
-   "id": "375",
-   "lane": 4,
-   "page": "works/a_4.md"
-  },
-  {
    "id": "392",
    "lane": 4,
    "page": "works/ウンデカ_オクタデカ(種族設定).md"
@@ -790,19 +761,9 @@
    "page": "entities/理風.md"
   },
   {
-   "id": "407",
-   "lane": 5,
-   "page": "works/封魔第6研究所.md"
-  },
-  {
    "id": "409",
    "lane": 5,
    "page": "works/沙羅双樹.md"
-  },
-  {
-   "id": "420",
-   "lane": 5,
-   "page": "works/抗う者.md"
   },
   {
    "id": "421",
@@ -825,11 +786,6 @@
    "page": "allusion_entities/イア！イア！.md"
   },
   {
-   "id": "440",
-   "lane": 5,
-   "page": "entities/麻薬の密売.md"
-  },
-  {
    "id": "446",
    "lane": 5,
    "page": "entities/ゲッヘーナ.md"
@@ -840,29 +796,9 @@
    "page": "entities/亜大陸地方.md"
   },
   {
-   "id": "457",
-   "lane": 5,
-   "page": "entities/四つの月.md"
-  },
-  {
-   "id": "460",
-   "lane": 5,
-   "page": "allusion_entities/ペレテケンヌル.md"
-  },
-  {
    "id": "461",
    "lane": 5,
    "page": "entities/ゾート.md"
-  },
-  {
-   "id": "464",
-   "lane": 5,
-   "page": "works/マグドールの苦笑.md"
-  },
-  {
-   "id": "465",
-   "lane": 5,
-   "page": "works/第二次建国戦争.md"
   },
   {
    "id": "466",
@@ -913,11 +849,6 @@
    "id": "494",
    "lane": 5,
    "page": "entities/モテに関するあらゆるエフェクトを司るエンジン.md"
-  },
-  {
-   "id": "499",
-   "lane": 5,
-   "page": "works/伝説の猫騎士.md"
   }
  ],
  "notes": "major=配置是正対象（apply 側へ）, judge_fail=再判定レーン（Strata 直列）投入対象"
