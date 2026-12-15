@@ -1172,5 +1172,12 @@
   "no_quotes": "飽和収束済み (3686 群=全コーパス逐語ハーベストで引用素材ゼロ・原文至上で供給しない) — 項目 3 完了",
   "leaf_drift": "ldrift7 登録維持 (500葉/3076頁 drift 1595=51.9%・relocate 1345→apply moved770+absorb/ovf 収束済、ゲート clean)",
   "housekeeping": "stale v123.lock 除去。Strata: audit lane2 のみ稼働（1スロット）"
+ },
+ "tick_2026-12-16T0315_cron": {
+  "date": "2026-12-16T03:15",
+  "item5_start": "subj4 シート生成（500 件・5 レーン・seed 20271216・subjects 面 11,735 頁から quotes 層化）。chain_v130 起動 03:09 (proc_410b8bf3086f, persist): lane1-5 直列（YJ_CTX=1 YJ_RAG=1）→ SUBJ4_STATS（major 率+cause 内訳）→ SUBJ4_DONE",
+  "subj_prior": "subj1+2+3 累計 1500 件: ok953 major539 judge_fail8 → major 36.1%。342a 全面再生成後の現行面での再監査が subj4（閾値 1% 目標）",
+  "lanes": "Strata 2 併走（v126 lane2 60/100 + v130 subj4 lane1）＝4 スロット枠内、GPU 100%",
+  "housekeeping": "stale chain lock v100-v103 除去（v123 は 03:04 に除去済）"
  }
 }
