@@ -1151,5 +1151,26 @@
   "cn_sweep_t32": "CN_GATE 896→0: 真因=类型 supply leak（20261122T2200_l1works 985 頁 + 旧 l1en 2 run、Lane P3 旧テンプレ 类型 ラベル）。供給 run 側 sweep 1110 頁 + site 面 layer sweep 1140 頁（cn_gate.jp_fix・引用/逐語層は CN2JP 置換のみ）。恒久教訓=供給 run ファイル側 sweep 必須（publish 末尾 sweep 後に供給される Lane T/U/P3 系は sweep 対象外）",
   "gates": "CN_GATE 0 / UNRES 0 / FM PASS 49363 頁",
   "qbuild": "qi-build 再走 01:23 起動 PID27920（初走は foreground kill で道ずれ）→ site commit/push + work commit/push + CI watch 続く"
+ },
+ "tick_2026-12-16T0225_cron": {
+  "date": "2026-12-16T02:25",
+  "site_commits": "4e5c45d2 (v87 cleanse+v30 majors+CN sweep, 20k 頁) → CI 49590575052 FAILURE: Failed to process html works/ビビに関する引用集.md + esbuild goroutine deadlock",
+  "root_cause": "引用描写内の素の `<!--`（BBS マークアップ混入、works P3 head 供給・run 20261122T2400_l1works 1 頁）。未閉じ html コメント→micromark が以後全文をコメント化→esbuild html パーサ deadlock（node 26.7.0 CI linux 実測）。ローカル node26 win は parse 通過",
+  "gates": "恒久三段: gen_yuragi_works_p3.py head 除去 / publish 末尾 sweep 除去（非逐語面）/ cn_sweep_yuragi.py 恒久 sweep（run+site）。site 3 頁・run 1 頁 strip 済",
+  "retry": "site 4ec7a2de0 (marker strip) push → CI watch 稼働。work 684c2b61 (scripts gates + v31 sheets)",
+  "audit_next": "v31 500 件シート生成済 → chain_v126 lane1 40/100 進（FAIL 11=judge_fail 回収は jf レーン）→ v127 watchdog が register/apply/gate/cn_sweep 自動",
+  "qbuild_local": "qi-build full 完走確認中（parse 完・Emitting 段階・Failed to process 0）",
+  "ci_run": "watch 49598436686（Full build 進行・マーカークラッシュ地点通過済）。同 SHA 系 49590849470(2cdaa389 bot 派生) も同因 failure 済 → 4ec7a2de で収束確認"
+ },
+ "tick_2026-12-16T0310_cron": {
+  "date": "2026-12-16T03:10",
+  "ci_live": "marker-strip 収束確定: CI 49598436686 (4ec7a2de) success + 49606728815 (5a8e0411) success。live 実測 works/ビビに関する引用集 200・<!-- 0 / --> 0・title 正常、top 200 (810KB)。esbuild html deadlock 解消",
+  "v31_audit": "chain_v126 稼働: lane1 DONE ok71/major8(judge_fail 29)、lane2 50+ 進行(FAIL 13)。lane3-5 後続、V126_DONE ~04:50 見込。chain_v127 armed (register/apply/gate/cn_sweep)",
+  "chain_v128": "新規起動 03:06 (proc_078c6fb7717a, persist): V126_DONE 検知→strip_v31_jf (judge_fail 再判定)→lane resume 1-5→aggregate/register_v12/apply_v30_majors→check_leaf_gate+scan_bad_leaf_names+fold_generic guard→V128_DONE",
+  "chain_v129": "新規起動 03:06 (proc_d62bae5f3a68, persist): V127_DONE+V128_DONE 検知→publish→subj供給→cn_sweep→linkfix DRY+2pass→unresolved=0ゲート→HTML_Markers 均衡ゲート(new、非逐語面 <!--/--> 计数一致)→CN_GATE→frontmatter→qi-build(Failed to process=0 ゲート)→site/work commit+push→CI watch→V129_DONE",
+  "leaf_cleanse": "GATE_CLEAN 維持 (18781p/3349葉 2..20 SEQ0 bad0・00:05 実測)、v87 公開済 CI 緑",
+  "no_quotes": "飽和収束済み (3686 群=全コーパス逐語ハーベストで引用素材ゼロ・原文至上で供給しない) — 項目 3 完了",
+  "leaf_drift": "ldrift7 登録維持 (500葉/3076頁 drift 1595=51.9%・relocate 1345→apply moved770+absorb/ovf 収束済、ゲート clean)",
+  "housekeeping": "stale v123.lock 除去。Strata: audit lane2 のみ稼働（1スロット）"
  }
 }
