@@ -1,0 +1,144 @@
+# v 監査集計 v30（決定論・read lanes 合成）
+
+total=500 ok=374 major=35 judge_fail=91
+
+## レーン別
+- lane 1: total=100 ok=79 major=6 judge_fail=15
+- lane 2: total=100 ok=75 major=9 judge_fail=16
+- lane 3: total=100 ok=78 major=6 judge_fail=16
+- lane 4: total=100 ok=78 major=4 judge_fail=18
+- lane 5: total=100 ok=64 major=10 judge_fail=26
+
+## major cause 内訳
+- meta: 33
+- leafsubject: 2
+
+## 配置是正対象（major・fix 提案）
+- lane1 id=005 works/カオスに引かれてやって来たよ.md → META
+- lane1 id=030 entities/風の王.md → META
+- lane1 id=049 works/討伐パーティ詳細_チルマフと魔女アルセスの設定.md → META
+- lane1 id=081 works/孔雀色のブリシュール.md → META
+- lane1 id=083 works/隠し階段.md → META
+- lane1 id=099 allusion_entities/ナタリエル.md → 実世界参照・歴史・人物/現代系/ダンテ
+- lane2 id=151 entities/防御特化.md → 技・武具/キュトス世界/特殊能力と技
+- lane2 id=101 works/秋ナスは嫁に食わすな.md → META
+- lane2 id=122 works/無題_テンボトアン.md → META
+- lane2 id=141 works/宿屋のおっかさん.md → META
+- lane2 id=158 works/竜神信教の組織構造.md → META
+- lane2 id=162 works/フルフミブァルム神話.md → META
+- lane2 id=167 works/海への誘い文句集.md → META
+- lane2 id=173 works/ファーゾナーとチルマフの設定.md → META
+- lane2 id=193 works/幕間劇.md → META
+- lane3 id=218 works/アテーナーの宣言.md → META
+- lane3 id=237 works/アレのドイツ語解説.md → META
+- lane3 id=247 works/卓袱台.md → META
+- lane3 id=256 works/シノビガミにおけるサイバーカラテの流派設定.md → META
+- lane3 id=262 works/霊団と新生イルミナティの台頭.md → META
+- lane3 id=273 topics/地理.md → META
+- lane4 id=311 works/耳鳴り.md → META
+- lane4 id=316 works/インターヴァルの能力構想.md → META
+- lane4 id=361 works/ナデシコ風文字格ゲー.md → META
+- lane4 id=387 works/a_3.md → META
+- lane5 id=430 works/第一次状況整理.md → META
+- lane5 id=435 works/無題_模倣者エンピツ.md → META
+- lane5 id=437 works/ポエマー戦役.md → META
+- lane5 id=441 works/名前がIDになっている都市の設定.md → META
+- lane5 id=448 works/無題_ピュクティェト語りて曰く.md → META
+- lane5 id=476 allusion_entities/平成の黙示録.md → META
+- lane5 id=490 topics/最果ての二人.md → META
+- lane5 id=494 works/名前のない姉妹の呼称提案.md → META
+- lane5 id=465 works/神の忘却とリセット.md → META
+- lane5 id=486 works/正義の人斬りサーベルと娘.md → META
+
+## 再判定対象（judge_fail）
+- lane1 id=011 allusion_entities/サングラス.md
+- lane1 id=013 works/姉妹の呼称.md
+- lane1 id=028 works/ルウテト.md
+- lane1 id=031 works/ラギル_ナ_ケブーヌ.md
+- lane1 id=032 allusion_entities/メガネ.md
+- lane1 id=034 entities/カオウモ.md
+- lane1 id=040 topics/被召芯.md
+- lane1 id=041 entities/パンテオォォンストライク.md
+- lane1 id=042 entities/QlairenosefimteErs.md
+- lane1 id=055 works/紀元神群の勢力を支える仕組み.md
+- lane1 id=062 works/ルスクウォミーズの復活画策.md
+- lane1 id=069 works/グレンテルヒのウニ.md
+- lane1 id=074 entities/完全破壊シーケンサ.md
+- lane1 id=094 topics/ウィッチ欧州.md
+- lane1 id=097 works/存在素と信仰者に関する教義的記述.md
+- lane2 id=112 works/ロワスカーグの記述.md
+- lane2 id=114 works/ノロ.md
+- lane2 id=118 works/半通チャウチャウ.md
+- lane2 id=126 allusion_entities/バーガー.md
+- lane2 id=127 works/核ボタン.md
+- lane2 id=129 works/キュトスの伝承.md
+- lane2 id=134 works/造花リレー小説企画.md
+- lane2 id=136 topics/刈り取りの軍勢.md
+- lane2 id=150 entities/竜神.md
+- lane2 id=154 works/密室事件_3.md
+- lane2 id=164 topics/デストロイア.md
+- lane2 id=165 allusion_entities/20世紀末.md
+- lane2 id=166 topics/南東の脅威.md
+- lane2 id=174 topics/運営船.md
+- lane2 id=183 topics/肥満体系.md
+- lane2 id=187 works/ヒー_チャン通商団.md
+- lane3 id=206 entities/人工進化.md
+- lane3 id=211 topics/デュスタル_ムーン_サーン.md
+- lane3 id=220 entities/ナットゥーラネヴァーツキー.md
+- lane3 id=231 entities/HF(フッ化水素).md
+- lane3 id=235 works/思晶石.md
+- lane3 id=239 entities/シン=グロークス.md
+- lane3 id=241 entities/般若.md
+- lane3 id=250 allusion_entities/ライトノベル.md
+- lane3 id=253 entities/ネズミー王国.md
+- lane3 id=259 works/万英殿.md
+- lane3 id=261 works/紀神戦隊カミナンジャー.md
+- lane3 id=265 works/お団子.md
+- lane3 id=269 topics/ラクルラール.md
+- lane3 id=271 works/新史暦2885年の宇宙勢力図.md
+- lane3 id=285 works/クランテルトエルス.md
+- lane3 id=296 entities/ティシムガンド共和国.md
+- lane4 id=304 works/カナコと勇者太郎.md
+- lane4 id=305 works/真なる銅.md
+- lane4 id=309 entities/ゆらぎ.md
+- lane4 id=324 works/ファルヴァクルスの幻想鍛冶.md
+- lane4 id=332 entities/人類統一連邦.md
+- lane4 id=333 works/フィラルディア(キャラクター設定).md
+- lane4 id=339 works/サーモンピンクアリス.md
+- lane4 id=340 topics/追放されし者たちの集落.md
+- lane4 id=349 entities/ダークエルフ.md
+- lane4 id=362 topics/アーリ_メルエット.md
+- lane4 id=363 entities/るでしょ.md
+- lane4 id=368 works/シーニュ_エンパイア.md
+- lane4 id=369 works/エフラス召喚顛末.md
+- lane4 id=375 works/女の子だけが使える秘密のなげっぱなしジャーマン.md
+- lane4 id=376 works/ファルナビスと死者の群れ.md
+- lane4 id=380 works/友達の友達の話.md
+- lane4 id=385 works/沙羅双樹.md
+- lane4 id=389 works/星見の塔_2.md
+- lane5 id=404 topics/人間.md
+- lane5 id=409 entities/新_霊団.md
+- lane5 id=416 works/オラリス_リオンローラン.md
+- lane5 id=420 works/解き放たれしネオンテトル.md
+- lane5 id=422 entities/フォルハトン.md
+- lane5 id=423 entities/パンゲオン_ザ_ダンジョン.md
+- lane5 id=424 entities/粘糸地獄.md
+- lane5 id=425 works/月時計.md
+- lane5 id=432 allusion_entities/スチームパンク.md
+- lane5 id=439 works/黄金期.md
+- lane5 id=443 allusion_entities/トントロポロロンズ_ボルジャーノン.md
+- lane5 id=446 works/リト_ブラッセ.md
+- lane5 id=449 works/シャオ_シュオ.md
+- lane5 id=455 topics/魔王.md
+- lane5 id=456 topics/システマー.md
+- lane5 id=457 entities/真白き同胞の翼.md
+- lane5 id=459 topics/ポニー.md
+- lane5 id=462 entities/フレオフラアフルレフロ_ルフリフレルファルハリュヴィフォル.md
+- lane5 id=463 topics/秩序.md
+- lane5 id=473 topics/北方帝国.md
+- lane5 id=478 works/大魔導船時代.md
+- lane5 id=481 entities/聖母.md
+- lane5 id=483 works/レイヴィニツィア.md
+- lane5 id=492 topics/知神の盾.md
+- lane5 id=498 entities/エクリーオベレッカ.md
+- lane5 id=500 entities/エンタシス.md

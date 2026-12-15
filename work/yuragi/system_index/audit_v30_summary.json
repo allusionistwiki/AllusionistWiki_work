@@ -1,0 +1,785 @@
+{
+ "ver": "v30",
+ "total": 500,
+ "verdicts": {
+  "ok": 374,
+  "major": 35,
+  "judge_fail": 91
+ },
+ "major_causes": {
+  "meta": 33,
+  "leafsubject": 2
+ },
+ "fix_targets": {
+  "META": 33,
+  "実世界参照・歴史・人物/現代系/ダンテ": 1,
+  "技・武具/キュトス世界/特殊能力と技": 1
+ },
+ "per_lane": {
+  "1": {
+   "ok": 79,
+   "major": 6,
+   "judge_fail": 15
+  },
+  "2": {
+   "ok": 75,
+   "major": 9,
+   "judge_fail": 16
+  },
+  "3": {
+   "ok": 78,
+   "judge_fail": 16,
+   "major": 6
+  },
+  "4": {
+   "ok": 78,
+   "judge_fail": 18,
+   "major": 4
+  },
+  "5": {
+   "ok": 64,
+   "major": 10,
+   "judge_fail": 26
+  }
+ },
+ "majors": [
+  {
+   "id": "005",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/カオスに引かれてやって来たよ.md",
+   "_lane": 1
+  },
+  {
+   "id": "030",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/風の王.md",
+   "_lane": 1
+  },
+  {
+   "id": "049",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/討伐パーティ詳細_チルマフと魔女アルセスの設定.md",
+   "_lane": 1
+  },
+  {
+   "id": "081",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/孔雀色のブリシュール.md",
+   "_lane": 1
+  },
+  {
+   "id": "083",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/隠し階段.md",
+   "_lane": 1
+  },
+  {
+   "id": "099",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "実世界参照・歴史・人物/現代系/ダンテ",
+   "page": "allusion_entities/ナタリエル.md",
+   "_lane": 1
+  },
+  {
+   "id": "151",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "技・武具/キュトス世界/特殊能力と技",
+   "page": "entities/防御特化.md",
+   "_lane": 2
+  },
+  {
+   "id": "101",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/秋ナスは嫁に食わすな.md",
+   "_lane": 2
+  },
+  {
+   "id": "122",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/無題_テンボトアン.md",
+   "_lane": 2
+  },
+  {
+   "id": "141",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/宿屋のおっかさん.md",
+   "_lane": 2
+  },
+  {
+   "id": "158",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/竜神信教の組織構造.md",
+   "_lane": 2
+  },
+  {
+   "id": "162",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/フルフミブァルム神話.md",
+   "_lane": 2
+  },
+  {
+   "id": "167",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/海への誘い文句集.md",
+   "_lane": 2
+  },
+  {
+   "id": "173",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ファーゾナーとチルマフの設定.md",
+   "_lane": 2
+  },
+  {
+   "id": "193",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/幕間劇.md",
+   "_lane": 2
+  },
+  {
+   "id": "218",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/アテーナーの宣言.md",
+   "_lane": 3
+  },
+  {
+   "id": "237",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/アレのドイツ語解説.md",
+   "_lane": 3
+  },
+  {
+   "id": "247",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/卓袱台.md",
+   "_lane": 3
+  },
+  {
+   "id": "256",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/シノビガミにおけるサイバーカラテの流派設定.md",
+   "_lane": 3
+  },
+  {
+   "id": "262",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/霊団と新生イルミナティの台頭.md",
+   "_lane": 3
+  },
+  {
+   "id": "273",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "topics/地理.md",
+   "_lane": 3
+  },
+  {
+   "id": "311",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/耳鳴り.md",
+   "_lane": 4
+  },
+  {
+   "id": "316",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/インターヴァルの能力構想.md",
+   "_lane": 4
+  },
+  {
+   "id": "361",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ナデシコ風文字格ゲー.md",
+   "_lane": 4
+  },
+  {
+   "id": "387",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/a_3.md",
+   "_lane": 4
+  },
+  {
+   "id": "430",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/第一次状況整理.md",
+   "_lane": 5
+  },
+  {
+   "id": "435",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/無題_模倣者エンピツ.md",
+   "_lane": 5
+  },
+  {
+   "id": "437",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ポエマー戦役.md",
+   "_lane": 5
+  },
+  {
+   "id": "441",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/名前がIDになっている都市の設定.md",
+   "_lane": 5
+  },
+  {
+   "id": "448",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/無題_ピュクティェト語りて曰く.md",
+   "_lane": 5
+  },
+  {
+   "id": "476",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "allusion_entities/平成の黙示録.md",
+   "_lane": 5
+  },
+  {
+   "id": "490",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "topics/最果ての二人.md",
+   "_lane": 5
+  },
+  {
+   "id": "494",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/名前のない姉妹の呼称提案.md",
+   "_lane": 5
+  },
+  {
+   "id": "465",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/神の忘却とリセット.md",
+   "_lane": 5
+  },
+  {
+   "id": "486",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/正義の人斬りサーベルと娘.md",
+   "_lane": 5
+  }
+ ],
+ "judge_fail_ids": [
+  {
+   "id": "011",
+   "lane": 1,
+   "page": "allusion_entities/サングラス.md"
+  },
+  {
+   "id": "013",
+   "lane": 1,
+   "page": "works/姉妹の呼称.md"
+  },
+  {
+   "id": "028",
+   "lane": 1,
+   "page": "works/ルウテト.md"
+  },
+  {
+   "id": "031",
+   "lane": 1,
+   "page": "works/ラギル_ナ_ケブーヌ.md"
+  },
+  {
+   "id": "032",
+   "lane": 1,
+   "page": "allusion_entities/メガネ.md"
+  },
+  {
+   "id": "034",
+   "lane": 1,
+   "page": "entities/カオウモ.md"
+  },
+  {
+   "id": "040",
+   "lane": 1,
+   "page": "topics/被召芯.md"
+  },
+  {
+   "id": "041",
+   "lane": 1,
+   "page": "entities/パンテオォォンストライク.md"
+  },
+  {
+   "id": "042",
+   "lane": 1,
+   "page": "entities/QlairenosefimteErs.md"
+  },
+  {
+   "id": "055",
+   "lane": 1,
+   "page": "works/紀元神群の勢力を支える仕組み.md"
+  },
+  {
+   "id": "062",
+   "lane": 1,
+   "page": "works/ルスクウォミーズの復活画策.md"
+  },
+  {
+   "id": "069",
+   "lane": 1,
+   "page": "works/グレンテルヒのウニ.md"
+  },
+  {
+   "id": "074",
+   "lane": 1,
+   "page": "entities/完全破壊シーケンサ.md"
+  },
+  {
+   "id": "094",
+   "lane": 1,
+   "page": "topics/ウィッチ欧州.md"
+  },
+  {
+   "id": "097",
+   "lane": 1,
+   "page": "works/存在素と信仰者に関する教義的記述.md"
+  },
+  {
+   "id": "112",
+   "lane": 2,
+   "page": "works/ロワスカーグの記述.md"
+  },
+  {
+   "id": "114",
+   "lane": 2,
+   "page": "works/ノロ.md"
+  },
+  {
+   "id": "118",
+   "lane": 2,
+   "page": "works/半通チャウチャウ.md"
+  },
+  {
+   "id": "126",
+   "lane": 2,
+   "page": "allusion_entities/バーガー.md"
+  },
+  {
+   "id": "127",
+   "lane": 2,
+   "page": "works/核ボタン.md"
+  },
+  {
+   "id": "129",
+   "lane": 2,
+   "page": "works/キュトスの伝承.md"
+  },
+  {
+   "id": "134",
+   "lane": 2,
+   "page": "works/造花リレー小説企画.md"
+  },
+  {
+   "id": "136",
+   "lane": 2,
+   "page": "topics/刈り取りの軍勢.md"
+  },
+  {
+   "id": "150",
+   "lane": 2,
+   "page": "entities/竜神.md"
+  },
+  {
+   "id": "154",
+   "lane": 2,
+   "page": "works/密室事件_3.md"
+  },
+  {
+   "id": "164",
+   "lane": 2,
+   "page": "topics/デストロイア.md"
+  },
+  {
+   "id": "165",
+   "lane": 2,
+   "page": "allusion_entities/20世紀末.md"
+  },
+  {
+   "id": "166",
+   "lane": 2,
+   "page": "topics/南東の脅威.md"
+  },
+  {
+   "id": "174",
+   "lane": 2,
+   "page": "topics/運営船.md"
+  },
+  {
+   "id": "183",
+   "lane": 2,
+   "page": "topics/肥満体系.md"
+  },
+  {
+   "id": "187",
+   "lane": 2,
+   "page": "works/ヒー_チャン通商団.md"
+  },
+  {
+   "id": "206",
+   "lane": 3,
+   "page": "entities/人工進化.md"
+  },
+  {
+   "id": "211",
+   "lane": 3,
+   "page": "topics/デュスタル_ムーン_サーン.md"
+  },
+  {
+   "id": "220",
+   "lane": 3,
+   "page": "entities/ナットゥーラネヴァーツキー.md"
+  },
+  {
+   "id": "231",
+   "lane": 3,
+   "page": "entities/HF(フッ化水素).md"
+  },
+  {
+   "id": "235",
+   "lane": 3,
+   "page": "works/思晶石.md"
+  },
+  {
+   "id": "239",
+   "lane": 3,
+   "page": "entities/シン=グロークス.md"
+  },
+  {
+   "id": "241",
+   "lane": 3,
+   "page": "entities/般若.md"
+  },
+  {
+   "id": "250",
+   "lane": 3,
+   "page": "allusion_entities/ライトノベル.md"
+  },
+  {
+   "id": "253",
+   "lane": 3,
+   "page": "entities/ネズミー王国.md"
+  },
+  {
+   "id": "259",
+   "lane": 3,
+   "page": "works/万英殿.md"
+  },
+  {
+   "id": "261",
+   "lane": 3,
+   "page": "works/紀神戦隊カミナンジャー.md"
+  },
+  {
+   "id": "265",
+   "lane": 3,
+   "page": "works/お団子.md"
+  },
+  {
+   "id": "269",
+   "lane": 3,
+   "page": "topics/ラクルラール.md"
+  },
+  {
+   "id": "271",
+   "lane": 3,
+   "page": "works/新史暦2885年の宇宙勢力図.md"
+  },
+  {
+   "id": "285",
+   "lane": 3,
+   "page": "works/クランテルトエルス.md"
+  },
+  {
+   "id": "296",
+   "lane": 3,
+   "page": "entities/ティシムガンド共和国.md"
+  },
+  {
+   "id": "304",
+   "lane": 4,
+   "page": "works/カナコと勇者太郎.md"
+  },
+  {
+   "id": "305",
+   "lane": 4,
+   "page": "works/真なる銅.md"
+  },
+  {
+   "id": "309",
+   "lane": 4,
+   "page": "entities/ゆらぎ.md"
+  },
+  {
+   "id": "324",
+   "lane": 4,
+   "page": "works/ファルヴァクルスの幻想鍛冶.md"
+  },
+  {
+   "id": "332",
+   "lane": 4,
+   "page": "entities/人類統一連邦.md"
+  },
+  {
+   "id": "333",
+   "lane": 4,
+   "page": "works/フィラルディア(キャラクター設定).md"
+  },
+  {
+   "id": "339",
+   "lane": 4,
+   "page": "works/サーモンピンクアリス.md"
+  },
+  {
+   "id": "340",
+   "lane": 4,
+   "page": "topics/追放されし者たちの集落.md"
+  },
+  {
+   "id": "349",
+   "lane": 4,
+   "page": "entities/ダークエルフ.md"
+  },
+  {
+   "id": "362",
+   "lane": 4,
+   "page": "topics/アーリ_メルエット.md"
+  },
+  {
+   "id": "363",
+   "lane": 4,
+   "page": "entities/るでしょ.md"
+  },
+  {
+   "id": "368",
+   "lane": 4,
+   "page": "works/シーニュ_エンパイア.md"
+  },
+  {
+   "id": "369",
+   "lane": 4,
+   "page": "works/エフラス召喚顛末.md"
+  },
+  {
+   "id": "375",
+   "lane": 4,
+   "page": "works/女の子だけが使える秘密のなげっぱなしジャーマン.md"
+  },
+  {
+   "id": "376",
+   "lane": 4,
+   "page": "works/ファルナビスと死者の群れ.md"
+  },
+  {
+   "id": "380",
+   "lane": 4,
+   "page": "works/友達の友達の話.md"
+  },
+  {
+   "id": "385",
+   "lane": 4,
+   "page": "works/沙羅双樹.md"
+  },
+  {
+   "id": "389",
+   "lane": 4,
+   "page": "works/星見の塔_2.md"
+  },
+  {
+   "id": "404",
+   "lane": 5,
+   "page": "topics/人間.md"
+  },
+  {
+   "id": "409",
+   "lane": 5,
+   "page": "entities/新_霊団.md"
+  },
+  {
+   "id": "416",
+   "lane": 5,
+   "page": "works/オラリス_リオンローラン.md"
+  },
+  {
+   "id": "420",
+   "lane": 5,
+   "page": "works/解き放たれしネオンテトル.md"
+  },
+  {
+   "id": "422",
+   "lane": 5,
+   "page": "entities/フォルハトン.md"
+  },
+  {
+   "id": "423",
+   "lane": 5,
+   "page": "entities/パンゲオン_ザ_ダンジョン.md"
+  },
+  {
+   "id": "424",
+   "lane": 5,
+   "page": "entities/粘糸地獄.md"
+  },
+  {
+   "id": "425",
+   "lane": 5,
+   "page": "works/月時計.md"
+  },
+  {
+   "id": "432",
+   "lane": 5,
+   "page": "allusion_entities/スチームパンク.md"
+  },
+  {
+   "id": "439",
+   "lane": 5,
+   "page": "works/黄金期.md"
+  },
+  {
+   "id": "443",
+   "lane": 5,
+   "page": "allusion_entities/トントロポロロンズ_ボルジャーノン.md"
+  },
+  {
+   "id": "446",
+   "lane": 5,
+   "page": "works/リト_ブラッセ.md"
+  },
+  {
+   "id": "449",
+   "lane": 5,
+   "page": "works/シャオ_シュオ.md"
+  },
+  {
+   "id": "455",
+   "lane": 5,
+   "page": "topics/魔王.md"
+  },
+  {
+   "id": "456",
+   "lane": 5,
+   "page": "topics/システマー.md"
+  },
+  {
+   "id": "457",
+   "lane": 5,
+   "page": "entities/真白き同胞の翼.md"
+  },
+  {
+   "id": "459",
+   "lane": 5,
+   "page": "topics/ポニー.md"
+  },
+  {
+   "id": "462",
+   "lane": 5,
+   "page": "entities/フレオフラアフルレフロ_ルフリフレルファルハリュヴィフォル.md"
+  },
+  {
+   "id": "463",
+   "lane": 5,
+   "page": "topics/秩序.md"
+  },
+  {
+   "id": "473",
+   "lane": 5,
+   "page": "topics/北方帝国.md"
+  },
+  {
+   "id": "478",
+   "lane": 5,
+   "page": "works/大魔導船時代.md"
+  },
+  {
+   "id": "481",
+   "lane": 5,
+   "page": "entities/聖母.md"
+  },
+  {
+   "id": "483",
+   "lane": 5,
+   "page": "works/レイヴィニツィア.md"
+  },
+  {
+   "id": "492",
+   "lane": 5,
+   "page": "topics/知神の盾.md"
+  },
+  {
+   "id": "498",
+   "lane": 5,
+   "page": "entities/エクリーオベレッカ.md"
+  },
+  {
+   "id": "500",
+   "lane": 5,
+   "page": "entities/エンタシス.md"
+  }
+ ],
+ "notes": "major=配置是正対象（apply 側へ）, judge_fail=再判定レーン（Strata 直列）投入対象"
+}

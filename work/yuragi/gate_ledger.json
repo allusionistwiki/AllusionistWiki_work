@@ -1093,5 +1093,15 @@
   "no_quotes": "subj_regen_noq tick23 完走: SUBJECT_PAGES_DONE groups=11621 written=7760 run=20261215T1809_0081（publish 連鎖は gate 収束後の次チェーンで）",
   "v30": "run1 完(500) → run2 再走 lane4 完 ok78 major4、lane5 稼働（chain_v121 監視・完走時 aggregate 自動）",
   "work_commit": "a84f1f877 push 済"
+ },
+ "tick_20261215T2030_cron": {
+  "date": "2026-12-15T20:30",
+  "seq_rename": "gen_seq_rename DONE renamed102 seq_left0（台帳1538件）、map 直適用確認",
+  "generic_leaves": "generic 葉2件（キャラクター7/漫画家2）subagent 全件実読裁定 → 9ページ全件既存葉 relocate（音楽/TVアニメ/実写映画/芸能キャラクター/少年漫画原作/日本文化）、leaf_relocate.json 登録、葉2件消滅",
+  "gate": "check_leaf_gate 18781/leaves3217 min2 max20 SEQ0 + scan_bad_leaf_names bad=0 GATE_CLEAN",
+  "classify_v117": "classify_yuragi_system_merge は LLM台帳 re-stamp で回帰（max80/over45 assert死、v104_bad/v116_aborted と同型）→ 採用せず gate-clean map 直接 publish 方針",
+  "v30_audit": "major35/500=7.0%（meta33+leafsubject2）: 17件 verdict台帳登録（計3935件）・25件 map 適用+1件葉収束 → GATE_CLEAN 維持。judge_fail91 件 strip 再判定レーン起動（proc_7420badddb8e、FAILBATCH 型 404=Strataスロット枯渇・4slot 稼働確認）",
+  "noq": "l0_quotes 再抽出完（48891post scan 3821群hit/20401引用、飽和確認）→ prev0858 と和集合 20573/3831。subject ページ再生成レーン起動（proc_4ddc0649bba1）",
+  "chain": "chain_v117.sh 起動（gate→publish→linkfix x2→fm→qbuild qi-build→site/work commit/push、PY は echo-glob 解決で mask-path 事故修復）proc_72b8c779ac5a"
  }
 }
