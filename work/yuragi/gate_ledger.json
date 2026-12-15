@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-16T06:35 tick: v128 lane3 再判定レーン進行(lane1-2 完)、v129/v131/v132 armed。leaf_relocate 完結(1174適用済+27 追加+129 overflow 登録)。次: v128 完→v129 publish→CI→v131 subj regen→v132 no_quotes 主題面。to_gone99 吸収台帳照合 + overflow129 シート裁定が残りレーン。",
+ "current": "2026-12-16T07:10 tick: 葉名クレンジング完遂 — gen_seq_rename DONE(renamed 102, seq_left 0)、check_leaf_gate GATE_CLEAN 18781p/3325leaf min2 max20 SEQ0（v87、system_map 直接適用済・.bak_seqrename_v87 同梱）。v128 lane1-4 完(各100)→lane5 10/27 稼働。v129 publish 連鎖 armed（V127+V128 DONE 待ち、gate 全配線確認済）。v131/v132 armed（Strata 直列順守）。次: v128 完→v129 自動 publish→CI→v131→v132。",
  "rounds": [
   {
    "id": "v3.5",
@@ -1211,5 +1211,11 @@
   "reloc_rematch": "leaf_relocate ldrift7 1393 件の残り再マッチング決定論完走: seq_rename(1558)+v116 rename 台帳推移解決で applied27、既適用 1147 確認、deferred_full114→relocate_overflow 登録(90 追加・総 129・v103 収束レーン送り)、to_gone 99 件(吸収で消滅葉・吸収台帳照合レーン残り)、src_short(min2 保護)6 件保留。system_map 27 移動後 SIZE_VIOLATION 0・18781p/3325leaf 2..20 維持。台帳 leaf_relocate_applied3.json。",
   "no_quotes": "prompt の done-flag 再走設計は現行 extract_newwiki_l0_quotes.py に自動標的実装済み(chain v132 配線)。",
   "v26": "全 read・verdict 登録済(0615 tick 記録)。v31 ラウンドが現行ゲート。"
+ },
+ "tick_20261216T0710_cron": {
+  "date": "2026-12-16T07:10",
+  "leaf_cleanse_v87": "gen_seq_rename DONE renamed=102 seq_left=0 min2 max20（ログ bad_rename.log）。system_map 直接適用・check_leaf_gate GATE_CLEAN 18781p/3325leaf。bak=system_map.json.bak_seqrename_v87。公開は v129 publish 連鎖に合流（追加 publish 起動なし — Strata/ publish 併走回避）。",
+  "chains": "v128 稼働: lane1 05:53完/lane2 06:23完/lane3 06:44完/lane4 06:56完/lane5 83/100 read 進行(10/27)。完了後自動: aggregate_v27→register_v12→apply_v30_majors→check_leaf_gate→scan_bad_leaf_names(→fold_generic)。v129 armed(publish→subj→cn_sweep→linkfix dry+2x→unres=0→html comment balance→CN→frontmatter→qbuild→push→CI watch)。v131 armed(subj4 major168→subj5)。v132 armed(no_quotes L0 回収、V131_DONE 待ち)。",
+  "site": "site 3 cats unstaged=稼働 build レーン側（意図的放置）、work audit_v31_read 5 dirty=稼働レーン。ステージしない。"
  }
 }
