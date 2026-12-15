@@ -1185,5 +1185,12 @@
   "subj4_audit": "SUBJ4_DONE 04:03 (chain v130): 500 件実読 ok=328 major=168 judge_fail=4 = major 33.9%。cause 内訳 fabricate126/quote_mismatch31/external8/meta3 — 捏造は旧面メンバページ LLM 散文の逐語引用外記述が定義行へ転載されたもの。接地ゲート 0.5 は ok 面でも 56% 行を殺すので判定不採用（skill 既知: 接地率は優先度付け専用）、修復は rebuild_subject_defs 供給引用限定 regen へ。",
   "subj4_repair": "subj4_majors.json(168) + subj4_rebuild.txt 登録。build_subject_audit_sheet.py に YJ_LIST 対象モード追加（168/168 missing=0 実証）。chain_v131 armed: V129_DONE 待ち→regen lane(--apply)→publish 連鎖 gates→subj5 対象監査 168 件（修復検証）。",
   "chain_status": "v126 v31 lane4 稼働(04:24)→v127/128→v129 publish 連鎖→v131 regen。Strata 直列レーン 1 本維持。"
+ },
+ "tick_2026-12-16T0510_cron": {
+  "date": "2026-12-16T05:10",
+  "v31_audit": "chain_v126 lane5 70/100 進行中（PID25364 04:37 起動、ログ 05:10 現在も更新、FAIL 98 件は judge_fail 累積＝v128 strip_v31_jf で再判定回収）。lane5 完走 ~05:25 見込 → V126_DONE → v127(register/apply) → v128 → v129(publish 連鎖 gates+qi-build) → v131(subj4 major168 regen→subj5 検証監査) 自走連鎖 armed 確認",
+  "subj4": "SUBJ4_DONE 完結登録済み（major 33.9%・168 majors 台帳登録済）、chain_v131 V131_START 04:36 検知待ち稼働",
+  "lanes": "Strata 直列 1 本（audit lane5）維持、GPU 正常稼働",
+  "stall": "無し（progress 70/100・mtime 現在刻）"
  }
 }
