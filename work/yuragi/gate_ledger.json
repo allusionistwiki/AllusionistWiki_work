@@ -1086,5 +1086,12 @@
   "ldrift7": "回収: バルタロフ OK(drift6)、古神の系譜 FAILBATCH 再走稼働 (probe 生応答成功済=書式ゲート無罪・一過性応答崩れ)。read 3088/3076+6、stats 再計算は次 tick chain_ld7fix --stats",
   "v30": "lane2 稼働 (chain_v121)、lane3-5 後続",
   "gate_now": "min2 max22→over20 3 葉=ovf レーン内 (max22 はゲート FAIL 要因、ovf 収束まで公開連鎖保留)"
+ },
+ "tick_20261215T1930_cron": {
+  "date": "2026-12-15T19:30",
+  "ovf_tick24": "subagent 裁定 sheet03-06 82 件（束合 71/keep 21/新葉 0/reject 33=旧tick23残+target_full20、tick23 verdict archive/ 隔離済）→ apply_relocate moved106 → absorb(apply_leaf_clusters) absorb14 split17 manual78 → GATE_CLEAN 18781p/3219葉 2..20 SEQ0。bad_leaf_names 2（実世界参照・芸能/現代系の generic キャラクター/漫画家 葉名→次 rename レーン）。overflow_left 155 → 残シート 07-44 裁定継続。",
+  "no_quotes": "subj_regen_noq tick23 完走: SUBJECT_PAGES_DONE groups=11621 written=7760 run=20261215T1809_0081（publish 連鎖は gate 収束後の次チェーンで）",
+  "v30": "run1 完(500) → run2 再走 lane4 完 ok78 major4、lane5 稼働（chain_v121 監視・完走時 aggregate 自動）",
+  "work_commit": "a84f1f877 push 済"
  }
 }
