@@ -1060,5 +1060,13 @@
   "ldrift7": "PID3772 稼働 3025 頁判定(ok 1458 / drift 1567=51.8%)。leaf_relocate.json ページ→葉移設台帳登録継続(v120 で relocate 適用済 map 12:20)",
   "verdicts": "system_verdicts.json 3918 件(3365→+553)",
   "next": "V120 CI success 確認→live 検証 / lane5 完→v121 回収→v30 major 率登録 / ldrift7 完→drift 率 gate_ledger['leaf_drift'] 登録→残移設 apply"
+ },
+ "tick_2026-12-15T1740": {
+  "date": "2026-12-15T17:40",
+  "v30": "run1 完走（5 レーン 500 件 read: lane5 ok=61 major=8 他）→ judge_fail strip 後 chain_v121 が runner 再起動（run2 17:26 lane1 稼働）。完走時 aggregate_v27_verdicts --ver v30 自動。",
+  "ldrift7": "read DONE 16:52（3064 行・fail_batches=4）→ 17:30 回収レーン起動（BATCHES=4 skip done=3064）。chain_ld7fix.sh が READ_DONE 検知→ --stats（leaf_drift 台帳 + leaf_relocate.json）自動。次 tick で relocate apply→overflow シートレーン。",
+  "no_quotes": "subject_pages 増分レーン継続（runs 05:33/07:52/08:58/12:27/13:40・latest 20261215T1340_1ff9 pages=7760 groups=11621 no_quotes 残 3686→減少中）。subjects 面 publish 反映済（site content/subjects 11,657 頁 15:47）。",
+  "site": "CN rescan baseline 維持（strict 2 rare 141=原文逐語、v120 CN_GATE 0）。site clean・work push 溜まり解消。",
+  "lanes_gpu": "Strata 2 併走（v30 lane1 + ldrift7 fix）≤4 スロット枠内。"
  }
 }
