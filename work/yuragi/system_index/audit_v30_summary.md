@@ -1,16 +1,16 @@
 # v 監査集計 v30（決定論・read lanes 合成）
 
-total=500 ok=385 major=42 judge_fail=73
+total=500 ok=389 major=47 judge_fail=64
 
 ## レーン別
-- lane 1: total=100 ok=81 major=7 judge_fail=12
-- lane 2: total=100 ok=80 major=11 judge_fail=9
-- lane 3: total=100 ok=78 major=7 judge_fail=15
-- lane 4: total=100 ok=79 major=6 judge_fail=15
-- lane 5: total=100 ok=67 major=11 judge_fail=22
+- lane 1: total=100 ok=82 major=8 judge_fail=10
+- lane 2: total=100 ok=82 major=12 judge_fail=6
+- lane 3: total=100 ok=78 major=9 judge_fail=13
+- lane 4: total=100 ok=79 major=7 judge_fail=14
+- lane 5: total=100 ok=68 major=11 judge_fail=21
 
 ## major cause 内訳
-- meta: 38
+- meta: 43
 - leafsubject: 2
 - type: 2
 
@@ -22,6 +22,7 @@ total=500 ok=385 major=42 judge_fail=73
 - lane1 id=083 works/隠し階段.md → META
 - lane1 id=099 allusion_entities/ナタリエル.md → 実世界参照・歴史・人物/現代系/ダンテ
 - lane1 id=042 entities/QlairenosefimteErs.md → META
+- lane1 id=074 entities/完全破壊シーケンサ.md → META
 - lane2 id=151 entities/防御特化.md → 技・武具/キュトス世界/特殊能力と技
 - lane2 id=101 works/秋ナスは嫁に食わすな.md → META
 - lane2 id=122 works/無題_テンボトアン.md → META
@@ -33,6 +34,7 @@ total=500 ok=385 major=42 judge_fail=73
 - lane2 id=193 works/幕間劇.md → META
 - lane2 id=127 works/核ボタン.md → META
 - lane2 id=165 allusion_entities/20世紀末.md → 世界観・宇宙論/現代系/時代区分
+- lane2 id=118 works/半通チャウチャウ.md → META
 - lane3 id=218 works/アテーナーの宣言.md → META
 - lane3 id=237 works/アレのドイツ語解説.md → META
 - lane3 id=247 works/卓袱台.md → META
@@ -40,12 +42,15 @@ total=500 ok=385 major=42 judge_fail=73
 - lane3 id=262 works/霊団と新生イルミナティの台頭.md → META
 - lane3 id=273 topics/地理.md → META
 - lane3 id=269 topics/ラクルラール.md → 概念・思想/言語魔術世界/架空言語
+- lane3 id=250 allusion_entities/ライトノベル.md → META
+- lane3 id=261 works/紀神戦隊カミナンジャー.md → META
 - lane4 id=311 works/耳鳴り.md → META
 - lane4 id=316 works/インターヴァルの能力構想.md → META
 - lane4 id=361 works/ナデシコ風文字格ゲー.md → META
 - lane4 id=387 works/a_3.md → META
 - lane4 id=333 works/フィラルディア(キャラクター設定).md → META
 - lane4 id=385 works/沙羅双樹.md → META
+- lane4 id=375 works/女の子だけが使える秘密のなげっぱなしジャーマン.md → META
 - lane5 id=430 works/第一次状況整理.md → META
 - lane5 id=435 works/無題_模倣者エンピツ.md → META
 - lane5 id=437 works/ポエマー戦役.md → META
@@ -65,19 +70,14 @@ total=500 ok=385 major=42 judge_fail=73
 - lane1 id=031 works/ラギル_ナ_ケブーヌ.md
 - lane1 id=034 entities/カオウモ.md
 - lane1 id=040 topics/被召芯.md
-- lane1 id=041 entities/パンテオォォンストライク.md
 - lane1 id=055 works/紀元神群の勢力を支える仕組み.md
 - lane1 id=062 works/ルスクウォミーズの復活画策.md
 - lane1 id=069 works/グレンテルヒのウニ.md
-- lane1 id=074 entities/完全破壊シーケンサ.md
 - lane1 id=097 works/存在素と信仰者に関する教義的記述.md
-- lane2 id=114 works/ノロ.md
-- lane2 id=118 works/半通チャウチャウ.md
 - lane2 id=126 allusion_entities/バーガー.md
 - lane2 id=129 works/キュトスの伝承.md
 - lane2 id=136 topics/刈り取りの軍勢.md
 - lane2 id=164 topics/デストロイア.md
-- lane2 id=166 topics/南東の脅威.md
 - lane2 id=183 topics/肥満体系.md
 - lane2 id=187 works/ヒー_チャン通商団.md
 - lane3 id=206 entities/人工進化.md
@@ -87,10 +87,8 @@ total=500 ok=385 major=42 judge_fail=73
 - lane3 id=235 works/思晶石.md
 - lane3 id=239 entities/シン=グロークス.md
 - lane3 id=241 entities/般若.md
-- lane3 id=250 allusion_entities/ライトノベル.md
 - lane3 id=253 entities/ネズミー王国.md
 - lane3 id=259 works/万英殿.md
-- lane3 id=261 works/紀神戦隊カミナンジャー.md
 - lane3 id=265 works/お団子.md
 - lane3 id=271 works/新史暦2885年の宇宙勢力図.md
 - lane3 id=285 works/クランテルトエルス.md
@@ -107,7 +105,6 @@ total=500 ok=385 major=42 judge_fail=73
 - lane4 id=363 entities/るでしょ.md
 - lane4 id=368 works/シーニュ_エンパイア.md
 - lane4 id=369 works/エフラス召喚顛末.md
-- lane4 id=375 works/女の子だけが使える秘密のなげっぱなしジャーマン.md
 - lane4 id=376 works/ファルナビスと死者の群れ.md
 - lane4 id=389 works/星見の塔_2.md
 - lane5 id=404 topics/人間.md
@@ -118,7 +115,6 @@ total=500 ok=385 major=42 judge_fail=73
 - lane5 id=439 works/黄金期.md
 - lane5 id=443 allusion_entities/トントロポロロンズ_ボルジャーノン.md
 - lane5 id=446 works/リト_ブラッセ.md
-- lane5 id=449 works/シャオ_シュオ.md
 - lane5 id=455 topics/魔王.md
 - lane5 id=456 topics/システマー.md
 - lane5 id=457 entities/真白き同胞の翼.md

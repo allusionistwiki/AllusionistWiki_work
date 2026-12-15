@@ -2,17 +2,17 @@
  "ver": "v30",
  "total": 500,
  "verdicts": {
-  "ok": 385,
-  "major": 42,
-  "judge_fail": 73
+  "ok": 389,
+  "major": 47,
+  "judge_fail": 64
  },
  "major_causes": {
-  "meta": 38,
+  "meta": 43,
   "leafsubject": 2,
   "type": 2
  },
  "fix_targets": {
-  "META": 38,
+  "META": 43,
   "実世界参照・歴史・人物/現代系/ダンテ": 1,
   "技・武具/キュトス世界/特殊能力と技": 1,
   "世界観・宇宙論/現代系/時代区分": 1,
@@ -20,29 +20,29 @@
  },
  "per_lane": {
   "1": {
-   "ok": 81,
-   "major": 7,
-   "judge_fail": 12
+   "ok": 82,
+   "major": 8,
+   "judge_fail": 10
   },
   "2": {
-   "ok": 80,
-   "major": 11,
-   "judge_fail": 9
+   "ok": 82,
+   "major": 12,
+   "judge_fail": 6
   },
   "3": {
    "ok": 78,
-   "major": 7,
-   "judge_fail": 15
+   "major": 9,
+   "judge_fail": 13
   },
   "4": {
    "ok": 79,
-   "major": 6,
-   "judge_fail": 15
+   "major": 7,
+   "judge_fail": 14
   },
   "5": {
-   "ok": 67,
+   "ok": 68,
    "major": 11,
-   "judge_fail": 22
+   "judge_fail": 21
   }
  },
  "majors": [
@@ -100,6 +100,14 @@
    "cause": "meta",
    "fix": "META",
    "page": "entities/QlairenosefimteErs.md",
+   "_lane": 1
+  },
+  {
+   "id": "074",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/完全破壊シーケンサ.md",
    "_lane": 1
   },
   {
@@ -191,6 +199,14 @@
    "_lane": 2
   },
   {
+   "id": "118",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/半通チャウチャウ.md",
+   "_lane": 2
+  },
+  {
    "id": "218",
    "verdict": "major",
    "cause": "meta",
@@ -247,6 +263,22 @@
    "_lane": 3
   },
   {
+   "id": "250",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "allusion_entities/ライトノベル.md",
+   "_lane": 3
+  },
+  {
+   "id": "261",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/紀神戦隊カミナンジャー.md",
+   "_lane": 3
+  },
+  {
    "id": "311",
    "verdict": "major",
    "cause": "meta",
@@ -292,6 +324,14 @@
    "cause": "meta",
    "fix": "META",
    "page": "works/沙羅双樹.md",
+   "_lane": 4
+  },
+  {
+   "id": "375",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/女の子だけが使える秘密のなげっぱなしジャーマン.md",
    "_lane": 4
   },
   {
@@ -415,11 +455,6 @@
    "page": "topics/被召芯.md"
   },
   {
-   "id": "041",
-   "lane": 1,
-   "page": "entities/パンテオォォンストライク.md"
-  },
-  {
    "id": "055",
    "lane": 1,
    "page": "works/紀元神群の勢力を支える仕組み.md"
@@ -435,24 +470,9 @@
    "page": "works/グレンテルヒのウニ.md"
   },
   {
-   "id": "074",
-   "lane": 1,
-   "page": "entities/完全破壊シーケンサ.md"
-  },
-  {
    "id": "097",
    "lane": 1,
    "page": "works/存在素と信仰者に関する教義的記述.md"
-  },
-  {
-   "id": "114",
-   "lane": 2,
-   "page": "works/ノロ.md"
-  },
-  {
-   "id": "118",
-   "lane": 2,
-   "page": "works/半通チャウチャウ.md"
   },
   {
    "id": "126",
@@ -473,11 +493,6 @@
    "id": "164",
    "lane": 2,
    "page": "topics/デストロイア.md"
-  },
-  {
-   "id": "166",
-   "lane": 2,
-   "page": "topics/南東の脅威.md"
   },
   {
    "id": "183",
@@ -525,11 +540,6 @@
    "page": "entities/般若.md"
   },
   {
-   "id": "250",
-   "lane": 3,
-   "page": "allusion_entities/ライトノベル.md"
-  },
-  {
    "id": "253",
    "lane": 3,
    "page": "entities/ネズミー王国.md"
@@ -538,11 +548,6 @@
    "id": "259",
    "lane": 3,
    "page": "works/万英殿.md"
-  },
-  {
-   "id": "261",
-   "lane": 3,
-   "page": "works/紀神戦隊カミナンジャー.md"
   },
   {
    "id": "265",
@@ -625,11 +630,6 @@
    "page": "works/エフラス召喚顛末.md"
   },
   {
-   "id": "375",
-   "lane": 4,
-   "page": "works/女の子だけが使える秘密のなげっぱなしジャーマン.md"
-  },
-  {
    "id": "376",
    "lane": 4,
    "page": "works/ファルナビスと死者の群れ.md"
@@ -678,11 +678,6 @@
    "id": "446",
    "lane": 5,
    "page": "works/リト_ブラッセ.md"
-  },
-  {
-   "id": "449",
-   "lane": 5,
-   "page": "works/シャオ_シュオ.md"
   },
   {
    "id": "455",
