@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-15T12:45 tick18: v28 完結(500件 major18=3.6%)→v29 修復台帳 75 件適用(relocate 13 登録+43 既適用・rename 28 展開・type 4 件は無効裁定→site 直書 3 頁 revert・type=作品類型 semantics)。leaf split シャの神話体系 34→20(subagent 34 件実読・verdict 権威 4 維持)。absorb tick18 32 単件 0 化。stub 収束 2 周(日常の断片 22→11/詩と断片 他 11 移設・傭兵 21→個別移設 20)。GATE_CLEAN 3192 葉 2..20/SEQ0/葉名0。次: chain_v119 公開連鎖(gate→publish→subjpub→linkfix×2→unresolved0→fm→qbuild→push→CI)。",
+ "current": "2026-12-16T06:35 tick: v128 lane3 再判定レーン進行(lane1-2 完)、v129/v131/v132 armed。leaf_relocate 完結(1174適用済+27 追加+129 overflow 登録)。次: v128 完→v129 publish→CI→v131 subj regen→v132 no_quotes 主題面。to_gone99 吸収台帳照合 + overflow129 シート裁定が残りレーン。",
  "rounds": [
   {
    "id": "v3.5",
@@ -1204,5 +1204,12 @@
   "chain_graph": "v128 lane1 v31 再監査進行中 → v129（v127✓+v128待ち）→ v131（subj4 regen168→publish→subj5）→ v132 新規起動 05:54（no_quotes L0 回収 extract → 主題面全再生成 → v131 修復 def 保持マージ → publish→gate→qbuild→push）。Strata 直列順守で v132 は V131_DONE 待ち。",
   "no_quotes": "extract_newwiki_l0_quotes.py は no_quotes 群を自動標的化（done 台帳なし・台帳 l0_quotes.jsonl 20,565 行）。prompt の subjects_gen done-flag 設計は現行スクリプトに存在せず、自動標的形で配線済み。",
   "v26": "audit_sheet_v26 500 件全 read 済 + v26live 575/1000 read 済、verdict 登録済み（v26live_verdict_reg）。残りは v31 再監査チェーン（v128）で回収中。"
+ },
+ "tick_20261216T0635_cron": {
+  "date": "2026-12-16T06:35",
+  "chains": "v126 DONE 05:24 (v31 r1: 500件 ok351/major43(meta41/type2)/judge_fail106)。v127 DONE 05:27 (GATE_CLEAN 18781p/3346leaf + CN sweep)。v128 稼働中: lane1 完→lane2 完 06:23 (ok63/major16)→lane3 todo21 進行→lane4,5 続き→aggregate/register/apply/gate。v129 (publish 連鎖) / v131 (subj4 major168 regen→subj5 監査) / v132 (no_quotes L0 回収→主題面全再生成→publish) armed 待機、Strata 直列順守。v130 SUBJ4_DONE 04:03 (500件 major168=33.9%)。",
+  "reloc_rematch": "leaf_relocate ldrift7 1393 件の残り再マッチング決定論完走: seq_rename(1558)+v116 rename 台帳推移解決で applied27、既適用 1147 確認、deferred_full114→relocate_overflow 登録(90 追加・総 129・v103 収束レーン送り)、to_gone 99 件(吸収で消滅葉・吸収台帳照合レーン残り)、src_short(min2 保護)6 件保留。system_map 27 移動後 SIZE_VIOLATION 0・18781p/3325leaf 2..20 維持。台帳 leaf_relocate_applied3.json。",
+  "no_quotes": "prompt の done-flag 再走設計は現行 extract_newwiki_l0_quotes.py に自動標的実装済み(chain v132 配線)。",
+  "v26": "全 read・verdict 登録済(0615 tick 記録)。v31 ラウンドが現行ゲート。"
  }
 }
