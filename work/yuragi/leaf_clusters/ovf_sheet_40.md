@@ -1,32 +1,59 @@
-# overflow 裁定シート 40（対象葉: 物品・道具/現代系/架空の発明品・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 40（対象葉: 実世界参照・神話/現代系/聖典と伝承の魔・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- entities/UL-79Aファイバー.md
-- entities/かき氷.md
-- entities/アームスーツ.md
-- entities/イタタマーレヌ.md
-- entities/ケンちゃんラーメン.md
-- entities/スイス納豆とナンプラーをかけ合わせた新料理.md
-- entities/フェアリーギア.md
-- entities/ブラックホール爆弾.md
-- entities/マイナスイオン発生要素.md
-- entities/マルチコアCPU.md
-- entities/両面坊Tシャツ.md
-- entities/仮想窓.md
-- entities/伝説の槍.md
-- entities/内線向け交換機.md
-- entities/喋る剣.md
-- entities/外洋乙型.md
-- entities/市役所(巨大ロボ).md
-- entities/思い出せ草野郎.md
-- entities/永久欠番のトランペット.md
-- entities/真っ赤なニワトリの剥製.md
+- allusion_entities/コヘレト.md
+- allusion_entities/コーラン.md
+- allusion_entities/ゴエティア.md
+- allusion_entities/ゴルゴダ.md
+- allusion_entities/ゴルゴン.md
+- allusion_entities/ゴーレム.md
+- allusion_entities/サイの神.md
+- allusion_entities/サイクロプス.md
+- allusion_entities/サオシュヤント.md
+- allusion_entities/サタン.md
+- allusion_entities/サトゥルヌス.md
+- allusion_entities/サトリ.md
+- allusion_entities/サバト.md
+- allusion_entities/サマエル.md
+- allusion_entities/サンタクロース.md
+- allusion_entities/サンダルフォン.md
+- allusion_entities/ザッハーク.md
+- allusion_entities/ザラスシュトラ.md
+- allusion_entities/シャイターン.md
+- allusion_entities/シャダイ_カイ.md
 
-## 兄弟葉一覧（同軸 物品・道具/現代系・束合先候補・件数 20 未満のみ有効）
-- きゆらの道具 (15)
-- 玩具 (4)
-- ぱーそなるこんぴゅーたん (3)
+## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
+- ギリシャ・エジプト神話 (18)
+- 神話と宗教の存在 (13)
+- 悪魔と堕天使 (12)
+- 神話の怪物 (11)
+- 神話伝承の存在 (9)
+- 仏教概念 (8)
+- 日本神話と妖怪 (7)
+- 雷霆の神 (7)
+- ケルト神話 (7)
+- 神話伝承 (7)
+- 呪術符印 (7)
+- 宇宙と神秘 (5)
+- 太陽崇拝 (5)
+- 仏教の守護と世界 (5)
+- 特異な現象 (4)
+- 終末と啓示 (4)
+- 天界と神域 (4)
+- 陰陽と雷の力 (4)
+- 死と再生 (3)
+- 北欧神話 (3)
+- 異教信仰 (3)
+- 異形の存在 (3)
+- アテン (2)
+- アポロン神話 (2)
+- アポロン (2)
+- ノートゥング (2)
+- ヨハネの黙示録 (2)
+- 妖怪 (2)
+- 天狗妖怪 (2)
+- 冥界と死後の道 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### entities/クジラ型正規空母.md [現葉: 物品・道具/キュトス世界/ソルキレウス]
- # クジラ型正規空母(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T173|YJ-T173]] BELiveがモデリングした艦船の一つ。大型の空母として設計されている。 > 「・クジラ型正規空母(大型空母)」 [[full/YJ-T173/p1#post-7|YJ-001:7]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/艦船ラインナップ一覧|艦船ラインナップ一覧]] 
+### allusion_entities/大淫婦（聖書）.md [現葉: 実世界参照・神話/現代系/神話と宗教の存在]
+ # 大淫婦(聖書)(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T064) ウィアドが実在の聖書預言「大淫婦」を引用し、終末の情景として言及 ## 使用状況(引用逐語・ref 付き) > 「『諸国民の家の大都市の滅亡と大淫婦が裁かれ』」 [[full/YJ-T064/p2#post-177|YJ-T064:177]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

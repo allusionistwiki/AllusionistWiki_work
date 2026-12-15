@@ -1078,5 +1078,13 @@
   "v30": "run2 lane1 DONE ok=79 major=6（judge_fail 約 21%）・lane2 稼働中 PID28108。chain_v121 完走時 aggregate 自動",
   "noq": "subject_pages 増分レーン再起動 PID3756 18:10（latest 13:40 run・no_quotes 残 3686 から）。完了時 publish 連鎖で subjects 面へ",
   "ldrift7_recover": "FAILBATCH 2 葉残（古神の系譜/バルタロフ神群）は次 tick で再回収（12 頁）"
+ },
+ "tick_2026-12-15T1840_cron": {
+  "date": "2026-12-15T18:40",
+  "ovf_lane": "tick23 葉クレンジング 2 周: apply_relocate r2 moved128/ovf191 + absorb r2 (split110, min2 達, over20 3 葉) → stubborn 64 頁注入 ovf255(44 シート)。sheet01-02 subagent 裁定 43 件適用(束合31/keep11/新葉2)。恒久則遵守: 旧 tick17 verdict 隔離 archive/ 済。次 tick 50 件/周で 255 収束、完後に relocate apply→gate→publish 連鎖",
+  "noq": "noq 増分完走 run 20261215T1809_0081 written7760/11621 (no_quotes 残 3686)。publish 連鎖反映は次 tick (subjects 面)",
+  "ldrift7": "回収: バルタロフ OK(drift6)、古神の系譜 FAILBATCH 再走稼働 (probe 生応答成功済=書式ゲート無罪・一過性応答崩れ)。read 3088/3076+6、stats 再計算は次 tick chain_ld7fix --stats",
+  "v30": "lane2 稼働 (chain_v121)、lane3-5 後続",
+  "gate_now": "min2 max22→over20 3 葉=ovf レーン内 (max22 はゲート FAIL 要因、ovf 収束まで公開連鎖保留)"
  }
 }

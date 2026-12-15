@@ -1,45 +1,36 @@
-# overflow 裁定シート 26（対象葉: 実世界参照・文学/現代系/西洋神話・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 26（対象葉: 概念・思想/言語魔術世界/言理の体系・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/ラノベ作家.md
-- allusion_entities/ラプンツェル.md
-- allusion_entities/ラヴクラフト.md
-- allusion_entities/リグ_ヴェーダ.md
-- allusion_entities/リリエンタール.md
-- allusion_entities/リングにかけろ.md
-- allusion_entities/ルサルカ.md
-- allusion_entities/ルポタージュ.md
-- allusion_entities/レーヴェ_ケーニッヒ.md
-- allusion_entities/レーヴェン_ケーニッヒ.md
-- allusion_entities/ロクシア.md
-- allusion_entities/ロスト_ユニバース.md
-- allusion_entities/ロバート_A_ハインライン.md
-- allusion_entities/ロミオとジュリエット.md
-- allusion_entities/ロリータ.md
-- allusion_entities/ローエングリン.md
-- allusion_entities/ローゼンメイデン.md
-- allusion_entities/ロートレアモン伯爵.md
-- allusion_entities/ロード_オブ_オーバーロード.md
-- allusion_entities/ロードス島戦記.md
+- entities/アクバル_アズラ.md
+- entities/オーバーケイオス.md
+- entities/キュラギ.md
+- entities/コランダムの要素.md
+- entities/ファイアマインド.md
+- entities/ヴァルヴァレッタ.md
+- entities/二分法.md
+- entities/俺がお前で、お前が俺で!_要素.md
+- entities/写像.md
+- entities/呪文の座.md
+- entities/呪術四体系の概念.md
+- entities/形而下.md
+- entities/有向線分.md
+- entities/精霊の数字.md
+- entities/絵に描いた餅.md
+- entities/言理.md
+- entities/言語.md
+- entities/言語魔術(概念としての言語).md
+- entities/運命(作中概念).md
+- entities/魔の法.md
 
-## 兄弟葉一覧（同軸 実世界参照・文学/現代系・束合先候補・件数 20 未満のみ有効）
-- 80年代SF (19)
-- 同人作品 (17)
-- 魔界都市 (16)
-- 神話 (15)
-- 板垣恵介 (13)
-- 異世界とSFの系譜 (8)
-- クトゥルフ神話 (7)
-- クトゥルー神話 (3)
-- 週刊少年ジャンプ (3)
-- 名犬ラッシー (2)
-- 灼眼のシャナ (2)
-- ハリー・ポッター (2)
-- 幻想再帰 (2)
+## 兄弟葉一覧（同軸 概念・思想/言語魔術世界・束合先候補・件数 20 未満のみ有効）
+- 言語生態系 (14)
+- 魔法少女きゆら (4)
+- 地の文字 (2)
+- 言理の妖精 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/Nothung.md [現葉: 実世界参照・文学/現代系/同人作品]
- # Nothung(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T168) 投稿12で再生の刃として名前が挙げられており、ワーグナーのオペラ『ニーベルングの指環』に登場する実在の剣名(ジークフリートの剣)を参照している。 ## 使用状況(引用逐語・ref 付き) > 「第二は剣は、再生の刃(Nothung)」 [[full/YJ-T168/p1#post-12|YJ-T168:12]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 対応する作中実体 - [[entities/Nothung|Nothung]](同義の作中実体ページ) ## 同一名(別面) 作中実体面に同一名の独立記事: [[entities/Nothung|Nothung]] 
+### works/お化けい.md [現葉: 概念・思想/キュトス世界/悪霊]
+ # お化けい♂ (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 収録群: 1) ## 哲学・思想・概念(YJ-T015) 群 g034 - 話題: お化けい♂ - 掲載文脈: 記述:お化けい♂から槍裁判、kpsまで妄想設定と質問が錯綜 **47** 言理の妖精語りて曰く、 2007-02-17T02:37:57+09:00 [#47](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T015/#post-47) 【お化けい♂】 おとこは狼なのよ。 二人きりになると化けの皮がはがれ落ちるのよ。 **48** 言理の妖精語りて曰く、 2007-03-20T17:44:00+09:00 [#48](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T015/#post-48) オーバーケイオス 男性は狼であり、その本性は理性の無い野獣であると言う妄想。 **49** 言理の妖精語りて曰く、 2007-03-20T19:02:38+09:00 [#49](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T015/#post-49) 伽薔薇の思想。カバラ。紀なる樹。 神々の設計図。逆さまの樹形図。 路を巡る魂の
 
-### allusion_entities/アロンダイト.md [現葉: 実世界参照・文学/現代系/神話]
- # アロンダイト(実世界参照 実体) 分類: 文学 / 篇横断: 2 篇 人鉄の魔剣の名前として、実在する伝説の剣名が明示的に参照されている。 ## 概要 アロンダイトは、人鉄の魔剣の名前として実在する伝説の剣名が明示的に参照される対象である。この名称は二つの篇にまたがって登場し、いずれも[[allusion_entities/エクスカリバー|エクスカリバー]]との共起関係の中で機能している。 [[units/YJ-T002|YJ-T002]]では、エクスカリバーやアスカロンといった他の伝説的剣名と並列して言及されており、特定の物語的文脈における象徴的な存在として提示されている。一方、[[units/YJ-T135|YJ-T135]]では、エクスカリバーに対する呼びかけや命令の文脈の中でアロンダイトという名称が使用されており、単なる名前としての参照を超えた対話的な要素を含んでいる。 これらの篇において、アロンダイトは常にエクスカリバーと密接に結びつけられて現れる。また、[[allusion_entities/岐阜本光健|岐阜本光健]]という対象名とも共起しており、特定のキャラクターや実体との関連性が示唆されている。このように、アロンダイトは単独で語られることはなく、他の伝説的剣名や特定の人物との関係性の中でその意味を構成している。 ## 使用状況(引用逐語・ref 付き) ###
+### works/イメージプール.md [現葉: 概念・思想/キュトス世界/クオリア理論]
+ # イメージプール (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 出典: [YJ-T015:35](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/015_哲学・思想・概念/p0035.md)) ## 冒頭(原文逐語・機械抽出) > 「イメージプール」 > > データベースと対比される概念。 > > データベースは情報だが、イメージプールは印象である。また、データベースが静的であるのに対し、イメージプールは動的である。 → 投稿元: [[full/YJ-T015/p1#post-35|YJ-T015:35]] ※ 本頁は Lane P(無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034)による創作索引の増分。 

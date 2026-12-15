@@ -1,38 +1,41 @@
-# overflow 裁定シート 38（対象葉: 人物/現代系/サイボーグプーチン・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 38（対象葉: 実世界参照・社会/現代系/政治・社会・このブロック 1 件・葉全体 1 件）
 
-## 対象葉の現行メンバー（22 件・満杯=20、これ以上受入不可）
-- allusion_entities/イーストウッド.md
-- entities/おかみのエルザ.md
-- entities/アイオーン.md
-- entities/アキオ.md
-- entities/アルメ.md
-- entities/アーサー_マクドナルド.md
-- entities/イガリグプアリ.md
-- entities/イタタマレニスト.md
-- entities/イッテツ_ホシ.md
-- entities/エッド_アメイジア.md
-- entities/エディ.md
-- entities/ガリバー.md
-- entities/クレイン公爵.md
-- entities/ケテラテプー_ツムヌムオべキョ.md
-- entities/ゲルンジ夫人.md
-- entities/サイボーグプーチン.md
-- entities/シグマ.md
-- entities/ジェーン_西田.md
-- entities/スク水.md
-- entities/スプーキーエンデバー.md
-- entities/フラミン吾.md
-- works/堤の早撃ちと砂漠での射撃訓練.md
+## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
+- allusion_entities/爵位.md
+- allusion_entities/狐につままれる.md
+- allusion_entities/独乙語.md
+- allusion_entities/独裁.md
+- allusion_entities/独裁者.md
+- allusion_entities/現代.md
+- allusion_entities/現代詩フォーラム.md
+- allusion_entities/異端.md
+- allusion_entities/痛いニュース.md
+- allusion_entities/白人優位主義.md
+- allusion_entities/百科事典.md
+- allusion_entities/知的財産権.md
+- allusion_entities/研修医.md
+- allusion_entities/社会主義国家.md
+- allusion_entities/神道.md
+- allusion_entities/秘密結社.md
+- allusion_entities/税法.md
+- allusion_entities/立憲君主制.md
+- allusion_entities/節制 (Temperance).md
+- allusion_entities/米軍.md
 
-## 兄弟葉一覧（同軸 人物/現代系・束合先候補・件数 20 未満のみ有効）
-- きゆら (11)
-- 牧野敏男 (4)
-- 慈愛少女アテナ (3)
-- 私立ゆらぎ学園 (2)
-- 宮崎純人 (2)
-- 木村さなえ (2)
-- 田中・サルマタと吉村千香・クレイフォルヴァ (2)
+## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
+- miscellaneous用語 (19)
+- 社会制度 (16)
+- 社会現象 (15)
+- 公的機関 (14)
+- 現代文化 (11)
+- 社会階層 (9)
+- 組織・階級 (6)
+- 社会・文化 (6)
+- コピー＆ペースト (5)
+- 社会問題 (5)
+- ネット住民 (3)
+- 公務員 (3)
 
 ## 裁定対象ページ（抜粋 600 字）
-### works/大江戸言理.md [現葉: 人物/キュトス世界/変性悪魔山田中]
- # 大江戸言理 (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 収録群: 1) ## ゆらぎ市(YJ-T169) 群 g098 - 話題: 大江戸言理 - 掲載文脈: 記述投稿で、大江戸言理が紀述式疑似魔法で禁忌弐腐死圏を壊滅させる。 **667** 言理の妖精語りて曰く、 2007-05-03T09:45:09+09:00 [#667](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T169/p7#post-667) 【大江戸言理】 おおえど ことり ゆらぎ市を取りまく情勢の悪化を見て取った我妻の此花家が西方へ送り込んだ査察官。 何をどう勘違いしたのかたくみな紀述式疑似魔法を展開し、禁忌弐腐死圏を壊滅させた。 武蔵野赤門の指示を受けていたとも言われるが当人は素直一号の起爆により行方不明。 
+### allusion_entities/総裁選.md [現葉: 実世界参照・社会/現代系/社会・文化]
+ # 総裁選(実世界参照 実体) 分類: 歴史・人物 / 出現: 1 篇(YJ-M2557927) 参加者の日常の関心事として、実在の政治イベントが挙げられている。 ## 使用状況(引用逐語・ref 付き) > 「目前に迫った総裁選についてチャットで論議しあいながら」 [[full/YJ-M2557927/p2#post-102|YJ-M2557927:102]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
