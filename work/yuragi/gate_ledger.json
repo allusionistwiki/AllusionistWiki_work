@@ -1192,5 +1192,11 @@
   "subj4": "SUBJ4_DONE 完結登録済み（major 33.9%・168 majors 台帳登録済）、chain_v131 V131_START 04:36 検知待ち稼働",
   "lanes": "Strata 直列 1 本（audit lane5）維持、GPU 正常稼働",
   "stall": "無し（progress 70/100・mtime 現在刻）"
+ },
+ "tick_20261216T0600_cron": {
+  "date": "2026-12-16T06:00",
+  "v126_127": "V126_DONE 05:24 (verdicts +34 absorbed, leaves 3346 GATE_CLEAN) + v127 CN sweep runs242/site3 (248 頁 M 分をコミット 8ed88c66f push 済)",
+  "reloc_pending": "ldrift7 leaf_relocate 1393 中 450 未適用（v87 葉名再マッピングで消失、既知 pitfall）→ apply_relocate_pending: applied257/deferred_full96/unmatched97（台帳 leaf_relocate_applied2.json）+ 1 件葉 17 件吸収（元葉合流/同軸兄弟）→ GATE_CLEAN 18781p/3325leaf/2..20/SEQ0",
+  "chains": "v128 lane1 再監査 10/21 進行（FAIL14=judge_fail 累積 strip 回収設計）、v129 v127✓+v128待ち、v131 v129待ち（subj4 regen168→publish→subj5 監査）"
  }
 }
