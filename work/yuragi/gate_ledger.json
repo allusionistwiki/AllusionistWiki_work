@@ -1052,5 +1052,13 @@
   "v30_audit": "lanes1-3 完(300/500) lane4 走 63/100。judge_fail 26% の真因=parse_row が cause=meta 裁定の fix:'L2'/'meta'（葉パスなし）を len(parts)!=3 で major ごと judge_fail に潰していた（生 probe id=361 で確定）。恒久修復: meta+単一fix→cause=meta/fix=META として採用（major 隠蔽はゲート側）。judge_fail 除去再走チェーン chain_v121.sh 起動（run1 完→strip→runner 再起→aggregate まで自走、PID28800 persist）",
   "ldrift7": "running 2477 頁判定（ok 1219 / drift 1258=50.8%）— 葉ズレ台帳 leaf_relocate.json 登録レーン継続（v120 map 12:20 relocate 適用後ラウンド）",
   "strata": "health OK (swift-1.5-iq3_xxs loaded)、レーン 2 本（ldrift7+v30lane4）並走は --batch 4 内"
+ },
+ "tick_20261215T1650_cron": {
+  "date": "2026-12-15T16:50",
+  "chain_v120": "qbuild 完(16:41)→site commit/push(0e54e377)→CI run49490829191 in_progress(chain 内蔵 watch 継続)。work commit 後 push exit128 一過性→tick21 で直接 push 回収(90c324c72 反映済・ahead 0)",
+  "v30_audit": "lanes1-4 完(400/500: major 0/1/0/0)、lane5 PID1288 走 52/100(judge_fail 14=meta 型、chain_v121 の strip→runner 再起→aggregate で回収自走)。chain_v121 PID28800 稼働(run1 完了待ち poll)",
+  "ldrift7": "PID3772 稼働 3025 頁判定(ok 1458 / drift 1567=51.8%)。leaf_relocate.json ページ→葉移設台帳登録継続(v120 で relocate 適用済 map 12:20)",
+  "verdicts": "system_verdicts.json 3918 件(3365→+553)",
+  "next": "V120 CI success 確認→live 検証 / lane5 完→v121 回収→v30 major 率登録 / ldrift7 完→drift 率 gate_ledger['leaf_drift'] 登録→残移設 apply"
  }
 }
