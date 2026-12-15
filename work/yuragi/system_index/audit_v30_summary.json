@@ -2,44 +2,47 @@
  "ver": "v30",
  "total": 500,
  "verdicts": {
-  "ok": 374,
-  "major": 35,
-  "judge_fail": 91
+  "ok": 385,
+  "major": 42,
+  "judge_fail": 73
  },
  "major_causes": {
-  "meta": 33,
-  "leafsubject": 2
+  "meta": 38,
+  "leafsubject": 2,
+  "type": 2
  },
  "fix_targets": {
-  "META": 33,
+  "META": 38,
   "実世界参照・歴史・人物/現代系/ダンテ": 1,
-  "技・武具/キュトス世界/特殊能力と技": 1
+  "技・武具/キュトス世界/特殊能力と技": 1,
+  "世界観・宇宙論/現代系/時代区分": 1,
+  "概念・思想/言語魔術世界/架空言語": 1
  },
  "per_lane": {
   "1": {
+   "ok": 81,
+   "major": 7,
+   "judge_fail": 12
+  },
+  "2": {
+   "ok": 80,
+   "major": 11,
+   "judge_fail": 9
+  },
+  "3": {
+   "ok": 78,
+   "major": 7,
+   "judge_fail": 15
+  },
+  "4": {
    "ok": 79,
    "major": 6,
    "judge_fail": 15
   },
-  "2": {
-   "ok": 75,
-   "major": 9,
-   "judge_fail": 16
-  },
-  "3": {
-   "ok": 78,
-   "judge_fail": 16,
-   "major": 6
-  },
-  "4": {
-   "ok": 78,
-   "judge_fail": 18,
-   "major": 4
-  },
   "5": {
-   "ok": 64,
-   "major": 10,
-   "judge_fail": 26
+   "ok": 67,
+   "major": 11,
+   "judge_fail": 22
   }
  },
  "majors": [
@@ -89,6 +92,14 @@
    "cause": "leafsubject",
    "fix": "実世界参照・歴史・人物/現代系/ダンテ",
    "page": "allusion_entities/ナタリエル.md",
+   "_lane": 1
+  },
+  {
+   "id": "042",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/QlairenosefimteErs.md",
    "_lane": 1
   },
   {
@@ -164,6 +175,22 @@
    "_lane": 2
   },
   {
+   "id": "127",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/核ボタン.md",
+   "_lane": 2
+  },
+  {
+   "id": "165",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "世界観・宇宙論/現代系/時代区分",
+   "page": "allusion_entities/20世紀末.md",
+   "_lane": 2
+  },
+  {
    "id": "218",
    "verdict": "major",
    "cause": "meta",
@@ -212,6 +239,14 @@
    "_lane": 3
   },
   {
+   "id": "269",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "概念・思想/言語魔術世界/架空言語",
+   "page": "topics/ラクルラール.md",
+   "_lane": 3
+  },
+  {
    "id": "311",
    "verdict": "major",
    "cause": "meta",
@@ -241,6 +276,22 @@
    "cause": "meta",
    "fix": "META",
    "page": "works/a_3.md",
+   "_lane": 4
+  },
+  {
+   "id": "333",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/フィラルディア(キャラクター設定).md",
+   "_lane": 4
+  },
+  {
+   "id": "385",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/沙羅双樹.md",
    "_lane": 4
   },
   {
@@ -322,6 +373,14 @@
    "fix": "META",
    "page": "works/正義の人斬りサーベルと娘.md",
    "_lane": 5
+  },
+  {
+   "id": "416",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/オラリス_リオンローラン.md",
+   "_lane": 5
   }
  ],
  "judge_fail_ids": [
@@ -346,11 +405,6 @@
    "page": "works/ラギル_ナ_ケブーヌ.md"
   },
   {
-   "id": "032",
-   "lane": 1,
-   "page": "allusion_entities/メガネ.md"
-  },
-  {
    "id": "034",
    "lane": 1,
    "page": "entities/カオウモ.md"
@@ -364,11 +418,6 @@
    "id": "041",
    "lane": 1,
    "page": "entities/パンテオォォンストライク.md"
-  },
-  {
-   "id": "042",
-   "lane": 1,
-   "page": "entities/QlairenosefimteErs.md"
   },
   {
    "id": "055",
@@ -391,19 +440,9 @@
    "page": "entities/完全破壊シーケンサ.md"
   },
   {
-   "id": "094",
-   "lane": 1,
-   "page": "topics/ウィッチ欧州.md"
-  },
-  {
    "id": "097",
    "lane": 1,
    "page": "works/存在素と信仰者に関する教義的記述.md"
-  },
-  {
-   "id": "112",
-   "lane": 2,
-   "page": "works/ロワスカーグの記述.md"
   },
   {
    "id": "114",
@@ -421,19 +460,9 @@
    "page": "allusion_entities/バーガー.md"
   },
   {
-   "id": "127",
-   "lane": 2,
-   "page": "works/核ボタン.md"
-  },
-  {
    "id": "129",
    "lane": 2,
    "page": "works/キュトスの伝承.md"
-  },
-  {
-   "id": "134",
-   "lane": 2,
-   "page": "works/造花リレー小説企画.md"
   },
   {
    "id": "136",
@@ -441,34 +470,14 @@
    "page": "topics/刈り取りの軍勢.md"
   },
   {
-   "id": "150",
-   "lane": 2,
-   "page": "entities/竜神.md"
-  },
-  {
-   "id": "154",
-   "lane": 2,
-   "page": "works/密室事件_3.md"
-  },
-  {
    "id": "164",
    "lane": 2,
    "page": "topics/デストロイア.md"
   },
   {
-   "id": "165",
-   "lane": 2,
-   "page": "allusion_entities/20世紀末.md"
-  },
-  {
    "id": "166",
    "lane": 2,
    "page": "topics/南東の脅威.md"
-  },
-  {
-   "id": "174",
-   "lane": 2,
-   "page": "topics/運営船.md"
   },
   {
    "id": "183",
@@ -541,11 +550,6 @@
    "page": "works/お団子.md"
   },
   {
-   "id": "269",
-   "lane": 3,
-   "page": "topics/ラクルラール.md"
-  },
-  {
    "id": "271",
    "lane": 3,
    "page": "works/新史暦2885年の宇宙勢力図.md"
@@ -584,11 +588,6 @@
    "id": "332",
    "lane": 4,
    "page": "entities/人類統一連邦.md"
-  },
-  {
-   "id": "333",
-   "lane": 4,
-   "page": "works/フィラルディア(キャラクター設定).md"
   },
   {
    "id": "339",
@@ -636,16 +635,6 @@
    "page": "works/ファルナビスと死者の群れ.md"
   },
   {
-   "id": "380",
-   "lane": 4,
-   "page": "works/友達の友達の話.md"
-  },
-  {
-   "id": "385",
-   "lane": 4,
-   "page": "works/沙羅双樹.md"
-  },
-  {
    "id": "389",
    "lane": 4,
    "page": "works/星見の塔_2.md"
@@ -661,16 +650,6 @@
    "page": "entities/新_霊団.md"
   },
   {
-   "id": "416",
-   "lane": 5,
-   "page": "works/オラリス_リオンローラン.md"
-  },
-  {
-   "id": "420",
-   "lane": 5,
-   "page": "works/解き放たれしネオンテトル.md"
-  },
-  {
    "id": "422",
    "lane": 5,
    "page": "entities/フォルハトン.md"
@@ -679,16 +658,6 @@
    "id": "423",
    "lane": 5,
    "page": "entities/パンゲオン_ザ_ダンジョン.md"
-  },
-  {
-   "id": "424",
-   "lane": 5,
-   "page": "entities/粘糸地獄.md"
-  },
-  {
-   "id": "425",
-   "lane": 5,
-   "page": "works/月時計.md"
   },
   {
    "id": "432",
