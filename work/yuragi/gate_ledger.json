@@ -1179,5 +1179,11 @@
   "subj_prior": "subj1+2+3 累計 1500 件: ok953 major539 judge_fail8 → major 36.1%。342a 全面再生成後の現行面での再監査が subj4（閾値 1% 目標）",
   "lanes": "Strata 2 併走（v126 lane2 60/100 + v130 subj4 lane1）＝4 スロット枠内、GPU 100%",
   "housekeeping": "stale chain lock v100-v103 除去（v123 は 03:04 に除去済）"
+ },
+ "tick_2026-12-16T0445_cron": {
+  "date": "2026-12-16T04:45",
+  "subj4_audit": "SUBJ4_DONE 04:03 (chain v130): 500 件実読 ok=328 major=168 judge_fail=4 = major 33.9%。cause 内訳 fabricate126/quote_mismatch31/external8/meta3 — 捏造は旧面メンバページ LLM 散文の逐語引用外記述が定義行へ転載されたもの。接地ゲート 0.5 は ok 面でも 56% 行を殺すので判定不採用（skill 既知: 接地率は優先度付け専用）、修復は rebuild_subject_defs 供給引用限定 regen へ。",
+  "subj4_repair": "subj4_majors.json(168) + subj4_rebuild.txt 登録。build_subject_audit_sheet.py に YJ_LIST 対象モード追加（168/168 missing=0 実証）。chain_v131 armed: V129_DONE 待ち→regen lane(--apply)→publish 連鎖 gates→subj5 対象監査 168 件（修復検証）。",
+  "chain_status": "v126 v31 lane4 稼働(04:24)→v127/128→v129 publish 連鎖→v131 regen。Strata 直列レーン 1 本維持。"
  }
 }

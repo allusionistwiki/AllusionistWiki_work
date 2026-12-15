@@ -57,6 +57,37 @@ def main():
         by[bucket(it[1])].append(it)
     picked, picked_keys = [], set()
     total = len(pages)
+    # 対象指定モード（再生成検証など）: YJ_LIST=<slug 一覧（subjects/<slug> 行）>
+    LISTF = os.environ.get("YJ_LIST", "")
+    if LISTF:
+        want = set()
+        for ln in Path(LISTF).read_text(encoding="utf-8").splitlines():
+            s = ln.strip().split("/")[-1]
+            if s:
+                want.add(s)
+        picked = [it for it in pages if it[0] in want]
+        missing = len(want) - len(set(it[0] for it in picked))
+        picked.sort(key=lambda x: x[0])
+        per = (len(picked) + LANES - 1) // LANES
+        OUT.mkdir(parents=True, exist_ok=True)
+        counts = []
+        for li in range(LANES):
+            chunk = picked[li * per:(li + 1) * per]
+            if not chunk:
+                continue
+            lines = ["# subject audit sheet %s lane %d (targeted)\n\n" % (VER, li + 1)]
+            for i, (stem, q, world, dfn, quotes) in enumerate(chunk):
+                lines.append("### %03d %s\nworld=%s quotes=%d\n" % (i + 1, stem, world, q))
+                lines.append("## 定義\n%s\n" % dfn[:600])
+                lines.append("### 引用\n")
+                for qq in quotes[:4]:
+                    lines.append("> %s\n" % qq[:220])
+                lines.append("\n")
+            (OUT / ("subject_sheet_%s_%d.md" % (VER, li + 1))).write_text(
+                "".join(lines), encoding="utf-8")
+            counts.append(len(chunk))
+        print("SHEET_TARGET ver=%s picked=%d missing=%d lanes=%s" % (VER, len(picked), missing, counts), flush=True)
+        return
     for b in range(4):
         lst = by[b]
         if not lst:

@@ -1,0 +1,1193 @@
+{
+ "stats": {
+  "total": 500,
+  "ok": 328,
+  "major": 168,
+  "judge_fail": 4,
+  "major_rate": 0.339,
+  "causes": {
+   "fabricate": 126,
+   "quote_mismatch": 31,
+   "external": 8,
+   "meta": 3
+  }
+ },
+ "majors": [
+  {
+   "id": "004",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "人参・神様への申し出が原文に不在",
+   "page": "subjects/4段梯子"
+  },
+  {
+   "id": "005",
+   "verdict": "major",
+   "cause": "external",
+   "fix": "バルムンクがニベルンゲンの歌由来は原文外",
+   "page": "subjects/Balmunc"
+  },
+  {
+   "id": "006",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "KIYURAの定義がスレッド内の未解決質問であり記述なし",
+   "page": "subjects/KIYURA"
+  },
+  {
+   "id": "014",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に実在ゲームへの言及なし",
+   "page": "subjects/きゆらぎのなく頃に"
+  },
+  {
+   "id": "015",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用に「ご当地スキル」提案なし",
+   "page": "subjects/ご当地スキル"
+  },
+  {
+   "id": "019",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "電子カードゲーム等の記述が原文に不在",
+   "page": "subjects/ゆらぎの神話_4"
+  },
+  {
+   "id": "022",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "警視庁の専門チーム設置が原文に不在",
+   "page": "subjects/ゆらぎ犯罪"
+  },
+  {
+   "id": "024",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義はスレッド内容と無関係",
+   "page": "subjects/アトゥムプリズムゥゥッ"
+  },
+  {
+   "id": "025",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にウガリット神話の記述なし",
+   "page": "subjects/アナト"
+  },
+  {
+   "id": "027",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "転移・三人の一人等の記述が原文に不在",
+   "page": "subjects/アリア"
+  },
+  {
+   "id": "031",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に悪辣な定義なし",
+   "page": "subjects/アルセスの定義とクウキ"
+  },
+  {
+   "id": "033",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "真正教王庁の記述が原文に不在",
+   "page": "subjects/アルセス旅程と繋がる道程"
+  },
+  {
+   "id": "034",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "YJ-T026の国王名が原文と不一致",
+   "page": "subjects/アルセミット"
+  },
+  {
+   "id": "035",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義の人物・経緯が原文に不在",
+   "page": "subjects/アルルバト_ブレイク"
+  },
+  {
+   "id": "036",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に脚本の全文・詳細が不在",
+   "page": "subjects/アレとエアルの隔絶"
+  },
+  {
+   "id": "039",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "天暦58年4月26日とクラウノラスの記述が原文に不在",
+   "page": "subjects/アーボンスの断章"
+  },
+  {
+   "id": "040",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "定義が空で実質記述なし",
+   "page": "subjects/イエスメン"
+  },
+  {
+   "id": "060",
+   "verdict": "major",
+   "cause": "external",
+   "fix": "実在のギリシャ神話への言及が原文に不在",
+   "page": "subjects/キメラ"
+  },
+  {
+   "id": "061",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用がBBS雑談で定義と無関係",
+   "page": "subjects/キュトスのタマゴ_2"
+  },
+  {
+   "id": "063",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義の役割が原文と矛盾",
+   "page": "subjects/キュトスの姉妹の役割"
+  },
+  {
+   "id": "065",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用は魔法少女の物語で定義と無関係",
+   "page": "subjects/キュトスデック"
+  },
+  {
+   "id": "066",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義がパロディ版に準拠し原文と矛盾",
+   "page": "subjects/キユラの教え"
+  },
+  {
+   "id": "068",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "智将・賢王の記述なし",
+   "page": "subjects/クフィル_リヨン"
+  },
+  {
+   "id": "069",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義が引用と無関係な詩的記述",
+   "page": "subjects/クラシカル_ハウンド"
+  },
+  {
+   "id": "072",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義が日本語の読み方議論で原文と無関係",
+   "page": "subjects/グラナリア語の特徴"
+  },
+  {
+   "id": "073",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にグラム隊の由来記述なし",
+   "page": "subjects/グラム隊"
+  },
+  {
+   "id": "077",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用が原文スレッドと無関係",
+   "page": "subjects/コナミ"
+  },
+  {
+   "id": "085",
+   "verdict": "major",
+   "cause": "external",
+   "fix": "トールキン言及は原文に不在",
+   "page": "subjects/シルマリルの物語"
+  },
+  {
+   "id": "087",
+   "verdict": "major",
+   "cause": "external",
+   "fix": "ヒンドゥー教神の外部知識補強",
+   "page": "subjects/シヴァ神"
+  },
+  {
+   "id": "091",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "獣骨卜占術の記述が原文に不在",
+   "page": "subjects/ジャッフハリム時代"
+  },
+  {
+   "id": "092",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義にARランチ記述を混在",
+   "page": "subjects/ジャパドロイド"
+  },
+  {
+   "id": "094",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に世界名称の定義なし",
+   "page": "subjects/スィア_グーラ"
+  },
+  {
+   "id": "095",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用が別作品のセリフ",
+   "page": "subjects/スカイドライブの任務"
+  },
+  {
+   "id": "097",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "正式名称・機体詳細が原文に不在",
+   "page": "subjects/セラテリス"
+  },
+  {
+   "id": "003",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に天井張り付き・鼠の記述なし",
+   "page": "subjects/ダルシム"
+  },
+  {
+   "id": "005",
+   "verdict": "major",
+   "cause": "external",
+   "fix": "市販カードゲームの固有名詞は原文に無",
+   "page": "subjects/ツキノテブクロ"
+  },
+  {
+   "id": "006",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "黒晶人・趣味悪い等の記述が原文に不在",
+   "page": "subjects/テロアート"
+  },
+  {
+   "id": "008",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "ドリル・ランキング等の根拠なし",
+   "page": "subjects/テンボトアン"
+  },
+  {
+   "id": "012",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "紀大豆憑依の記述が原文に不在",
+   "page": "subjects/デュスタル"
+  },
+  {
+   "id": "013",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "銀貨・酒場店主の描写は原文に不在",
+   "page": "subjects/デレ"
+  },
+  {
+   "id": "014",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "後任・契約・代償等の記述が原文に不在",
+   "page": "subjects/デーデェイアの巫女"
+  },
+  {
+   "id": "018",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に爵位制度の比喩なし",
+   "page": "subjects/ナイト"
+  },
+  {
+   "id": "020",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "ロリ属性・犬扱いの記述が原文に不在",
+   "page": "subjects/ニースフリル"
+  },
+  {
+   "id": "022",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用に再生不全の記述なし",
+   "page": "subjects/ヌアランダーラの再生不全"
+  },
+  {
+   "id": "025",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にない姉妹・呪い等の詳細",
+   "page": "subjects/ノエレッテ"
+  },
+  {
+   "id": "028",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "定義がメタ情報とリンクのみで実質記述なし",
+   "page": "subjects/ハルバンデフ番町の熊特訓"
+  },
+  {
+   "id": "031",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に技の言及なし",
+   "page": "subjects/パイルドライバー"
+  },
+  {
+   "id": "036",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に成功例の記述なし",
+   "page": "subjects/ファック文芸部"
+  },
+  {
+   "id": "038",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義が人形と竜を混同",
+   "page": "subjects/フィリス"
+  },
+  {
+   "id": "039",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "試練の内容（亜竜退治）が定義に欠落",
+   "page": "subjects/フォグラント試練"
+  },
+  {
+   "id": "041",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "ルーフォスと地獄の関連が原文に不在",
+   "page": "subjects/フレウテレス"
+  },
+  {
+   "id": "043",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にブランディッシュへの言及なし",
+   "page": "subjects/ブランディッシュ"
+  },
+  {
+   "id": "044",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義後半の休養論は原文に不在",
+   "page": "subjects/ブレスレット"
+  },
+  {
+   "id": "045",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にない姉妹・61・眠り姫・犬化身・撃墜",
+   "page": "subjects/プリエールとニースフリル"
+  },
+  {
+   "id": "046",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義の建国事実が原文に不在",
+   "page": "subjects/プリスタ"
+  },
+  {
+   "id": "047",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にプリニウスや句国動物誌の記述なし",
+   "page": "subjects/プリニウス"
+  },
+  {
+   "id": "048",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "栗鼠の記述が原文に不在",
+   "page": "subjects/ヘリステラと栗鼠"
+  },
+  {
+   "id": "049",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にタービン名称の記述なし",
+   "page": "subjects/ヘレネス"
+  },
+  {
+   "id": "050",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "六聖人の一人と定義するが原文は開祖前の出現者",
+   "page": "subjects/ベルメトシュ"
+  },
+  {
+   "id": "054",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "創世尾記・六聖者・PTA等の未記載",
+   "page": "subjects/ポニー教会"
+  },
+  {
+   "id": "055",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義がマキコ地方のクラゲと無関係な魔女定義",
+   "page": "subjects/マキコ地方のクラゲ"
+  },
+  {
+   "id": "059",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用がマレタ戦役録猫の章と無関係",
+   "page": "subjects/マレタ戦役録猫の章"
+  },
+  {
+   "id": "062",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にボクシング・ミアスカ流脚撃術の記述なし",
+   "page": "subjects/ミアスカの大陸移動"
+  },
+  {
+   "id": "063",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用は美の神でなく芸術/絵画の神",
+   "page": "subjects/ミエス_リヴァ"
+  },
+  {
+   "id": "064",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にミシュランガイドへの言及なし",
+   "page": "subjects/ミシュランガイド"
+  },
+  {
+   "id": "065",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義の帝国名・築造者・滅亡年が原文に不在",
+   "page": "subjects/ムサド一世"
+  },
+  {
+   "id": "066",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "カントル二十七世・農民蜂起が原文に不在",
+   "page": "subjects/ムサド帝国"
+  },
+  {
+   "id": "069",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用が武器解説・神話記述で定義と無関係",
+   "page": "subjects/メクセトと魔女_3章"
+  },
+  {
+   "id": "073",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "ユダヤ教伝承への言及が原文に不在",
+   "page": "subjects/メタトロン"
+  },
+  {
+   "id": "075",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に古代セム系神名の記述なし",
+   "page": "subjects/モロク"
+  },
+  {
+   "id": "076",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "いじられ役は原文に根拠なし",
+   "page": "subjects/ラエジロス_ケネル"
+  },
+  {
+   "id": "080",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にラビキタス・菩提樹の記述なし",
+   "page": "subjects/ラビキタスの菩提樹"
+  },
+  {
+   "id": "083",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にラワク・カースカリク記載なし",
+   "page": "subjects/ラワク_精悍な少年"
+  },
+  {
+   "id": "090",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "チャックへの武器化は原文に無し",
+   "page": "subjects/リンケドラッへ"
+  },
+  {
+   "id": "093",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にレイライン・城塞基準の記述なし",
+   "page": "subjects/レイライン"
+  },
+  {
+   "id": "094",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義が原文の殺害・麻薬密売を欠落",
+   "page": "subjects/レーラァの竜と騎士利用"
+  },
+  {
+   "id": "097",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "実在の生物学者との混同は原文に無",
+   "page": "subjects/ロバートダーウィン"
+  },
+  {
+   "id": "099",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に岐阜本光健の言及なし",
+   "page": "subjects/ロード_ダンセイニ"
+  },
+  {
+   "id": "001",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義はザリス/アリスだが引用はロワスカーグ",
+   "page": "subjects/ワンダーランド"
+  },
+  {
+   "id": "002",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にヴィブロギアブレードの記述なし",
+   "page": "subjects/ヴィブロギアブレード"
+  },
+  {
+   "id": "003",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にインド神話・仏教の記述なし",
+   "page": "subjects/ヴェータラ"
+  },
+  {
+   "id": "006",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "作者・類型・収録群の記載が原文に不在",
+   "page": "subjects/一行リレー"
+  },
+  {
+   "id": "007",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義が引用と無関係な別投稿を混在",
+   "page": "subjects/一行リレー_2"
+  },
+  {
+   "id": "008",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用に七感の定義・概念説明なし",
+   "page": "subjects/七感"
+  },
+  {
+   "id": "011",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "黒田速投の記載が原文に不在",
+   "page": "subjects/万事変身"
+  },
+  {
+   "id": "016",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義が引用と無関係な対話文",
+   "page": "subjects/不幸少女れすかみーれ_2"
+  },
+  {
+   "id": "017",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に魔女・三姉妹・変貌の記述なし",
+   "page": "subjects/不思議な霊薬"
+  },
+  {
+   "id": "021",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "九相図の明示が原文に不在",
+   "page": "subjects/九相図"
+  },
+  {
+   "id": "026",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "ガリバーの所属階級は原文に不在",
+   "page": "subjects/五級市民"
+  },
+  {
+   "id": "029",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "仙骨・位階への言及が原文に不在",
+   "page": "subjects/仙骨"
+  },
+  {
+   "id": "031",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義が原文にない分類用語を捏造",
+   "page": "subjects/侵略的飛来種"
+  },
+  {
+   "id": "042",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にミブレル/初音ミクの記載なし",
+   "page": "subjects/初音ミク"
+  },
+  {
+   "id": "046",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に北方警察・乗っ取りの記述なし",
+   "page": "subjects/北方警察"
+  },
+  {
+   "id": "051",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "竜神教本山での立ち会いが原文に不在",
+   "page": "subjects/双満月"
+  },
+  {
+   "id": "053",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に唯心論の記述なし",
+   "page": "subjects/唯心論"
+  },
+  {
+   "id": "054",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に啓鳥の繊脚の記述なし",
+   "page": "subjects/啓鳥の繊脚"
+  },
+  {
+   "id": "057",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に国旗国歌法や自治権の記述なし",
+   "page": "subjects/国旗_国歌法"
+  },
+  {
+   "id": "066",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "温情による追放刑の記述が原文にない",
+   "page": "subjects/大追放"
+  },
+  {
+   "id": "068",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に天使アーヴァスキュエル不在",
+   "page": "subjects/天使アーヴァスキュエル"
+  },
+  {
+   "id": "069",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "破壊者はメクセト配下であり対抗用記述なし",
+   "page": "subjects/天使猫アズラーイール"
+  },
+  {
+   "id": "071",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義は天空諸島、引用は天空石",
+   "page": "subjects/天空石"
+  },
+  {
+   "id": "073",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "宇宙人・ハト胸の記述が原文に不在",
+   "page": "subjects/天頂城砦の再訪"
+  },
+  {
+   "id": "078",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にベアリス・露見の記述なし",
+   "page": "subjects/定命者"
+  },
+  {
+   "id": "082",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にアズアルフの薬と対ダリャル戦の関連記述なし",
+   "page": "subjects/対ダリャル戦"
+  },
+  {
+   "id": "085",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に九大精霊・島分割の記述なし",
+   "page": "subjects/小精霊"
+  },
+  {
+   "id": "088",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用に藩田思信への言及なし",
+   "page": "subjects/少女セクト"
+  },
+  {
+   "id": "095",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に宗教行為の記述なし",
+   "page": "subjects/巡礼"
+  },
+  {
+   "id": "096",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "竜導師長との力関係の記述が原文にない",
+   "page": "subjects/巫女長"
+  },
+  {
+   "id": "100",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "セラティスとヒーちゃんの関係性の記述",
+   "page": "subjects/心理学"
+  },
+  {
+   "id": "004",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "言理の妖精が引用に不在",
+   "page": "subjects/悪夢迷宮"
+  },
+  {
+   "id": "005",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "超電子麺の記述が引用外",
+   "page": "subjects/情報酔い"
+  },
+  {
+   "id": "018",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "時空の論理記述・特異地点の記載なし",
+   "page": "subjects/時の最果て"
+  },
+  {
+   "id": "020",
+   "verdict": "major",
+   "cause": "external",
+   "fix": "実在小説の登場人物を引用外で定義",
+   "page": "subjects/暗黒魔導剣士"
+  },
+  {
+   "id": "025",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "果物電池の言及なし",
+   "page": "subjects/果物電池"
+  },
+  {
+   "id": "026",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に軍団名・実在魔術の言及なし",
+   "page": "subjects/栄光の手"
+  },
+  {
+   "id": "028",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に樹木神レルプレアの定義なし",
+   "page": "subjects/樹木神レルプレア"
+  },
+  {
+   "id": "032",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用が原文スレッドに存在しない",
+   "page": "subjects/歴史詩"
+  },
+  {
+   "id": "034",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にヘリス・動物の足記述なし",
+   "page": "subjects/水車に動物の足"
+  },
+  {
+   "id": "036",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義がコルセスカの記述であり図書館と無関係",
+   "page": "subjects/永劫線図書館"
+  },
+  {
+   "id": "040",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義に原文にない「猫リセット」記載",
+   "page": "subjects/泥棒猫リリット"
+  },
+  {
+   "id": "044",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "アーザリア関連記述が原文に不在",
+   "page": "subjects/潮吹き"
+  },
+  {
+   "id": "049",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義の記述が原文に不在",
+   "page": "subjects/無題_cob"
+  },
+  {
+   "id": "050",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義末尾に引用外の宝剣記述混入",
+   "page": "subjects/無題_からすとうさぎ"
+  },
+  {
+   "id": "056",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "作者・類型・収録群の記載が原文に不在",
+   "page": "subjects/無題_眷属_のある精霊"
+  },
+  {
+   "id": "062",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用が原文と無関係",
+   "page": "subjects/燃え立つ風_2"
+  },
+  {
+   "id": "066",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に猫目族・ロルダクェール等の記述なし",
+   "page": "subjects/猫目族"
+  },
+  {
+   "id": "070",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に猫騎士と二足トカゲの記述なし",
+   "page": "subjects/猫騎士と二足トカゲ"
+  },
+  {
+   "id": "071",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にない固有名・事象の捏造",
+   "page": "subjects/猫騎士ウニャーン"
+  },
+  {
+   "id": "074",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用は称号由来、鏡の別名と無関係",
+   "page": "subjects/理想の鏡"
+  },
+  {
+   "id": "076",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にゲームテーマやネット小説ジャンル名の記述なし",
+   "page": "subjects/異世界転生"
+  },
+  {
+   "id": "077",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "神滅ぼしの武具の記載なし",
+   "page": "subjects/異形の諸部族"
+  },
+  {
+   "id": "081",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "YJ-T003等の未添付スレッドを根拠に記述",
+   "page": "subjects/白色九祖"
+  },
+  {
+   "id": "084",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "住居・服・食事の記載なし",
+   "page": "subjects/矢野一族のポイント制風習"
+  },
+  {
+   "id": "085",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "クレバス・学者・井戸掘りの記述なし",
+   "page": "subjects/砂漠地帯のオアシス"
+  },
+  {
+   "id": "086",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に庁の存在・納税者集団・被害者呼称なし",
+   "page": "subjects/社会保キユラ庁"
+  },
+  {
+   "id": "095",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "ティッタン・タッティンの記述なし",
+   "page": "subjects/竜の牙"
+  },
+  {
+   "id": "096",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "ティッタン・タッティンの記述なし",
+   "page": "subjects/竜の牙と箸作り"
+  },
+  {
+   "id": "007",
+   "verdict": "major",
+   "cause": "external",
+   "fix": "聖書洪水伝説参照は原文に無し",
+   "page": "subjects/箱舟と狩人の話"
+  },
+  {
+   "id": "009",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に宝石・紀竜凌駕の記述なし",
+   "page": "subjects/紀の力"
+  },
+  {
+   "id": "010",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "飛来神群の定義が原文に不在",
+   "page": "subjects/紀の語源と意味の変遷"
+  },
+  {
+   "id": "011",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "ファルナビス殺害等の具体事実は原文に不在",
+   "page": "subjects/紀人"
+  },
+  {
+   "id": "012",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に遺伝継承の記述なし",
+   "page": "subjects/紀伝子変異"
+  },
+  {
+   "id": "013",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "敵・アケルの子ら等の記述が原文に不在",
+   "page": "subjects/紀元の神々"
+  },
+  {
+   "id": "021",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "竜頭の虫が孕んだとの記述なし",
+   "page": "subjects/紀性"
+  },
+  {
+   "id": "025",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "三姉妹襲撃・全滅の記述が原文に不在",
+   "page": "subjects/納豆の軍団"
+  },
+  {
+   "id": "028",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に美食紀行本・断食本の記載なし",
+   "page": "subjects/美食紀行本"
+  },
+  {
+   "id": "033",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "定義の腐食・石化等の性質が原文に不在",
+   "page": "subjects/腐食の_槍"
+  },
+  {
+   "id": "035",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義の都市名が原文と不一致",
+   "page": "subjects/蒸気の街"
+  },
+  {
+   "id": "036",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "第九地区・密造酒場は原文に不在",
+   "page": "subjects/蒸気通信交換機"
+  },
+  {
+   "id": "037",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "捜査困難の記述が原文にない",
+   "page": "subjects/蒸気通信網"
+  },
+  {
+   "id": "038",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にアバンカ/ダーティカの飲用描写なし",
+   "page": "subjects/蒸気酔い覚まし"
+  },
+  {
+   "id": "041",
+   "verdict": "major",
+   "cause": "external",
+   "fix": "実在の照明器具参照は原文に根拠なし",
+   "page": "subjects/蛍籠"
+  },
+  {
+   "id": "045",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に威力竜・巫女・一位の記述なし",
+   "page": "subjects/言理の妖精_2"
+  },
+  {
+   "id": "051",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "豆腐魚の定義が原文に不在",
+   "page": "subjects/豆腐魚"
+  },
+  {
+   "id": "052",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "屠殺彦が習得すると予想されている根拠なし",
+   "page": "subjects/貪る炎"
+  },
+  {
+   "id": "062",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "YJ-T002に浄界定義・分類の記載なし",
+   "page": "subjects/金剛界"
+  },
+  {
+   "id": "063",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用がドレッドノートと鉄人28号の同一視を述べている",
+   "page": "subjects/鉄人28号"
+  },
+  {
+   "id": "068",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "定義が聖文字術の内容",
+   "page": "subjects/間接呪文大系"
+  },
+  {
+   "id": "069",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "法術造り替えの記述が原文に不在",
+   "page": "subjects/降臨聖者"
+  },
+  {
+   "id": "074",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用に音波化学反応等の記述なし",
+   "page": "subjects/響竜"
+  },
+  {
+   "id": "075",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用がTCG運営スレッドで無関係",
+   "page": "subjects/頂きます"
+  },
+  {
+   "id": "081",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に老婆・骨の傘・アルセス引きずり下ろしなし",
+   "page": "subjects/骨だけの傘"
+  },
+  {
+   "id": "084",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "引用にアンリ・スキル言及なし",
+   "page": "subjects/鬼子母神"
+  },
+  {
+   "id": "090",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に学院の記述なし",
+   "page": "subjects/魔法使いの学院"
+  },
+  {
+   "id": "092",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文に法律書・判例の記述なし",
+   "page": "subjects/魔術書"
+  },
+  {
+   "id": "094",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "戦争利益目的の記述が原文にない",
+   "page": "subjects/麻薬の密売"
+  },
+  {
+   "id": "096",
+   "verdict": "major",
+   "cause": "quote_mismatch",
+   "fix": "引用が黒き槍と無関係なスレッド",
+   "page": "subjects/黒き槍"
+  },
+  {
+   "id": "098",
+   "verdict": "major",
+   "cause": "fabricate",
+   "fix": "原文にアーヴァスキュエル等の記述なし",
+   "page": "subjects/龍帝"
+  }
+ ]
+}
