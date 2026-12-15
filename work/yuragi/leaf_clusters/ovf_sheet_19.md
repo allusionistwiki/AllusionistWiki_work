@@ -1,35 +1,41 @@
-# overflow 裁定シート 19（対象葉: 世界観・宇宙論/横断・普遍/多元宇宙・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 19（対象葉: 実世界参照・社会/現代系/ネット用語・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- entities/ゆらぎ世界.md
-- entities/アヴロニア.md
-- entities/エイジ_オブ_アクエリアス.md
-- entities/エイジ_オブ_キャット.md
-- entities/カオス.md
-- entities/テラ.md
-- entities/パンゲオン神話.md
-- entities/上下世界.md
-- entities/全並行世界.md
-- entities/創世の宇宙卵.md
-- entities/揺らぎ.md
-- entities/超宇宙.md
-- entities/超宇宙的.md
-- topics/地球.md
-- topics/隔絶世界.md
-- topics/高麗体系.md
-- works/23エニグマ.md
-- works/イルドの園.md
-- works/ウォーターワールド干渉方程式.md
-- works/セカイとスカイ.md
+- allusion_entities/NSA.md
+- allusion_entities/Nifty-serve.md
+- allusion_entities/PISA.md
+- allusion_entities/PTA.md
+- allusion_entities/PTA概論.md
+- allusion_entities/RAZIE.md
+- allusion_entities/RSS.md
+- allusion_entities/SAT.md
+- allusion_entities/SF_FT板.md
+- allusion_entities/SRC.md
+- allusion_entities/SUMO.md
+- allusion_entities/Twitter.md
+- allusion_entities/VIP.md
+- allusion_entities/VIPPER.md
+- allusion_entities/Wiki.md
+- allusion_entities/Wikipedia.md
+- allusion_entities/ipdl.ncipi.go.jp.md
+- allusion_entities/jbbs.shitaraba.net.md
+- allusion_entities/sage.md
+- allusion_entities/うたばんスレ.md
 
-## 兄弟葉一覧（同軸 世界観・宇宙論/横断・普遍・束合先候補・件数 20 未満のみ有効）
-- 世界の名前 (10)
-- 永劫線 (5)
-- 世界観設定資料 (2)
+## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
+- miscellaneous用語 (19)
+- 社会制度 (17)
+- 社会現象 (15)
+- 公的機関 (13)
+- 現代文化 (11)
+- 社会階層 (9)
+- 組織・階級 (6)
+- 社会・文化 (6)
+- コピー＆ペースト (5)
+- 社会問題 (5)
+- ネット住民 (3)
+- 公務員 (3)
 
 ## 裁定対象ページ（抜粋 600 字）
-### works/外宇宙の対立軸.md [現葉: 世界観・宇宙論/キュトス世界/天体宇宙]
- # 外宇宙の対立軸 (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 収録群: 1) ## 汎用記述スレッド(YJ-T135) 群 g287 - 話題: — - 掲載文脈: 外宇宙の対立とクエスドレムやクルウルウを宇宙的恐怖で論じる記述投稿。 **474** 言理の妖精語りて曰く、 2007-02-04T08:09:22+09:00 [#474](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p5#post-474) 生きることへの遠い絶望。 **475** 言理の妖精語りて曰く、 2007-02-04T18:32:22+09:00 [#475](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p5#post-475) この宇宙と外宇宙では四元の対立軸が異なる。この世界では火と水、風と土が対立するが、 外宇宙では火と土、水と風が対立する。ここで悪魔クエスドレムが『クルウルウ』を降ろした とき、その敵側にいたのが風を力とする者達であったことを思い起こしてほしい。 『クルウルウ』は外宇宙の水の精。一説によれば、敵側の『暴風の五王』の背後には 外宇宙の風の精の存在があった、とも言われている。 **476** 言理の妖精語りて曰く、 2007-
-
-### entities/世界探索枝(プローブ).md [現葉: 世界観・宇宙論/キュトス世界/平べったい大地]
- # 世界探索枝(プローブ)(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T113|YJ-T113]] シャザーダールの外部へ延びている構造。内部からは認識できないが、他世界との接触を引き起こす原因となる。 > 「無数の世界探索枝(プローブ)も延びているが、これは内部からは分からない。」 [[full/YJ-T113|YJ-T113]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] 
+### allusion_entities/運命防衛騎士団.md [現葉: 実世界参照・社会/現代系/社会・文化]
+ # 運命防衛騎士団(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T076) 実在のネットスラング・造語を「洒落」として明示的に言及 ## 使用状況(引用逐語・ref 付き) > 「ククククククククク...運命防衛騎士団は実在するのだよ!!」 [[full/YJ-T076/p1#post-53|YJ-T076:53]] > 「ハハハハハハハハ...「運命」と「運営」とかけた洒落というわけだ!」 [[full/YJ-T076/p1#post-54|YJ-T076:54]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

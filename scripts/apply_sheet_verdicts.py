@@ -68,7 +68,8 @@ def main():
                     if target == leaf:
                         stats["noop"] += 1
                         continue
-                    for p in pages:
+                    # 現行 map から葉所属ページを引く（同一 run 先の relocate を追い越しで戻さない）
+                    for p in [q for q, s in m.items() if s == leaf]:
                         m[p] = target
                     stats["rename_pages"] += len(pages)
                     stats["rename_leaves"] += 1

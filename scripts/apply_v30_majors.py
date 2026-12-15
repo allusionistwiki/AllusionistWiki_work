@@ -11,12 +11,24 @@ BASE = Path(r"C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi")
 SI = BASE / "system_index"
 VP = BASE / "system_verdicts.json"
 SMF = SI / "system_map.json"
+RENAME = SI / "leaf_clusters" / "seq_rename.json"
 
 
 def main():
     v = json.loads(VP.read_text(encoding="utf-8"))
     sm = json.loads(SMF.read_text(encoding="utf-8"))
     s = json.loads((SI / "audit_v30_summary.json").read_text(encoding="utf-8"))
+    # 台帳登録後に葉名が改名された場合、fix 先を seq_rename 台帳で追随させる
+    # （旧名葉への移動は改名済み葉と同名新葉を量産して分裂させる — 叶名再マッチング）
+    leaves_set = set(x for x in sm.values() if isinstance(x, str))
+    ren = json.loads(RENAME.read_text(encoding="utf-8")) if RENAME.is_file() else {}
+
+    def remap(t):
+        seen = set()
+        while t not in leaves_set and t in ren and t not in seen:
+            seen.add(t)
+            t = ren[t]
+        return t
     added = applied = 0
     for m in s.get("majors", []):
         p, fix = m.get("page"), m.get("fix")
@@ -35,19 +47,21 @@ def main():
                     "src": "v30-audit %s lane%s" % (m.get("id"), m.get("_lane"))}
             added += 1
         vd = v[p] if isinstance(v.get(p), dict) else None
-        now = (vd.get("now") if vd else None) or now
+        now = remap((vd.get("now") if vd else None) or now)
         if sm.get(p) != now:
             sm[p] = now
             applied += 1
     VP.write_text(json.dumps(v, ensure_ascii=False, indent=1), encoding="utf-8")
     # 1 件葉吸収
     absorbed = 0
+    c = Counter(sm.values())
     for _ in range(80):
-        c = Counter(sm.values())
         singles = [leaf for leaf, n in c.items() if n == 1]
         if not singles:
             break
         for leaf in singles:
+            if c.get(leaf, 0) != 1:
+                continue
             pages = [p for p, x in sm.items() if x == leaf]
             if len(pages) != 1:
                 continue
@@ -63,6 +77,9 @@ def main():
                     break
             if target:
                 sm[p] = target
+                # 逐件で容量を再計算（同一ラウンドの批量吸収で over20 を作らない）
+                c[leaf] -= 1
+                c[target] += 1
                 absorbed += 1
     c = Counter(sm.values())
     mn, mx = min(c.values()), max(c.values())

@@ -1,47 +1,62 @@
-# overflow 裁定シート 08（対象葉: 実世界参照・社会/現代系/ネット文化・このブロック 3 件・葉全体 3 件）
+# overflow 裁定シート 08（対象葉: 実世界参照・神話/現代系/地中海・中東神話・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/おーぷん2ちゃんねる.md
-- allusion_entities/お祈りメール.md
-- allusion_entities/きのこたけのこ戦争.md
-- allusion_entities/したらば.md
-- allusion_entities/したらばBBS.md
-- allusion_entities/したらば掲示板.md
-- allusion_entities/なりきり板.md
-- allusion_entities/なろう.md
-- allusion_entities/ねとらじ.md
-- allusion_entities/はてな暗黒会.md
-- allusion_entities/ふたば.md
-- allusion_entities/やくざ.md
-- allusion_entities/ゆとり教育.md
-- allusion_entities/アカデミー.md
-- allusion_entities/アジ演説.md
-- allusion_entities/アップロー.md
-- allusion_entities/アラビア語.md
-- allusion_entities/アルファブロガー.md
-- allusion_entities/アンサイクロペディア.md
-- allusion_entities/イスラム語.md
+- allusion_entities/タニト.md
+- allusion_entities/テトラ_エクウス.md
+- allusion_entities/ディオスクロイ.md
+- allusion_entities/バアル_シャミン.md
+- allusion_entities/バアル_ハンモン.md
+- allusion_entities/バハムート.md
+- allusion_entities/バール.md
+- allusion_entities/ムスリム.md
+- allusion_entities/ムランカ.md
+- allusion_entities/ムンキル.md
+- allusion_entities/メサイア.md
+- allusion_entities/メタトロン.md
+- allusion_entities/メルクリウス.md
+- allusion_entities/モト.md
+- allusion_entities/モロク.md
+- allusion_entities/ヤグルシ.md
+- allusion_entities/ヤハウェ.md
+- allusion_entities/ヤム.md
+- allusion_entities/ヨハネのアポクリュフォン.md
+- allusion_entities/方舟.md
 
-## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
-- miscellaneous用語 (19)
-- 社会制度 (16)
-- 社会現象 (15)
-- 公的機関 (14)
-- 現代文化 (11)
-- 社会階層 (9)
-- 組織・階級 (6)
-- 社会・文化 (6)
-- コピー＆ペースト (5)
-- 社会問題 (5)
-- ネット住民 (3)
-- 公務員 (3)
+## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
+- ギリシャ・エジプト神話 (18)
+- 神話と宗教の存在 (13)
+- 悪魔と堕天使 (12)
+- 神話の怪物 (11)
+- 神話伝承の存在 (9)
+- 仏教概念 (8)
+- 日本神話と妖怪 (7)
+- 雷霆の神 (7)
+- ケルト神話 (7)
+- 神話伝承 (7)
+- 呪術符印 (7)
+- 宇宙と神秘 (6)
+- 太陽崇拝 (5)
+- 仏教の守護と世界 (5)
+- 特異な現象 (4)
+- 終末と啓示 (4)
+- 陰陽と雷の力 (4)
+- 死と再生 (3)
+- 北欧神話 (3)
+- 異教信仰 (3)
+- 天界と神域 (3)
+- 異形の存在 (3)
+- アテン (2)
+- アポロン神話 (2)
+- アポロン (2)
+- ノートゥング (2)
+- ヨハネの黙示録 (2)
+- 妖怪 (2)
+- 天狗妖怪 (2)
+- 冥界と死後の道 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/過去ログ倉庫.md [現葉: 実世界参照・社会/現代系/社会・文化]
- # 過去ログ倉庫(実世界参照 実体) 分類: 社会・制度 / 出現: 1 篇(YJ-T035) 実在のWebサービス(JBBS等)の機能名が、スレッドの保存場所として言及されている。 ## 使用状況(引用逐語・ref 付き) > 「「Niv★MizzetのガンバラNEET」は過去ログ倉庫にあるのに」 [[full/YJ-T035/p1#post-41|YJ-T035:41]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/グル_グラント_サーヒブ.md [現葉: 実世界参照・神話/現代系/神話伝承]
+ # グル・グラント・サーヒブ(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T081) シク教の聖典として、翻訳事情を論じる文脈で実在の書名が明示されている。 ## 使用状況(引用逐語・ref 付き) > 「シク教のグル・グラント・サーヒブに至っては」 [[full/YJ-T081/p1#post-7|YJ-T081:7]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
 
-### allusion_entities/ユーストリーム.md [現葉: 実世界参照・社会/現代系/miscellaneous用語]
- # ユーストリーム(実世界参照 実体) 分類: 科学・技術 / 出現: 1 篇(YJ-T161) 実況のプラットフォームとして「ユースト」「ユーストチャット」という略称で明示的に参照されている。 ## 使用状況(引用逐語・ref 付き) > 「状況:チャットとユーストとユーストチャットと・・・ええと。」 [[full/YJ-T161/p4#post-368|YJ-T161:368]] > 「だってあって、ユーストチャットでしょ。」 [[full/YJ-T161/p4#post-379|YJ-T161:379]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/ライブドアブログ.md [現葉: 実世界参照・社会/現代系/miscellaneous用語]
- # ライブドアブログ(実世界参照 実体) 分類: ブランド・商品 / 出現: 1 篇(YJ-T165) 実在のブログサービス「ライブドア」への言及。サーバー不調に関する話題で挙げられている。 ## 使用状況(引用逐語・ref 付き) > 「昨日はライブドア、今日ははてな」 [[full/YJ-T165/p1#post-69|YJ-T165:69]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/ケツァルコアトル.md [現葉: 実世界参照・神話/現代系/神話伝承]
+ # ケツァルコアトル(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T078) 実在のアステカ神話の神名「ケツァルコアトル」を、作中の神話設定と比較する具体例として明示的に参照している。 ## 使用状況(引用逐語・ref 付き) > 「テスカトリポカとかケツァルコアトルとか。」 [[full/YJ-T078/p1#post-54|YJ-T078:54]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
