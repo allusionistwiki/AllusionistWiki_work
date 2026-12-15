@@ -1,70 +1,46 @@
-# overflow 裁定シート 10（対象葉: 実世界参照・文学/現代系/文学・このブロック 10 件・葉全体 10 件）
+# overflow 裁定シート 10（対象葉: 実世界参照・社会/現代系/ネット用語・このブロック 3 件・葉全体 3 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/コスモスストライカー.md
-- allusion_entities/コミックガンボ.md
-- allusion_entities/コリント人への第一の手紙.md
-- allusion_entities/コロス.md
-- allusion_entities/コロボックル.md
-- allusion_entities/ゴールデンボーイ.md
-- allusion_entities/サナカン.md
-- allusion_entities/サナトリウム文学.md
-- allusion_entities/サリンジャー.md
-- allusion_entities/サン＝テグジュペリ.md
-- allusion_entities/サークリットガール.md
-- allusion_entities/ザ_ワールド.md
-- allusion_entities/ザール博士.md
-- allusion_entities/シェイクスピア.md
-- allusion_entities/シスプリ.md
-- allusion_entities/シスマゲドン.md
-- allusion_entities/シモン_マグスのアポクリュフォン.md
-- allusion_entities/シャッガイ.md
-- allusion_entities/シャーロック_ホームズ.md
-- allusion_entities/シュレーゲルシリーズ.md
+- allusion_entities/NSA.md
+- allusion_entities/Nifty-serve.md
+- allusion_entities/PISA.md
+- allusion_entities/PTA.md
+- allusion_entities/PTA概論.md
+- allusion_entities/RAZIE.md
+- allusion_entities/RSS.md
+- allusion_entities/SAT.md
+- allusion_entities/SF_FT板.md
+- allusion_entities/SRC.md
+- allusion_entities/SUMO.md
+- allusion_entities/Twitter.md
+- allusion_entities/VIP.md
+- allusion_entities/VIPPER.md
+- allusion_entities/Wiki.md
+- allusion_entities/Wikipedia.md
+- allusion_entities/ipdl.ncipi.go.jp.md
+- allusion_entities/jbbs.shitaraba.net.md
+- allusion_entities/sage.md
+- allusion_entities/うたばんスレ.md
 
-## 兄弟葉一覧（同軸 実世界参照・文学/現代系・束合先候補・件数 20 未満のみ有効）
-- 80年代SF (19)
-- 文学・SF・思想 (19)
-- 同人作品 (17)
-- 魔界都市 (16)
-- 神話 (15)
-- 板垣恵介 (13)
-- 異世界とSFの系譜 (9)
-- クトゥルフ神話 (7)
-- クトゥルー神話 (3)
-- 週刊少年ジャンプ (3)
-- 名犬ラッシー (2)
-- 灼眼のシャナ (2)
-- ハリー・ポッター (2)
-- 幻想再帰 (2)
+## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
+- 公的機関 (18)
+- 社会現象 (15)
+- 社会・文化 (15)
+- 社会制度 (14)
+- 社会階層 (8)
+- コピー＆ペースト (5)
+- 組織・階級 (4)
+- 現代文化 (4)
+- 社会問題 (3)
+- ネット住民 (3)
+- 公務員 (3)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/バナナフィッシュ.md [現葉: 実世界参照・文学/現代系/板垣恵介]
- # バナナフィッシュ(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T162) サリンジャー作品(ナインストーリーズ収録)として、その雰囲気や秀逸さが評価されている。 ## 使用状況(引用逐語・ref 付き) > 「バナナフィッシュのいかれたかんじは秀逸」 [[full/YJ-T162/p5#post-445|YJ-T162:445]] > 「グラースサーガのしょっぱなだから、わけわからないのかも>バナナフィッシュ」 [[full/YJ-T162/p5#post-445|YJ-T162:445]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/ブラウジング.md [現葉: 実世界参照・社会/現代系/miscellaneous用語]
+ # ブラウジング(実世界参照 実体) 分類: 科学・技術 / 出現: 1 篇(YJ-T054) ウェブブラウザでの閲覧行為を指す実在の技術用語として使用 ## 使用状況(引用逐語・ref 付き) > 「有瀬市の住民で肩胛骨が10センチ勃起している奴はブラウジングしたらBBSが自動的にスパムでけがされるんだぜ?」 [[full/YJ-T054/p2#post-185|YJ-T054:185]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
 
-### allusion_entities/パクリンコ.md [現葉: 実世界参照・文学/現代系/板垣恵介]
- # パクリンコ(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T095) 実在の擬音語・オノマトペとして、物体を飲み込む動作やその音声を描写する際に参照されている。 ## 使用状況(引用逐語・ref 付き) > 「パクリンコってフラウベファフタナリかよ。」 [[full/YJ-T095/p2#post-146|YJ-T095:146]] > 「腕とかフィストがパクリンコ。」 [[full/YJ-T095/p2#post-153|YJ-T095:153]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 作中で参照される創作 - 同名の創作ページ: [[works/パクリンコ|パクリンコ]](作中の創作作品としての言及。実世界参照としての解析は本ページ参照) 
+### allusion_entities/モヒカン族.md [現葉: 実世界参照・社会/現代系/miscellaneous用語]
+ # モヒカン族(実世界参照 実体) 分類: 歴史・人物 / 出現: 1 篇(YJ-T095) 特定のサブカルチャー集団やステレオタイプを指す実在の用語として参照 ## 使用状況(引用逐語・ref 付き) > 「あなたモヒカン族ですか!」 [[full/YJ-T095/p6#post-501|YJ-T095:501]] > 「http://d.hatena.ne.jp/keyword/%A5%E2%A5%D2%A5%AB%A5%F3%C2%B2」 [[full/YJ-T095/p6#post-503|YJ-T095:503]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
 
-### allusion_entities/パラダイスロスト.md [現葉: 実世界参照・文学/現代系/板垣恵介]
- # パラダイスロスト(実世界参照 実体) 分類: 文学 / 篇横断: 3 篇 ミルトンの詩作の題名を、ネーミングセンスの例として実在作品名を明示して参照している。 ## 概要 「[[entities/パラダイスロスト|パラダイスロスト]]」は、ミルトンの詩作の題名をネーミングセンスの例として参照する実世界対象名であり、3篇にわたって登場します。[[units/YJ-T022|YJ-T022]]では単独で言及され、[[units/YJ-T145|YJ-T145]]ではその命名の良さを称賛する文脈で使用されています。一方、[[units/YJ-T152|YJ-T152]]では同名称が仮面ライダーを想起させる連想として語られており、篇ごとに参照される対象や意図に変化が見られます。また、[[allusion_entities/高麗人参|高麗人参]]との共起関係が確認されており、作中実体としての独立記事も存在します。 ## 使用状況(引用逐語・ref 付き) ### [[allusions/YJ-T022|YJ-T022]] > 「パラダイスロスト。」 [[full/YJ-T022/p3#post-222|YJ-T022:222]] ### [[allusions/YJ-T145|YJ-T145]] > 「パラダイスロストとかネーミングセンスが良すぎる。」 [[full/YJ-T145/p
-
-### allusion_entities/ピカレスク.md [現葉: 実世界参照・文学/現代系/板垣恵介]
- # ピカレスク(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T178) 実在の文学・映画ジャンル名として、作品の分類やキャラクターの性質を論じる用語として使用されている。 ## 使用状況(引用逐語・ref 付き) > 「あの映画はピカレスクだけどハードボイルドではないと思う」 [[full/YJ-T178/p2#post-150|YJ-T178:150]] > 「あのひとこそピカレスクでハードボイルでじゃないか。」 [[full/YJ-T178/p2#post-158|YJ-T178:158]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/時計仕掛けのオレンジ.md [現葉: 実世界参照・文学/現代系/文学・SF・思想]
- # 時計仕掛けのオレンジ(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T165) 作品名と主人公アレックスを明示し、聖書的な暴力・性描写の享受者として比較対象にされている。 ## 使用状況(引用逐語・ref 付き) > 「「時計仕掛けのオレンジ」のアレックスくんを思い出したり」 [[full/YJ-T165/p2#post-136|YJ-T165:136]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/有栖川有栖.md [現葉: 実世界参照・文学/現代系/文学・SF・思想]
- # 有栖川有栖(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T174) 実在の推理作家であり、講演会の講師として言及されている。 ## 使用状況(引用逐語・ref 付き) > 「あー同大で数年前に有栖川有栖の講演会やってたなあ」 [[full/YJ-T174/p5#post-402|YJ-T174:402]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/Qfwfq.md [現葉: 実世界参照・文学/現代系/同人作品]
- # Qfwfq(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T163) 伊藤カルヴィーノの小説『コスミコミクス』の主人公名が、作中世界観の起源を説明する比喩的根拠として引用されている。 ## 使用状況(引用逐語・ref 付き) > 「そのQfwfqとやらを殺せばいいのか?」 [[full/YJ-T163/p1#post-9|YJ-T163:9]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/あおいとり.md [現葉: 実世界参照・文学/現代系/同人作品]
- # あおいとり(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T005) アルフォンス・ドーデの作品名(またはその象徴的意味)を、幸福の比喩として参照する ## 使用状況(引用逐語・ref 付き) > 「探している幸福(あおいとり)を最初から持っているのにそれに気づいていない場合」 [[full/YJ-T005/p3#post-292|YJ-T005:292]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/アド_バード.md [現葉: 実世界参照・文学/現代系/神話]
- # アド・バード(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T165) 椎名誠の小説作品名として、キャラクターの対比やノリの参照先として言及 ## 使用状況(引用逐語・ref 付き) > 「椎名誠「アド・バード」に出てくるオットマンさんとターターさんみたいなのを想像してしまった。」 [[full/YJ-T165/p1#post-9|YJ-T165:9]] > 「ノリが武装島田倉庫とかアド・バードなんですけど。」 [[full/YJ-T165/p1#post-18|YJ-T165:18]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/アンデルセン.md [現葉: 実世界参照・文学/現代系/神話]
- # アンデルセン(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T023) 「雪の女王」という作品名がアンデルセン童話を指すため、作者への言及として機能している ## 使用状況(引用逐語・ref 付き) > 「『雪の女王』と『ゲルダ』と呼ぶらしい」 [[full/YJ-T023/p6#post-557|YJ-T023:557]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/運命防衛騎士団.md [現葉: 実世界参照・社会/現代系/社会・文化]
+ # 運命防衛騎士団(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T076) 実在のネットスラング・造語を「洒落」として明示的に言及 ## 使用状況(引用逐語・ref 付き) > 「ククククククククク...運命防衛騎士団は実在するのだよ!!」 [[full/YJ-T076/p1#post-53|YJ-T076:53]] > 「ハハハハハハハハ...「運命」と「運営」とかけた洒落というわけだ!」 [[full/YJ-T076/p1#post-54|YJ-T076:54]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

@@ -1,69 +1,45 @@
-# overflow 裁定シート 23（対象葉: 実世界参照・生活/現代系/生物・このブロック 3 件・葉全体 3 件）
+# overflow 裁定シート 23（対象葉: 実世界参照・文学/現代系/文学・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/ゲイシャ.md
-- allusion_entities/コウノトリ.md
-- allusion_entities/コバンザメ.md
-- allusion_entities/コンキリエ.md
-- allusion_entities/コーギー.md
-- allusion_entities/ゴキブリ.md
-- allusion_entities/ゴシックロリータ.md
-- allusion_entities/ゴリアテガエル.md
-- allusion_entities/サウナ.md
-- allusion_entities/サトゥルナーリア.md
-- allusion_entities/サバ_タラ.md
-- allusion_entities/サバ類.md
-- allusion_entities/サングラス.md
-- allusion_entities/サーフィン.md
-- allusion_entities/シボ.md
-- allusion_entities/シャベル.md
-- allusion_entities/シュールストレミング.md
-- allusion_entities/ショタ萌え.md
-- allusion_entities/ジュゲム.md
-- allusion_entities/ジュゴン.md
+- allusion_entities/コスモスストライカー.md
+- allusion_entities/コミックガンボ.md
+- allusion_entities/コリント人への第一の手紙.md
+- allusion_entities/コロス.md
+- allusion_entities/コロボックル.md
+- allusion_entities/ゴールデンボーイ.md
+- allusion_entities/サナカン.md
+- allusion_entities/サナトリウム文学.md
+- allusion_entities/サリンジャー.md
+- allusion_entities/サン＝テグジュペリ.md
+- allusion_entities/サークリットガール.md
+- allusion_entities/ザ_ワールド.md
+- allusion_entities/ザール博士.md
+- allusion_entities/シェイクスピア.md
+- allusion_entities/シスプリ.md
+- allusion_entities/シスマゲドン.md
+- allusion_entities/シモン_マグスのアポクリュフォン.md
+- allusion_entities/シャッガイ.md
+- allusion_entities/シャーロック_ホームズ.md
+- allusion_entities/シュレーゲルシリーズ.md
 
-## 兄弟葉一覧（同軸 実世界参照・生活/現代系・束合先候補・件数 20 未満のみ有効）
-- 生活の道具 (19)
-- 動物 (18)
-- 日本の食文化 (11)
-- 雑食生物 (8)
-- 遊びと芸 (8)
-- 大豆製品 (8)
-- 日本文化 (7)
-- 年中行事 (6)
-- 生活 (6)
-- 遊戯 (6)
-- 文化現象 (6)
-- 食材・料理 (5)
-- サブカルチャー用語 (5)
-- 伝統行事と信仰 (5)
-- 和菓子 (5)
-- 特異な事象 (4)
-- ことわざ (4)
-- 運動・遊戯群 (4)
-- 生活道具 (4)
-- 食 (3)
-- 生活様式 (3)
-- 装身・道具小物 (3)
-- ことわざ・語源 (3)
-- 生活の知恵 (3)
-- 麺類 (2)
-- 酒類 (2)
-- 実在生物 (2)
-- バルサミコ酢 (2)
-- 伝統料理 (2)
-- 衣 (2)
-- 遊びと遊戯 (2)
-- 修行 (2)
-- 分身 (2)
-- 猫 (2)
+## 兄弟葉一覧（同軸 実世界参照・文学/現代系・束合先候補・件数 20 未満のみ有効）
+- 80年代SF (19)
+- 同人作品 (17)
+- 魔界都市 (16)
+- 神話 (15)
+- 板垣恵介 (13)
+- 異世界とSFの系譜 (8)
+- クトゥルフ神話 (7)
+- クトゥルー神話 (3)
+- 週刊少年ジャンプ (3)
+- 名犬ラッシー (2)
+- 灼眼のシャナ (2)
+- ハリー・ポッター (2)
+- 幻想再帰 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/桔梗.md [現葉: 実世界参照・生活/現代系/日本文化]
- # 桔梗(実世界参照 実体) 分類: 生活 / 出現: 1 篇(YJ-T033) 作中人物「紀狂」の名前の由来・語源として、植物名である桔梗を明示的に参照している。 ## 使用状況(引用逐語・ref 付き) > 「紀狂は、桔梗(ききょう)からきていると思われます。」 [[full/YJ-T033/p3#post-244|YJ-T033:244]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/時計仕掛けのオレンジ.md [現葉: 実世界参照・文学/現代系/文学・SF・思想]
+ # 時計仕掛けのオレンジ(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T165) 作品名と主人公アレックスを明示し、聖書的な暴力・性描写の享受者として比較対象にされている。 ## 使用状況(引用逐語・ref 付き) > 「「時計仕掛けのオレンジ」のアレックスくんを思い出したり」 [[full/YJ-T165/p2#post-136|YJ-T165:136]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
 
-### allusion_entities/スリーサイズ.md [現葉: 実世界参照・生活/現代系/生活の道具]
- # スリーサイズ(実世界参照 実体) 分類: 生活 / 出現: 1 篇(YJ-T019) 投稿116でムランカと宵の会話において、「スリーサイズ」という実在の人体測定用語(胸囲・ウエスト・ヒップ)を明示的に名指しし、計測行為の対象として参照している。 ## 使用状況(引用逐語・ref 付き) > 「とりあえずムランカはどうやって宵のスリーサイズを計ったんだ。」 [[full/YJ-T019/p2#post-116|YJ-T019:116]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/タイガーリリィ.md [現葉: 実世界参照・生活/現代系/生活の道具]
- # タイガーリリィ(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T134) 作中植物「鬼百合」の英名として実在の花の名称を使用している。 ## 使用状況(引用逐語・ref 付き) > 「鬼百合、と書いてタイガーリリィ。」 [[full/YJ-T134/p3#post-215|YJ-T134:215]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 対応する作中実体 - [[entities/タイガーリリィ|タイガーリリィ]](同義の作中実体ページ) ## 同一名(別面) 作中実体面に同一名の独立記事: [[entities/タイガーリリィ|タイガーリリィ]] 
+### allusion_entities/有栖川有栖.md [現葉: 実世界参照・文学/現代系/文学・SF・思想]
+ # 有栖川有栖(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T174) 実在の推理作家であり、講演会の講師として言及されている。 ## 使用状況(引用逐語・ref 付き) > 「あー同大で数年前に有栖川有栖の講演会やってたなあ」 [[full/YJ-T174/p5#post-402|YJ-T174:402]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

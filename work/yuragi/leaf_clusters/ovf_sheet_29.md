@@ -1,63 +1,60 @@
-# overflow 裁定シート 29（対象葉: 実世界参照・芸能/現代系/西洋文化・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 29（対象葉: 実世界参照・神話/現代系/聖書・神話・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/フルメタル_ジャケット.md
-- allusion_entities/フルート.md
-- allusion_entities/フンファンネル.md
-- allusion_entities/ブラックイーグル.md
-- allusion_entities/ブレードランナー.md
-- allusion_entities/プリキュア.md
-- allusion_entities/プリンセスチュチュ.md
-- allusion_entities/プレデター.md
-- allusion_entities/プログレッシブ_ロック.md
-- allusion_entities/ヘルシング.md
-- allusion_entities/ペイント_イット_ブラック.md
-- allusion_entities/マイジャスティス.md
-- allusion_entities/マクロス.md
-- allusion_entities/マタイ受難曲.md
-- allusion_entities/マトリックス.md
-- allusion_entities/マネのオリンピア.md
-- allusion_entities/ミザリー.md
-- allusion_entities/ミスティック_リバー.md
-- allusion_entities/ミュータント_タートルズ.md
-- allusion_entities/ムーンサルト.md
+- allusion_entities/ヘラクレスの12の仕事.md
+- allusion_entities/ヘルマヌビス.md
+- allusion_entities/ヘルメス.md
+- allusion_entities/ヘルメス_トリスメギストス.md
+- allusion_entities/ヘルメース.md
+- allusion_entities/ベヒモス.md
+- allusion_entities/ベフォニス.md
+- allusion_entities/ベヘモス.md
+- allusion_entities/ベルゼブブ.md
+- allusion_entities/ペルクーナス.md
+- allusion_entities/ペルセウス.md
+- allusion_entities/ホルス.md
+- allusion_entities/マフディー.md
+- allusion_entities/マヤ神話.md
+- allusion_entities/マリア.md
+- allusion_entities/マルドゥク.md
+- allusion_entities/マンドラゴラ.md
+- allusion_entities/マーラ.md
+- allusion_entities/ミカエル.md
+- allusion_entities/ミノタウロス.md
 
-## 兄弟葉一覧（同軸 実世界参照・芸能/現代系・束合先候補・件数 20 未満のみ有効）
-- ニコマス (17)
-- アニメ作品 (16)
-- アニメ・特撮 (15)
-- 日本文化 (14)
-- 声優 (12)
-- アニメ (10)
-- クラシック・伝統 (7)
-- 音楽 (7)
-- 映画音楽 (7)
-- 楽器・舞踊芸 (6)
-- 芸能人物・芸人 (6)
-- 音楽・アート (4)
-- 芸能キャラクター (4)
-- ウルトラシリーズ (4)
-- エヴァンゲリオン (4)
-- 文化 (4)
-- 芸種文化 (4)
-- ガンダムOO (4)
-- 現代ポップス (3)
-- 芸人 (3)
-- 映画 (3)
-- ネット (3)
-- 特撮 (3)
-- ぼくらの (2)
-- アンディーメンテ (2)
-- ウルトラマンメビウス (2)
-- メタル (2)
-- ラップ (2)
-- 伝統 (2)
-- 漫画 (2)
-- ギャグ (2)
+## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
+- 神話の怪物 (12)
+- 神話伝承の存在 (11)
+- 悪魔と堕天使 (10)
+- 雷霆の神 (7)
+- 呪術符印 (7)
+- 仏教概念 (6)
+- ギリシャ・エジプト神話 (5)
+- 太陽崇拝 (5)
+- 天界と神域 (5)
+- 仏教の守護と世界 (5)
+- 特異な現象 (4)
+- 宇宙と神秘 (4)
+- 死と再生 (4)
+- ケルト神話 (4)
+- 終末と啓示 (4)
+- 陰陽と雷の力 (4)
+- 日本神話と妖怪 (3)
+- アポロン神話 (3)
+- 異教信仰 (3)
+- 異形の存在 (3)
+- アテン (2)
+- アポロン (2)
+- ノートゥング (2)
+- ヨハネの黙示録 (2)
+- 北欧神話 (2)
+- 妖怪 (2)
+- 天狗妖怪 (2)
+- 冥界と死後の道 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/ロンドン橋は落ちた.md [現葉: 実世界参照・芸能/現代系/日本文化]
- # ロンドン橋は落ちた(実世界参照 実体) 分類: 芸能 / 出現: 1 篇(YJ-T025) 実在の童謡( nursery rhyme )が技名の由来として参照される ## 使用状況(引用逐語・ref 付き) > 「【石橋堕ちろ】(オール・ロンドン・ブリッジ・フォールダウン)」 [[full/YJ-T025/p4#post-351|YJ-T025:351]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/メサイア.md [現葉: 実世界参照・神話/現代系/地中海・中東神話]
+ # メサイア(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T005) キリスト教・ユダヤ教の概念である「救世主(メサイア)」を、「偽りの救世主」という造語の基盤として明示している。 ## 使用状況(引用逐語・ref 付き) > 「真なる救世主の到来を人工的に引き起こすため、十二人の「偽りの救世主」(ダミー・メサイア)が創り出された」 [[full/YJ-T005/p2#post-155|YJ-T005:155]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
 
-### allusion_entities/仮面.md [現葉: 実世界参照・芸能/現代系/日本文化]
- # 仮面(実世界参照 実体) 分類: 芸能 / 出現: 1 篇(YJ-T085) 実世界の文化・民族概念(チャンカル)を、ティム・ジョーンズの身分詐称の素材として参照する ## 使用状況(引用逐語・ref 付き) > 「仮面(チャンカル)の民であると身分を詐称し」 [[full/YJ-T085/p3#post-209|YJ-T085:209]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/ヤハウェ.md [現葉: 実世界参照・神話/現代系/地中海・中東神話]
+ # ヤハウェ(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T136) 作中固有名詞(エル)の意味解説における神名として言及 ## 使用状況(引用逐語・ref 付き) > 「エルはヘブライ語で神(≒ヤハウェ)。」 [[full/YJ-T136/p1#post-7|YJ-T136:7]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

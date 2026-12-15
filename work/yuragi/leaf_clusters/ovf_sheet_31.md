@@ -1,43 +1,60 @@
-# overflow 裁定シート 31（対象葉: 実世界参照・社会/現代系/miscellaneous用語・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 31（対象葉: 実世界参照・芸能/現代系/洋画・特撮・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/バスケットボール.md
-- allusion_entities/ブラウジング.md
-- allusion_entities/ブレインストーミング.md
-- allusion_entities/ヘブライ語.md
-- allusion_entities/ベースボール.md
-- allusion_entities/ペセタ.md
-- allusion_entities/ホスト.md
-- allusion_entities/ホワイトサーペント.md
-- allusion_entities/ポリティカルコレクトネス.md
-- allusion_entities/マッチョイムズ.md
-- allusion_entities/マフィア.md
-- allusion_entities/マルク.md
-- allusion_entities/マンモス学校.md
-- allusion_entities/ミッキーマウス保護法.md
-- allusion_entities/メキシコ人.md
-- allusion_entities/モヒカン族.md
-- allusion_entities/ユーストリーム.md
-- allusion_entities/ヨハン_ヤンセン賞.md
-- allusion_entities/ライブドア.md
-- allusion_entities/ライブドアブログ.md
+- allusion_entities/キューティーライダー.md
+- allusion_entities/キルビル.md
+- allusion_entities/ギャグマンガ日和.md
+- allusion_entities/クラリネット.md
+- allusion_entities/クレヨンしんちゃん.md
+- allusion_entities/グエムル-漢江の怪物-.md
+- allusion_entities/グレイトフル_デッド.md
+- allusion_entities/ゲッターロボ.md
+- allusion_entities/コブラ.md
+- allusion_entities/コマネチ.md
+- allusion_entities/コロ助.md
+- allusion_entities/コンスタンティン.md
+- allusion_entities/コンタクト.md
+- allusion_entities/コードギアス 反逆のルルーシュ.md
+- allusion_entities/ゴジラ.md
+- allusion_entities/ゴッサム_シティ.md
+- allusion_entities/サイレントメビウス.md
+- allusion_entities/サザエさん.md
+- allusion_entities/サメ映画.md
+- allusion_entities/サンデー.md
 
-## 兄弟葉一覧（同軸 実世界参照・社会/現代系・束合先候補・件数 20 未満のみ有効）
-- 公的機関 (19)
-- 社会・文化 (15)
-- 社会制度 (14)
-- 社会現象 (14)
-- 社会階層 (8)
-- コピー＆ペースト (5)
-- 組織・階級 (4)
-- 現代文化 (4)
-- 社会問題 (3)
-- ネット住民 (3)
-- 公務員 (3)
+## 兄弟葉一覧（同軸 実世界参照・芸能/現代系・束合先候補・件数 20 未満のみ有効）
+- ニコマス (17)
+- アニメ作品 (16)
+- アニメ・特撮 (15)
+- 日本文化 (14)
+- 声優 (12)
+- アニメ (10)
+- クラシック・伝統 (7)
+- 音楽 (7)
+- 映画音楽 (7)
+- 楽器・舞踊芸 (6)
+- 芸能人物・芸人 (6)
+- 音楽・アート (4)
+- 芸能キャラクター (4)
+- ウルトラシリーズ (4)
+- エヴァンゲリオン (4)
+- 文化 (4)
+- 芸種文化 (4)
+- ガンダムOO (4)
+- 現代ポップス (3)
+- 芸人 (3)
+- 映画 (3)
+- ネット (3)
+- 特撮 (3)
+- ぼくらの (2)
+- アンディーメンテ (2)
+- ウルトラマンメビウス (2)
+- メタル (2)
+- ラップ (2)
+- 伝統 (2)
+- 漫画 (2)
+- ギャグ (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/パチンコ.md [現葉: 実世界参照・社会/現代系/公的機関]
- # パチンコ(実世界参照 実体) 分類: ゲーム・遊戯 / 篇横断: 2 篇 実在の遊技「パチンコ」の玉の挙動を、過去の不確実性(ゆらぎ)の説明における具体例として参照している。 ## 概要 「パチンコ」は、実世界に存在する遊技の挙動を、過去の不確実性であるゆらぎを説明するための具体例として参照される対象名です。この用語は二つの篇にまたがって登場し、それぞれ異なる文脈で機能しています。 第一篇では、穴に入ったパチンコ玉を観測した瞬間という事象が言及され、観測行為と物理的な結果の関連性を示す比喩的要素として用いられています。これにより、不確実な状態から確定した状態へ移行する過程を、日常的な遊技のメカニズムを通じて可視化する意図が見受けられます。 第二篇では、木の枝が既にパチンコになっているという記述があり、自然物や無機物が遊技具へと変容する様子が描かれています。ここでは単なる物理現象の説明を超え、対象の性質が書き換わるような異質な変転が提示されており、第一篇での観測に基づく説明とは対照的に、存在そのものの不安定さや変質を暗示する文脈で使われています。 また、この対象名は「[[allusion_entities/ガラケー|ガラケー]]」および「[[allusion_entities/特撮|特撮]]」といった他の実世界参照実体と共起しており、これら複数の要素が同一の篇内で結びつくことで
-
-### allusion_entities/臨兵闘者皆陣列在前.md [現葉: 実世界参照・社会/現代系/社会・文化]
- # 臨兵闘者皆陣列在前(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T165) 九字切り(呪文)として、小学生が覚えるものとして漢字表記を交えて言及 ## 使用状況(引用逐語・ref 付き) > 「臨・兵・闘・しゃ・皆・陣・烈・在・前 一個だけ分からない・・・」 [[full/YJ-T165/p1#post-28|YJ-T165:28]] > 「なむだいじだいひきゅうぐきゅうなんこうだいれいかんびゃくえかんぜおん」 [[full/YJ-T165/p1#post-28|YJ-T165:28]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/ヴァイラス.md [現葉: 実世界参照・芸能/現代系/日本文化]
+ # ヴァイラス(実世界参照 実体) 分類: 芸能 / 出現: 1 篇(YJ-T148) 怪獣の命名源として実在映画を明示し、その設定(電磁波生命体)を参照している ## 使用状況(引用逐語・ref 付き) > 「映画のタイトルですけどね。」 [[full/YJ-T148/p1#post-6|YJ-T148:6]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 対応する作中実体 - [[entities/ヴァイラス|ヴァイラス]](同義の作中実体ページ) ## 同一名(別面) 作中実体面に同一名の独立記事: [[entities/ヴァイラス|ヴァイラス]] 

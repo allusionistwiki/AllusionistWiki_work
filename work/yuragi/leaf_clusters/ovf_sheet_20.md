@@ -1,64 +1,63 @@
-# overflow 裁定シート 20（対象葉: 実世界参照・神話/現代系/神秘学・このブロック 4 件・葉全体 4 件）
+# overflow 裁定シート 20（対象葉: 実世界参照・芸能/現代系/西洋文化・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/イースター.md
-- allusion_entities/ウェヌス.md
-- allusion_entities/ウェーラナッハ.md
-- allusion_entities/ウコンバサラ.md
-- allusion_entities/ウトナピシュティム.md
-- allusion_entities/ウリエル.md
-- allusion_entities/ウロボロス.md
-- allusion_entities/エオストレ.md
-- allusion_entities/エトラメトラトン.md
-- allusion_entities/エペソの書.md
-- allusion_entities/エリ_エリ_レマ_サバクタニ.md
-- allusion_entities/エリュシオン.md
-- allusion_entities/エンジェル.md
-- allusion_entities/エール.md
-- allusion_entities/オアンネス.md
-- allusion_entities/オケアノス.md
-- allusion_entities/オシリス.md
-- allusion_entities/オメガ.md
-- allusion_entities/オヤシロさま.md
-- allusion_entities/オヤシロ様.md
+- allusion_entities/フルメタル_ジャケット.md
+- allusion_entities/フルート.md
+- allusion_entities/フンファンネル.md
+- allusion_entities/ブラックイーグル.md
+- allusion_entities/ブレードランナー.md
+- allusion_entities/プリキュア.md
+- allusion_entities/プリンセスチュチュ.md
+- allusion_entities/プレデター.md
+- allusion_entities/プログレッシブ_ロック.md
+- allusion_entities/ヘルシング.md
+- allusion_entities/ペイント_イット_ブラック.md
+- allusion_entities/マイジャスティス.md
+- allusion_entities/マクロス.md
+- allusion_entities/マタイ受難曲.md
+- allusion_entities/マトリックス.md
+- allusion_entities/マネのオリンピア.md
+- allusion_entities/ミザリー.md
+- allusion_entities/ミスティック_リバー.md
+- allusion_entities/ミュータント_タートルズ.md
+- allusion_entities/ムーンサルト.md
 
-## 兄弟葉一覧（同軸 実世界参照・神話/現代系・束合先候補・件数 20 未満のみ有効）
-- 地中海・中東神話 (19)
-- 神話の怪物 (17)
-- 神話伝承の存在 (9)
-- 雷霆の神 (7)
-- 悪魔と堕天使 (6)
-- 呪術符印 (6)
-- 仏教概念 (5)
-- 天界と神域 (5)
-- 仏教の守護と世界 (5)
-- 特異な現象 (4)
-- 宇宙と神秘 (4)
-- ケルト神話 (4)
-- 日本神話と妖怪 (3)
-- 異教信仰 (3)
-- 宇宙象徴 (3)
-- 異形の存在 (3)
-- 陰陽と雷の力 (3)
-- 終末と啓示 (3)
-- アテン (2)
-- アポロン (2)
-- ノートゥング (2)
-- ヨハネの黙示録 (2)
-- 北欧神話 (2)
-- 妖怪 (2)
-- 天狗妖怪 (2)
-- 冥界と死後の道 (2)
+## 兄弟葉一覧（同軸 実世界参照・芸能/現代系・束合先候補・件数 20 未満のみ有効）
+- ニコマス (17)
+- アニメ作品 (16)
+- アニメ・特撮 (15)
+- 日本文化 (14)
+- 声優 (12)
+- アニメ (10)
+- クラシック・伝統 (7)
+- 音楽 (7)
+- 映画音楽 (7)
+- 楽器・舞踊芸 (6)
+- 芸能人物・芸人 (6)
+- 音楽・アート (4)
+- 芸能キャラクター (4)
+- ウルトラシリーズ (4)
+- エヴァンゲリオン (4)
+- 文化 (4)
+- 芸種文化 (4)
+- ガンダムOO (4)
+- 現代ポップス (3)
+- 芸人 (3)
+- 映画 (3)
+- ネット (3)
+- 特撮 (3)
+- ぼくらの (2)
+- アンディーメンテ (2)
+- ウルトラマンメビウス (2)
+- メタル (2)
+- ラップ (2)
+- 伝統 (2)
+- 漫画 (2)
+- ギャグ (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/太極図.md [現葉: 実世界参照・神話/現代系/宇宙象徴]
- # 太極図(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T005) 陰陽思想の象徴として、存在と非存在の調停を説明する比喩に用いる ## 使用状況(引用逐語・ref 付き) > 「太極図における黒の中の白点、白の中の黒点のように」 [[full/YJ-T005/p3#post-290|YJ-T005:290]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/ロンドン橋は落ちた.md [現葉: 実世界参照・芸能/現代系/日本文化]
+ # ロンドン橋は落ちた(実世界参照 実体) 分類: 芸能 / 出現: 1 篇(YJ-T025) 実在の童謡( nursery rhyme )が技名の由来として参照される ## 使用状況(引用逐語・ref 付き) > 「【石橋堕ちろ】(オール・ロンドン・ブリッジ・フォールダウン)」 [[full/YJ-T025/p4#post-351|YJ-T025:351]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
 
-### allusion_entities/ゾート.md [現葉: 実世界参照・神話/現代系/神話の怪物]
- # ゾート(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T016) 「大いなる」ゾートとして、魔法の定義(成長)を語る存在として言及 ## 使用状況(引用逐語・ref 付き) > 「「大いなる」ゾート語りて曰く」 [[full/YJ-T016/p5#post-410|YJ-T016:410]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 対応する作中実体 - [[entities/ゾート|ゾート]](同義の作中実体ページ) ## 同一名(別面) 作中実体面に同一名の独立記事: [[entities/ゾート|ゾート]] 
-
-### allusion_entities/チャクラ.md [現葉: 実世界参照・神話/現代系/神話の怪物]
- # チャクラ(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T021) 投稿387において、ヒンドゥー教や仏教の概念である「チャクラ」を、サイバー宗教の教義(強化外骨格による外付け)の基盤用語として明示的に使用している。 ## 使用状況(引用逐語・ref 付き) > 「強化外骨格によるチャクラの外付けを主要教義とする」 [[full/YJ-T021/p4#post-387|YJ-T021:387]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/テウルギア.md [現葉: 実世界参照・神話/現代系/神話の怪物]
- # テウルギア(実世界参照 実体) 分類: 神話・宗教 / 出現: 1 篇(YJ-T056) 投稿322で、実在の魔術体系・概念「テウルギア」が検索結果として言及され、「神働術」の読みや概念の参照対象として機能している。 ## 使用状況(引用逐語・ref 付き) > 「ググったら普通に出てきた「テウルギア」か」 [[full/YJ-T056/p4#post-322|YJ-T056:322]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/仮面.md [現葉: 実世界参照・芸能/現代系/日本文化]
+ # 仮面(実世界参照 実体) 分類: 芸能 / 出現: 1 篇(YJ-T085) 実世界の文化・民族概念(チャンカル)を、ティム・ジョーンズの身分詐称の素材として参照する ## 使用状況(引用逐語・ref 付き) > 「仮面(チャンカル)の民であると身分を詐称し」 [[full/YJ-T085/p3#post-209|YJ-T085:209]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

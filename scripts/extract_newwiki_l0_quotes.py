@@ -59,6 +59,8 @@ def term_surfaces(disp, pages):
         add(stem)
         face, _, _ = spec.partition("/")
         p = gen.SITE / "content" / face / (stem + ".md")
+        if not p.is_file():
+            p = gen.SITE / "content" / "old" / face / (stem + ".md")  # v118 面移動後の旧面位置
         if p.is_file():
             head = p.read_text(encoding="utf-8", errors="ignore")[:900]
             add(gen.fm_get("title", head))
@@ -184,6 +186,19 @@ def main():
         print("L0_QUOTES_DONE hit=0", flush=True)
         return
 
+    # 2b) 変形面（長音符除去）: アトゼー⇄アトゼ 型の slug 変異を拾う（YJ_LQ_VARIANT=1）
+    variant = os.environ.get("YJ_LQ_VARIANT") == "1"
+    vmap = defaultdict(set)
+    if variant:
+        for t in terms:
+            v = t.replace("ー", "")
+            if len(v) >= 3 and v != t:
+                vmap[v] |= term_map[t]
+        vterms = sorted(vmap, key=len, reverse=True)
+        vpat = re.compile("|".join(re.escape(t) for t in vterms)) if vterms else None
+    else:
+        vpat = None
+
     # 3) 原文スキャン（正規化本文で一致 → 原文 index へ写し文境界拡張）
     pat = re.compile("|".join(re.escape(t) for t in terms))
     hits = defaultdict(list)  # gkey -> [(uid, post, normq)]
@@ -192,6 +207,16 @@ def main():
     for uid, post, body in iter_posts():
         npost += 1
         nb, imap = norm_with_map(body)
+        nb2 = idx2 = None
+        if vpat is not None:
+            chars = []
+            idx2 = []
+            for j, c in enumerate(nb):
+                if c == "ー":
+                    continue
+                chars.append(c)
+                idx2.append(imap[j])
+            nb2 = "".join(chars)
         for m in pat.finditer(nb):
             gkeys = term_map.get(m.group(0))
             if not gkeys:
@@ -216,6 +241,31 @@ def main():
                     continue
                 seen.add(key)
                 hits[gk].append((uid, post, nq, q))
+        if vpat is not None:
+            for m in vpat.finditer(nb2):
+                gkeys = vmap.get(m.group(0))
+                if not gkeys:
+                    continue
+                term = m.group(0)
+                if re.fullmatch(r"[a-z0-9]+", term.lower()):
+                    prev = nb2[m.start() - 1] if m.start() > 0 else ""
+                    nxt = nb2[m.end()] if m.end() < len(nb2) else ""
+                    if re.match(r"[a-z0-9]", prev.lower() or " ") or re.match(r"[a-z0-9]", nxt.lower() or " "):
+                        continue
+                oi = idx2[m.start()]
+                ln = idx2[m.end() - 1] + 1 - oi
+                q = extract_window(body, oi, ln)
+                if len(norm(q)) < 12:
+                    continue
+                if "http" in q or "<" in q or "](" in q:
+                    continue
+                nq = norm(q)
+                for gk in gkeys:
+                    key = (gk, nq)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    hits[gk].append((uid, post, nq, q))
         if npost % 2000 == 0:
             print("scanned posts=%d hit_subjects=%d t=%.0fs" % (npost, len(hits), time.time() - t0), flush=True)
 

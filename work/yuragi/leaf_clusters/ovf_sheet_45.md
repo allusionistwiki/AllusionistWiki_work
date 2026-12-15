@@ -1,32 +1,31 @@
-# overflow 裁定シート 45（対象葉: 物品・道具/現代系/架空の発明品・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 45（対象葉: 概念・思想/現代系/きゆら世界観・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- entities/UL-79Aファイバー.md
-- entities/かき氷.md
-- entities/アームスーツ.md
-- entities/イタタマーレヌ.md
-- entities/ケンちゃんラーメン.md
-- entities/スイス納豆とナンプラーをかけ合わせた新料理.md
-- entities/フェアリーギア.md
-- entities/ブラックホール爆弾.md
-- entities/マイナスイオン発生要素.md
-- entities/マルチコアCPU.md
-- entities/両面坊Tシャツ.md
-- entities/仮想窓.md
-- entities/伝説の槍.md
-- entities/内線向け交換機.md
-- entities/喋る剣.md
-- entities/外洋乙型.md
-- entities/市役所(巨大ロボ).md
-- entities/思い出せ草野郎.md
-- entities/永久欠番のトランペット.md
-- entities/真っ赤なニワトリの剥製.md
+- entities/KIYURA.md
+- entities/タイマン.md
+- entities/ナナ引き.md
+- entities/万民友和.md
+- entities/万民友和理念.md
+- entities/擬人化プラン.md
+- entities/月曜日の悪魔.md
+- entities/機械への信仰(スチームパンク).md
+- entities/領域(作中概念).md
+- works/ゆらぎ死.md
+- works/アセンション(次元上昇)の定義.md
+- works/テツガク.md
+- works/パイスラッシュ.md
+- works/全能感に関する哲学的考察(随筆).md
+- works/反カップ焼きそば主義.md
+- works/外延知性ネットワーク.md
+- works/彼男ら.md
+- works/模倣子生物学.md
+- works/神々の罠.md
+- works/神への憎悪.md
 
-## 兄弟葉一覧（同軸 物品・道具/現代系・束合先候補・件数 20 未満のみ有効）
-- きゆらの道具 (15)
-- 玩具 (4)
-- ぱーそなるこんぴゅーたん (3)
+## 兄弟葉一覧（同軸 概念・思想/現代系・束合先候補・件数 20 未満のみ有効）
+- 魔法少女きゆら関連 (4)
+- 神話と魔法の定義 (4)
 
 ## 裁定対象ページ（抜粋 600 字）
-### entities/クジラ型正規空母.md [現葉: 物品・道具/キュトス世界/ソルキレウス]
- # クジラ型正規空母(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T173|YJ-T173]] BELiveがモデリングした艦船の一つ。大型の空母として設計されている。 > 「・クジラ型正規空母(大型空母)」 [[full/YJ-T173/p1#post-7|YJ-001:7]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/艦船ラインナップ一覧|艦船ラインナップ一覧]] 
+### works/魔法少女きゆら子の正体定義.md [現葉: 概念・思想/キュトス世界/定義論]
+ # 魔法少女きゆら子の正体定義 (作者: 言理の妖精語りて曰く、 / 類型: 設定文 / 出典: [YJ-T059:23](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/059_魔法少女きゆら/p0022-0025.md)) ## 冒頭(原文逐語・機械抽出) > そもそも魔法少女とは何か? > > ここでは従来の「魔法」のイメージをひとまず忘れ、 > > 「魔」「法」という言葉の本来の意味を一から考えてみるべきだ。 > > すなわち「魔の法」。 > > 『魔法 第ショウ条 第キユラ項』。 > > それが魔法少女きゆら子の正体だ。 → 投稿元: [[full/YJ-T059/p1#post-23|YJ-T059:23]] ※ 本頁は Lane P(無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034)による創作索引の増分。 

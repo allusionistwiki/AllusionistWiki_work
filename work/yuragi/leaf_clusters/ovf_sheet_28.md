@@ -1,46 +1,40 @@
-# overflow 裁定シート 28（対象葉: 実世界参照・文学/現代系/ダークファンタジー・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 28（対象葉: 組織・勢力/現代系/ゆらぎ市・このブロック 2 件・葉全体 2 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/キリギリス.md
-- allusion_entities/ギガスレイブ_ブレード.md
-- allusion_entities/ギルガメッシュ叙事詩.md
-- allusion_entities/クトゥルフ.md
-- allusion_entities/クトゥルー.md
-- allusion_entities/クラフト_エヴィング商会.md
-- allusion_entities/クラムボン.md
-- allusion_entities/クラーケン.md
-- allusion_entities/クロスハンター.md
-- allusion_entities/グイン_サーガ.md
-- allusion_entities/グラム隊.md
-- allusion_entities/グリム童話.md
-- allusion_entities/グリモア.md
-- allusion_entities/グリモワール.md
-- allusion_entities/グローランサ.md
-- allusion_entities/ケイオスヘキサ三部作.md
-- allusion_entities/ゲイシャスパイラル.md
-- allusion_entities/ゲド戦記 (Earthsea).md
-- allusion_entities/ゲルダ.md
-- allusion_entities/コクーン_ワールド.md
+- entities/じゃが共和国.md
+- entities/ひみつ大学付属幼稚園の砂場付属大学.md
+- entities/ゆらぎ市特許審査部.md
+- entities/ゆらぎ省.md
+- entities/アークベルモンド探偵会社.md
+- entities/ウツセミサービス.md
+- entities/ガンマチーム.md
+- entities/ケイヴ_アンド_ロック.md
+- entities/ゲッヘーナ.md
+- entities/ゲルンジ_サロン.md
+- entities/デバック組織.md
+- entities/ヌ市民議会_対外渉部.md
+- entities/ビシャマル書房.md
+- entities/ベータチーム.md
+- entities/ミコト教.md
+- entities/リーグシル.md
+- entities/偽_赤軍.md
+- entities/先代魔法少女戦隊GOYURA.md
+- entities/入市管理課.md
+- entities/全世界相互情報交流網.md
 
-## 兄弟葉一覧（同軸 実世界参照・文学/現代系・束合先候補・件数 20 未満のみ有効）
-- 80年代SF (19)
-- 文学・SF・思想 (19)
-- 同人作品 (17)
-- 魔界都市 (16)
-- 神話 (15)
-- 板垣恵介 (13)
-- 異世界とSFの系譜 (9)
-- クトゥルフ神話 (7)
-- クトゥルー神話 (3)
-- 週刊少年ジャンプ (3)
-- 名犬ラッシー (2)
-- 灼眼のシャナ (2)
-- ハリー・ポッター (2)
-- 幻想再帰 (2)
+## 兄弟葉一覧（同軸 組織・勢力/現代系・束合先候補・件数 20 未満のみ有効）
+- 国家保安機構 (3)
+- 観測庁 (3)
+- スズメバチ・グループ (2)
+- 国家捜査局 (2)
+- 災駆龍 (2)
+- 現代犯罪係 (2)
+- 防衛省諜報対策本部 (2)
+- 暫定政府 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/パッショーネ.md [現葉: 実世界参照・文学/現代系/板垣恵介]
- # パッショーネ(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T059) 少年マンガに詳しい人物が想起するギャングのボスの名前として実在作品名が明示されている。 ## 使用状況(引用逐語・ref 付き) > 「きゆらがもし、少年マンガに詳しければ、情熱(パッショーネ)という名前のギャングのボスを思わず想起したであろう」 [[full/YJ-T059/p6#post-599|YJ-T059:599]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### entities/七十二人委員会(Committeeof72).md [現葉: 組織・勢力/キュトス世界/反教王庁同盟]
+ # 七十二人委員会(Committee of 72)(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T024|YJ-T024]] エイベル・ハモンドらを含む組織の名称。 > 「七十二人委員会(Committee of 72)」 [[full/YJ-T024|YJ-T024]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] 
 
-### allusion_entities/アスカロン.md [現葉: 実世界参照・文学/現代系/神話]
- # アスカロン(実世界参照 実体) 分類: 文学 / 出現: 1 篇(YJ-T002) 人鉄の魔剣の名前として、実在する伝説の剣名が明示的に参照されている。 ## 使用状況(引用逐語・ref 付き) > 「エクスカリバー、アロンダイト、アスカロン」 [[full/YJ-T002/p1#post-48|YJ-T002:48]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] ## 作中で参照される創作 - 同名の創作ページ: [[works/アスカロン|アスカロン]](作中の創作作品としての言及。実世界参照としての解析は本ページ参照) 
+### entities/公察.md [現葉: 組織・勢力/キュトス世界/反教王庁同盟]
+ # 公察(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T005|YJ-T005]] Gyugoo社の航空ドックに居並ぶ精鋭揃いの人員の一部として言及されている組織・役職名。 高圧重装甲で身を固めた精鋭が存在する組織・集団。ナインスチームに切り裂かれた。 > 「高圧重装甲で身を固めた公察や軍察の精鋭を、」 [[full/YJ-T005/p1#post-69|YJ-T005:69]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/Gyugoo航空ドックの襲撃|Gyugoo航空ドックの襲撃]] - [[works/地下鉄道_スチームスパム|地下鉄道・スチームスパム]] - [[works/文明|文明]] - [[works/潰走する戦場|潰走する戦場]] 

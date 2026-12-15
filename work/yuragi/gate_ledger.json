@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-15T08:00 tick: 葉名クレンジング完(SEQ0/葉名违反0/GATE_CLEAN 3014 葉)。tick15 オーバーフロー+stub 150 件収束適用。v117 CI success 済・v118 連鎖稼働中。残: overflow ~300(sheet 05..)、no_quotes 3786 群補充、(1-3 完了後)主題面内容監査",
+ "current": "2026-12-15T09:30 tick: GATE_CLEAN 3045葉2..20 SEQ0 葉名违反0(単件葉0)。v118 qbuild→CI待ち。残 ovf 240(sheet49)、noq 3686群(表面一致ゼロ)。次: v118 CI→ovf裁定レーン",
  "rounds": [
   {
    "id": "v3.5",
@@ -969,5 +969,18 @@
   "v117": "chain 完走 CI success(07:17)。v118 公開連鎖起動 07:55(gate2→scan→regen→publish→linkfix2→fm→qbuild→push→CI)",
   "item4_v26": "完(恒久・対象なし)",
   "next": "次 tick: overflow sheet 05.. 収束レーン継続(2 子×25)/v118 CI 完了→live 検証/no_quotes 3786 群の引用補充"
+ },
+ "tick_20261215T0910_cron": {
+  "date": "2026-12-15T09:10",
+  "overflow_tick16": "subagent 全件実読 163 件（sheet05-21・A=84/B=79）→ apply keep92/relocate56 + 軸不一致15 件は台帳軸準拠で再裁定（relocate13/keep2/新葉6）→ ovf_reject クレンジング 0 → apply_relocate moved119（map: 3029 葉 over20=0 seq0、min1=singles 23）→ absorb レーン起動（apply_leaf_clusters LLM 単件吸収 PID19520・absorb_tick16.log）→ 残 overflow 137 分シート再生成",
+  "chain_v118": "gate2/bad0/regen7660/publish/subjpub/linkfix2pass(remap1745→0)/unresolved0/fm PASS 08:14、qbuild 稼働 → push→CI→V118_DONE 待ち",
+  "next": "absorb 完走→check_leaf_gate(min1 解消)→overflow 137 シート裁定レーン（次 tick subagent）→ publish 連鎖。no_quotes: harvest 完(3819 対象/20361 引用)、regen 後 noq 3786 群 = 原文表面一致ゼロ群（変形照合レーン準備）"
+ },
+ "tick_20261215T0930_cron": {
+  "date": "2026-12-15T09:30",
+  "overflow": "tick16 収束: subagent 全件実読 163 件(sheet05-21)+軸不一致 15 件決定論再裁定(台帳軸準拠: keep2/relocate13/新葉6)。apply_relocate moved119。absorb(apply_leaf_clusters) 23 単件葉 0 化 → GATE_CLEAN 18781p / 3045 葉 / min2 max20 / SEQ0 / bad_leaf_names 0。残 overflow 240 件→シート 49 枚再生成済(次 tick レーン)",
+  "noq": "harvest 変形照合恒久化: extract_newwiki_l0_quotes.py ①長音符除去変形面(YJ_LQ_VARIANT) ②旧面 content/old フォールバック(面移動で surface 喪失バグ修復)。subjects_hit 3819→3831・quotes 20565。regen run 20261215T0858_965c 7760p(noq 3686 群残=原文表面一致ゼロ群)",
+  "chain_v118": "gate2/bad0/publish/subjpub/linkfix2pass(remap1745→0)/unresolved0/fm PASS、qbuild 稼働(08:14〜)→site/work push→CI→V118_DONE",
+  "next": "v118 CI 確認→ovf 240 件シート裁定レーン→absorb→gate→publish。主題面内容監査は 1-3 完全収束後"
  }
 }

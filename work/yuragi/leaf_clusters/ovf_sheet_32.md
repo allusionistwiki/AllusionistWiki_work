@@ -1,66 +1,60 @@
-# overflow 裁定シート 32（対象葉: 実世界参照・生活/現代系/多様な事物・このブロック 2 件・葉全体 2 件）
+# overflow 裁定シート 32（対象葉: 実世界参照・芸能/現代系/アニメ・音楽・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/チーズ.md
-- allusion_entities/ツインテール2.md
-- allusion_entities/ツッコミ.md
-- allusion_entities/ツバメ.md
-- allusion_entities/ヅラ.md
-- allusion_entities/テンガロンハット.md
-- allusion_entities/デスマーチ.md
-- allusion_entities/デリヘル.md
-- allusion_entities/トウモロコシ.md
-- allusion_entities/トラック.md
-- allusion_entities/トランプ.md
-- allusion_entities/トリコロールカラー.md
-- allusion_entities/トリック_オア_トリート.md
-- allusion_entities/トリネコ.md
-- allusion_entities/ドゲザ.md
-- allusion_entities/ドリアン.md
-- allusion_entities/ドリームキャッチャー.md
-- allusion_entities/ドーラン.md
-- allusion_entities/ナメクジ.md
-- allusion_entities/ニガヨモギ.md
+- allusion_entities/Nice Boat.md
+- allusion_entities/OVА.md
+- allusion_entities/PSYCHO-PASS サイコパス.md
+- allusion_entities/Packaged.md
+- allusion_entities/Phantom Heaven Parallel.md
+- allusion_entities/PiCNiC.md
+- allusion_entities/Red Hot Chili Peppers.md
+- allusion_entities/SISMIC.md
+- allusion_entities/SKILL.md
+- allusion_entities/Samurai Champloo.md
+- allusion_entities/Sound Horizon.md
+- allusion_entities/Symphony.md
+- allusion_entities/TPぼん.md
+- allusion_entities/TRICK.md
+- allusion_entities/Torii Miyuki.md
+- allusion_entities/Twilight Stage.md
+- allusion_entities/YMO.md
+- allusion_entities/ufotable.com.md
+- allusion_entities/あずまんが大王.md
+- allusion_entities/あんなに一緒だったのに.md
 
-## 兄弟葉一覧（同軸 実世界参照・生活/現代系・束合先候補・件数 20 未満のみ有効）
-- 生活の道具 (19)
-- 動物 (18)
-- 日本の食文化 (11)
-- 雑食生物 (8)
-- 遊びと芸 (8)
-- 大豆製品 (8)
-- 日本文化 (7)
-- 年中行事 (6)
-- 生活 (6)
-- 遊戯 (6)
-- 文化現象 (6)
-- 食材・料理 (5)
-- サブカルチャー用語 (5)
-- 伝統行事と信仰 (5)
-- 和菓子 (5)
-- 特異な事象 (4)
-- ことわざ (4)
-- 運動・遊戯群 (4)
-- 生活道具 (4)
-- 食 (3)
-- 生活様式 (3)
-- 装身・道具小物 (3)
-- ことわざ・語源 (3)
-- 生活の知恵 (3)
-- 麺類 (2)
-- 酒類 (2)
-- 実在生物 (2)
-- バルサミコ酢 (2)
-- 伝統料理 (2)
-- 衣 (2)
-- 遊びと遊戯 (2)
-- 修行 (2)
-- 分身 (2)
-- 猫 (2)
+## 兄弟葉一覧（同軸 実世界参照・芸能/現代系・束合先候補・件数 20 未満のみ有効）
+- ニコマス (17)
+- アニメ作品 (16)
+- アニメ・特撮 (15)
+- 日本文化 (14)
+- 声優 (12)
+- アニメ (10)
+- クラシック・伝統 (7)
+- 音楽 (7)
+- 映画音楽 (7)
+- 楽器・舞踊芸 (6)
+- 芸能人物・芸人 (6)
+- 音楽・アート (4)
+- 芸能キャラクター (4)
+- ウルトラシリーズ (4)
+- エヴァンゲリオン (4)
+- 文化 (4)
+- 芸種文化 (4)
+- ガンダムOO (4)
+- 現代ポップス (3)
+- 芸人 (3)
+- 映画 (3)
+- ネット (3)
+- 特撮 (3)
+- ぼくらの (2)
+- アンディーメンテ (2)
+- ウルトラマンメビウス (2)
+- メタル (2)
+- ラップ (2)
+- 伝統 (2)
+- 漫画 (2)
+- ギャグ (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/ルージュ.md [現葉: 実世界参照・生活/現代系/伝統料理]
- # ルージュ(実世界参照 実体) 分類: 生活 / 出現: 1 篇(YJ-T085) 実世界の化粧品を、ジャン・ジュバルのメイク描写に用いる ## 使用状況(引用逐語・ref 付き) > 「真っ赤に塗られたルージュがにたりと笑う。」 [[full/YJ-T085/p3#post-237|YJ-T085:237]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
-
-### allusion_entities/チャリオット.md [現葉: 実世界参照・生活/現代系/生活の道具]
- # チャリオット(実世界参照 実体) 分類: 生活 / 出現: 1 篇(YJ-T143) 魔神名チャリモッホの語源(戦車)として明示 ## 使用状況(引用逐語・ref 付き) > 「ちなみに「チャリ」と「ッ」はチャリオット(戦車)をイメージしたッホ!」 [[full/YJ-T143/p1#post-18|YJ-T143:18]] > 「ちなみに「チャリ」と「ッ」はチャリオット(戦車)をイメージしたッホ!」 [[full/YJ-T143/p1#post-18|YJ-T143:18]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### allusion_entities/保志総一朗.md [現葉: 実世界参照・芸能/現代系/日本文化]
+ # 保志総一朗(実世界参照 実体) 分類: 歴史・人物 / 出現: 1 篇(YJ-T095) 実在の声優の名前を挙げ、その声で台詞を再生するという行為の主体として参照 ## 使用状況(引用逐語・ref 付き) > 「保志総一朗の声で再生しました。」 [[full/YJ-T095/p6#post-535|YJ-T095:535]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 

@@ -1,60 +1,32 @@
-# overflow 裁定シート 40（対象葉: 実世界参照・芸能/現代系/海外作品・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 40（対象葉: 物品・道具/現代系/架空の発明品・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/シアーハートアタック.md
-- allusion_entities/シグルイ.md
-- allusion_entities/シックス_センス.md
-- allusion_entities/シャドウハンターズ.md
-- allusion_entities/シャミセン.md
-- allusion_entities/ショパン.md
-- allusion_entities/ショーシャンクの空に.md
-- allusion_entities/ジャスティスリーグ.md
-- allusion_entities/ジャニーズ.md
-- allusion_entities/ジャミラ.md
-- allusion_entities/ジャングル大帝.md
-- allusion_entities/スクールデイズ.md
-- allusion_entities/スク水ウォーズ.md
-- allusion_entities/スタンド.md
-- allusion_entities/スタンド_バイ_ミー.md
-- allusion_entities/スター_ウォーズ.md
-- allusion_entities/スナッフビデオ.md
-- allusion_entities/スパイダーマン.md
-- allusion_entities/スパイポッド.md
-- allusion_entities/スパロボ.md
+- entities/UL-79Aファイバー.md
+- entities/かき氷.md
+- entities/アームスーツ.md
+- entities/イタタマーレヌ.md
+- entities/ケンちゃんラーメン.md
+- entities/スイス納豆とナンプラーをかけ合わせた新料理.md
+- entities/フェアリーギア.md
+- entities/ブラックホール爆弾.md
+- entities/マイナスイオン発生要素.md
+- entities/マルチコアCPU.md
+- entities/両面坊Tシャツ.md
+- entities/仮想窓.md
+- entities/伝説の槍.md
+- entities/内線向け交換機.md
+- entities/喋る剣.md
+- entities/外洋乙型.md
+- entities/市役所(巨大ロボ).md
+- entities/思い出せ草野郎.md
+- entities/永久欠番のトランペット.md
+- entities/真っ赤なニワトリの剥製.md
 
-## 兄弟葉一覧（同軸 実世界参照・芸能/現代系・束合先候補・件数 20 未満のみ有効）
-- ニコマス (17)
-- アニメ作品 (16)
-- アニメ・特撮 (15)
-- 日本文化 (14)
-- 声優 (12)
-- アニメ (10)
-- クラシック・伝統 (7)
-- 音楽 (7)
-- 映画音楽 (7)
-- 楽器・舞踊芸 (6)
-- 芸能人物・芸人 (6)
-- 音楽・アート (4)
-- 芸能キャラクター (4)
-- ウルトラシリーズ (4)
-- エヴァンゲリオン (4)
-- 文化 (4)
-- 芸種文化 (4)
-- ガンダムOO (4)
-- 現代ポップス (3)
-- 芸人 (3)
-- 映画 (3)
-- ネット (3)
-- 特撮 (3)
-- ぼくらの (2)
-- アンディーメンテ (2)
-- ウルトラマンメビウス (2)
-- メタル (2)
-- ラップ (2)
-- 伝統 (2)
-- 漫画 (2)
-- ギャグ (2)
+## 兄弟葉一覧（同軸 物品・道具/現代系・束合先候補・件数 20 未満のみ有効）
+- きゆらの道具 (15)
+- 玩具 (4)
+- ぱーそなるこんぴゅーたん (3)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/冬ソナ.md [現葉: 実世界参照・芸能/現代系/日本文化]
- # 冬ソナ(実世界参照 実体) 分類: 芸能 / 出現: 1 篇(YJ-T162) ドラマ『冬のソナタ』の略称として使用され、視聴対象を指している。 ## 使用状況(引用逐語・ref 付き) > 「冬ソナなのかー。」 [[full/YJ-T162/p3#post-216|YJ-T162:216]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### entities/クジラ型正規空母.md [現葉: 物品・道具/キュトス世界/ソルキレウス]
+ # クジラ型正規空母(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T173|YJ-T173]] BELiveがモデリングした艦船の一つ。大型の空母として設計されている。 > 「・クジラ型正規空母(大型空母)」 [[full/YJ-T173/p1#post-7|YJ-001:7]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/艦船ラインナップ一覧|艦船ラインナップ一覧]] 

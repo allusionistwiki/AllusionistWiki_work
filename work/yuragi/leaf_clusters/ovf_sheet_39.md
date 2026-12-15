@@ -1,60 +1,74 @@
-# overflow 裁定シート 39（対象葉: 実世界参照・芸能/現代系/アニメ・音楽・このブロック 1 件・葉全体 1 件）
+# overflow 裁定シート 39（対象葉: 世界観・宇宙論/キュトス世界/太月暦・このブロック 1 件・葉全体 1 件）
 
 ## 対象葉の現行メンバー（20 件・満杯=20、これ以上受入不可）
-- allusion_entities/Nice Boat.md
-- allusion_entities/OVА.md
-- allusion_entities/PSYCHO-PASS サイコパス.md
-- allusion_entities/Packaged.md
-- allusion_entities/Phantom Heaven Parallel.md
-- allusion_entities/PiCNiC.md
-- allusion_entities/Red Hot Chili Peppers.md
-- allusion_entities/SISMIC.md
-- allusion_entities/SKILL.md
-- allusion_entities/Samurai Champloo.md
-- allusion_entities/Sound Horizon.md
-- allusion_entities/Symphony.md
-- allusion_entities/TPぼん.md
-- allusion_entities/TRICK.md
-- allusion_entities/Torii Miyuki.md
-- allusion_entities/Twilight Stage.md
-- allusion_entities/YMO.md
-- allusion_entities/ufotable.com.md
-- allusion_entities/あずまんが大王.md
-- allusion_entities/あんなに一緒だったのに.md
+- entities/太月.md
+- entities/封扉歴.md
+- entities/少女世界きゆら.md
+- entities/平たい大地の世界.md
+- entities/散らばった大地の世界.md
+- entities/昼と夜の船.md
+- entities/時の奇蹟.md
+- entities/時の最果て.md
+- entities/時の終点にして始点にして支点.md
+- entities/枝世界.md
+- entities/潤星.md
+- entities/無限次幽界.md
+- entities/猫竜無限ループ.md
+- entities/百頭獣創世神話.md
+- entities/秩序.md
+- entities/精月.md
+- entities/聖紀暦.md
+- entities/萬頭暦.md
+- entities/蒸気機巧文明.md
+- entities/被造世界.md
 
-## 兄弟葉一覧（同軸 実世界参照・芸能/現代系・束合先候補・件数 20 未満のみ有効）
-- ニコマス (17)
-- アニメ作品 (16)
-- アニメ・特撮 (15)
-- 日本文化 (14)
-- 声優 (12)
-- アニメ (10)
-- クラシック・伝統 (7)
-- 音楽 (7)
-- 映画音楽 (7)
-- 楽器・舞踊芸 (6)
-- 芸能人物・芸人 (6)
-- 音楽・アート (4)
-- 芸能キャラクター (4)
-- ウルトラシリーズ (4)
-- エヴァンゲリオン (4)
-- 文化 (4)
-- 芸種文化 (4)
-- ガンダムOO (4)
-- 現代ポップス (3)
-- 芸人 (3)
-- 映画 (3)
-- ネット (3)
-- 特撮 (3)
-- ぼくらの (2)
-- アンディーメンテ (2)
-- ウルトラマンメビウス (2)
-- メタル (2)
-- ラップ (2)
-- 伝統 (2)
-- 漫画 (2)
-- ギャグ (2)
+## 兄弟葉一覧（同軸 世界観・宇宙論/キュトス世界・束合先候補・件数 20 未満のみ有効）
+- 原初のロディニオ (13)
+- 紀元槍 (12)
+- 平べったい大地 (11)
+- 天体宇宙 (10)
+- 世界変遷 (10)
+- 世界史 (9)
+- 世界構造 (8)
+- トロス紀 (7)
+- パンゲオン (6)
+- 隔絶世界 (6)
+- 高麗体系 (6)
+- ひとつの混沌 (5)
+- 流転世界 (5)
+- キュトス71姉妹 (5)
+- バベル (4)
+- 猫の国 (4)
+- パンゲオン創世 (4)
+- 形而上世界オルタ (3)
+- 新史暦 (3)
+- 大地 (3)
+- 左右世界 (3)
+- 平たい大地の時代 (3)
+- 散らばった大地の時代 (3)
+- キュベルゲパ対 (3)
+- 二大祖国 (3)
+- 言語文化 (3)
+- 紀神 (3)
+- 地獄秩序 (3)
+- 平たい大地の世界 (3)
+- 大地の球化 (2)
+- 平べったい大地の時代 (2)
+- マハ＝ディヤルニ信仰 (2)
+- 魔路 (2)
+- 万猫世界 (2)
+- 上昇世界 (2)
+- 円槍説 (2)
+- 大地構造 (2)
+- カオスとヌーナ (2)
+- ジャッフハリム前史 (2)
+- リクシャマー帝国 (2)
+- パラデムルクスクルスクスル (2)
+- パンゲオン(獣) (2)
+- 三根秘録 (2)
+- 千呪と閃樹 (2)
+- 太陽天空 (2)
 
 ## 裁定対象ページ（抜粋 600 字）
-### allusion_entities/保志総一朗.md [現葉: 実世界参照・芸能/現代系/日本文化]
- # 保志総一朗(実世界参照 実体) 分類: 歴史・人物 / 出現: 1 篇(YJ-T095) 実在の声優の名前を挙げ、その声で台詞を再生するという行為の主体として参照 ## 使用状況(引用逐語・ref 付き) > 「保志総一朗の声で再生しました。」 [[full/YJ-T095/p6#post-535|YJ-T095:535]] --- → [[allusion_entities/ルー|実世界参照 実体索引]] / [[allusions_index|実世界参照 索引]] 
+### entities/574刻.md [現葉: 世界観・宇宙論/キュトス世界/トロス紀]
+ # 574刻(ゆらぎの神話) ## 使用状況(篇横断・逐語引用+ref 付き) ### [[units/YJ-T164|YJ-T164]] 作中世界で使用されている時間単位。彼が帰るタイミングを示すために言及されている。 > 「もう574刻を過ぎてしまった。そろそろ失礼するよ」 [[full/YJ-T164/p1#post-71|YJ-T164:71]] --- ※ 本記事は作中側抽出(Lane M)台帳からの決定論組立(v0.14 創作活動基準)。 → [[entities_index|実体索引]] / [[entities_map/index|体系版索引]] ## 関連創作(作品ページ) - [[works/アヴロノとセラティス|アヴロノとセラティス]] 
