@@ -1115,5 +1115,33 @@
   "v30": "run2 AGG 500 件 ok374/major35(7.0%)/judge_fail91 → jf2 再判定レーン稼働（lane3 21:0x 完→lane4 進行）。完走後 aggregate→register_v12（major>1% なので verdict 登録レーン）",
   "subj": "l0_quotes 全面再抽出完（48,891 投稿・20,401 引用）→ 主題全面再生成 run 20261215T2006_342a（7760 頁・no_quotes 3686）。latest.txt=342a、供給は v123 連鎖で公開",
   "processes": "audit_v27_lanes(5940) / gen_seq_rename t27(21:35) / chain_v123 bash。Strata slots<=4 内"
+ },
+ "tick_20261215T2355_cron": {
+  "date": "2026-12-15T23:55",
+  "leaf_cleanse_t28": "t27 rename DONE(102) 検知 → chain_v123 gate FAIL max29 で abort → ovf 44 件+stub 51 件 subagent 全件実読裁定（tick28）→ ovf keep43/relocate1 残0 + stub 51 件登録（単件葉 8 件は親裁定で既存受入葉へ集約: 人間/十八魔王/勇者と戦士/ティアテラ/語りて曰く設定文×4） → 最終 GATE_CLEAN 18781p/3349葉/2..20/SEQ0/bad=0、chain_v124 起動 23:11（publish→subj 342a→linkfix×2→CN/fm→qbuild→push→CI watch）proc_daea02f54cc5 persist",
+  "gen_rename_t28": "EXTRA レーン renamed 5 / SKIP 11 → SKIP 葉シート裁定: 作品 5 件→実在芸能作品群 rename、物語無題 18 件→兄弟葉 14 葉へ relocate 分散、メタ無題 2 件→ニヴの怪発明/永劫線（初回 sheet 生成器 sibs バグ=他軸結合 20 件 RELOC_SKIP、葉別計算に修正し再裁定で完遂）",
+  "v30_audit": "JF2 完走 → AGG 500 ok385/major42(8.4%)/jf73 → register v30（verdict 台帳）→ apply_v30_majors 初回 GATE FAIL max26（吸収ループ同ラウンド批量吸収）→ 逐件容量再計算へ修正 + seq_rename 台帳リマップ（改名後 fix 先追随）配線 → APPLY_V30_CLEAN applied33 absorbed36 → jf73 strip 再判定レーン稼働中（v30_jf3 serial lanes、FAIL 行=404 バックオフ正常）",
+  "gate": "GATE_CLEAN 18781p / 3316 葉 / 2..20 / SEQ0 / bad_leaf 0（無題×2・作品 消滅）",
+  "chain_v124": "起動 23:5x（apply→gate→bad0→publish→subj 342a 供給→linkfixDRY+2→unresolved0→CN(cn,warn)→fm→qbuild→site/work push→CI watch）proc persist",
+  "v30_jf3": "jf73 件 strip 再判定レーン起動（serial lanes 1-5 resume）proc_9b80b9a7167e。完走後 aggregate→register→apply_majors 再適用",
+  "processes": "chain_v124 / v30_jf3。Strata slots<=4 内",
+  "badleaf_whack": "chain gate は badleaf で 2 回 abort（メタ無題19=無題作品群→無題 リマップ産・人物/人物20=absorb 産）→ 葉シート裁定 tick29（記述投稿創作 rename）/tick30（各国の著名な魔術師 rename+17 移設、rename 追い越しバグは現 map 取得へ修復+再マッチ適用）→ 恒久guard: chain に fold_generic_leaves.py 配線（<名>群→群像→録→志・容量照合）"
+ },
+ "tick_2026-12-16T0005_cron": {
+  "date": "2026-12-16T00:05",
+  "leaf_cleanse": "GATE_CLEAN 実測確認 18781p/3349leaf/2..20/SEQ0/bad0（check_leaf_gate 18781 逐語再走 exit0、bad_leaf_names 不在=0）。SEQ_RENAME DONE renamed102 seq0（EXTRA t28 renamed5/SKIP11→シート裁定 作品 rename・物語無題18 relocate・メタ無題2 集約）",
+  "chain_v124": "稼働中: linkfix2pass remapped1745 textified181→0 収束、UNRES=0、CN_GATE 0、FM PASS 34211p、node qbuild 23:36 起動（qi-build）。以後 site/work push→CI watch 自走",
+  "no_quotes_recovery": "回収レーン配線確認（build_newwiki_subject_pages _L0Q 364-365 + l0_quotes.jsonl 20573 行）。342a 全再生成完走 written7761（12-14 ad52 7660→+101）。残 no_quotes 3686 群は逐語引用台帳側にも引用なし＝決定論生成不能群",
+  "v30_jf3": "lane1-3 完（lane3 ok78 major9）、lane4 走 23:44 起動。完走マーカー === V30_JF3 DONE === 監視",
+  "chain_v125": "新規起動（persist）: jf3 DONE 待ち→aggregate --ver v30→register(YJ_REG_VER=v30)→apply_v30_majors→gate18781+badleaf+fold guard→v124.lock 解放待ち→publish→subj→linkfix x2→unres0→CN→fm→qbuild→site/work push→CI watch→V125_DONE",
+  "processes": "chain_v124 (qbuild)、v30_jf3 runner lane4-5、chain_v125 watchdog。Strata slots<=4 内"
+ },
+ "tick_2026-12-16T0040_cron": {
+  "date": "2026-12-16T00:40",
+  "chain_v124": "running: linkfix DRY+2 remap1745->0 UNRES=0 CN_GATE 0 FM PASS 34211p; node qbuild PID29008 (23:36 起動、qi-build); 以後 site/work push→CI watch→V124_DONE 自走（chain 内蔵）",
+  "chain_v125": "armed 23:50 (PID9356, lock v125.lock): V30_JF3 DONE 検知→aggregate/register_v12/apply_v30_majors→leaf gate→v124 lock 解放待ち→publish→linkfix×2→unresolved0→CN/fm→qbuild→push→CI",
+  "v30_jf3": "lane1-4 AUDIT_LANE_DONE 累計 ok82/82/78/79 major8/12/9/7 (judge_fail 恒久残留 10/6/13/14=43 — 全コーパス再判定でも応答崩壊する行、aggregate では unjudged 扱い); lane5 running 10/22",
+  "noq_saturation": "item3 収束判定: l0_quotes harvest 全語再走 posts=48891 subjects_hit=3831 (tick15 と同値・quotes 20565 累積)、regen run 20261216T0027_6718 written=7760/11621 = 1809/342a と同一集合。残 3686 群は全コーパス逐語ハーベスト（長音符除去変形含む）で引用素材ゼロ → 決定論ハーベスト飽和。引用なしページの供給は原文至上政策により行わない",
+  "gate": "GATE_CLEAN 18781p/3349leaf/2..20/SEQ0/bad0 (00:05 tick 実測維持)"
  }
 }
