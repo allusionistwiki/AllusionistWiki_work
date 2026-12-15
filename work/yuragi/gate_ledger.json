@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-15T12:00 tick: v118 CI success（50f40fdf deploy 済・GATE_CLEAN 3014 基準公開）。leaf_drift ldrift6 apply 1694（v117）。overflow tick17: ovf 240→シート 17 枚分裁定適用（keep 集約 133+13+42+43+20+19 moves）、単件葉 剣聖一刀斎→架空存在 吸収、一般名 2 葉 rename（ゲーム戦略と企画・MPと魔術体系）+ 人物プロフィール + 無題→無題作品群。現況 GATE_NOT_CLEAN: 1 葉 over20 のみ（人物/キュトス世界/シャの神話体系 34）、min2/SEQ0/葉名违反0。次: stub_sheet tick17f（gen_stub_convergence 直 scan・apply_stubborn --leaf 形）→ apply→absorb→gate。",
+ "current": "2026-12-15T12:45 tick18: v28 完結(500件 major18=3.6%)→v29 修復台帳 75 件適用(relocate 13 登録+43 既適用・rename 28 展開・type 4 件は無効裁定→site 直書 3 頁 revert・type=作品類型 semantics)。leaf split シャの神話体系 34→20(subagent 34 件実読・verdict 権威 4 維持)。absorb tick18 32 単件 0 化。stub 収束 2 周(日常の断片 22→11/詩と断片 他 11 移設・傭兵 21→個別移設 20)。GATE_CLEAN 3192 葉 2..20/SEQ0/葉名0。次: chain_v119 公開連鎖(gate→publish→subjpub→linkfix×2→unresolved0→fm→qbuild→push→CI)。",
  "rounds": [
   {
    "id": "v3.5",
@@ -1005,5 +1005,14 @@
   "gate": "min2 max34(1 葉 over20) seq0 badnames0",
   "note": "判定書式事故 2 種を機械正規化で回収: full_leaf 葉名のみ→軸接頭補完 / page 茎名→system_map キー解決（leaf_stem 索引）",
   "verdicts_archived": "applied_v103/ + applied_stub/"
+ },
+ "tick_20261215T1245_cron": {
+  "date": "2026-12-15T12:45",
+  "v29_repair": "75 件(13 relocate 登録/43 same/28 rename 展開/12 maintain/4 type 無効)。type 裁定は works frontmatter type=類型 の语义無視で site 直書 3 頁(アルセミト裏路地の男/紀械神ペレケテンヌル/風水屋敷)を revert。恒久は供給台帳側。",
+  "sha_split": "ovf_split_chunk1/2 34 件実読→32 移設 2 維持(他 2 は verdict 権威スキップ)。葉 34→20 収束。applied_split_sha/ へ隔離。",
+  "stub18": "stub_sheet 01 二周: 物語・文学/現代系/日常の断片 22(11 移設)・人物/キュトス世界/傭兵 21(20 移設、魔法少女 under2 reject)。apply_leaf_clusters absorb 併走。",
+  "gate": "GATE_CLEAN pages=18781 leaves=3192 min2 max20 seq0 bad_leaf_names 0(scan 連鎖側)。",
+  "next": "chain_v119: publish→subjpub→linkfix×2→unresolved0→fm→qbuild→site/work push→CI→live。",
+  "chain_v119": "12:27 起動: regen SUBJECT_PAGES_DONE groups=11621 written=7760 run=20261215T1227_a891 (noq 3686=原文表面一致ゼロ群・quote_unverified 3395)。publish→subjpub→linkfix×2→unresolved0→fm→qbuild→push→CI 連鎖稼働中。次 tick: chain_v119.out の DONE/ABORT 行读取→CI success 確認→live 検証→v28 major 18 件の v29 移設適用状況照合。"
  }
 }
