@@ -1143,5 +1143,13 @@
   "v30_jf3": "lane1-4 AUDIT_LANE_DONE 累計 ok82/82/78/79 major8/12/9/7 (judge_fail 恒久残留 10/6/13/14=43 — 全コーパス再判定でも応答崩壊する行、aggregate では unjudged 扱い); lane5 running 10/22",
   "noq_saturation": "item3 収束判定: l0_quotes harvest 全語再走 posts=48891 subjects_hit=3831 (tick15 と同値・quotes 20565 累積)、regen run 20261216T0027_6718 written=7760/11621 = 1809/342a と同一集合。残 3686 群は全コーパス逐語ハーベスト（長音符除去変形含む）で引用素材ゼロ → 決定論ハーベスト飽和。引用なしページの供給は原文至上政策により行わない",
   "gate": "GATE_CLEAN 18781p/3349leaf/2..20/SEQ0/bad0 (00:05 tick 実測維持)"
+ },
+ "tick_2026-12-16T0125_cron": {
+  "date": "2026-12-16T01:25",
+  "v124": "V124_DONE 01:12: CI 49584510495 success（tick28 leaf converge + subj 342a supply 公開済）",
+  "v125": "publish 連鎖完走: aggregate v30 (total500 ok389 major47) → register 4 → apply_v30_majors applied35 absorbed37 → leaf gate 0 (leaves3346 min2 max20 bad0) → publish+subj supply → linkfix DRY+2pass → UNRES 4→0（2nd pass 後実測 0）",
+  "cn_sweep_t32": "CN_GATE 896→0: 真因=类型 supply leak（20261122T2200_l1works 985 頁 + 旧 l1en 2 run、Lane P3 旧テンプレ 类型 ラベル）。供給 run 側 sweep 1110 頁 + site 面 layer sweep 1140 頁（cn_gate.jp_fix・引用/逐語層は CN2JP 置換のみ）。恒久教訓=供給 run ファイル側 sweep 必須（publish 末尾 sweep 後に供給される Lane T/U/P3 系は sweep 対象外）",
+  "gates": "CN_GATE 0 / UNRES 0 / FM PASS 49363 頁",
+  "qbuild": "qi-build 再走 01:23 起動 PID27920（初走は foreground kill で道ずれ）→ site commit/push + work commit/push + CI watch 続く"
  }
 }
