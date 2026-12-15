@@ -124,20 +124,26 @@ def parse_row(txt, rid):
     if v == "major":
         fix = str(d.get("fix", "")).strip()
         cause = str(d.get("cause", "leafsubject")).strip()
-        parts = fix.split("/")
-        if len(parts) != 3:
-            return None
-        l1, l2, l3 = [p.strip() for p in parts]
-        if l1 not in L1S:
-            return None
-        if l2 not in WORLDS:
-            return None
-        if not (2 <= len(l3) <= 12) or SEQ_RE.search(l3):
-            return None
         if cause not in ("world", "leafsubject", "type", "meta", "domain"):
             cause = "leafsubject"
-        row["cause"] = cause
-        row["fix"] = "%s/%s/%s" % (l1, l2, l3)
+        parts = fix.split("/")
+        if len(parts) == 3:
+            l1, l2, l3 = [p.strip() for p in parts]
+            if l1 not in L1S:
+                return None
+            if l2 not in WORLDS:
+                return None
+            if not (2 <= len(l3) <= 12) or SEQ_RE.search(l3):
+                return None
+            row["cause"] = cause
+            row["fix"] = "%s/%s/%s" % (l1, l2, l3)
+        elif cause == "meta" and len(parts) == 1:
+            # meta 裁定は葉パスを要求しない（モデルは fix:"meta"/"L2" を返す実測）。
+            # 旧ゲートは len(parts)!=3 で major ごと judge_fail に潰し major 率を隠した（v30 実測 probe id=361）
+            row["cause"] = "meta"
+            row["fix"] = "META"
+        else:
+            return None
     return row
 
 

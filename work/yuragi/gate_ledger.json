@@ -1045,5 +1045,12 @@
   "v120_abort_fix": "CN_GATE 14142 誤検出の真因=find_cn が (cn_hits,warn_hits) タプル返却を `if hits:` で常時真と判定（bad 表示が ([],['的'..]) 形＝CN 0・warn のみ）。chain_v120.sh のゲートを cn,warn=find_cn 展開に修正。独立スキャンで生成面 14142 頁 CN_REAL=0 確認（类型修復 6453 頁はディスク上で完全反映済）。チェーン 15:27:08 再起動 PID5764（publish→…→CN_GATE→fm→qbuild→push→CI→V120_DONE）",
   "lanes": "ldrift7 葉ズレ監査 PID3772 進行 315/500 行（id=行:ページ 形式、drift 裁定は移設先 t 付きで記録正常）。v30 監査: lane1 100/105・lane2 100/107 完、lane3 PID22912 61/107 進行中。完走後に合算→major 率登録",
   "note": "type 泄漏台帳修復（works 6456 頁 jp_fix・picker ペナルティ・node 26.7.0 pin）は未コミットのまま（チェーン末尾の site/work commit/push 側で確定）"
+ },
+ "tick_20261215T1620_cron": {
+  "date": "2026-12-15T16:20",
+  "chain_v120": "running: gate 全通過（UNRES=0 / CN_GATE 0 / FM PASS 34148 頁）→ node qbuild 15:49 起動、完走後 site/work commit→push→CI watch 自動（chain 内蔵 ci_watch_site.py）",
+  "v30_audit": "lanes1-3 完(300/500) lane4 走 63/100。judge_fail 26% の真因=parse_row が cause=meta 裁定の fix:'L2'/'meta'（葉パスなし）を len(parts)!=3 で major ごと judge_fail に潰していた（生 probe id=361 で確定）。恒久修復: meta+単一fix→cause=meta/fix=META として採用（major 隠蔽はゲート側）。judge_fail 除去再走チェーン chain_v121.sh 起動（run1 完→strip→runner 再起→aggregate まで自走、PID28800 persist）",
+  "ldrift7": "running 2477 頁判定（ok 1219 / drift 1258=50.8%）— 葉ズレ台帳 leaf_relocate.json 登録レーン継続（v120 map 12:20 relocate 適用後ラウンド）",
+  "strata": "health OK (swift-1.5-iq3_xxs loaded)、レーン 2 本（ldrift7+v30lane4）並走は --batch 4 内"
  }
 }

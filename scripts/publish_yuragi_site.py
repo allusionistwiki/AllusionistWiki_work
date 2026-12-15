@@ -468,10 +468,13 @@ def main() -> int:
             except PermissionError:
                 pass
         _wpick: dict = {}
+        # 恒久 2026-12-15: 品質スコアに簡体字汚染ペナルティ（类型 supply leak 再発防止）
+        from cn_gate import find_cn as _find_cn_w
         for _wr in cands:
             for p in sorted((L1 / "runs" / _wr / "works").glob("*.md")):
                 txt = p.read_bytes().decode("utf-8", "replace")
                 _score = len(txt) + 500 * txt.count("[[full/") + 120 * txt.count("[[")
+                _score -= 100000 * len(_find_cn_w(txt))
                 _nk = _nkW(p.stem)
                 cur0 = _wpick.get(_nk)
                 if cur0 is None or _score > cur0[0]:
