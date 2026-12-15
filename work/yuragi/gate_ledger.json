@@ -1198,5 +1198,11 @@
   "v126_127": "V126_DONE 05:24 (verdicts +34 absorbed, leaves 3346 GATE_CLEAN) + v127 CN sweep runs242/site3 (248 頁 M 分をコミット 8ed88c66f push 済)",
   "reloc_pending": "ldrift7 leaf_relocate 1393 中 450 未適用（v87 葉名再マッピングで消失、既知 pitfall）→ apply_relocate_pending: applied257/deferred_full96/unmatched97（台帳 leaf_relocate_applied2.json）+ 1 件葉 17 件吸収（元葉合流/同軸兄弟）→ GATE_CLEAN 18781p/3325leaf/2..20/SEQ0",
   "chains": "v128 lane1 再監査 10/21 進行（FAIL14=judge_fail 累積 strip 回収設計）、v129 v127✓+v128待ち、v131 v129待ち（subj4 regen168→publish→subj5 監査）"
+ },
+ "tick_20261216T0615_cron": {
+  "date": "2026-12-16T06:15",
+  "chain_graph": "v128 lane1 v31 再監査進行中 → v129（v127✓+v128待ち）→ v131（subj4 regen168→publish→subj5）→ v132 新規起動 05:54（no_quotes L0 回収 extract → 主題面全再生成 → v131 修復 def 保持マージ → publish→gate→qbuild→push）。Strata 直列順守で v132 は V131_DONE 待ち。",
+  "no_quotes": "extract_newwiki_l0_quotes.py は no_quotes 群を自動標的化（done 台帳なし・台帳 l0_quotes.jsonl 20,565 行）。prompt の subjects_gen done-flag 設計は現行スクリプトに存在せず、自動標的形で配線済み。",
+  "v26": "audit_sheet_v26 500 件全 read 済 + v26live 575/1000 read 済、verdict 登録済み（v26live_verdict_reg）。残りは v31 再監査チェーン（v128）で回収中。"
  }
 }
