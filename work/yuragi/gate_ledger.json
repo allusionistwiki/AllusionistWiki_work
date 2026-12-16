@@ -1417,5 +1417,21 @@
   "v143": "稼働中（chain_v143_lf subj8 5 レーン → 完走後に定義 regen/publish 自走想定）",
   "v32_final_counts": "500 行完結（ok386/major99 集計済み、major 率 19.8%→是正レーン v149 で収束）、lane4 判定は subagent 版で置換（v141 lane4 旧判定は audit_v32_read_4_prejf_salvage.json に隔離）",
   "next": "次 tick: chain_v148/149/143 ログ DONE 確認→live 検証・leaf gate 実測・subj8 集計登録。lock 生死判定は process 列挙（.ps1 実走）＋lock＋DONE マーカーの 3 点"
+ },
+ "subj8_det_audit_20261216": {
+  "date": "2026-12-16",
+  "target": "決定論定義（quote-grounded・run 20261216T1640_l1det）公開後の主題面監査",
+  "total": 500,
+  "ok": 337,
+  "major": 157,
+  "judge_fail": 6,
+  "major_rate_pct": 31.4,
+  "causes": {
+   "fabricate": 108,
+   "quote_mismatch": 45,
+   "meta": 4
+  },
+  "gate_lt1pct": false,
+  "compare": "LLM 定義 subj5 73.2% / subj7 91.1% → 決定論組立の効果を測る"
  }
 }

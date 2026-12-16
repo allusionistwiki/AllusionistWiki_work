@@ -126,3 +126,22 @@ SUPPF_WRITTEN run=20261216T2259_1912 pages=11769
 SUPPF_EXIT 0 23:00:02
 tax overlay applied: {'entities': 5523, 'works': 9092, 'topics': 399, 'allusion_entities': 0} runs: 23
 fine index generated: 40 pages
+system index generated: 28 domains, unresolved-stripped: 3513
+laneT topics-cross: 358
+laneT cross-links: 501
+[linkfix] remapped=3581 dropped=2190
+[laneZ] anchored=17175 entity_refs_fixed=1702
+[nlfix] crlf_comment_normalized=22123
+Traceback (most recent call last):
+  File "C:\Users\d5dx\Downloads\Code\AllusionistWiki_work\scripts\publish_yuragi_site.py", line 2743, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\d5dx\Downloads\Code\AllusionistWiki_work\scripts\publish_yuragi_site.py", line 2730, in main
+    _fp.replace(_tgt)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\d5dx\AppData\Local\hermes\tools\python-3.14.7+20260901-win32-x64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] プロセスはファイルにアクセスできません。別のプロセスが使用中です。: 'C:\\Users\\d5dx\\Downloads\\Code\\YuragiWiki\\content\\entities\\スキンヘッズ_ショートケーキ.md' -> 'C:\\Users\\d5dx\\Downloads\\Code\\YuragiWiki\\content\\old\\entities\\スキンヘッズ_ショートケーキ.md'
+PUBLISH_EXIT 1 23:24:56
+V148_FAIL publish 23:24:56
