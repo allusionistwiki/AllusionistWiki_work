@@ -1433,5 +1433,15 @@
   },
   "gate_lt1pct": false,
   "compare": "LLM 定義 subj5 73.2% / subj7 91.1% → 決定論組立の効果を測る"
+ },
+ "tick_20261216T2358_cron": {
+  "date": "2026-12-16T23:58",
+  "chains_truth": "watch_v146 23:40 ALL_DONE 印字後、23:52 .ps1 実走で chain bash 0 本=全レーン空闲",
+  "v148": "publish PermissionError WinError 32 (スキンヘッズ_ショートケーキ replace、恒久教訓=transient) で 23:24 ABORT 済→lock 自解放確認→23:56 detached 再起動 PID 9676、subject pages 再建 phase 稼働（noq クリーン再建→det defs→supplement_full→publish→全ゲート→qbuild→push→CI watch 自走）",
+  "v149": "v32 judge_fail 再判定: lane1 DONE 22:41 (ok75 maj11)。23:56 初起動は lock 残留で LOCKED 無音退出→lock 除去→23:57 再起動 PID 15004、lane2-4 resume 接続（lane1 完了分スキップ）。完走後 aggregate v32→V148_DONE 待ち→apply_v30_majors(v32)→leaf gate→publish→CI watch 自走",
+  "noq": "v147 完 22:12: subject pages 再建 groups=11621 written=5779 run 20261216T2212_7b61（no_quotes 5667→供給 l0_quotes 60971 再生成）。最新 latest=20261216T2259_1912（2258_34e3+2258_l1det2+2259_1912 supplement 連）。公開は v148 publish 連鎖待ち",
+  "v143": "V143_DONE 23:39: subj8 決定論定義 500 監査 ok337 major157=31.4%（fabricate108/quote_mismatch45/meta4）→決定論レーン恒久運用が正、LLM 定義 regen は対象外",
+  "v141": "V141_DONE 22:41: v32 500 完 ok346 major80(16.0%) judge_fail74→v149 で再判定中。causes meta32/type4/leafsubject27/world17",
+  "priority1": "葉名クレンジング全完結（rename102/SEQ0・GATE_CLEAN 3534葉18781頁・v145 site 15e214cc CI success 公開済 21:16）"
  }
 }
