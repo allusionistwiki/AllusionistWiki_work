@@ -1511,5 +1511,12 @@
   "v150": "chain_v150.sh 起動 04:21（lock 奪取確認）: namesupport DONE 監視→主題面全再生成（short_names last-wins 改名反映）→det defs→supplement→publish→恒久ゲート全 ABORT 式→qbuild→site/work push→ci_watch 自走→V150 DONE",
   "ci": "deploy run 49881334010 (b80be6d93) 監視 background persist PID23472（次 tick poll）",
   "next": "次 tick: namesupport 進捗（ledger 行数）・v150 連鎖進行・CI 49881334010 conclusion 確認→live subjects 件数マーカー検証。その後 priority2 葉ズレ次サンプリング（ldrift8 適用済・残辺9）と priority5 主題面内容監査設計"
+ },
+ "namesupport_done_20261217T0445": {
+  "date": "2026-12-17T04:45",
+  "namesupport": "DONE 04:44（93/93 batch）: resume 後 555 群で ok=272 改名記録・fail=283=裁定名が引用本文に逐語非実在（書込ゲート拒否、設計通り未記録）。台帳 short_names.jsonl name_support 累計 2362/2645 群（89.4%）",
+  "v150": "namesupport DONE 検知→主題面全再生成 稼働 04:44（written 6550 進行）。以後 det defs→suppf→publish→恒久ゲート→qbuild→push→CI watch 自走",
+  "cn": "cn scan 04:09: content 34276 頁 CN 0 hits（baseline strict2 rare129 集合消滅=v148 クリーン再建効果）",
+  "ci": "b80be6d93 deploy 監視 proc_457b98dd79b3 persist 稼働（49881334010 in_progress 04:26）"
  }
 }
