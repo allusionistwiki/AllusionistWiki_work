@@ -1118,7 +1118,11 @@ def main() -> int:
         w_titles: dict = {}
         w_texts: dict = {}
         for wp in works_pages:
-            wt = wp.read_bytes().decode("utf-8", "replace")
+            try:
+                wt = wp.read_bytes().decode("utf-8", "replace")
+            except FileNotFoundError:
+                # publish 併走レース（works 面再生成中の glob 後の削除）防御: 欠損頁はスキップ
+                continue
             tm = _re.search(r'title:\s*"([^"]*)"', wt)
             wtitle = tm.group(1) if tm else ""
             # 無題作品（title 空/'—'）は表示フォールバックを stem に正規化（恒久・JIS 圏外文字の公開防止）

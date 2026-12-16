@@ -74,9 +74,9 @@ log "HTML_BAL_EXIT $RC"
 log "LINKFIX1_EXIT $?"
 "$PY" -u scripts/linkfix_yuragi.py >> "$LOG" 2>&1
 log "LINKFIX2_EXIT $?"
-UNRES="$("$PY" -u scripts/scan_yuragi_unresolved.py 2>> "$LOG" | grep -o "UNRESOLVED_MEASURE [0-9]*" | tail -1)"
+UNRES="$("$PY" -u scripts/scan_yuragi_unresolved.py 2>> "$LOG" | grep -o "unresolved=[0-9]*" | tail -1)"
 log "UNRES $UNRES"
-[ "$UNRES" = "UNRESOLVED_MEASURE 0" ] || { log "V149_FAIL unres ($UNRES)"; rmdir "$LOCK"; exit 1; }
+[ "$UNRES" = "unresolved=0" ] || { log "V149_FAIL unres ($UNRES)"; rmdir "$LOCK"; exit 1; }
 "$PY" -u scripts/check_yuragi_frontmatter.py >> "$LOG" 2>&1
 RC=$?
 log "FM_GATE_EXIT $RC"

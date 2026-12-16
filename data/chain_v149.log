@@ -50,3 +50,63 @@ V149B_START 02:14:41
 lane 2 sheet items=100 todo=21
 lane 2 RAG=1
 FAIL 107
+FAIL 110
+FAIL 112
+FAIL 120
+FAIL 123
+FAIL 126
+FAIL 133
+lane 2 progress 10/21
+FAIL 160
+FAIL 166
+FAIL 169
+FAIL 175
+FAIL 187
+FAIL 190
+FAIL 193
+lane 2 progress 20/21
+FAIL 198
+=== AUDIT_LANE_DONE lane=2 total=100 ok=76 major=9 ===
+REJUDGE_LANE2_EXIT 0 02:36:31
+lane 3 sheet items=100 todo=14
+lane 3 RAG=1
+FAIL 203
+FAIL 212
+FAIL 217
+FAIL 220
+FAIL 230
+FAIL 243
+FAIL 281
+FAIL 283
+lane 3 progress 10/14
+FAIL 286
+FAIL 293
+FAIL 296
+=== AUDIT_LANE_DONE lane=3 total=100 ok=77 major=12 ===
+REJUDGE_LANE3_EXIT 0 02:52:29
+lane 4 sheet items=100 todo=8
+lane 4 RAG=1
+FAIL 308
+FAIL 309
+FAIL 320
+FAIL 322
+FAIL 331
+FAIL 339
+=== AUDIT_LANE_DONE lane=4 total=100 ok=71 major=23 ===
+REJUDGE_LANE4_EXIT 0 03:01:33
+READ audit_v32_read_1.json items=100
+READ audit_v32_read_2.json items=100
+READ audit_v32_read_3.json items=100
+READ audit_v32_read_4.json items=100
+READ audit_v32_read_5.json items=100
+AGG_DONE ver=v32 total=500 ok=354 major=100 judge_fail=46 causes={'meta': 33, 'type': 16, 'world': 21, 'leafsubject': 30}
+AGG_EXIT 0 03:01:34
+V148_CONVERGED 04:17:34
+verdicts_added 0 applied 33 absorbed 33 leaves 3533 min 2 max 20
+APPLY_V30_CLEAN
+APPLY_EXIT 0 04:17:34
+LEAFGATE_PAGES_FAIL 'str' object has no attribute 'get' 04:17:34
+pages=18781 leaves=3533 min=2 max=20 seq_left=0
+GATE_FAIL pages=18781(exp 0)
+LEAFGATE_EXIT 1 pages=0 04:17:34
+V149B LANES+APPLY DONE 04:17:34

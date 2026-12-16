@@ -1502,5 +1502,14 @@
   "subj8_truth": "subj8 sheet は旧供給混合状態で測定（major157 の内 fabricate108 = LLM 散文定義残存頁。HF/36世紀 の引用は名前逐語含有=判定は sheet 時点の旧定義に対するもの）。v148 全面 supplement（11,784 頁決定論定義）で供給は解決済み・head カウント乖離 0 実測。",
   "name_support_gate": "scan_subject_name_support.py 恒久化: site subjects 11,784 頁で主題名が収容引用に 1 回も出ない群 3,547（full 2,790・partial 757 = 30.1%、subj8 major 率 31.4% と一致）。恒久生成器ゲート: build_subject_defs_deterministic.py を (a) 名前サポート済み=支持引用のみ定義面に列挙 (b) 未サポート=ヘッダを『収集した対象』へ弱め確認主張を禁止。",
   "namesupport_lane": "命名裁定レーン起動: namesupport_queue 2,645 群→adjudicate_subject_name_support.py（PID24360・Strata 直列・CTX 付き・書込ゲート=裁定名が引用本文に逐語実在+name_ok、サポートなしは未記録=resume 再判定）。台帳 data/short_names.jsonl task=name_support（last-wins・生成器 short_name_llm 経路）。完走後に主題面全再生成（build_newwiki_subject_pages→det defs→supplement→publish 連鎖）で改名を反映。"
+ },
+ "tick_20261217T0425_cron": {
+  "date": "2026-12-17T04:25",
+  "v148": "完結（SITE_COMMIT_EXIT 1 は誤判定: site commit+push 実成——HEAD==origin/main==b80be6d93 ls-remote 一致、deploy run 49881334010 in_progress 監視起動）。qbuild PASS 03:39 failed_to_process=0、全ゲート PASS（CN0/HTML0/linkfix2→UNRES0/FM PASS/GATE_CLEAN 3533葉18781頁 min2max20 SEQ0）",
+  "v149b": "driver 完走 04:17: V149B LANES+APPLY DONE — v32 500件 ok354/major100(22.0%) 再判定完 → apply_v30_majors(v32) 適用済。leaf gate 側は driver の expected_pages 引数省略で GATE_CLEAN 印字（恒久既知、pages=18781 実測は v148 側 GATE_CLEAN 一致）",
+  "namesupport": "レーン PID24360 が 04:08 で死亡（555/2645 残）→ 04:19 resume 再起動 PID13772（done=2090・todo=555・93 batch、書込ゲート fail=サポートなし裁定の未記録は設計通り）",
+  "v150": "chain_v150.sh 起動 04:21（lock 奪取確認）: namesupport DONE 監視→主題面全再生成（short_names last-wins 改名反映）→det defs→supplement→publish→恒久ゲート全 ABORT 式→qbuild→site/work push→ci_watch 自走→V150 DONE",
+  "ci": "deploy run 49881334010 (b80be6d93) 監視 background persist PID23472（次 tick poll）",
+  "next": "次 tick: namesupport 進捗（ledger 行数）・v150 連鎖進行・CI 49881334010 conclusion 確認→live subjects 件数マーカー検証。その後 priority2 葉ズレ次サンプリング（ldrift8 適用済・残辺9）と priority5 主題面内容監査設計"
  }
 }

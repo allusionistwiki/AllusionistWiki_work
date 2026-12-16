@@ -2,21 +2,40 @@
  "ver": "v32",
  "total": 500,
  "verdicts": {
-  "judge_fail": 74,
-  "ok": 346,
-  "major": 80
+  "ok": 354,
+  "major": 100,
+  "judge_fail": 46
  },
  "major_causes": {
-  "meta": 32,
-  "type": 4,
-  "leafsubject": 27,
-  "world": 17
+  "meta": 33,
+  "type": 16,
+  "world": 21,
+  "leafsubject": 30
  },
  "fix_targets": {
-  "META": 33,
+  "META": 34,
   "物品・道具/キュトス世界/神秘物品": 1,
   "現象・出来事/キュトス世界/ネクロノーム": 1,
   "概念・思想/キュトス世界/紀元槍": 1,
+  "神格・信仰/メタ・コミュニティ/ニライカナイ紀神群": 1,
+  "メタ・創作活動/メタ・コミュニティ/白臥猫チルマフ": 1,
+  "メタ・創作活動/メタ・コミュニティ/綿毛の魔グリトグ": 1,
+  "メタ・創作活動/メタ・コミュニティ/猫の国のヴァンパイア": 1,
+  "メタ・創作活動/メタ・コミュニティ/カビお嬢様": 1,
+  "メタ・創作活動/メタ・コミュニティ/マリアン式分割詠唱": 1,
+  "メタ・創作活動/メタ・コミュニティ/エンドミット": 1,
+  "メタ・創作活動/メタ・コミュニティ/タマラの冒険（仮）": 1,
+  "メタ・創作活動/メタ・コミュニティ/バイビブロスと魔女騎士団": 1,
+  "メタ・創作活動/メタ・コミュニティ/神聖申請魔術": 1,
+  "メタ・創作活動/メタ・コミュニティ/最果てのティアテラ": 1,
+  "人物/キュトス世界/キュトスの姉妹": 1,
+  "メタ・創作活動/メタ・コミュニティ/サッヒャラアトゥ": 1,
+  "メタ・創作活動/メタ・コミュニティ/理論武装の弱点": 1,
+  "人物/キュトス世界/トルクルトア": 1,
+  "メタ・創作活動/メタ・コミュニティ/物語進行フローチャート": 1,
+  "メタ・創作活動/メタ・コミュニティ/黎明の魔女と蜘蛛": 1,
+  "メタ・創作活動/メタ・コミュニティ/月時計": 1,
+  "メタ・創作活動/メタ・コミュニティ/魔術師師団": 1,
   "地理・場所/キュトス世界/ントゥガの断崖": 1,
   "メタ・創作活動/メタ・コミュニティ/創作投稿": 3,
   "メタ・創作活動/メタ・コミュニティ/ルスクォミーズ": 1,
@@ -62,24 +81,24 @@
  },
  "per_lane": {
   "1": {
-   "judge_fail": 17,
-   "ok": 73,
-   "major": 10
+   "ok": 75,
+   "major": 11,
+   "judge_fail": 14
   },
   "2": {
-   "ok": 72,
-   "judge_fail": 21,
-   "major": 7
+   "ok": 76,
+   "major": 9,
+   "judge_fail": 15
   },
   "3": {
-   "ok": 75,
-   "judge_fail": 14,
-   "major": 11
+   "ok": 77,
+   "major": 12,
+   "judge_fail": 11
   },
   "4": {
-   "major": 7,
+   "major": 23,
    "ok": 71,
-   "judge_fail": 22
+   "judge_fail": 6
   },
   "5": {
    "ok": 55,
@@ -168,6 +187,14 @@
    "_lane": 1
   },
   {
+   "id": "010",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/白働的なポーズと豆腐を武器にする少女.md",
+   "_lane": 1
+  },
+  {
    "id": "105",
    "verdict": "major",
    "cause": "type",
@@ -221,6 +248,22 @@
    "cause": "meta",
    "fix": "META",
    "page": "works/紀石を手に入れるための密約(独白).md",
+   "_lane": 2
+  },
+  {
+   "id": "121",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/symphony.md",
+   "_lane": 2
+  },
+  {
+   "id": "189",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/白魔導士.md",
    "_lane": 2
   },
   {
@@ -312,6 +355,14 @@
    "_lane": 3
   },
   {
+   "id": "292",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/幻想博物誌_3.md",
+   "_lane": 3
+  },
+  {
    "id": "301",
    "verdict": "major",
    "cause": "meta",
@@ -346,25 +397,134 @@
   {
    "id": "342",
    "verdict": "major",
-   "cause": "meta",
-   "fix": "META",
-   "page": "works/ニライカナイの紀神群.md",
-   "_lane": 4
-  },
-  {
-   "id": "346",
-   "verdict": "major",
-   "cause": "meta",
-   "fix": "META",
-   "page": "works/神誕生の系図.md",
+   "cause": "world",
+   "fix": "神格・信仰/メタ・コミュニティ/ニライカナイ紀神群",
    "_lane": 4
   },
   {
    "id": "368",
    "verdict": "major",
-   "cause": "meta",
-   "fix": "META",
-   "page": "works/無題_白臥猫チルマフ.md",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/白臥猫チルマフ",
+   "_lane": 4
+  },
+  {
+   "id": "373",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/綿毛の魔グリトグ",
+   "_lane": 4
+  },
+  {
+   "id": "374",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/猫の国のヴァンパイア",
+   "_lane": 4
+  },
+  {
+   "id": "376",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "メタ・創作活動/メタ・コミュニティ/カビお嬢様",
+   "_lane": 4
+  },
+  {
+   "id": "379",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/マリアン式分割詠唱",
+   "_lane": 4
+  },
+  {
+   "id": "380",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/エンドミット",
+   "_lane": 4
+  },
+  {
+   "id": "381",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/タマラの冒険（仮）",
+   "_lane": 4
+  },
+  {
+   "id": "383",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/バイビブロスと魔女騎士団",
+   "_lane": 4
+  },
+  {
+   "id": "384",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/神聖申請魔術",
+   "_lane": 4
+  },
+  {
+   "id": "387",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "メタ・創作活動/メタ・コミュニティ/最果てのティアテラ",
+   "_lane": 4
+  },
+  {
+   "id": "388",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "人物/キュトス世界/キュトスの姉妹",
+   "_lane": 4
+  },
+  {
+   "id": "389",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/サッヒャラアトゥ",
+   "_lane": 4
+  },
+  {
+   "id": "391",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/理論武装の弱点",
+   "_lane": 4
+  },
+  {
+   "id": "394",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "人物/キュトス世界/トルクルトア",
+   "_lane": 4
+  },
+  {
+   "id": "395",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/物語進行フローチャート",
+   "_lane": 4
+  },
+  {
+   "id": "397",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/黎明の魔女と蜘蛛",
+   "_lane": 4
+  },
+  {
+   "id": "399",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/月時計",
+   "_lane": 4
+  },
+  {
+   "id": "400",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "メタ・創作活動/メタ・コミュニティ/魔術師師団",
    "_lane": 4
   },
   {
@@ -690,11 +850,6 @@
    "page": "entities/フェーリム開発.md"
   },
   {
-   "id": "010",
-   "lane": 1,
-   "page": "works/白働的なポーズと豆腐を武器にする少女.md"
-  },
-  {
    "id": "014",
    "lane": 1,
    "page": "topics/ポニー.md"
@@ -708,11 +863,6 @@
    "id": "029",
    "lane": 1,
    "page": "works/セラティス詩篇.md"
-  },
-  {
-   "id": "038",
-   "lane": 1,
-   "page": "works/ふにぬのの提案.md"
   },
   {
    "id": "042",
@@ -740,11 +890,6 @@
    "page": "works/はいあるどす.md"
   },
   {
-   "id": "069",
-   "lane": 1,
-   "page": "allusion_entities/アカデミー.md"
-  },
-  {
    "id": "071",
    "lane": 1,
    "page": "entities/黄道十二天使.md"
@@ -770,11 +915,6 @@
    "page": "topics/少女.md"
   },
   {
-   "id": "104",
-   "lane": 2,
-   "page": "works/近代_地獄解放.md"
-  },
-  {
    "id": "107",
    "lane": 2,
    "page": "entities/竜殺し.md"
@@ -790,19 +930,9 @@
    "page": "topics/図書館.md"
   },
   {
-   "id": "119",
-   "lane": 2,
-   "page": "entities/ラワク(地味な少年).md"
-  },
-  {
    "id": "120",
    "lane": 2,
    "page": "works/斬滅世界線パンゲオン.md"
-  },
-  {
-   "id": "121",
-   "lane": 2,
-   "page": "works/symphony.md"
   },
   {
    "id": "123",
@@ -818,16 +948,6 @@
    "id": "133",
    "lane": 2,
    "page": "entities/ム_ムー.md"
-  },
-  {
-   "id": "136",
-   "lane": 2,
-   "page": "works/金血竜アゥルメイア.md"
-  },
-  {
-   "id": "150",
-   "lane": 2,
-   "page": "entities/ダークネスエンジン.md"
   },
   {
    "id": "160",
@@ -855,11 +975,6 @@
    "page": "entities/カースカリク.md"
   },
   {
-   "id": "189",
-   "lane": 2,
-   "page": "entities/白魔導士.md"
-  },
-  {
    "id": "190",
    "lane": 2,
    "page": "entities/ドラゴニュートスレイヤー.md"
@@ -873,11 +988,6 @@
    "id": "198",
    "lane": 2,
    "page": "entities/高麗ゴボウ.md"
-  },
-  {
-   "id": "202",
-   "lane": 3,
-   "page": "entities/ディオル.md"
   },
   {
    "id": "203",
@@ -910,11 +1020,6 @@
    "page": "entities/トサツヒコ.md"
   },
   {
-   "id": "257",
-   "lane": 3,
-   "page": "entities/クレーグレン.md"
-  },
-  {
    "id": "281",
    "lane": 3,
    "page": "entities/北辺帝国の地上太陽.md"
@@ -928,11 +1033,6 @@
    "id": "286",
    "lane": 3,
    "page": "works/簡易剣術魔法.md"
-  },
-  {
-   "id": "292",
-   "lane": 3,
-   "page": "works/幻想博物誌_3.md"
   },
   {
    "id": "293",
@@ -965,94 +1065,14 @@
    "page": "works/環境庁批判.md"
   },
   {
-   "id": "328",
-   "lane": 4,
-   "page": "entities/星々に遍く納豆.md"
-  },
-  {
    "id": "331",
    "lane": 4,
    "page": "works/紀元錘の守護竜クルエクローキ.md"
   },
   {
-   "id": "333",
-   "lane": 4,
-   "page": "works/共感武装.md"
-  },
-  {
    "id": "339",
    "lane": 4,
    "page": "works/竜の鼠の禁忌.md"
-  },
-  {
-   "id": "343",
-   "lane": 4,
-   "page": "works/ミクシィルサロンの招待状.md"
-  },
-  {
-   "id": "344",
-   "lane": 4,
-   "page": "entities/世界十大狂人.md"
-  },
-  {
-   "id": "347",
-   "lane": 4,
-   "page": "works/巫女たちの試練の旅.md"
-  },
-  {
-   "id": "354",
-   "lane": 4,
-   "page": "topics/ALTH.md"
-  },
-  {
-   "id": "355",
-   "lane": 4,
-   "page": "works/エネアーダ人.md"
-  },
-  {
-   "id": "364",
-   "lane": 4,
-   "page": "works/守られる妹たち.md"
-  },
-  {
-   "id": "367",
-   "lane": 4,
-   "page": "entities/槍のタングラム.md"
-  },
-  {
-   "id": "370",
-   "lane": 4,
-   "page": "topics/キュベルフォウル.md"
-  },
-  {
-   "id": "373",
-   "lane": 4,
-   "page": "works/綿毛の魔グリトグ.md"
-  },
-  {
-   "id": "379",
-   "lane": 4,
-   "page": "works/マリアン式分割詠唱.md"
-  },
-  {
-   "id": "388",
-   "lane": 4,
-   "page": "topics/キュトスの姉妹.md"
-  },
-  {
-   "id": "394",
-   "lane": 4,
-   "page": "entities/アニアン.md"
-  },
-  {
-   "id": "396",
-   "lane": 4,
-   "page": "allusion_entities/ぶっくおふ.md"
-  },
-  {
-   "id": "397",
-   "lane": 4,
-   "page": "works/黎明の魔女と蜘蛛.md"
   }
  ],
  "notes": "major=配置是正対象（apply 側へ）, judge_fail=再判定レーン（Strata 直列）投入対象"
