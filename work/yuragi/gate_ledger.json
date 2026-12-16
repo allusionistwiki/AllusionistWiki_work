@@ -1289,5 +1289,13 @@
   "v136": "V135_DONE 13:49:00 → v136 firing 13:49:45（APPLY patched=87）→ publish→qbuild→push→CI 連鎖稼働中。",
   "v137": "armed 13:51:36（V136_DONE 待ち→subj7 監査 123 件 5レーン YJ_CTX/RAG 既定→gate_ledger 書込→work commit/push→V137_DONE）。subj6=旧定義 major 95.9%（fabricate97/quote_mismatch17/external4）なので subj7 が regen 修復の検証ゲート（目標 major<1%）。",
   "leaf_gate": "GATE_CLEAN 18781p/3483leaf min2 max20 SEQ0（13:50 実測）"
+ },
+ "tick_20261216T1435_cron": {
+  "date": "2026-12-16T14:35",
+  "leaf_cleanse_t37": "leaf_relocate 台帳 1478 辺のうち未適用 81 を apply_relocate 3 周で消化（moved 74+7+4、verdict 権威スキップ 136、overflow 0）+ fold_single_leaves 27 件 + 単件葉 6 件の全件実読裁定（混沌→世界観・宇宙論/キュトス世界/二大祖国、魔物の御者→人物/キュトス世界/メクセト（逐語 第七のメクセータ 同一性述語）、草の民→種族・生物/人型生物、国立学院→組織・勢力/学院・教育機関 束合、紀神会議→組織・勢力/紀元神群、クロンドネリコル→メタ・コミュニティ/魔王14歳（YJ-T076 群のスペック投稿））+ ゴルトルーヴェンは verdict 権威（v19-audit 027 → 人物/キュトス世界/魔女）を map 直適用。GATE_CLEAN 18781p / 3501 葉 / min2 max20 / SEQ0 / scan_bad_leaf_names bad=0",
+  "leaf_drift": "leaf_relocate 累積 1478 辺 = 1471 適用済み（same）/ 4 ページ欠番 / 136 verdict 権威。drift 台帳 ldrift7（drift 51.9%・1345 登録）は消化完了フェーズ、新規レーンは次 tick",
+  "chains": "v136 稼働（subj5 def apply→publish→全ゲート PASS 14:12→node qbuild 起動、site commit/push→CI 自走）/ v137 armed（V136_DONE→subj7 123 件再監査 5レーン→ledger）/ v138 起動 14:33:39（V136+V137 完走待ち→葉 t37 publish 連鎖: leaf gate 再検証→publish→subj→cn_sweep→linkfix DRY+2→unres0→html→CN→fm→qbuild→site push→CI→work push→ledger→V138_DONE）",
+  "strata": "health ok（/health 200・swift-1.5-iq3_xxs loaded）、401 probe 正常。稼働 LLM レーン 0（qbuild は GPU 非使用）",
+  "next": "v137 subj7 完走（major<1% 目標）→ v138 公開連鎖 → CI/live 検証 → system major 1% 未満収束レーン（v31 major 10% からの改善確認）→ 主題面 原文流れ付き内容監査（item5）"
  }
 }
