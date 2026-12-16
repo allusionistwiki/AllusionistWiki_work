@@ -12,11 +12,25 @@ judge_fail は verdict 未確定なので再判定レーン（Strata）の投入
 import argparse
 import collections
 import json
+import re
 import sys
 from pathlib import Path
 
 BASE = Path("C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi")
 OUT = BASE / "system_index"
+
+
+def load_sheet_pages(ver):
+    # 監査シート行番号 -> page（ページ名に空格を含む形 "ゲーテ (Johann ...).md" 対応）
+    m = {}
+    for lane in range(1, 10):
+        f = OUT / ("audit_sheet_%s_%d.md" % (ver, lane))
+        if not f.is_file():
+            continue
+        txt = f.read_text(encoding="utf-8")
+        for mt in re.finditer(r"^## (\d+) (.+?\.md)(?= \||$)", txt, re.M):
+            m[int(mt.group(1))] = mt.group(2).strip()
+    return m
 
 
 def load_rows(ver):
@@ -34,6 +48,20 @@ def load_rows(ver):
             r["_lane"] = lane
             rows.append(r)
         print("READ %s items=%d" % (f.name, len(data)), flush=True)
+    # LLM 応答が page を_echo しないレーン用: シート行番号から決定論 backfill（恒久）
+    pages = load_sheet_pages(ver)
+    filled = 0
+    for r in rows:
+        if not r.get("page"):
+            try:
+                pg = pages.get(int(str(r.get("id"))))
+            except (TypeError, ValueError):
+                pg = None
+            if pg:
+                r["page"] = pg
+                filled += 1
+    if filled:
+        print("PAGE_BACKFILL %d" % filled, flush=True)
     return rows
 
 

@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-16T10:20 tick: chain v131 (original) alive - qbuild node5796 running since 09:33 (FM/linkfix/UNRES0/CN0/HTML gates all PASS 09:33). v131b restart found to be a DUPLICATE (09:41 launch believed v131 dead; process list showed bash22736/node5796 alive) -> v131b tree killed 10:18 (node13276/powershell/3 bash), v131b.lock removed, prevents double subj5-lane Strata lanes + concurrent publish. chain v132 (bash26964) alive, holds v132.lock, wake = V131_DONE in chain_v131.out (condition verified). Next auto: v131 qbuild finish -> site commit/push -> CI watch -> work commit -> subj5 168-item 5-lane audit -> V131_DONE -> v132 no_quotes L0 recovery -> publish chain. | tick1020b: apply_relocate rest 47 moved (verdict-skip 128, overflow5) -> singles 27 absorb lane chain v133 launched 10:19 (apply_leaf_clusters+overflow sheets, python4224). v131 qbuild node5796 alive, v132 armed wake-on-V131_DONE.",
+ "current": "2026-12-17T05:10 tick: chain v150 alive (publish 04:53 subjects=11837 / CN 0 / html scan running, qbuild->push->CI watch 残). chain v148 DONE (site b80be6d93 CI success 49881334010). v32 audit 500: ok354 major100(20.0%) judge_fail46; major page 補完 64->0 完 (シート行->page 決定論、aggregate_v27_verdicts.py 恒久 backfill パッチ・空格ページ名対応); judge_fail 46 行 read.json から除去 (bak 付き)。chain v151 (bash5228・lock 取得済 05:08 起動): 再判定->aggregate->V150_DONE 待ち->apply v32 majors->publish 連鎖->全ゲート->push->CI。namesupport レーン DONE ok=272 fail=283 (改名反映は v150 publish 済み)。verdicts 台帳 3,970。",
  "rounds": [
   {
    "id": "v3.5",
@@ -330,6 +330,12 @@
     "judge_fail": 5
    },
    "rebuild_list": "newwiki/subj2_rebuild.txt"
+  },
+  {
+   "id": "v32-full",
+   "type": "audit-5lanes 500 + rejudge + apply + gate",
+   "desc": "v32 500 件実読: ok 354 / major 100 (major率 20.0%: meta 33 type 16 world 21 leafsubject 30) / judge_fail 46。apply 初周 33 適用 (page 欠落 64 は シート backfill で 0 化済)。major 率 31.0%(v6new)->20.0%(v32)。再判定+全件適用は chain v151 (publish 連鎖込み)。",
+   "date": "2026-12-17"
   }
  ],
  "_same": 0,
@@ -1518,5 +1524,6 @@
   "v150": "namesupport DONE 検知→主題面全再生成 稼働 04:44（written 6550 進行）。以後 det defs→suppf→publish→恒久ゲート→qbuild→push→CI watch 自走",
   "cn": "cn scan 04:09: content 34276 頁 CN 0 hits（baseline strict2 rare129 集合消滅=v148 クリーン再建効果）",
   "ci": "b80be6d93 deploy 監視 proc_457b98dd79b3 persist 稼働（49881334010 in_progress 04:26）"
- }
+ },
+ "tick_20261217T0510_cron": "v32 page backfill 恒久化 (aggregate パッチ) + judge_fail 46 strip + chain_v151 起動 + chain_v150 html 段監視。v150 完走後 v151 が majors 全件適用->publish->CI まで自走。"
 }
