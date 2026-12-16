@@ -64,6 +64,10 @@ def build_def(txt, stem=""):
     seen = set()
     uniq = []
     for q in quotes:
+        # 恒久ゲート（chain v129 三段の①）: BBS/フォーラム由来の素の html コメント
+        # マーカー（<!-- / -->）を定義面の引用行から機械除去。未閉じコメントは
+        # micromark→esbuild を殺し Quartz CI Full build を全滅させる（CI 49590575052 実測）。
+        q = q.replace("<!--", "").replace("-->", "")
         k = unicodedata.normalize("NFKC", re.sub(r"\s+", "", q))
         if k in seen:
             continue
@@ -113,6 +117,11 @@ def main():
         new = build_def(txt, stem=p.stem)
         nl = "\r\n" if "\r\n" in txt[s:e] else "\n"
         out = txt[:s] + new + nl + txt[e:]
+        # 恒久ゲート（②）: 定義節以外の節（登場の流れ等）に BBS 由来の素の
+        # コメントマーカーが混ざることがある。未閉じ（open/close 不均衡）なら
+        # 全マーカー除去 — 主題面は逐語層ではないので原文保全の対象外。
+        if out.count("<!--") != out.count("-->"):
+            out = out.replace("<!--", "").replace("-->", "")
         if not DRY:
             dst.mkdir(parents=True, exist_ok=True)
             (dst / p.name).write_text(out, encoding="utf-8", newline="")

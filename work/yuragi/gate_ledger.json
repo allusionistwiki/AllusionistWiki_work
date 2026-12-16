@@ -1371,5 +1371,21 @@
    "ovf keep レーン: 満杯葉行き overflow は現葉 keep 裁定+leaf_relocate 辺除去で再生産停止",
    "VERDED 権威で relocate 辺が空振りする単件葉は verdict now 書換で解除"
   ]
+ },
+ "v140_ldrift8_publish": {
+  "date": "2026-12-16T18:xx",
+  "chain": "apply_relocate 2 周 (moved 74+7+4) + fold_single_leaves 27 + 単件 6 件実読裁定 (混沌->二大祖国 / 魔物の御者->メクセト / 草の民->人型生物 / 国立学院->学院・教育機関 / 紀神会議->紀元神群 / クロンドネリコル->魔王14歳 / ゴルトルーヴェン->verdict 権威 魔女 v19-027)。GATE_CLEAN 18781p/3501leaf/2..20/SEQ0/bad0",
+  "lane": "v140 = ldrift8 漂移収束台帳適用後の publish 連鎖 (publish->subj->cn_sweep->linkfix dry+2->unres0->html->CN->fm->qbuild->push->CI)",
+  "next": "v140 完走 -> CI/live 検証 -> 次レーン: 主題面内容監査 (item5) / 漂移残存レーン"
+ },
+ "tick_20261216T2055_cron": {
+  "date": "2026-12-16T20:55",
+  "seq_rename": "SEQ_RENAME DONE 102 改名・seq_left 0・min2 max20（159 葉レーン完走）。apply_leaf_clusters 適用済（applied_state 20:00）・leaf gate GATE_CLEAN 3534 葉 18781 頁 bad=0（v139 20:00 実測）",
+  "ldrift8": "READ DONE fail_batches=0（18:23）。v139 stats+relocate 適用・v145 publish 連鎖 qbuild 稼働（20:14〜）自走完走待ち",
+  "v142_html_abort": "subjects/眼鏡.md が --> 単独混入（BBS マークアップ由来）で html gate ABORT。恒久三段①②を build_subject_defs_deterministic.py にパッチ（引用行マーカー除去＋ページ open/close 不均衡時全除去）。新供給 run 20261216T2055_l1det2（7750 頁・unbalanced 0）生成・unbalanced 1 頁 sweep 済",
+  "v146": "chain_v146 = v142 再開（RUNID=20261216T2055_l1det2・publish 後 sweep 段追加）20:47 起動・v142.lock 獲得済。完走で V142_DONE → v143 (subj8 主題監査 500) 自走",
+  "v141_v32": "監査 lane1 DONE ok=73 major=10/100（20:38）・lane2 稼働 20/100",
+  "noq_rebuild": "no_quotes 回収 cohort 機械計測: l0_quotes 保持 subject 479 群（引用 4,790 件）未供給（cohort: scratch/noq_recover_cohort.json）。20:50 の全面再建 run 20261216T2050_1b85 は publish レース汚染（written 5779 後退・quote_unverified 8058）→ 未登録で隔離。chain_v147 = v142.lock 解放後のクリーン再建レーン待受起動（20:52）",
+  "next": "v145/v146 完走→CI/live 検証、v147 再建後 def 組立→supplement run→publish、v32 lane 完走後 verdict 登録"
  }
 }
