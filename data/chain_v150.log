@@ -180,3 +180,21 @@ NEWWIKI_PUB run=20261217T0431_216d subjects=11837 moved=[] defgate=0 dry=False t
 SUBJ_PUBLISH_EXIT 0 04:54:30
 CN_SWEEP runs_fixed=0 site_fixed=13 cn_gate_bad=0
 CN_SWEEP_EXIT 0 04:57:08
+HTML_IMBALANCE 0 (site=0 supply_runs=0)
+HTML_IMBALANCE_OK
+HTML_BAL_EXIT 0 05:13:26
+[linkfix-standalone] remapped=1745 textified=183 dry=False targets=24050 tally={'face_missing': 0, 'topics': 0, 'crossface': 24, 'bare': 159, 'rel': 0}
+[nlfix-standalone] crlf_normalized=7724
+LINKFIX1_EXIT 0 05:13:54
+[linkfix-standalone] remapped=0 textified=0 dry=False targets=24050 tally={'face_missing': 0, 'topics': 0, 'crossface': 0, 'bare': 0, 'rel': 0}
+[nlfix-standalone] crlf_normalized=0
+LINKFIX2_EXIT 0 05:14:40
+UNRES unresolved=0 05:14:50
+checked 34329
+PASS
+FM_GATE_EXIT 0 05:15:11
+pages=18781 leaves=3533 min=2 max=20 seq_left=0
+GATE_CLEAN leaf 2..20 seq 0
+LEAF_GATE_CLEAN 05:15:11
+QBUILD_EXIT 0 failed_to_process=0 05:42:43
+SITE_COMMIT_EXIT 0 push=0 sha=af2cc9f34d9fadff0d0773fc2a531624bfe35cea 05:45:23
