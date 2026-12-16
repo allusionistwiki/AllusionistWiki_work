@@ -89,7 +89,7 @@ def build_def(txt, stem=""):
     for q in sel:
         if total + len(q) > 1100:
             continue
-        lines.append("- 「%s」" % q)
+        lines.append("- 「%s」" % q.replace("<!--", "").replace("-->", ""))  # 恒久ゲート①: html マーカー機械除去
         total += len(q)
     return "\n".join(lines)
 

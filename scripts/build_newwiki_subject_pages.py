@@ -63,6 +63,12 @@ def jl(p: Path):
     return out
 
 
+def strip_cmt(s: str) -> str:
+    """BBS 原文由来の素の html コメントマーカーを引用から機械除去（恒久ゲート①）。
+    未閉じ `-->` は micromark で以後全文をコメント化 → Quartz CI esbuild deadlock（実測 CI 49590575052）。"""
+    return s.replace("<!--", "").replace("-->", "")
+
+
 def norm(s: str) -> str:
     return re.sub(r"[\s\u3000,、,・]+", "", unicodedata.normalize("NFKC", s))
 
@@ -481,9 +487,9 @@ def build_subject(subject, pages, a0, stats, gkey=None):
             anc = post_anchor(uid, post)
             lab = "%s:%s" % (uid, post) if post else uid
             if anc:
-                lines.append("> 「%s」 ([%s](%s))" % (q, lab, anc))
+                lines.append("> 「%s」 ([%s](%s))" % (strip_cmt(q), lab, anc))
             else:
-                lines.append("> 「%s」 %s" % (q, lab))
+                lines.append("> 「%s」 %s" % (strip_cmt(q), lab))
         lines.append("")
     if ylai:
         lines += ["## 由来・実世界参照", ""] + ylai + [""]

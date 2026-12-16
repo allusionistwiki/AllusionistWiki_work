@@ -1453,5 +1453,20 @@
   "noq": "v147 完 → v148 rebuild 7750 頁 run 20261217T0033_fd24 供給（公開は v148 publish 連鎖待ち）",
   "v26_v32": "v32 500 完 ok386/major99(19.8%)、judge_fail 再判定は v149 で進行中",
   "next": "次 tick: chain_v148/149 DONE 確認→live 検証・v32 major 是正反映確認・subj8 決定論定義の fabricate108 内訳是正レーン設計（決定論組立は引用 spam 行の主題名一致を強化）"
+ },
+ "tick_20261217T0130_cron": {
+  "date": "2026-12-17T01:30",
+  "v148": "html_balance FAIL 犯人=BBS 由来 `-->` を持つ引用行（supply run 20261217T0033_fd24/指根智男）。恒久化: build_newwiki_subject_pages.py へ strip_cmt（引用 render で機械除去）+ build_subject_defs_deterministic.py 定義行へ同一除去。sweep+scan OK(0) 後、単一 v148 再起動 1:20:55（lock=data/v148.lock）。",
+  "chain_racing_truth": "30 分 agent cron 2 本（yuragi-longjob-check・9日enrichment现状确认）が冪等 revive で v148/v149 を並走起動・死亡判定 kill する → 1:18〜1:20 に 4 本併走（rebuild×2・det/supplement 二重実行）。収束手順: 全 chain bash kill → lock 全除去 → v148 単一再起動。v149 は agent に kill され続けるためチェーン運用を停止、残手順（aggregate 済→apply_v32→leaf gate→publish 連鎖→qbuild→push→CI）は V148 DONE 後に手動駆動で仕上げる。",
+  "v32_audit": "lane1-4 read 357 件（major 52=14.6%）・judge_fail 14（lane1 のみ）。次 tick: v148 完走確認 → read_1.json から judge_fail 除去 → lane1 再判定（Strata）→ aggregate v32 → apply_v30_majors(v32) → leaf gate → publish 連鎖 → CI。",
+  "watch": "watch_v148_v149b.sh 稼働（data/watch_v148_v149b.out 差分印字・両者 FINAL まで 160×120s）"
+ },
+ "tick_20261217T0220_cron": {
+  "date": "2026-12-17T02:20",
+  "v148": "publish+subj_publish 完走 02:15（noq クリーン再建 run 20261217T0152_3607 written=7750 groups=11621、det 20261217T0153_l1det2、suppf 20261217T0154_4294 pages=11781）。 gates→linkfix×2→qbuild→push→CI 自走継続中",
+  "v149": "bash 連鎖が lane1 完了直後に child 遷移で無音死亡が 6 回連続（01:18/01:26/01:52/02:11、REJUDGE_LANE1_EXIT 未印字=外部 kill 型）。恒久回避: scripts/chain_v149b_driver.py（python 直走・同一マーカーで watchdog 互換）02:14 起動 PID29584 生存確認済。lane2 resume todo=21 → lane3 todo=14 → lane4 todo=8 → aggregate v32 → V148 DONE 待ち → apply_v30_majors(v32) → leaf gate まで自走",
+  "lane_a1": "yuragi_allud_batches 32/32 done — Lane A1 抽出完了、監査レーン段階",
+  "seq_rename": "102 葉改名 DONE seq_left=0 min2 max20（bad_rename.log DONE 行）",
+  "strata": "up (swift-1.5-iq3_xxs 登録)、lane 直列 1 本（v149b のみ）"
  }
 }
