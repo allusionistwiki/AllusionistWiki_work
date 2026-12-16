@@ -1252,5 +1252,15 @@
   "ovf": "overflow 5→0 完結 + keep 宣言 5 件（三日間のオタク/異世界便利屋/亜人/大聖神書/アルメソフェト）を leaf_relocate.json から除去 = ovf 再発火恒久収束（apply_relocate 1 周ごとに同 5 件が再発火していた、1463→1458）。keep 裁定は ovf_verdict_v103_r6.json に恒久記録。",
   "subj5": "SUBJ5_STATS 10:55: total=168 ok=42 major=123 judge_fail=3 major_rate=73.2% causes fabricate101/quote_mismatch15/meta4/external3。regen 産出が未収束（fabricate 主体＝旧面 LLM 散文転載と同クラス）。→ chain_v134 = V132_DONE 待ち regen(subj5)→apply→publish 連鎖→qbuild→push→CI→subj6 監査 123 件で修復検証。",
   "v131": "V131_DONE 10:55（site 01ec0c70 push・CI watch 通過・work push 済）。v132 稼働: publish→CN_GATE bad0→FM_GATE PASS 34251p 11:01 → qbuild/push 進行中。"
+ },
+ "tick_20261216T1152_cron": {
+  "date": "2026-12-16T11:52",
+  "v132_dup": "V132_START 3 件検出（05:54 原 / 09:41 re-arm 実走 / 09:41 LOCKED）。0945 tick の stale lock 除去で 12828 が lock 再取得 → V131_DONE 後 2 併走（publish/qbuild、node qbuild 2 本 11:01、chain_out 交雑）。kill_dup132.ps1 で 9:41 系（27704/27484/704/3728/12828）除去・再列挙 DUP_CLEAN 0。05:54 系（26964→28952→node 10828）で続行、v132.lock は 12828 作成分が残り末尾 rmdir 無害。教訓: lock 除去後の re-arm は稼働中チェーンに検知されず併走する — lock 除去時は同一ターンで kill+lock 奪取まで行う",
+  "v132": "ゲート全 PASS（UNRES0・HTML0・CN0・FM PASS 34251p 11:01）→ qbuild 単独稼働中 → site commit/push 自走",
+  "v134": "armed 11:08（V132_DONE 待ち）: subj5 major168 regen→apply→publish 連鎖→subj6 監査 168 件",
+  "v135": "新規起動 11:52 (V134_DONE 待ち 30h ループ): apply_relocate 残り+absorb+check_leaf_gate→publish_yuragi_site 全連鎖→gate 群→qbuild→site/work push→CI watch→V135_DONE。site は v129(09:19) 時点の葉構造 — v133 absorb79+stub split45(3453leaf) 未反映のため最終 sync 必須",
+  "v26": "500/500 全 read 完（575 行・missing 0・ok141/major384/judge 混在、major 台帳 77 登録済）。cron 項目 4 の v26 残 200 は解消済み、現行ゲートは v31（500 ok369 major50=10% reg2）→ v134 subj6 以降で <1% 収束継続",
+  "no_quotes": "L0 引用回収レーン = chain v132 配線で稼働（項目 3 進行中）",
+  "leaf_cleanse": "項目 1 完了（SEQ0 102 改名・GATE_CLEAN 18781p/3453leaf min2 max20・v87 公開済 CI 緑）"
  }
 }
