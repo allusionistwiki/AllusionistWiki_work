@@ -563,14 +563,14 @@
   "note": "3a 98/250 + 3b 69/249。大宗=同系N 連番葉（rename 台帳未 apply 分）。leafsubject 実害 19/499=3.8%、world 0。drift 累計 999 葉: major 337(33.7%)、改名解消可 85%。"
  },
  "leaf_drift": {
-  "ver": "ldrift7",
-  "date": "2026-12-15T17:36",
+  "ver": "ldrift8",
+  "date": "2026-12-16T20:00",
   "leaves_audited": 500,
-  "pages_audited": 3076,
-  "drift_pages": 1595,
-  "drift_page_ratio": 51.9,
-  "drift_leaves_ge30pct": 310,
-  "relocate_pages": 1345
+  "pages_audited": 2494,
+  "drift_pages": 1232,
+  "drift_page_ratio": 49.4,
+  "drift_leaves_ge30pct": 315,
+  "relocate_pages": 959
  },
  "tick_20261212T2145": {
   "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",
@@ -1292,11 +1292,9 @@
  },
  "tick_20261216T1435_cron": {
   "date": "2026-12-16T14:35",
-  "leaf_cleanse_t37": "leaf_relocate 台帳 1478 辺のうち未適用 81 を apply_relocate 3 周で消化（moved 74+7+4、verdict 権威スキップ 136、overflow 0）+ fold_single_leaves 27 件 + 単件葉 6 件の全件実読裁定（混沌→世界観・宇宙論/キュトス世界/二大祖国、魔物の御者→人物/キュトス世界/メクセト（逐語 第七のメクセータ 同一性述語）、草の民→種族・生物/人型生物、国立学院→組織・勢力/学院・教育機関 束合、紀神会議→組織・勢力/紀元神群、クロンドネリコル→メタ・コミュニティ/魔王14歳（YJ-T076 群のスペック投稿））+ ゴルトルーヴェンは verdict 権威（v19-audit 027 → 人物/キュトス世界/魔女）を map 直適用。GATE_CLEAN 18781p / 3501 葉 / min2 max20 / SEQ0 / scan_bad_leaf_names bad=0",
-  "leaf_drift": "leaf_relocate 累積 1478 辺 = 1471 適用済み（same）/ 4 ページ欠番 / 136 verdict 権威。drift 台帳 ldrift7（drift 51.9%・1345 登録）は消化完了フェーズ、新規レーンは次 tick",
-  "chains": "v136 稼働（subj5 def apply→publish→全ゲート PASS 14:12→node qbuild 起動、site commit/push→CI 自走）/ v137 armed（V136_DONE→subj7 123 件再監査 5レーン→ledger）/ v138 起動 14:33:39（V136+V137 完走待ち→葉 t37 publish 連鎖: leaf gate 再検証→publish→subj→cn_sweep→linkfix DRY+2→unres0→html→CN→fm→qbuild→site push→CI→work push→ledger→V138_DONE）",
-  "strata": "health ok（/health 200・swift-1.5-iq3_xxs loaded）、401 probe 正常。稼働 LLM レーン 0（qbuild は GPU 非使用）",
-  "next": "v137 subj7 完走（major<1% 目標）→ v138 公開連鎖 → CI/live 検証 → system major 1% 未満収束レーン（v31 major 10% からの改善確認）→ 主題面 原文流れ付き内容監査（item5）"
+  "leaf_cleanse_t37": "apply_relocate 2 周 (moved 74+7+4) + fold_single_leaves 27 + 単件 6 件実読裁定 (混沌->二大祖国 / 魔物の御者->メクセト / 草の民->人型生物 / 国立学院->学院・教育機関 / 紀神会議->紀元神群 / クロンドネリコル->魔王14歳 / ゴルトルーヴェン->verdict 権威 魔女 v19-027)。GATE_CLEAN 18781p/3501leaf/2..20/SEQ0/bad0",
+  "chains": "v136 (subj5 def apply + publish, qbuild 14:12〜), v137 armed (subj7 123 regen 再監査), v138 armed (t37 leaf publish 連鎖: V136+V137 完走後 publish->gates->qbuild->push->CI)",
+  "next": "v138 完走 -> CI/live 検証 -> v29 相当の major<1% 収束レーン (v31 10% からの改善)"
  },
  "tick_20261216T1515_cron": {
   "date": "2026-12-16T15:15",

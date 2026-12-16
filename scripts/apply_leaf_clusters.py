@@ -314,7 +314,13 @@ def main():
                         best[nm2] += cnt
                 if not best:
                     continue
-                nm = best.most_common(1)[0][0]
+                nm = None
+                for nm2, cnt2 in sorted(best.items(), key=lambda kv: kv[1]):
+                    if cnt2 < 19:
+                        nm = nm2
+                        break
+                if nm is None:
+                    continue
                 sysmap[p] = unit + "/" + nm
                 moved2 += 1
             print("deterministic fallback moved:", moved2, flush=True)
