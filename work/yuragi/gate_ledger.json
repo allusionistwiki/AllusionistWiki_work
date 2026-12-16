@@ -1551,5 +1551,12 @@
   "priority3": "no_quotes 回収完結済（run 20261217T0152_3607 written=7750 groups=11621、v148 公開済）",
   "priority4": "v26 残 200 は v32/v33 系監査に吸収（v33 500件が chain_v152 で自走中）。major 6% → apply_v30_majors→publish 連鎖で <1% 収束ループ継続",
   "strata": "127.0.0.1:8080 生存（401）。2スロット使用（v152 lane2 + ldrift9 read）"
+ },
+ "tick_20261217T0759_cron": {
+  "date": "2026-12-17T07:59",
+  "v151": "DONE 07:43: CI 49917715101 success site=23375ccc（v32 majors 適用・GATE_CLEAN 18781p/3533葉 SEQ0・全ゲート PASS）。item1 葉名クレンジング公開完結",
+  "v152": "稼働: v33 監査 lane1 DONE ok76 major6 / lane2 DONE ok77 major11(11.0%) / lane3 進行 40/100。完走後 aggregate+majors apply 自走",
+  "ldrift9": "read 611 行/500 葉シート完走済み・lane 稼働中。完走後 chain が --stats（presync マージ）自走",
+  "noq3": "item3 収束裁定: noq run 20261213T0047_5ea6 7,660 群は latest run 20261217T0431_216d に casefold 照合で完全カバー（欠落 0）。supplement 実行中に Windows 大小文字非依存事故検出（packaged/tcg/vフレイム が Packaged/TCG/Vフレイム と衝突、write_text が hardlink 経由で旧 run 3 頁を無音改変）→ git checkout で旧 run 完全復旧・supp3 run 削除・latest.txt 原位置復帰。恒久教訓: run カバレッジ照合は stem.casefold() 必須"
  }
 }
