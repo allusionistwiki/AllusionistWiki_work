@@ -1322,5 +1322,18 @@
    "quote_mismatch": 16
   },
   "gate_lt1pct": false
+ },
+ "tick_20261216T1620_cron": {
+  "date": "2026-12-16T16:20",
+  "v136": "DONE 15:45（CI run 49734186057 success・site dc421c45 公開済・deploy sha dc421c45 一致）。v136 の WORK_PUSH_EXIT 128 を cron で回収 push（2fbca49a3 origin 載済）",
+  "v137": "V137_TIMEOUT_V136（13:51 アーム→15:11 切、V136_DONE 15:45 に間に合わず）→ 15:58 relaunch。subj7 = subj5 regen 123 定義の再監査（5 レーン直列・CTX/RAG）: lane1/2 完、lane3 進行",
+  "v138": "armed（V136+V137 完走→t37 葉収束分の publish 連鎖: gates→qbuild→push→CI watch）",
+  "leaf_gate": "GATE_CLEAN 実測 16:05: 18781p / 3501 葉 / min2 max20 / SEQ0 / scan_bad_leaf_names bad=0",
+  "ldrift8": "葉ズレ監査レーン稼働（PID 23008・15:14 起動）: 773/3490 行（22%）、BATCH_OK 206・ok/drift 約半々 → 完走 ETA 夜、--stats→台帳→apply へ",
+  "v139_new": "chain_v139 アーム（ldrift8 READ DONE 検知→--stats+台帳 merge→apply_relocate×3+fold_single+absorb→check_leaf_gate 18781→scan_bad→work push）",
+  "v140_new": "chain_v140 アーム（V139_DONE+V138_DONE→公開連鎖 publish→subj→cn_sweep→linkfix dry+2→unres0→html→CN→fm→qbuild→site push→CI watch→work push）",
+  "v141_new": "chain_v141 アーム（V139_DONE→system 軸 v32 監査 500 件 5レーン直列→aggregate→register_v12→apply majors(YJ_APPLY_VER=v32)→葉ゲート→work push）。目標 system major <1%",
+  "scripts": "恒久追加: scripts/merge_drift_relocate.py（audit_leaf_drift --stats が leaf_relocate.json を上書きする事故防止＝スナップショット和集合）。scripts/apply_v30_majors.py に YJ_APPLY_VER（既定 v30）で監査版を env 選択化",
+  "next": "v137 完→v138 publish→CI/live、ldrift8 完→v139 台帳収束→v140 公開→v141 v32 監査"
  }
 }
