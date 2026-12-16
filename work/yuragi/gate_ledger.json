@@ -1359,5 +1359,17 @@
   "ldrift8": "READ 稼働中 562/674 バッチ（17:55・逐語 ~0.6batch/min・ETA ~21:30）。暫定 drift 率 49.9%（pages=2066 ok=1034 drift=1032）— 完走後 --stats で leaf_drift 登録、v139 が presync→stats→merge_drift_relocate→apply_relocate 自走（恒久手順準拠確認済）",
   "chains": "v139(16:06)/v141(16:13)/v142(16:28)/v143(16:28)/v145(16:43)/watch_v146 全て arm 稼働。v141=v32 監査500 (V139待ち)、v143=subj8 決定論定義監査500 (V142待ち)、v145=drift 収束 publish 連鎖 (V139+V138待ち)",
   "gpu": "util 0% mem 23.9GB — I/O 律速バースト型正常"
+ },
+ "leaf_gate_20261216_tick45": {
+  "result": "GATE_CLEAN leaf 2..20 seq0",
+  "leaves": 3534,
+  "pages": 18781,
+  "v139": "V139_DONE 20:00:24 (commit+push ok)",
+  "fixes": [
+   "deterministic_fallback: 最大葉積上げ→最小収容(<19)葉分散へ恒久修正 (apply_leaf_clusters.py)",
+   "split 生成の 4 段入れ子葉 75 件を 3 段正規化 (fold 対象外対策)",
+   "ovf keep レーン: 満杯葉行き overflow は現葉 keep 裁定+leaf_relocate 辺除去で再生産停止",
+   "VERDED 権威で relocate 辺が空振りする単件葉は verdict now 書換で解除"
+  ]
  }
 }
