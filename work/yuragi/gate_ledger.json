@@ -1397,5 +1397,25 @@
   "v32_audit": "lane1 DONE ok73 major10 (20:38)・lane2 DONE ok72 major7 (21:20)・lane3 稼働 10/100 (RAG=1)・lane4/5 続行 (chain_v141 直列)",
   "leaf_gate": "GATE_CLEAN 3534 葉/18781 頁 min2 max20 SEQ0 bad0 (v139 20:00 実測・apply_leaf_clusters applied_state 20:00)",
   "next": "v145 CI 完了→live 検証、v146 完走→V142_DONE→v143/v147 自走、v32 全 lane 完走後に verdict 登録"
+ },
+ "tick_20261216T2305_cron": {
+  "date": "2026-12-16T23:05",
+  "seq_rename_publish": "葉名クレンジング公開完結確認: seq_rename DONE102/SEQ0 + GATE_CLEAN 3534葉/18781頁 + chain v145 site 15e214cc CI 49794365635 success（21:16 公開）。眼鏡 marker-sweep fix a320f58ec push 済（CI watch 配線）",
+  "dead_chain_recovery": "chain v141/142/143/146/147 全滅（scratch .sh 消失・bash 0 本・lock 残留）→ 恒久 scripts/ へ再構成: v142 供給は v145 publish 連鎖で完了済みと判定し V142_DONE.txt 登録 + lock 除去",
+  "v148": "chain_v148 稼働（22:58 起動）: noq クリーン再建 run 20261216T2258_34e3（5779 頁・l0_quotes 3821 群供給レーン）・cohort 479 群中 106+ 頁新規供給（残は一般名/名称未定=drop 設計）→ det defs 20261216T2258_l1det2 → 全面 supplement（恒久 scripts/build_subject_defs_supplement_full.py・site 不在頁の決定論定義同梱）→ publish→cn→html均衡(恒久 scan_html_balance.py)→linkfix×2→unres0→fm→leaf gate→qbuild(FP0)→push→CI watch",
+  "v32_audit": "500 行完結: ok386/major99/judge_fail74（strip 後 lane 別: lf 17/21/14/22/0）。major 率 19.8%（major485 基準 20.4%）。内訳 meta32・leafsubject30・world21・type16。subagent 委譲: lane4 後半 342-400（A1 ok28/major2 + A2 ok12/major17、child A 初回 repetition loop 失敗→30 件分割で再委譲成功、read_4 混入行は salvage 隔離）、lane5 401-500 ok55/major45。集計 audit_v32_read_all500.json",
+  "v149": "chain_v149 起動: judge_fail 82 件再判定（Strata 直列 lane1-4 resume）→ aggregate --ver v32 → V148_DONE 待ち（publish 併走禁止）→ apply_v30_majors YJ_APPLY_VER=v32（verdict 台帳登録+map 直接・classify 不使用）→ leaf gate → publish 連鎖 → CI",
+  "v143_subj8": "subj8 主題監査 500（決定論定義面の LLM 監査）は v148/v149 完走・全面 supplement 公開後に次 tick で起動（Strata 直列順守）",
+  "ci": "a320f58ec ci_watch 稼働。恒久 scripts/ci_watch.py 新設（token shell 経由なし）",
+  "next": "次 tick: chain_v148/149 ログ DONE 確認→live 検証、v149 完走後に subj8 起動、v32 major 是正後の leaf gate 実測照合"
+ },
+ "tick_20261216T2320_cron": {
+  "date": "2026-12-16T23:20",
+  "process_truth": "恒久教訓: 22:04 のインライン PowerShell 走査は $_ MSYS 破壊で無音全滅→死亡誤判。.ps1 実走で実態: chain_v143_lf.sh 稼働（subj8 lane2 22:52〜、watch_v146.sh が冪等再起動担当）、chain v141 は 22:41 に v32 集計+verdict 台帳+v32_verdict_state+system_map apply まで完走して exit（commit 273a7aa61）。chain スクリプトは $LOCALAPPDATA/Temp 配下（scratch でない）— 検索は Temp を読むこと",
+  "v148": "稼働中: 再建 run 20261216T2258_34e3 → det 2258_l1det2 → 全面 supplement → publish 23:00〜（gates→qbuild→push→CI 自走）",
+  "v149": "稼働中: judge_fail 60 件再判定（lane1-4 resume・Strata 直列）→ aggregate v32 → V148_DONE 待ち → apply_v30_majors v32（v141 apply 済辺は VERDED スキップで二重適用なし）→ leaf gate → publish → CI",
+  "v143": "稼働中（chain_v143_lf subj8 5 レーン → 完走後に定義 regen/publish 自走想定）",
+  "v32_final_counts": "500 行完結（ok386/major99 集計済み、major 率 19.8%→是正レーン v149 で収束）、lane4 判定は subagent 版で置換（v141 lane4 旧判定は audit_v32_read_4_prejf_salvage.json に隔離）",
+  "next": "次 tick: chain_v148/149/143 ログ DONE 確認→live 検証・leaf gate 実測・subj8 集計登録。lock 生死判定は process 列挙（.ps1 実走）＋lock＋DONE マーカーの 3 点"
  }
 }
