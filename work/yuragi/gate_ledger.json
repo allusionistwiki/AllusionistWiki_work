@@ -1337,5 +1337,15 @@
   "v141_new": "chain_v141 アーム（V139_DONE→system 軸 v32 監査 500 件 5レーン直列→aggregate→register_v12→apply majors(YJ_APPLY_VER=v32)→葉ゲート→work push）。目標 system major <1%",
   "scripts": "恒久追加: scripts/merge_drift_relocate.py（audit_leaf_drift --stats が leaf_relocate.json を上書きする事故防止＝スナップショット和集合）。scripts/apply_v30_majors.py に YJ_APPLY_VER（既定 v30）で監査版を env 選択化",
   "next": "v137 完→v138 publish→CI/live、ldrift8 完→v139 台帳収束→v140 公開→v141 v32 監査"
+ },
+ "tick_20261216T1640_cron": {
+  "date": "2026-12-16T16:40",
+  "leaf_gate": "GATE_CLEAN 実測 16:10: 18781p / 3501 葉 / min2 max20 / SEQ0（v138 publish 連鎖は 16:17 起動・publish→gates→qbuild→push→CI 自走中）",
+  "subj7": "chain_v137 完 16:15: subj5 regen 123 定義の再監査 → major 112/123=91.1%（fabricate 90・quote_mismatch 16）。LLM 再生成は regen を重ねても悪化 → 定義層は LLM を使わない決定論へ（ユーザー恒久基準「ページ組立は決定論＝台帳逐語引用＋ref」）",
+  "det_defs": "恒久レーン新設 scripts/build_subject_defs_deterministic.py（定義=そのページ収容の逐語引用から機械生成・主題名一致優先・150字超の反復spam行除外）。run 20261216T1640_l1det 7750頁（追加専用・latest.txt は v142 で差替）。10 件実読サンプルで品質確認（引用逐語のみ・捏造なし）",
+  "chains": "v138 稼働(t37 leaf converge publish) / v139 待受(ldrift8 完走→stats+台帳 merge→apply_relocate×3+fold+absorb→葉ゲート) / v140 待受(V139+V138→公開連鎖) / v141 待受(V139→v32 監査 500 件→register/apply→ゲート) / v142 待受(V140→決定論定義 publish→gates→qbuild→CI) / v143 待受(V142→subj8 監査 500 件で決定論定義の major 率を測定)",
+  "watchdog": "watch_v144 起動 16:38（5 分毎: lock 残留+bash 不在+DONE 無 → lock 除去して同一チェーン冪等再起動、V143_DONE で終了）",
+  "ldrift8": "葉ズレ監査 1092/3490 行（31%）・BATCH_OK 282、drift ≈ ok と半々",
+  "next": "v138 CI/live 検証 → v139/v140 で葉ズレ台帳収束と公開 → v141 で system major<1% 測定 → v142/v143 で主題面定義の捏造ゼロ確認"
  }
 }
