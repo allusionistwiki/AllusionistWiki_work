@@ -1297,5 +1297,14 @@
   "chains": "v136 稼働（subj5 def apply→publish→全ゲート PASS 14:12→node qbuild 起動、site commit/push→CI 自走）/ v137 armed（V136_DONE→subj7 123 件再監査 5レーン→ledger）/ v138 起動 14:33:39（V136+V137 完走待ち→葉 t37 publish 連鎖: leaf gate 再検証→publish→subj→cn_sweep→linkfix DRY+2→unres0→html→CN→fm→qbuild→site push→CI→work push→ledger→V138_DONE）",
   "strata": "health ok（/health 200・swift-1.5-iq3_xxs loaded）、401 probe 正常。稼働 LLM レーン 0（qbuild は GPU 非使用）",
   "next": "v137 subj7 完走（major<1% 目標）→ v138 公開連鎖 → CI/live 検証 → system major 1% 未満収束レーン（v31 major 10% からの改善確認）→ 主題面 原文流れ付き内容監査（item5）"
+ },
+ "tick_20261216T1515_cron": {
+  "date": "2026-12-16T15:15",
+  "leaf_gate_direct_check": "GATE_CLEAN 18781p/3501leaf min2 max20 SEQ0 (cron 実測 15:08)",
+  "v136": "稼働中: subj5 regen 123 群 apply→publish→linkfix x2(UNRES0)→HTML0→CN0→FM PASS 14:12 → qbuild 14:12〜（v134 実測 63 分で ~15:15 完走見込）→ site push→CI watch→V136_DONE。v137 (subj7 5レーン再監査)・v138 (t37 葉収束 publish 連鎖) は V136/V137_DONE アーム済。v135 は 13:26 leaf_gate 過渡 FAIL 後 13:49 DONE 復旧済。",
+  "v26_audit": "rounds v26-full 完（lanes1-3 300 + lanes4-5 delegated 200 全件実読）。leafsubject 179 件は v85/v89 連番・バケット除去で既修復→非登録。v31 監査 500 完読 major=50(10%)→register 2/applied 34/GATE_CLEAN 07:24。",
+  "ldrift8": "葉主体ズレ監査を葉クレンジング後台帳（3501 葉）で再走: --build 500 葉層化サンプル 15:12 完、--read レーン detached 起動 PID 23008（BATCHES=674・YJ_CTX/YJ_RAG・resume 対応）。watch proc_adc827a9eb03 persist 稼働、次 tick で poll 受領。完走後に --stats → gate_ledger['leaf_drift'] 更新 + leaf_relocate 生成 → apply → gate → publish 連鎖。",
+  "noq_lane": "no_quotes 3686 残（tick23 完走 written=7760 groups=11621）。v132 完走 CI success 12:37 (site f4594775 live PASS)。",
+  "next": "v136 完走 -> subj7 監査 -> v138 publish -> CI/live -> ldrift8 stats -> v32 システム監査で major<1% 収束レーン"
  }
 }
