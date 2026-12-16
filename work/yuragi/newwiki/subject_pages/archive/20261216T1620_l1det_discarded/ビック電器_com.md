@@ -1,0 +1,33 @@
+---
+title: "ビック電器_com"
+aliases: ["ビック電器.com"]
+world: "横断・普遍"
+system: "メタ・創作活動/メタ・コミュニティ/ネギ兵器と実在否定"
+units: 1
+quotes: 2
+sources: "works/ビック電器_com"
+---
+
+# ビック電器_com
+
+## 定義
+作中 1 篇・2 件の逐語引用で確認される対象。
+- 「Googleで『ビック電器.com』と検索下さい。」
+- 「netshop ビック電器.com」
+
+## 登場の流れ（原文引用・逐語＋投稿アンカー）
+
+（1 篇・2 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+
+### YJ-T039
+
+> 「Googleで『ビック電器.com』と検索下さい。」 ([YJ-T039:197](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T039/p2#post-197))
+> 「netshop ビック電器.com」 ([YJ-T039:197](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T039/p2#post-197))
+
+## 系譜リンク
+
+- 旧面ページ: [[works/ビック電器_com|ビック電器_com]]
+- 主題索引: [[../index|主題索引]]
+
+---
+生成: 決定論組立（段階B・台帳 = 主題クラスタ × A0 価値判定 × L0 逐語照合）。

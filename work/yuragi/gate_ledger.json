@@ -1308,8 +1308,8 @@
   "next": "v136 完走 -> subj7 監査 -> v138 publish -> CI/live -> ldrift8 stats -> v32 システム監査で major<1% 収束レーン"
  },
  "subj7_audit_20261216": {
-  "date": "2026-12-16",
-  "target": "subj5 regen applied defs (chain v136)",
+  "date": "2026-12-16T16:15",
+  "target": "subj5 regen で適用した 123 定義（chain v136 で公開済）の再監査 subj7",
   "total": 123,
   "ok": 11,
   "major": 112,
@@ -1317,11 +1317,13 @@
   "major_rate_pct": 91.1,
   "causes": {
    "fabricate": 90,
-   "external": 2,
+   "quote_mismatch": 16,
    "meta": 4,
-   "quote_mismatch": 16
+   "external": 2
   },
-  "gate_lt1pct": false
+  "verdict": "LLM 再生成は収束しない（subj5 73.2% → regen → subj7 91.1%）。原因は定義文が逐語引用の外へinterpretation を延長する構造。恒久方針（ユーザー基準「ページ組立は決定論」）に沿い定義層を決定論組立へ切り替える: 定義=主題の全逐語引用行からのみ構成（引用行そのものの列挙＋篇数/件数のみ、地の文の飛躍を作らない）",
+  "next": "決定論定義 builder → 供給 run → publish → subj8 監査で major 率を測る",
+  "chain": "chain_v142 (V138_DONE 待ち→決定論定義再生成→publish 連鎖)"
  },
  "tick_20261216T1620_cron": {
   "date": "2026-12-16T16:20",
