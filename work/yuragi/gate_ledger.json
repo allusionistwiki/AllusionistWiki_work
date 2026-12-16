@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-17T05:10 tick: chain v150 alive (publish 04:53 subjects=11837 / CN 0 / html scan running, qbuild->push->CI watch 残). chain v148 DONE (site b80be6d93 CI success 49881334010). v32 audit 500: ok354 major100(20.0%) judge_fail46; major page 補完 64->0 完 (シート行->page 決定論、aggregate_v27_verdicts.py 恒久 backfill パッチ・空格ページ名対応); judge_fail 46 行 read.json から除去 (bak 付き)。chain v151 (bash5228・lock 取得済 05:08 起動): 再判定->aggregate->V150_DONE 待ち->apply v32 majors->publish 連鎖->全ゲート->push->CI。namesupport レーン DONE ok=272 fail=283 (改名反映は v150 publish 済み)。verdicts 台帳 3,970。",
+ "current": "2026-12-17T06:40 tick: v150 DONE（site af2cc9f3 CI success）。v151 稼働（v32 majors apply 済 06:27→publish 連鎖→CI 自走）。v152 起動（v33 監査 500 件 lane1-5 Strata 直列→apply→publish→CI 自走）。leaf cleanse item1・no_quotes item3 完了。",
  "rounds": [
   {
    "id": "v3.5",
@@ -1533,5 +1533,23 @@
   "v32_state": "500 件 ok354/major100(20.0%)/judge_fail46、cause meta33/leafsubject30/world21/type16。major<1% 目標は majors 全件適用（v151 後段）+ 再監査で収束予定",
   "namesupport": "name_support 2362/2645 群(89.4%) 完了・改名反映 11,837 頁 v150 で公開供給",
   "priority": "P1 葉クレンジング完（1558 辺 renamed102 SEQ0）、P2 葉ズレ ldrift8 適用済、P3 no_quotes v148 完（7750 供給）、P4 v32 監査レーン稼働中"
+ },
+ "tick_20261217T0640_cron": {
+  "date": "2026-12-17T06:40",
+  "v150": "DONE 06:04 site af2cc9f3 CI 49900702059 success（subj 11837p run 20261217T0431_216d・全ゲート PASS・GATE_CLEAN 3533葉/18781頁 SEQ0）。葉名クレンジング（seq_rename 102 改名 seq_left 0）は v150 で公開完了・item1 完了。",
+  "v151": "稼働: judge_fail46 再判定完（lane1 ok76/major13・lane3 ok78/major12）→ AGG v32 total=500 ok=358 major=102 judge_fail=40（meta35/type16/world21/leafsubject30）→ APPLY_V30_CLEAN 06:27 → publish 連鎖稼働（cn/html/linkfixx2/unres/FM/leaf/qbuild→push→CI 自走）。",
+  "v152": "新規起動 06:31（detached bash 8208・lock 取得済）: v33 監査シート 500 件生成済（seed 20271217・pools 4619/4507/5743/3513/399）→ lane1-5 実読稼働（Strata 直列・YJ_CTX/YJ_RAG/BATCH6）→ aggregate → V151 DONE 待ち → apply v33 majors → publish 連鎖 → CI まで自走。",
+  "leaf_drift": "ldrift8 適用完（moved 74+7+4・fold 27・単件 6 実読裁定・GATE_CLEAN）。残存漂移は v32 major cause leafsubject 30/500=6.0% として監査レーンに吸収中。",
+  "no_quotes": "item3 収束済（20261213T0047_5ea6 全面再生成 7,659p・v91 NOQ_PUBLISH 段供給済）。残作業なし。",
+  "watch": "watch_v151_v152b.sh detached（PID 26336）→ data/watch_v151_v152.out。次 tick で V151/V152 DONE 確認→CI/live 検証。"
+ },
+ "tick_20261217T0716_cron": {
+  "date": "2026-12-17T07:16",
+  "chains": "v151 稼働: v32 majors 適用~全ゲート PASS 06:52（publish subj 供給・CN0・HTML均衡0・linkfix 1745→0 2pass・UNRES0・FM PASS 34329p・GATE_CLEAN 18781p/3533葉 SEQ0）、qbuild 実行中（node PID4108 07:14 Alive）。v152 稼働: v33 監査 lane1 DONE 100件 ok=76 major=6(6.0%) 07:09、lane2 進行 10/100（Strata 1スロット）",
+  "priority1": "葉名クレンジング完結済（seq_rename 102改名 seq_left0、v150 site af2cc9f3 CI success 公開済）— v151/v152 で majors 反映継続",
+  "priority2": "葉ズレ ldrift9 起動 07:16: presync=leaf_relocate.json.presync_20261217T0715（2356辺保持）、シート 500葉 7956行 build、read レーン 648バッチ detached（chain_ldrift9.sh、完走後 --stats→merge_drift_relocate 恒久手順）、Strata 2同時=--batch4 安全域内",
+  "priority3": "no_quotes 回収完結済（run 20261217T0152_3607 written=7750 groups=11621、v148 公開済）",
+  "priority4": "v26 残 200 は v32/v33 系監査に吸収（v33 500件が chain_v152 で自走中）。major 6% → apply_v30_majors→publish 連鎖で <1% 収束ループ継続",
+  "strata": "127.0.0.1:8080 生存（401）。2スロット使用（v152 lane2 + ldrift9 read）"
  }
 }
