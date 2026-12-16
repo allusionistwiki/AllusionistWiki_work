@@ -1,0 +1,174 @@
+# v 監査集計 v32（決定論・read lanes 合成）
+
+total=500 ok=346 major=80 judge_fail=74
+
+## レーン別
+- lane 1: total=100 ok=73 major=10 judge_fail=17
+- lane 2: total=100 ok=72 major=7 judge_fail=21
+- lane 3: total=100 ok=75 major=11 judge_fail=14
+- lane 4: total=100 ok=71 major=7 judge_fail=22
+- lane 5: total=100 ok=55 major=45 judge_fail=0
+
+## major cause 内訳
+- meta: 32
+- leafsubject: 27
+- world: 17
+- type: 4
+
+## 配置是正対象（major・fix 提案）
+- lane1 id=024 works/アリスしかいない.md → META
+- lane1 id=037 works/妖精と漫画の破り取り.md → META
+- lane1 id=041 entities/災厄の剣〔レーヴァテイン〕.md → META
+- lane1 id=051 entities/ゆげげるよ.md → META
+- lane1 id=052 works/戦う消防士ミズーリのキャラクターデータ.md → META
+- lane1 id=060 works/宮崎瑞樹の秘密.md → META
+- lane1 id=076 works/空紀.md → META
+- lane1 id=093 works/エウリーダ.md → 物品・道具/キュトス世界/神秘物品
+- lane1 id=097 works/動機というものがわからなくなった.md → META
+- lane1 id=100 works/セラティスとハザーリャ.md → META
+- lane2 id=105 entities/《パツァツォグル_エルバック》.md → 現象・出来事/キュトス世界/ネクロノーム
+- lane2 id=113 entities/ティアテラスレ.md → META
+- lane2 id=115 works/ノアの彗星.md → META
+- lane2 id=131 works/ノエレッテ第二部予告詩.md → META
+- lane2 id=137 works/竜騎士アルト関連の設定案.md → META
+- lane2 id=170 entities/イモータルコア.md → META
+- lane2 id=172 works/紀石を手に入れるための密約(独白).md → META
+- lane3 id=207 works/カーズガンの狼狽.md → META
+- lane3 id=213 works/地理_2.md → META
+- lane3 id=226 works/竜神信教の組織構造.md → META
+- lane3 id=236 works/吊るされた男.md → META
+- lane3 id=246 works/世界が【停滞】を選んだ結果.md → META
+- lane3 id=247 entities/屠殺教.md → META
+- lane3 id=251 works/ゆらぎの七天八刀.md → META
+- lane3 id=256 works/神話のまとめ計画.md → META
+- lane3 id=265 works/翼瞳.md → META
+- lane3 id=276 allusion_entities/伝奇モノ.md → META
+- lane3 id=290 entities/紀元槍.md → 概念・思想/キュトス世界/紀元槍
+- lane4 id=301 works/無翼人.md → META
+- lane4 id=304 works/禁_軍.md → META
+- lane4 id=310 works/生物の脚力設定.md → META
+- lane4 id=330 works/魔神の歌.md → META
+- lane4 id=342 works/ニライカナイの紀神群.md → META
+- lane4 id=346 works/神誕生の系図.md → META
+- lane4 id=368 works/無題_白臥猫チルマフ.md → META
+- lane5 id=404 None → 地理・場所/キュトス世界/ントゥガの断崖
+- lane5 id=405 None → メタ・創作活動/メタ・コミュニティ/創作投稿
+- lane5 id=408 None → メタ・創作活動/メタ・コミュニティ/ルスクォミーズ
+- lane5 id=410 None → メタ・創作活動/メタ・コミュニティ/北方帝国
+- lane5 id=415 None → メタ・創作活動/メタ・コミュニティ/カームレン
+- lane5 id=419 None → 人物/キュトス世界/ダルスカーム
+- lane5 id=420 None → 種族・生物/キュトス世界/喰変獣モルゾワーネフ
+- lane5 id=423 None → 劇中文献/キュトス世界/詩機関
+- lane5 id=424 None → 実世界参照・科学/現代系/カウ派心理学
+- lane5 id=427 None → 地理・場所/キュトス世界/白い森
+- lane5 id=428 None → 実世界参照・地理/現代系/エウロパ
+- lane5 id=430 None → メタ・創作活動/メタ・コミュニティ/港での戦争開始
+- lane5 id=434 None → メタ・創作活動/メタ・コミュニティ/フィラルディア系
+- lane5 id=435 None → メタ・創作活動/メタ・コミュニティ/アバンカとダーティカ
+- lane5 id=436 None → メタ・創作活動/メタ・コミュニティ/シン・グロークス
+- lane5 id=438 None → 種族・生物/キュトス世界/グリーン
+- lane5 id=440 None → メタ・創作活動/メタ・コミュニティ/創作投稿
+- lane5 id=441 None → 現象・出来事/メタ・コミュニティ/創作投稿
+- lane5 id=445 None → META
+- lane5 id=449 None → 種族・生物/キュトス世界/名無き一族
+- lane5 id=452 None → メタ・創作活動/メタ・コミュニティ/アルセスカムリ
+- lane5 id=455 None → 地理・場所/現代系/公園
+- lane5 id=459 None → 魔術・科学の仕組み/キュトス世界/幻法から分岐した識法
+- lane5 id=462 None → 実世界参照・生活/現代系/カレー
+- lane5 id=464 None → 実世界参照・歴史・人物/現代系/ゲーテ
+- lane5 id=466 None → 人物/メタ・コミュニティ/幻獣王子
+- lane5 id=473 None → メタ・創作活動/メタ・コミュニティ/嘆きの投網
+- lane5 id=476 None → 種族・生物/キュトス世界/チッゲタンジャッリー
+- lane5 id=477 None → 地理・場所/メタ・コミュニティ/蟲食いの穴
+- lane5 id=479 None → 実世界参照・科学/現代系/ニヒリズム
+- lane5 id=480 None → メタ・創作活動/メタ・コミュニティ/賢者マリグナンの悲劇
+- lane5 id=484 None → メタ・創作活動/メタ・コミュニティ/竜騎士アルト
+- lane5 id=485 None → 実世界参照・地理/現代系/ロシア
+- lane5 id=486 None → 概念・思想/メタ・コミュニティ/三匹の嘘つき
+- lane5 id=488 None → メタ・創作活動/メタ・コミュニティ/創作投稿
+- lane5 id=490 None → 人物/キュトス世界/ムランカ
+- lane5 id=491 None → 物品・道具/メタ・コミュニティ/世界錨
+- lane5 id=492 None → 神格・信仰/キュトス世界/世界神帝カルリア
+- lane5 id=493 None → 人物/キュトス世界/ギデン
+- lane5 id=494 None → メタ・創作活動/メタ・コミュニティ/守護天使
+- lane5 id=495 None → メタ・創作活動/メタ・コミュニティ/兎
+- lane5 id=496 None → 神格・信仰/キュトス世界/納豆神
+- lane5 id=497 None → 実世界参照・生活/現代系/君子危うきに近寄らず
+- lane5 id=499 None → 生活・文化/キュトス世界/納豆
+- lane5 id=500 None → 種族・生物/キュトス世界/南東の脅威
+
+## 再判定対象（judge_fail）
+- lane1 id=001 entities/フェーリム開発.md
+- lane1 id=010 works/白働的なポーズと豆腐を武器にする少女.md
+- lane1 id=014 topics/ポニー.md
+- lane1 id=018 entities/高麗体系.md
+- lane1 id=029 works/セラティス詩篇.md
+- lane1 id=038 works/ふにぬのの提案.md
+- lane1 id=042 entities/ガルム.md
+- lane1 id=043 topics/ウィータスティカの三兄弟.md
+- lane1 id=055 topics/肥満体系.md
+- lane1 id=058 works/ピープルライト文庫.md
+- lane1 id=062 works/はいあるどす.md
+- lane1 id=069 allusion_entities/アカデミー.md
+- lane1 id=071 entities/黄道十二天使.md
+- lane1 id=074 works/神々の復活_神具鍛冶_神滅ぼし.md
+- lane1 id=090 topics/成体.md
+- lane1 id=098 works/砂糖と塩の対.md
+- lane1 id=099 topics/少女.md
+- lane2 id=104 works/近代_地獄解放.md
+- lane2 id=107 entities/竜殺し.md
+- lane2 id=110 entities/ﾌｩ.md
+- lane2 id=112 topics/図書館.md
+- lane2 id=119 entities/ラワク(地味な少年).md
+- lane2 id=120 works/斬滅世界線パンゲオン.md
+- lane2 id=121 works/symphony.md
+- lane2 id=123 topics/北方帝国.md
+- lane2 id=126 entities/【扉】.md
+- lane2 id=133 entities/ム_ムー.md
+- lane2 id=136 works/金血竜アゥルメイア.md
+- lane2 id=150 entities/ダークネスエンジン.md
+- lane2 id=160 topics/カスミスト.md
+- lane2 id=166 topics/ダインスレイヴ.md
+- lane2 id=169 topics/電瞳.md
+- lane2 id=175 topics/彼女.md
+- lane2 id=187 entities/カースカリク.md
+- lane2 id=189 entities/白魔導士.md
+- lane2 id=190 entities/ドラゴニュートスレイヤー.md
+- lane2 id=193 entities/楽行.md
+- lane2 id=198 entities/高麗ゴボウ.md
+- lane3 id=202 entities/ディオル.md
+- lane3 id=203 topics/アルセミット.md
+- lane3 id=212 entities/エディ.md
+- lane3 id=217 works/カーズガンの回想.md
+- lane3 id=220 entities/神追い人.md
+- lane3 id=230 works/別連竿_猫山魔.md
+- lane3 id=243 entities/トサツヒコ.md
+- lane3 id=257 entities/クレーグレン.md
+- lane3 id=281 entities/北辺帝国の地上太陽.md
+- lane3 id=283 works/アルセミット.md
+- lane3 id=286 works/簡易剣術魔法.md
+- lane3 id=292 works/幻想博物誌_3.md
+- lane3 id=293 works/フィシ_リ_フィシ.md
+- lane3 id=296 entities/紀神聖教.md
+- lane4 id=308 works/避雷の槍.md
+- lane4 id=309 entities/まつりん.md
+- lane4 id=320 topics/ゲヘナ.md
+- lane4 id=322 works/環境庁批判.md
+- lane4 id=328 entities/星々に遍く納豆.md
+- lane4 id=331 works/紀元錘の守護竜クルエクローキ.md
+- lane4 id=333 works/共感武装.md
+- lane4 id=339 works/竜の鼠の禁忌.md
+- lane4 id=343 works/ミクシィルサロンの招待状.md
+- lane4 id=344 entities/世界十大狂人.md
+- lane4 id=347 works/巫女たちの試練の旅.md
+- lane4 id=354 topics/ALTH.md
+- lane4 id=355 works/エネアーダ人.md
+- lane4 id=364 works/守られる妹たち.md
+- lane4 id=367 entities/槍のタングラム.md
+- lane4 id=370 topics/キュベルフォウル.md
+- lane4 id=373 works/綿毛の魔グリトグ.md
+- lane4 id=379 works/マリアン式分割詠唱.md
+- lane4 id=388 topics/キュトスの姉妹.md
+- lane4 id=394 entities/アニアン.md
+- lane4 id=396 allusion_entities/ぶっくおふ.md
+- lane4 id=397 works/黎明の魔女と蜘蛛.md

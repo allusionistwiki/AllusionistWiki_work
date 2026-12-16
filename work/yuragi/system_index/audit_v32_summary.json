@@ -1,0 +1,1059 @@
+{
+ "ver": "v32",
+ "total": 500,
+ "verdicts": {
+  "judge_fail": 74,
+  "ok": 346,
+  "major": 80
+ },
+ "major_causes": {
+  "meta": 32,
+  "type": 4,
+  "leafsubject": 27,
+  "world": 17
+ },
+ "fix_targets": {
+  "META": 33,
+  "物品・道具/キュトス世界/神秘物品": 1,
+  "現象・出来事/キュトス世界/ネクロノーム": 1,
+  "概念・思想/キュトス世界/紀元槍": 1,
+  "地理・場所/キュトス世界/ントゥガの断崖": 1,
+  "メタ・創作活動/メタ・コミュニティ/創作投稿": 3,
+  "メタ・創作活動/メタ・コミュニティ/ルスクォミーズ": 1,
+  "メタ・創作活動/メタ・コミュニティ/北方帝国": 1,
+  "メタ・創作活動/メタ・コミュニティ/カームレン": 1,
+  "人物/キュトス世界/ダルスカーム": 1,
+  "種族・生物/キュトス世界/喰変獣モルゾワーネフ": 1,
+  "劇中文献/キュトス世界/詩機関": 1,
+  "実世界参照・科学/現代系/カウ派心理学": 1,
+  "地理・場所/キュトス世界/白い森": 1,
+  "実世界参照・地理/現代系/エウロパ": 1,
+  "メタ・創作活動/メタ・コミュニティ/港での戦争開始": 1,
+  "メタ・創作活動/メタ・コミュニティ/フィラルディア系": 1,
+  "メタ・創作活動/メタ・コミュニティ/アバンカとダーティカ": 1,
+  "メタ・創作活動/メタ・コミュニティ/シン・グロークス": 1,
+  "種族・生物/キュトス世界/グリーン": 1,
+  "現象・出来事/メタ・コミュニティ/創作投稿": 1,
+  "種族・生物/キュトス世界/名無き一族": 1,
+  "メタ・創作活動/メタ・コミュニティ/アルセスカムリ": 1,
+  "地理・場所/現代系/公園": 1,
+  "魔術・科学の仕組み/キュトス世界/幻法から分岐した識法": 1,
+  "実世界参照・生活/現代系/カレー": 1,
+  "実世界参照・歴史・人物/現代系/ゲーテ": 1,
+  "人物/メタ・コミュニティ/幻獣王子": 1,
+  "メタ・創作活動/メタ・コミュニティ/嘆きの投網": 1,
+  "種族・生物/キュトス世界/チッゲタンジャッリー": 1,
+  "地理・場所/メタ・コミュニティ/蟲食いの穴": 1,
+  "実世界参照・科学/現代系/ニヒリズム": 1,
+  "メタ・創作活動/メタ・コミュニティ/賢者マリグナンの悲劇": 1,
+  "メタ・創作活動/メタ・コミュニティ/竜騎士アルト": 1,
+  "実世界参照・地理/現代系/ロシア": 1,
+  "概念・思想/メタ・コミュニティ/三匹の嘘つき": 1,
+  "人物/キュトス世界/ムランカ": 1,
+  "物品・道具/メタ・コミュニティ/世界錨": 1,
+  "神格・信仰/キュトス世界/世界神帝カルリア": 1,
+  "人物/キュトス世界/ギデン": 1,
+  "メタ・創作活動/メタ・コミュニティ/守護天使": 1,
+  "メタ・創作活動/メタ・コミュニティ/兎": 1,
+  "神格・信仰/キュトス世界/納豆神": 1,
+  "実世界参照・生活/現代系/君子危うきに近寄らず": 1,
+  "生活・文化/キュトス世界/納豆": 1,
+  "種族・生物/キュトス世界/南東の脅威": 1
+ },
+ "per_lane": {
+  "1": {
+   "judge_fail": 17,
+   "ok": 73,
+   "major": 10
+  },
+  "2": {
+   "ok": 72,
+   "judge_fail": 21,
+   "major": 7
+  },
+  "3": {
+   "ok": 75,
+   "judge_fail": 14,
+   "major": 11
+  },
+  "4": {
+   "major": 7,
+   "ok": 71,
+   "judge_fail": 22
+  },
+  "5": {
+   "ok": 55,
+   "major": 45
+  }
+ },
+ "majors": [
+  {
+   "id": "024",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/アリスしかいない.md",
+   "_lane": 1
+  },
+  {
+   "id": "037",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/妖精と漫画の破り取り.md",
+   "_lane": 1
+  },
+  {
+   "id": "041",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/災厄の剣〔レーヴァテイン〕.md",
+   "_lane": 1
+  },
+  {
+   "id": "051",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/ゆげげるよ.md",
+   "_lane": 1
+  },
+  {
+   "id": "052",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/戦う消防士ミズーリのキャラクターデータ.md",
+   "_lane": 1
+  },
+  {
+   "id": "060",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/宮崎瑞樹の秘密.md",
+   "_lane": 1
+  },
+  {
+   "id": "076",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/空紀.md",
+   "_lane": 1
+  },
+  {
+   "id": "093",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "物品・道具/キュトス世界/神秘物品",
+   "page": "works/エウリーダ.md",
+   "_lane": 1
+  },
+  {
+   "id": "097",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/動機というものがわからなくなった.md",
+   "_lane": 1
+  },
+  {
+   "id": "100",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/セラティスとハザーリャ.md",
+   "_lane": 1
+  },
+  {
+   "id": "105",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "現象・出来事/キュトス世界/ネクロノーム",
+   "page": "entities/《パツァツォグル_エルバック》.md",
+   "_lane": 2
+  },
+  {
+   "id": "113",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/ティアテラスレ.md",
+   "_lane": 2
+  },
+  {
+   "id": "115",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ノアの彗星.md",
+   "_lane": 2
+  },
+  {
+   "id": "131",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ノエレッテ第二部予告詩.md",
+   "_lane": 2
+  },
+  {
+   "id": "137",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/竜騎士アルト関連の設定案.md",
+   "_lane": 2
+  },
+  {
+   "id": "170",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/イモータルコア.md",
+   "_lane": 2
+  },
+  {
+   "id": "172",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/紀石を手に入れるための密約(独白).md",
+   "_lane": 2
+  },
+  {
+   "id": "207",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/カーズガンの狼狽.md",
+   "_lane": 3
+  },
+  {
+   "id": "213",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/地理_2.md",
+   "_lane": 3
+  },
+  {
+   "id": "226",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/竜神信教の組織構造.md",
+   "_lane": 3
+  },
+  {
+   "id": "236",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/吊るされた男.md",
+   "_lane": 3
+  },
+  {
+   "id": "246",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/世界が【停滞】を選んだ結果.md",
+   "_lane": 3
+  },
+  {
+   "id": "247",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/屠殺教.md",
+   "_lane": 3
+  },
+  {
+   "id": "251",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ゆらぎの七天八刀.md",
+   "_lane": 3
+  },
+  {
+   "id": "256",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/神話のまとめ計画.md",
+   "_lane": 3
+  },
+  {
+   "id": "265",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/翼瞳.md",
+   "_lane": 3
+  },
+  {
+   "id": "276",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "allusion_entities/伝奇モノ.md",
+   "_lane": 3
+  },
+  {
+   "id": "290",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "概念・思想/キュトス世界/紀元槍",
+   "page": "entities/紀元槍.md",
+   "_lane": 3
+  },
+  {
+   "id": "301",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/無翼人.md",
+   "_lane": 4
+  },
+  {
+   "id": "304",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/禁_軍.md",
+   "_lane": 4
+  },
+  {
+   "id": "310",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/生物の脚力設定.md",
+   "_lane": 4
+  },
+  {
+   "id": "330",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/魔神の歌.md",
+   "_lane": 4
+  },
+  {
+   "id": "342",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ニライカナイの紀神群.md",
+   "_lane": 4
+  },
+  {
+   "id": "346",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/神誕生の系図.md",
+   "_lane": 4
+  },
+  {
+   "id": "368",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/無題_白臥猫チルマフ.md",
+   "_lane": 4
+  },
+  {
+   "id": "404",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "地理・場所/キュトス世界/ントゥガの断崖",
+   "_lane": 5
+  },
+  {
+   "id": "405",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "メタ・創作活動/メタ・コミュニティ/創作投稿",
+   "_lane": 5
+  },
+  {
+   "id": "408",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "メタ・創作活動/メタ・コミュニティ/ルスクォミーズ",
+   "_lane": 5
+  },
+  {
+   "id": "410",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/北方帝国",
+   "_lane": 5
+  },
+  {
+   "id": "415",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/カームレン",
+   "_lane": 5
+  },
+  {
+   "id": "419",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "人物/キュトス世界/ダルスカーム",
+   "_lane": 5
+  },
+  {
+   "id": "420",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "種族・生物/キュトス世界/喰変獣モルゾワーネフ",
+   "_lane": 5
+  },
+  {
+   "id": "423",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "劇中文献/キュトス世界/詩機関",
+   "_lane": 5
+  },
+  {
+   "id": "424",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "実世界参照・科学/現代系/カウ派心理学",
+   "_lane": 5
+  },
+  {
+   "id": "427",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "地理・場所/キュトス世界/白い森",
+   "_lane": 5
+  },
+  {
+   "id": "428",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "実世界参照・地理/現代系/エウロパ",
+   "_lane": 5
+  },
+  {
+   "id": "430",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/港での戦争開始",
+   "_lane": 5
+  },
+  {
+   "id": "434",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/フィラルディア系",
+   "_lane": 5
+  },
+  {
+   "id": "435",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/アバンカとダーティカ",
+   "_lane": 5
+  },
+  {
+   "id": "436",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/シン・グロークス",
+   "_lane": 5
+  },
+  {
+   "id": "438",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "種族・生物/キュトス世界/グリーン",
+   "_lane": 5
+  },
+  {
+   "id": "440",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/創作投稿",
+   "_lane": 5
+  },
+  {
+   "id": "441",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "現象・出来事/メタ・コミュニティ/創作投稿",
+   "_lane": 5
+  },
+  {
+   "id": "445",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "META",
+   "_lane": 5
+  },
+  {
+   "id": "449",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "種族・生物/キュトス世界/名無き一族",
+   "_lane": 5
+  },
+  {
+   "id": "452",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/アルセスカムリ",
+   "_lane": 5
+  },
+  {
+   "id": "455",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "地理・場所/現代系/公園",
+   "_lane": 5
+  },
+  {
+   "id": "459",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "魔術・科学の仕組み/キュトス世界/幻法から分岐した識法",
+   "_lane": 5
+  },
+  {
+   "id": "462",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "実世界参照・生活/現代系/カレー",
+   "_lane": 5
+  },
+  {
+   "id": "464",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "実世界参照・歴史・人物/現代系/ゲーテ",
+   "_lane": 5
+  },
+  {
+   "id": "466",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "人物/メタ・コミュニティ/幻獣王子",
+   "_lane": 5
+  },
+  {
+   "id": "473",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "メタ・創作活動/メタ・コミュニティ/嘆きの投網",
+   "_lane": 5
+  },
+  {
+   "id": "476",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "種族・生物/キュトス世界/チッゲタンジャッリー",
+   "_lane": 5
+  },
+  {
+   "id": "477",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "地理・場所/メタ・コミュニティ/蟲食いの穴",
+   "_lane": 5
+  },
+  {
+   "id": "479",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "実世界参照・科学/現代系/ニヒリズム",
+   "_lane": 5
+  },
+  {
+   "id": "480",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/賢者マリグナンの悲劇",
+   "_lane": 5
+  },
+  {
+   "id": "484",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/竜騎士アルト",
+   "_lane": 5
+  },
+  {
+   "id": "485",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "実世界参照・地理/現代系/ロシア",
+   "_lane": 5
+  },
+  {
+   "id": "486",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "概念・思想/メタ・コミュニティ/三匹の嘘つき",
+   "_lane": 5
+  },
+  {
+   "id": "488",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "メタ・創作活動/メタ・コミュニティ/創作投稿",
+   "_lane": 5
+  },
+  {
+   "id": "490",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "人物/キュトス世界/ムランカ",
+   "_lane": 5
+  },
+  {
+   "id": "491",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "物品・道具/メタ・コミュニティ/世界錨",
+   "_lane": 5
+  },
+  {
+   "id": "492",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "神格・信仰/キュトス世界/世界神帝カルリア",
+   "_lane": 5
+  },
+  {
+   "id": "493",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "人物/キュトス世界/ギデン",
+   "_lane": 5
+  },
+  {
+   "id": "494",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "メタ・創作活動/メタ・コミュニティ/守護天使",
+   "_lane": 5
+  },
+  {
+   "id": "495",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "メタ・創作活動/メタ・コミュニティ/兎",
+   "_lane": 5
+  },
+  {
+   "id": "496",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "神格・信仰/キュトス世界/納豆神",
+   "_lane": 5
+  },
+  {
+   "id": "497",
+   "verdict": "major",
+   "cause": "leafsubject",
+   "fix": "実世界参照・生活/現代系/君子危うきに近寄らず",
+   "_lane": 5
+  },
+  {
+   "id": "499",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "生活・文化/キュトス世界/納豆",
+   "_lane": 5
+  },
+  {
+   "id": "500",
+   "verdict": "major",
+   "cause": "world",
+   "fix": "種族・生物/キュトス世界/南東の脅威",
+   "_lane": 5
+  }
+ ],
+ "judge_fail_ids": [
+  {
+   "id": "001",
+   "lane": 1,
+   "page": "entities/フェーリム開発.md"
+  },
+  {
+   "id": "010",
+   "lane": 1,
+   "page": "works/白働的なポーズと豆腐を武器にする少女.md"
+  },
+  {
+   "id": "014",
+   "lane": 1,
+   "page": "topics/ポニー.md"
+  },
+  {
+   "id": "018",
+   "lane": 1,
+   "page": "entities/高麗体系.md"
+  },
+  {
+   "id": "029",
+   "lane": 1,
+   "page": "works/セラティス詩篇.md"
+  },
+  {
+   "id": "038",
+   "lane": 1,
+   "page": "works/ふにぬのの提案.md"
+  },
+  {
+   "id": "042",
+   "lane": 1,
+   "page": "entities/ガルム.md"
+  },
+  {
+   "id": "043",
+   "lane": 1,
+   "page": "topics/ウィータスティカの三兄弟.md"
+  },
+  {
+   "id": "055",
+   "lane": 1,
+   "page": "topics/肥満体系.md"
+  },
+  {
+   "id": "058",
+   "lane": 1,
+   "page": "works/ピープルライト文庫.md"
+  },
+  {
+   "id": "062",
+   "lane": 1,
+   "page": "works/はいあるどす.md"
+  },
+  {
+   "id": "069",
+   "lane": 1,
+   "page": "allusion_entities/アカデミー.md"
+  },
+  {
+   "id": "071",
+   "lane": 1,
+   "page": "entities/黄道十二天使.md"
+  },
+  {
+   "id": "074",
+   "lane": 1,
+   "page": "works/神々の復活_神具鍛冶_神滅ぼし.md"
+  },
+  {
+   "id": "090",
+   "lane": 1,
+   "page": "topics/成体.md"
+  },
+  {
+   "id": "098",
+   "lane": 1,
+   "page": "works/砂糖と塩の対.md"
+  },
+  {
+   "id": "099",
+   "lane": 1,
+   "page": "topics/少女.md"
+  },
+  {
+   "id": "104",
+   "lane": 2,
+   "page": "works/近代_地獄解放.md"
+  },
+  {
+   "id": "107",
+   "lane": 2,
+   "page": "entities/竜殺し.md"
+  },
+  {
+   "id": "110",
+   "lane": 2,
+   "page": "entities/ﾌｩ.md"
+  },
+  {
+   "id": "112",
+   "lane": 2,
+   "page": "topics/図書館.md"
+  },
+  {
+   "id": "119",
+   "lane": 2,
+   "page": "entities/ラワク(地味な少年).md"
+  },
+  {
+   "id": "120",
+   "lane": 2,
+   "page": "works/斬滅世界線パンゲオン.md"
+  },
+  {
+   "id": "121",
+   "lane": 2,
+   "page": "works/symphony.md"
+  },
+  {
+   "id": "123",
+   "lane": 2,
+   "page": "topics/北方帝国.md"
+  },
+  {
+   "id": "126",
+   "lane": 2,
+   "page": "entities/【扉】.md"
+  },
+  {
+   "id": "133",
+   "lane": 2,
+   "page": "entities/ム_ムー.md"
+  },
+  {
+   "id": "136",
+   "lane": 2,
+   "page": "works/金血竜アゥルメイア.md"
+  },
+  {
+   "id": "150",
+   "lane": 2,
+   "page": "entities/ダークネスエンジン.md"
+  },
+  {
+   "id": "160",
+   "lane": 2,
+   "page": "topics/カスミスト.md"
+  },
+  {
+   "id": "166",
+   "lane": 2,
+   "page": "topics/ダインスレイヴ.md"
+  },
+  {
+   "id": "169",
+   "lane": 2,
+   "page": "topics/電瞳.md"
+  },
+  {
+   "id": "175",
+   "lane": 2,
+   "page": "topics/彼女.md"
+  },
+  {
+   "id": "187",
+   "lane": 2,
+   "page": "entities/カースカリク.md"
+  },
+  {
+   "id": "189",
+   "lane": 2,
+   "page": "entities/白魔導士.md"
+  },
+  {
+   "id": "190",
+   "lane": 2,
+   "page": "entities/ドラゴニュートスレイヤー.md"
+  },
+  {
+   "id": "193",
+   "lane": 2,
+   "page": "entities/楽行.md"
+  },
+  {
+   "id": "198",
+   "lane": 2,
+   "page": "entities/高麗ゴボウ.md"
+  },
+  {
+   "id": "202",
+   "lane": 3,
+   "page": "entities/ディオル.md"
+  },
+  {
+   "id": "203",
+   "lane": 3,
+   "page": "topics/アルセミット.md"
+  },
+  {
+   "id": "212",
+   "lane": 3,
+   "page": "entities/エディ.md"
+  },
+  {
+   "id": "217",
+   "lane": 3,
+   "page": "works/カーズガンの回想.md"
+  },
+  {
+   "id": "220",
+   "lane": 3,
+   "page": "entities/神追い人.md"
+  },
+  {
+   "id": "230",
+   "lane": 3,
+   "page": "works/別連竿_猫山魔.md"
+  },
+  {
+   "id": "243",
+   "lane": 3,
+   "page": "entities/トサツヒコ.md"
+  },
+  {
+   "id": "257",
+   "lane": 3,
+   "page": "entities/クレーグレン.md"
+  },
+  {
+   "id": "281",
+   "lane": 3,
+   "page": "entities/北辺帝国の地上太陽.md"
+  },
+  {
+   "id": "283",
+   "lane": 3,
+   "page": "works/アルセミット.md"
+  },
+  {
+   "id": "286",
+   "lane": 3,
+   "page": "works/簡易剣術魔法.md"
+  },
+  {
+   "id": "292",
+   "lane": 3,
+   "page": "works/幻想博物誌_3.md"
+  },
+  {
+   "id": "293",
+   "lane": 3,
+   "page": "works/フィシ_リ_フィシ.md"
+  },
+  {
+   "id": "296",
+   "lane": 3,
+   "page": "entities/紀神聖教.md"
+  },
+  {
+   "id": "308",
+   "lane": 4,
+   "page": "works/避雷の槍.md"
+  },
+  {
+   "id": "309",
+   "lane": 4,
+   "page": "entities/まつりん.md"
+  },
+  {
+   "id": "320",
+   "lane": 4,
+   "page": "topics/ゲヘナ.md"
+  },
+  {
+   "id": "322",
+   "lane": 4,
+   "page": "works/環境庁批判.md"
+  },
+  {
+   "id": "328",
+   "lane": 4,
+   "page": "entities/星々に遍く納豆.md"
+  },
+  {
+   "id": "331",
+   "lane": 4,
+   "page": "works/紀元錘の守護竜クルエクローキ.md"
+  },
+  {
+   "id": "333",
+   "lane": 4,
+   "page": "works/共感武装.md"
+  },
+  {
+   "id": "339",
+   "lane": 4,
+   "page": "works/竜の鼠の禁忌.md"
+  },
+  {
+   "id": "343",
+   "lane": 4,
+   "page": "works/ミクシィルサロンの招待状.md"
+  },
+  {
+   "id": "344",
+   "lane": 4,
+   "page": "entities/世界十大狂人.md"
+  },
+  {
+   "id": "347",
+   "lane": 4,
+   "page": "works/巫女たちの試練の旅.md"
+  },
+  {
+   "id": "354",
+   "lane": 4,
+   "page": "topics/ALTH.md"
+  },
+  {
+   "id": "355",
+   "lane": 4,
+   "page": "works/エネアーダ人.md"
+  },
+  {
+   "id": "364",
+   "lane": 4,
+   "page": "works/守られる妹たち.md"
+  },
+  {
+   "id": "367",
+   "lane": 4,
+   "page": "entities/槍のタングラム.md"
+  },
+  {
+   "id": "370",
+   "lane": 4,
+   "page": "topics/キュベルフォウル.md"
+  },
+  {
+   "id": "373",
+   "lane": 4,
+   "page": "works/綿毛の魔グリトグ.md"
+  },
+  {
+   "id": "379",
+   "lane": 4,
+   "page": "works/マリアン式分割詠唱.md"
+  },
+  {
+   "id": "388",
+   "lane": 4,
+   "page": "topics/キュトスの姉妹.md"
+  },
+  {
+   "id": "394",
+   "lane": 4,
+   "page": "entities/アニアン.md"
+  },
+  {
+   "id": "396",
+   "lane": 4,
+   "page": "allusion_entities/ぶっくおふ.md"
+  },
+  {
+   "id": "397",
+   "lane": 4,
+   "page": "works/黎明の魔女と蜘蛛.md"
+  }
+ ],
+ "notes": "major=配置是正対象（apply 側へ）, judge_fail=再判定レーン（Strata 直列）投入対象"
+}
