@@ -1525,5 +1525,13 @@
   "cn": "cn scan 04:09: content 34276 頁 CN 0 hits（baseline strict2 rare129 集合消滅=v148 クリーン再建効果）",
   "ci": "b80be6d93 deploy 監視 proc_457b98dd79b3 persist 稼働（49881334010 in_progress 04:26）"
  },
- "tick_20261217T0510_cron": "v32 page backfill 恒久化 (aggregate パッチ) + judge_fail 46 strip + chain_v151 起動 + chain_v150 html 段監視。v150 完走後 v151 が majors 全件適用->publish->CI まで自走。"
+ "tick_20261217T0510_cron": "v32 page backfill 恒久化 (aggregate パッチ) + judge_fail 46 strip + chain_v151 起動 + chain_v150 html 段監視。v150 完走後 v151 が majors 全件適用->publish->CI まで自走。",
+ "tick_20261217T0600_cron": {
+  "date": "2026-12-17T06:00",
+  "v150": "全ゲート PASS 05:45（publish subj 11837p run 20261217T0431_216d・CN0・HTML均衡0・linkfix 1745→0 2pass・UNRES0・FM PASS 34329p・GATE_CLEAN 3533葉/18781頁 min2max20 SEQ0・qbuild failed=0）→ site af2cc9f3 push・work push 済 → CI 49900702059 build in_progress（05:45 開始）ci_watch 稼働",
+  "v151": "v32 judge_fail 46 再判定: lane1 DONE（ok76 major13）、lane2 稼働（89/100・FAIL リトライ中）、lane3=89/lane4=94/lane5=100 行。以後 aggregate→V150 DONE 待ち→apply_v30_majors(YJ_APPLY_VER=v32)→publish 連鎖→CI 自走",
+  "v32_state": "500 件 ok354/major100(20.0%)/judge_fail46、cause meta33/leafsubject30/world21/type16。major<1% 目標は majors 全件適用（v151 後段）+ 再監査で収束予定",
+  "namesupport": "name_support 2362/2645 群(89.4%) 完了・改名反映 11,837 頁 v150 で公開供給",
+  "priority": "P1 葉クレンジング完（1558 辺 renamed102 SEQ0）、P2 葉ズレ ldrift8 適用済、P3 no_quotes v148 完（7750 供給）、P4 v32 監査レーン稼働中"
+ }
 }
