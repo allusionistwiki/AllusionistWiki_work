@@ -22,9 +22,15 @@ export YJ_CTX=1 YJ_RAG=1 YJ_BATCH=6
 
 # 1) judge_fail 再判定（read.json から judge_fail 行除去済み -> resume が該当 id のみ再実行）
 for L in 1 2 3 4; do
-  "$PY" -u scripts/audit_v27_lanes.py --lane "$L" --ver v32 >> "$LOG" 2>&1
-  RC=$?
-  log "REJUDGE_LANE$L_EXIT $RC"
+  t=0
+  while [ $t -lt 40 ]; do
+    "$PY" -u scripts/audit_v27_lanes.py --lane "$L" --ver v32 >> "$LOG" 2>&1
+    RC=$?
+    log "REJUDGE_LANE${L}_EXIT $RC try=$((t+1))"
+    grep -q "AUDIT_LANE_DONE lane=$L" "$LOG" && break
+    t=$((t+1))
+    sleep 30
+  done
 done
 grep -q "AUDIT_LANE_DONE lane=4" "$LOG" || { log "V151_FAIL rejudge"; rmdir "$LOCK"; exit 1; }
 

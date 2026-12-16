@@ -18,3 +18,97 @@ V151_START py=/c/Users/d5dx/AppData/Local/hermes/tools/python-3.14.7+20260901-wi
 lane 1 sheet items=100 todo=0
 lane 1 RAG=1
 === AUDIT_LANE_DONE lane=1 total=100 ok=76 major=13 ===
+V151_START py=/c/Users/d5dx/AppData/Local/hermes/tools/python-3.14.7+20260901-win32-x64/python.exe node=/c/Users/d5dx/AppData/Local/hermes/tools/node-26.7.0-win32-x64/node 05:47:21
+lane 1 sheet items=100 todo=0
+lane 1 RAG=1
+=== AUDIT_LANE_DONE lane=1 total=100 ok=76 major=13 ===
+REJUDGE_LANE1_EXIT 0 try=1 05:47:22
+lane 2 sheet items=100 todo=14
+lane 2 RAG=1
+FAIL 110
+FAIL 112
+FAIL 120
+FAIL 123
+FAIL 126
+FAIL 133
+FAIL 160
+FAIL 166
+FAIL 169
+FAIL 175
+lane 2 progress 10/14
+FAIL 190
+FAIL 193
+FAIL 198
+=== AUDIT_LANE_DONE lane=2 total=100 ok=77 major=9 ===
+REJUDGE_LANE2_EXIT 0 try=1 06:05:50
+lane 3 sheet items=100 todo=11
+lane 3 RAG=1
+FAIL 212
+FAIL 217
+FAIL 220
+FAIL 230
+FAIL 243
+FAIL 281
+FAIL 283
+FAIL 286
+FAIL 293
+lane 3 progress 10/11
+FAIL 296
+=== AUDIT_LANE_DONE lane=3 total=100 ok=78 major=12 ===
+REJUDGE_LANE3_EXIT 0 try=1 06:19:38
+lane 4 sheet items=100 todo=6
+lane 4 RAG=1
+FAIL 308
+FAIL 309
+FAIL 320
+FAIL 322
+FAIL 339
+=== AUDIT_LANE_DONE lane=4 total=100 ok=72 major=23 ===
+REJUDGE_LANE4_EXIT 0 try=1 06:27:16
+READ audit_v32_read_1.json items=100
+READ audit_v32_read_2.json items=100
+READ audit_v32_read_3.json items=100
+READ audit_v32_read_4.json items=100
+READ audit_v32_read_5.json items=100
+PAGE_BACKFILL 159
+AGG_DONE ver=v32 total=500 ok=358 major=102 judge_fail=40 causes={'meta': 35, 'type': 16, 'world': 21, 'leafsubject': 30}
+AGG_EXIT 0 06:27:16
+V150_CONVERGED 06:27:16
+verdicts_added 0 applied 33 absorbed 33 leaves 3533 min 2 max 20
+APPLY_V30_CLEAN
+APPLY_EXIT 0 06:27:17
+tax overlay applied: {'entities': 5523, 'works': 9092, 'topics': 399, 'allusion_entities': 0} runs: 23
+fine index generated: 40 pages
+system index generated: 28 domains, unresolved-stripped: 3513
+laneT topics-cross: 358
+laneT cross-links: 501
+[linkfix] remapped=3581 dropped=2190
+[laneZ] anchored=17175 entity_refs_fixed=1702
+[nlfix] crlf_comment_normalized=22119
+[reconcile_v89] faces_moved_to_old=18834
+{"units": 185, "full": 186, "topics": 429, "authors": 96, "linked_refs": 48891, "laneW_terms_linked": 162, "laneY2_ae_cooc": 266, "laneZ_cross": 502, "laneZ2_qdup": 1202, "laneK5_summaries": 578, "laneK6_summaries": 482, "allusions": 180, "flicker": 19, "flicker_posts": 387, "laneV_crosslink": 113, "md_linkfix": 5}
+PUBLISH_EXIT 0 06:47:13
+NEWWIKI_PUB run=20261217T0431_216d subjects=11837 moved=[] defgate=0 dry=False ts=1797457649.386444
+SUBJ_PUBLISH_EXIT 0 06:47:29
+CN_SWEEP runs_fixed=0 site_fixed=13 cn_gate_bad=0
+CN_SWEEP_EXIT 0 06:50:05
+HTML_IMBALANCE 0 (site=0 supply_runs=0)
+HTML_IMBALANCE_OK
+HTML_BAL_EXIT 0 06:51:27
+[linkfix-standalone] remapped=1745 textified=183 dry=False targets=24050 tally={'face_missing': 0, 'topics': 0, 'crossface': 24, 'bare': 159, 'rel': 0}
+[nlfix-standalone] crlf_normalized=7724
+LINKFIX1_EXIT 0 06:51:49
+[linkfix-standalone] remapped=0 textified=0 dry=False targets=24050 tally={'face_missing': 0, 'topics': 0, 'crossface': 0, 'bare': 0, 'rel': 0}
+[nlfix-standalone] crlf_normalized=0
+LINKFIX2_EXIT 0 06:52:28
+UNRES unresolved=0 06:52:38
+checked 34329
+PASS
+FM_GATE_EXIT 0 06:52:57
+pages=18781 leaves=3533 min=2 max=20 seq_left=0
+GATE_CLEAN leaf 2..20 seq 0
+LEAF_GATE_CLEAN 06:52:57
+QBUILD_EXIT 0 failed_to_process=0 07:28:49
+
+nothing to commit, working tree clean
+SITE_COMMIT_EXIT 0 push=0 sha=23375ccc83353760eab002194c10831b7e65d8a9 07:28:53

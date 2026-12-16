@@ -2,18 +2,18 @@
  "ver": "v32",
  "total": 500,
  "verdicts": {
-  "ok": 354,
-  "major": 100,
-  "judge_fail": 46
+  "ok": 358,
+  "major": 102,
+  "judge_fail": 40
  },
  "major_causes": {
-  "meta": 33,
+  "meta": 35,
   "type": 16,
   "world": 21,
   "leafsubject": 30
  },
  "fix_targets": {
-  "META": 34,
+  "META": 36,
   "物品・道具/キュトス世界/神秘物品": 1,
   "現象・出来事/キュトス世界/ネクロノーム": 1,
   "概念・思想/キュトス世界/紀元槍": 1,
@@ -81,24 +81,24 @@
  },
  "per_lane": {
   "1": {
-   "ok": 75,
-   "major": 11,
-   "judge_fail": 14
+   "ok": 76,
+   "major": 13,
+   "judge_fail": 11
   },
   "2": {
-   "ok": 76,
+   "ok": 77,
    "major": 9,
-   "judge_fail": 15
+   "judge_fail": 14
   },
   "3": {
-   "ok": 77,
+   "ok": 78,
    "major": 12,
-   "judge_fail": 11
+   "judge_fail": 10
   },
   "4": {
    "major": 23,
-   "ok": 71,
-   "judge_fail": 6
+   "ok": 72,
+   "judge_fail": 5
   },
   "5": {
    "ok": 55,
@@ -192,6 +192,22 @@
    "cause": "meta",
    "fix": "META",
    "page": "works/白働的なポーズと豆腐を武器にする少女.md",
+   "_lane": 1
+  },
+  {
+   "id": "029",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/セラティス詩篇.md",
+   "_lane": 1
+  },
+  {
+   "id": "058",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ピープルライト文庫.md",
    "_lane": 1
   },
   {
@@ -924,11 +940,6 @@
    "page": "entities/高麗体系.md"
   },
   {
-   "id": "029",
-   "lane": 1,
-   "page": "works/セラティス詩篇.md"
-  },
-  {
    "id": "042",
    "lane": 1,
    "page": "entities/ガルム.md"
@@ -942,16 +953,6 @@
    "id": "055",
    "lane": 1,
    "page": "topics/肥満体系.md"
-  },
-  {
-   "id": "058",
-   "lane": 1,
-   "page": "works/ピープルライト文庫.md"
-  },
-  {
-   "id": "062",
-   "lane": 1,
-   "page": "works/はいあるどす.md"
   },
   {
    "id": "071",
@@ -1034,11 +1035,6 @@
    "page": "topics/彼女.md"
   },
   {
-   "id": "187",
-   "lane": 2,
-   "page": "entities/カースカリク.md"
-  },
-  {
    "id": "190",
    "lane": 2,
    "page": "entities/ドラゴニュートスレイヤー.md"
@@ -1052,11 +1048,6 @@
    "id": "198",
    "lane": 2,
    "page": "entities/高麗ゴボウ.md"
-  },
-  {
-   "id": "203",
-   "lane": 3,
-   "page": "topics/アルセミット.md"
   },
   {
    "id": "212",
@@ -1127,11 +1118,6 @@
    "id": "322",
    "lane": 4,
    "page": "works/環境庁批判.md"
-  },
-  {
-   "id": "331",
-   "lane": 4,
-   "page": "works/紀元錘の守護竜クルエクローキ.md"
   },
   {
    "id": "339",
