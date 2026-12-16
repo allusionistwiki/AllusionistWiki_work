@@ -1486,5 +1486,13 @@
   "chains": "v148 bash(25556/21864) html_balance→linkfix2 unres0→fm→leaf gate CLEAN(3534葉/18781頁) 02:53:38 → qbuild(node 7608) 稼働。v149b driver(29584): lane1-3 完(lane3 02:52:29)→lane4 audit_v27 進行",
   "git": "site HEAD 5a4e309d2(本 scan commit)・chain publish 由来 dirty 21157M+subjects 28?? = 02:46-02:52 書込飛行中の正常、work HEAD 69c4e5bdc dirty 70(ledger/log/driver)",
   "verdict": "異常なし（未コミット=chain 進行中、CN 混入 0、job 停滞なし）"
+ },
+ "audit_20261217T0330_cron": {
+  "date": "2026-12-17T03:30",
+  "cn_scan": "content 34276 頁: strict 2(哪吒=baseline raw face) rare 129(嶰24 螕5 睪2 捥2 ㇲ4 ゔ4 等原文稀有字) = baseline と同一集合。类型/质/纪 leak 再発なし、新混入 0",
+  "strata": "127.0.0.1:8080 正常(401=auth)、VRAM 23.9/24.5GB util 0% = I/O 律速バースト型正常",
+  "chains": "v148: leaf gate CLEAN 02:53:38 → qbuild(node 7608) 稼働、qi-build 03:00 以降 13436 書込(目录 mtime 03:32)=停滞なし。v149b driver(29584) 稼働: lane4 完 ok71/major23 03:01 → AGG v32 total500 ok354 major100 judge_fail46 → apply_v30_majors 自走へ。watch_v148_done PID23252 persist 生存",
+  "git": "site HEAD deeaafcdb(本 scan commit) push 済 sync 0/0・dirty 21184=chain publish 飛行中(02:46-52 書込、02:57 比 +27)。work HEAD 9356d4c69+本 ledger・dirty 72(chain log/driver/subject 面 進行中)",
+  "verdict": "異常なし（CN 混入 0、job 停滞なし、未コミット=chain 進行中）"
  }
 }
