@@ -1354,5 +1354,12 @@
   "ldrift8": "446/674 バッチ完（FAILBATCH 0）、15:14 起動 PID23008、Strata /health 200。完走見込 ~18:20 → v139 発火。",
   "git": "work 206f0f379 / site 915626cc8 両方 origin/main 同期（ahead leak 0）。",
   "note": "cron prompt 項目対応: ①葉名クレンジング v87 完（GATE_CLEAN 18781p/3501leaf）②葉ズレ=ldrift8 收束レーン稼働中③no_quotes 回収=V132_DONE 12:07 済④v26 残=新レーン v30/v31 完（500・major 10%）・v32 v141 でqueued⑤主題面内容監査=subj8 v143 でqueued（決定論定義の全件監査）"
+ },
+ "tick_20261216T1755_cron": {
+  "date": "2026-12-16T17:55",
+  "v138": "全ゲート PASS 16:50（UNRES=0・HTML 0・CN 0・FM PASS 34251p）→ qbuild 16:50 起動 node27580 稼働中（17:55 時点 parse 段階・qi-build emit 0、以後 site push→CI watch→work push 自走）",
+  "ldrift8": "READ 稼働中 562/674 バッチ（17:55・逐語 ~0.6batch/min・ETA ~21:30）。暫定 drift 率 49.9%（pages=2066 ok=1034 drift=1032）— 完走後 --stats で leaf_drift 登録、v139 が presync→stats→merge_drift_relocate→apply_relocate 自走（恒久手順準拠確認済）",
+  "chains": "v139(16:06)/v141(16:13)/v142(16:28)/v143(16:28)/v145(16:43)/watch_v146 全て arm 稼働。v141=v32 監査500 (V139待ち)、v143=subj8 決定論定義監査500 (V142待ち)、v145=drift 収束 publish 連鎖 (V139+V138待ち)",
+  "gpu": "util 0% mem 23.9GB — I/O 律速バースト型正常"
  }
 }
