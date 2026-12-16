@@ -1387,5 +1387,15 @@
   "v141_v32": "監査 lane1 DONE ok=73 major=10/100（20:38）・lane2 稼働 20/100",
   "noq_rebuild": "no_quotes 回収 cohort 機械計測: l0_quotes 保持 subject 479 群（引用 4,790 件）未供給（cohort: scratch/noq_recover_cohort.json）。20:50 の全面再建 run 20261216T2050_1b85 は publish レース汚染（written 5779 後退・quote_unverified 8058）→ 未登録で隔離。chain_v147 = v142.lock 解放後のクリーン再建レーン待受起動（20:52）",
   "next": "v145/v146 完走→CI/live 検証、v147 再建後 def 組立→supplement run→publish、v32 lane 完走後 verdict 登録"
+ },
+ "tick_20261216T2135_cron": {
+  "date": "2026-12-16T21:35",
+  "v145": "publish 連鎖完走 (qbuild RC0・site push 15e214cc 21:16・CIWATCH_RUN 49794365635 稼働)。WORK_PUSH_EXIT 128 を cron で回収 push 済 (206412dd2)",
+  "v146": "chain_v146 稼働 (20:49 V142_START・v145.lock 解放待ち pre-wait) → 発火後 publish→subj→sweep→linkfix×2→各ゲート→qbuild→push→CI 自走",
+  "v147": "armed (v142.lock 解放待ち 20:52〜) no_quotes クリーン再建レーン",
+  "v143": "armed (V142_DONE 待ち 16:28〜) subj8 主題監査 500",
+  "v32_audit": "lane1 DONE ok73 major10 (20:38)・lane2 DONE ok72 major7 (21:20)・lane3 稼働 10/100 (RAG=1)・lane4/5 続行 (chain_v141 直列)",
+  "leaf_gate": "GATE_CLEAN 3534 葉/18781 頁 min2 max20 SEQ0 bad0 (v139 20:00 実測・apply_leaf_clusters applied_state 20:00)",
+  "next": "v145 CI 完了→live 検証、v146 完走→V142_DONE→v143/v147 自走、v32 全 lane 完走後に verdict 登録"
  }
 }
