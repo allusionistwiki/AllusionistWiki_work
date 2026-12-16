@@ -3,9 +3,12 @@
 classify merge は LLM 台帳 re-stamp で葉ゲートに回帰するため（v104_bad/v116_aborted 型）、
 major 是正は verdict 台帳登録 + map 直接適用で流す（恒久レーン）。
 1 件葉は同系統容量 <20 葉へ吸収。GATE_CLEAN（2..20・SEQ0）で成功 exit 0。"""
-import json, sys
+import json, os, sys
 from pathlib import Path
 from collections import Counter
+
+# 監査版は env で選択（既定 v30・恒久レーンとして v31/v32... へ再使用）
+VER = os.environ.get("YJ_APPLY_VER", "v30")
 
 BASE = Path(r"C:/Users/d5dx/Downloads/Code/AllusionistWiki_work/work/yuragi")
 SI = BASE / "system_index"
