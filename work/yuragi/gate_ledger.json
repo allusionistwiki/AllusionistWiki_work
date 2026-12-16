@@ -3,7 +3,7 @@
  "start": "2026-12-06",
  "deadline": "2026-12-11",
  "verdicts": 3221,
- "current": "2026-12-16T10:20 tick: chain v131 (original) alive - qbuild node5796 running since 09:33 (FM/linkfix/UNRES0/CN0/HTML gates all PASS 09:33). v131b restart found to be a DUPLICATE (09:41 launch believed v131 dead; process list showed bash22736/node5796 alive) -> v131b tree killed 10:18 (node13276/powershell/3 bash), v131b.lock removed, prevents double subj5-lane Strata lanes + concurrent publish. chain v132 (bash26964) alive, holds v132.lock, wake = V131_DONE in chain_v131.out (condition verified). Next auto: v131 qbuild finish -> site commit/push -> CI watch -> work commit -> subj5 168-item 5-lane audit -> V131_DONE -> v132 no_quotes L0 recovery -> publish chain.",
+ "current": "2026-12-16T10:20 tick: chain v131 (original) alive - qbuild node5796 running since 09:33 (FM/linkfix/UNRES0/CN0/HTML gates all PASS 09:33). v131b restart found to be a DUPLICATE (09:41 launch believed v131 dead; process list showed bash22736/node5796 alive) -> v131b tree killed 10:18 (node13276/powershell/3 bash), v131b.lock removed, prevents double subj5-lane Strata lanes + concurrent publish. chain v132 (bash26964) alive, holds v132.lock, wake = V131_DONE in chain_v131.out (condition verified). Next auto: v131 qbuild finish -> site commit/push -> CI watch -> work commit -> subj5 168-item 5-lane audit -> V131_DONE -> v132 no_quotes L0 recovery -> publish chain. | tick1020b: apply_relocate rest 47 moved (verdict-skip 128, overflow5) -> singles 27 absorb lane chain v133 launched 10:19 (apply_leaf_clusters+overflow sheets, python4224). v131 qbuild node5796 alive, v132 armed wake-on-V131_DONE.",
  "rounds": [
   {
    "id": "v3.5",
