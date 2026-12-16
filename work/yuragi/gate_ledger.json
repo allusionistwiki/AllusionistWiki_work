@@ -1443,5 +1443,15 @@
   "v143": "V143_DONE 23:39: subj8 決定論定義 500 監査 ok337 major157=31.4%（fabricate108/quote_mismatch45/meta4）→決定論レーン恒久運用が正、LLM 定義 regen は対象外",
   "v141": "V141_DONE 22:41: v32 500 完 ok346 major80(16.0%) judge_fail74→v149 で再判定中。causes meta32/type4/leafsubject27/world17",
   "priority1": "葉名クレンジング全完結（rename102/SEQ0・GATE_CLEAN 3534葉18781頁・v145 site 15e214cc CI success 公開済 21:16）"
+ },
+ "tick_20261217T0045_cron": {
+  "date": "2026-12-17T00:45",
+  "v148": "23:56 run は 00:21 html_balance で ABORT（site=0 supply_runs=34: 旧供給 run の 眼鏡/指根智男 に孤立 `-->`）。恒久 scripts/sweep_html_balance.py 新設→28 頁 sweep→scan_html_balance OK(0)。00:33 lock 解放確認済み v148 再起動 PID 21880（rebuild 完走 run 20261217T0033_fd24 written=7750→det→supplement→publish→全ゲート→qbuild→push→CI watch 自走）",
+  "v149": "lock 残留(rmdir 済)→再起動 PID 28036。lane1 完 todo=0(ok75 maj11)→lane2-4 Strata 直列 resume→aggregate v32→V148 DONE 待ち→apply_v30_majors v32→leaf gate→publish→CI。起動直後から lane2 稼働確認",
+  "launch": "恒久 bash 実体=C:/Users/d5dx/AppData/Local/hermes/tools/git-2.53.0+3-win32-x64/usr/bin/bash.exe（Program Files/Git 版は Start-Process で 'ファイルが見つかりません'）→ launch_v148_v149.ps1 流用",
+  "leaf_gate": "GATE_CLEAN 3534 葉 18781 頁（v145 公開済み・priority1 完結）",
+  "noq": "v147 完 → v148 rebuild 7750 頁 run 20261217T0033_fd24 供給（公開は v148 publish 連鎖待ち）",
+  "v26_v32": "v32 500 完 ok386/major99(19.8%)、judge_fail 再判定は v149 で進行中",
+  "next": "次 tick: chain_v148/149 DONE 確認→live 検証・v32 major 是正反映確認・subj8 決定論定義の fabricate108 内訳是正レーン設計（決定論組立は引用 spam 行の主題名一致を強化）"
  }
 }
