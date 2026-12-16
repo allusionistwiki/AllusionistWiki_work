@@ -570,11 +570,19 @@ def main():
     written = 0
     for subject, pages in sorted(groups.items()):
         disp = None
-        for spec in pages:
-            stem = spec.rsplit("/", 1)[-1][:-3]
-            if name_ok(stem):
-                disp = stem
-                break
+        # 恒久（name_support レーン 2026-12-17）: LLM 裁定名（short_names.jsonl）は
+        # 群に逐語サポートされた名前なので name_ok 成員 stem より優先する。
+        # 旧実装は name_ok 失敗群にしか適用せず、引用遊離名（実測 2,790 群）が
+        # 無音でそのまま残った（subj8 fabricate 108 の構造因）。
+        if subject in _SHORT and name_ok(_SHORT[subject]):
+            disp = _SHORT[subject]
+            stats["short_name_llm"] += 1
+        else:
+            for spec in pages:
+                stem = spec.rsplit("/", 1)[-1][:-3]
+                if name_ok(stem):
+                    disp = stem
+                    break
         if disp is None:
             disp = sorted(pages, key=len)[0].rsplit("/", 1)[-1][:-3]
         if not name_ok(disp):

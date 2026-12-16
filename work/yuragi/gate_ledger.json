@@ -1494,5 +1494,13 @@
   "chains": "v148: leaf gate CLEAN 02:53:38 → qbuild(node 7608) 稼働、qi-build 03:00 以降 13436 書込(目录 mtime 03:32)=停滞なし。v149b driver(29584) 稼働: lane4 完 ok71/major23 03:01 → AGG v32 total500 ok354 major100 judge_fail46 → apply_v30_majors 自走へ。watch_v148_done PID23252 persist 生存",
   "git": "site HEAD deeaafcdb(本 scan commit) push 済 sync 0/0・dirty 21184=chain publish 飛行中(02:46-52 書込、02:57 比 +27)。work HEAD 9356d4c69+本 ledger・dirty 72(chain log/driver/subject 面 進行中)",
   "verdict": "異常なし（CN 混入 0、job 停滞なし、未コミット=chain 進行中）"
+ },
+ "tick_20261217T0355_cron": {
+  "date": "2026-12-17T03:55",
+  "v148": "publish 連鎖全ゲート PASS 02:53（publish exit0・subj 11784p 供給 run 20261217T0228_0958・CN sweep site13・HTML均衡0・linkfix2pass 1745→0・UNRES0・FM PASS 34276p・GATE_CLEAN 18781p/3533葉 min2 max20 SEQ0）→ qbuild node PID7608 稼働（03:2x emit 段階）。V148 DONE 検知→site/work push→CI watch 自走（watch_v148_v149b）。",
+  "v149b": "lane2-4 再判定完→aggregate v32: 500件 ok354/major100(judge_fail46 含む)/major 100/454=22.0%、causes meta33/leafsubject30/world21/type16。V148 完走待ち→apply_v30_majors(v32)→leaf gate 自走。v149c publish 連鎖は次段。",
+  "subj8_truth": "subj8 sheet は旧供給混合状態で測定（major157 の内 fabricate108 = LLM 散文定義残存頁。HF/36世紀 の引用は名前逐語含有=判定は sheet 時点の旧定義に対するもの）。v148 全面 supplement（11,784 頁決定論定義）で供給は解決済み・head カウント乖離 0 実測。",
+  "name_support_gate": "scan_subject_name_support.py 恒久化: site subjects 11,784 頁で主題名が収容引用に 1 回も出ない群 3,547（full 2,790・partial 757 = 30.1%、subj8 major 率 31.4% と一致）。恒久生成器ゲート: build_subject_defs_deterministic.py を (a) 名前サポート済み=支持引用のみ定義面に列挙 (b) 未サポート=ヘッダを『収集した対象』へ弱め確認主張を禁止。",
+  "namesupport_lane": "命名裁定レーン起動: namesupport_queue 2,645 群→adjudicate_subject_name_support.py（PID24360・Strata 直列・CTX 付き・書込ゲート=裁定名が引用本文に逐語実在+name_ok、サポートなしは未記録=resume 再判定）。台帳 data/short_names.jsonl task=name_support（last-wins・生成器 short_name_llm 経路）。完走後に主題面全再生成（build_newwiki_subject_pages→det defs→supplement→publish 連鎖）で改名を反映。"
  }
 }

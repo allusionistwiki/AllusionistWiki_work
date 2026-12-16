@@ -75,16 +75,27 @@ def build_def(txt, stem=""):
         uniq.append(q.strip())
     # 選別: ① 150 字超は行の反復spam（実測: 「ポニー」連打が定義面を占領）→ 候補から落とす
     #        ② 主題名（stem・title 語）を含む引用を優先 → ③ 短い順
-    core = re.sub(r"[『』【】\[\]]", "", stem)
+    # 恒久（subj8 構造因 2026-12-17）: 主題名が全文引用に 1 回も出ない群で
+    # 「確認される対象」を名乗るのは監査で fabricate 判定（実測 2,790 群・30.1%）。
+    #   ・サポート済み → 定義面に名前を含む引用のみを列挙する（非支持引用を混ぜない）
+    #   ・未サポート → ヘッダを収集事実のみに弱める（確認主張をしない）
+    def _n(s):
+        return unicodedata.normalize("NFKC", re.sub(r"[\s\u3000]+", "", s))
+    core = re.sub(r"[『』【】\[\]（）()]", "", stem).replace("_", "")
+    core_n = _n(core)
+    supported = bool(core_n) and any(core_n in _n(q) for q in uniq)
     cand = [q for q in uniq if len(q) <= 150] or uniq
+    if supported:
+        cand = [q for q in cand if core_n in _n(q)] or cand
     def rank(q):
         return (0 if (core and core in q) else 1, len(q), q)
     sel = sorted(cand, key=rank)[:MAX_QUOTES]
     lines = []
+    verb = "確認される" if supported else "収集した"
     if nposts and nquotes:
-        lines.append("作中 %d 篇・%d 件の逐語引用で確認される対象。" % (nposts, nquotes))
+        lines.append("作中 %d 篇・%d 件の逐語引用で%s対象。" % (nposts, nquotes, verb))
     else:
-        lines.append("作中の逐語引用で確認される対象。")
+        lines.append("作中の逐語引用で%s対象。" % verb)
     total = 0
     for q in sel:
         if total + len(q) > 1100:
