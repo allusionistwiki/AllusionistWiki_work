@@ -1281,5 +1281,13 @@
   "chains": "チェーン生存確認 (bash v134×3/v135×2/v136×2 + watch_v134_done)。Strata サーバー稼働・レーン空闲 (r5 完、subj6 は v134 末尾)",
   "leaf_gate": "GATE_CLEAN 18781p/3453leaf min2 max20 SEQ0 維持 (11:05 実測)。v135 で apply_relocate 残り+absorb+再検証予定",
   "live": "freshness 2 点確認: deployments latest sha=f4594775 == v132 push・live cache-bust 200×3"
+ },
+ "tick_20261216T1355_cron": {
+  "date": "2026-12-16T13:55",
+  "v135_recovery": "王子の悲恋 22 件 split シート裁定（ovf_verdict_v103_r7: keep2/move20）→ apply_relocate moved=80 → absorb t36(absorb1/split47/manual105) → 聖剣 21 件 stubborn 全件実読（stub_sheet_01_verdicts.tick36 STUB_VERIFY_OK。新葉 3 件は単件になり under2 ゲートで STUB_VERIFY_FAIL → 紀械神→機械装置・電線→機械・装置・キュトスの卵→特異物品 へ兄弟葉再写して再走 OK）→ apply_leaf_clusters(manual125) → GATE_CLEAN 18781p/3483leaf min2 max20 SEQ0。",
+  "pitfall": "check_leaf_gate.py は argv に expected_pages 必須（省略時 exp 0 で min/max/seq 全て合格でも 'GATE_FAIL pages=N(exp 0)' を出す）。v135 側チェーンは argv 無しで走らせていた。",
+  "v136": "V135_DONE 13:49:00 → v136 firing 13:49:45（APPLY patched=87）→ publish→qbuild→push→CI 連鎖稼働中。",
+  "v137": "armed 13:51:36（V136_DONE 待ち→subj7 監査 123 件 5レーン YJ_CTX/RAG 既定→gate_ledger 書込→work commit/push→V137_DONE）。subj6=旧定義 major 95.9%（fabricate97/quote_mismatch17/external4）なので subj7 が regen 修復の検証ゲート（目標 major<1%）。",
+  "leaf_gate": "GATE_CLEAN 18781p/3483leaf min2 max20 SEQ0（13:50 実測）"
  }
 }
