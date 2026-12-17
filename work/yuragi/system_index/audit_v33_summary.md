@@ -1,0 +1,136 @@
+# v 監査集計 v33（決定論・read lanes 合成）
+
+total=500 ok=382 major=36 judge_fail=82
+
+## レーン別
+- lane 1: total=100 ok=76 major=6 judge_fail=18
+- lane 2: total=100 ok=77 major=11 judge_fail=12
+- lane 3: total=100 ok=79 major=6 judge_fail=15
+- lane 4: total=100 ok=77 major=6 judge_fail=17
+- lane 5: total=100 ok=73 major=7 judge_fail=20
+
+## major cause 内訳
+- meta: 35
+- type: 1
+
+## 配置是正対象（major・fix 提案）
+- lane1 id=004 works/無題_第1回3番_2_4.md → META
+- lane1 id=030 entities/北方帝国檄文.md → META
+- lane1 id=036 works/潰れて飛び散った犬.md → META
+- lane1 id=039 allusion_entities/岐阜元光武.md → META
+- lane1 id=074 works/消息不明者12名の失踪時期リスト.md → META
+- lane1 id=098 works/監獄居酒屋.md → META
+- lane2 id=103 entities/軍の主計課のリスト.md → META
+- lane2 id=104 works/言語魔術師と匿名魔女語.md → META
+- lane2 id=121 works/フェルケフェーナス.md → META
+- lane2 id=141 entities/ユラキチ.md → META
+- lane2 id=146 works/おっかさんに対する恨みと暗殺委託所の状況.md → META
+- lane2 id=150 works/三つ子の過去現在未来.md → META
+- lane2 id=168 works/慈愛少女アテナ_2.md → META
+- lane2 id=178 works/小川伶.md → META
+- lane2 id=184 works/神跡への旅(ゲームブック風導入).md → META
+- lane2 id=195 entities/キュトスシリーズ.md → META
+- lane2 id=198 works/無題_第1回8番_α_書紀神レーヴァヤナ.md → META
+- lane3 id=215 works/神話のまとめ計画.md → META
+- lane3 id=222 works/アルセスの変装自白.md → META
+- lane3 id=241 works/懐中電灯大移動.md → META
+- lane3 id=258 works/竜神信教に関する記述を行うスレッドです.md → META
+- lane3 id=269 works/額に傷のある商人.md → META
+- lane3 id=281 entities/カカザン.md → META
+- lane4 id=301 works/苦痛は諦めてはいなかった.md → META
+- lane4 id=323 works/クリスの死に装束.md → META
+- lane4 id=334 works/私立ゆらぎ学園_登場人物紹介_2.md → META
+- lane4 id=338 works/作_わたし.md → META
+- lane4 id=354 works/めざまし豆腐.md → META
+- lane4 id=394 entities/魔列車.md → META
+- lane5 id=413 works/新大陸の地図記述.md → META
+- lane5 id=435 works/グラム姉弟とコルセスカの設定.md → META
+- lane5 id=438 works/ミサイル道の定義と精神.md → META
+- lane5 id=440 works/セピアスライム.md → META
+- lane5 id=460 entities/無貌なる罪庫(ノーフェイス_ギルティボールト).md → 概念・思想/キュトス世界/罪の倉庫
+- lane5 id=467 works/快楽と衆目.md → META
+- lane5 id=491 works/腹巻ジェン次郎の誕生.md → META
+
+## 再判定対象（judge_fail）
+- lane1 id=003 works/聖機士コルセスカ_対比.md
+- lane1 id=009 entities/スプーキーエンデバー.md
+- lane1 id=015 topics/ポニー.md
+- lane1 id=019 entities/即身仏.md
+- lane1 id=029 works/クラブでの黒服仕事とVIPルーム.md
+- lane1 id=044 topics/紀元槍.md
+- lane1 id=045 entities/パラダイスロスト.md
+- lane1 id=048 works/架空人物の生没年表.md
+- lane1 id=049 works/プロキオン_アケルナルの設定.md
+- lane1 id=052 entities/ケミカルトマト_サンプル.md
+- lane1 id=057 entities/屯田兵器.md
+- lane1 id=068 works/ディシル.md
+- lane1 id=072 works/ブラッディ_リゾート_鮮血天国_2.md
+- lane1 id=079 works/ナナツボシ.md
+- lane1 id=080 topics/ウィータスティカ.md
+- lane1 id=086 works/シメキ_リー大戦.md
+- lane1 id=087 works/ドルネスタンルフとセルラ_テリスの設定.md
+- lane1 id=091 allusion_entities/毒牙
+- lane2 id=105 works/リリス_2.md
+- lane2 id=120 entities/スロウリィ.md
+- lane2 id=124 allusion_entities/ヤンマガ.md
+- lane2 id=128 works/ギョウ_ダラゥ_ブマズ(蔑称の解説).md
+- lane2 id=134 allusion_entities/旋風
+- lane2 id=135 works/真理グラス.md
+- lane2 id=136 allusion_entities/麻雀.md
+- lane2 id=139 works/eiti_h.md
+- lane2 id=147 works/ウェウーレベルンの語録.md
+- lane2 id=148 works/新しき神々と古き神々の区別に関する記述.md
+- lane2 id=180 works/聖尾人.md
+- lane2 id=200 topics/紀納豆.md
+- lane3 id=207 works/究極人類プロジェクト.md
+- lane3 id=214 entities/魔王様.md
+- lane3 id=219 entities/呪霊.md
+- lane3 id=234 works/リリス.md
+- lane3 id=237 works/沙羅双樹.md
+- lane3 id=238 entities/自爆モード.md
+- lane3 id=240 works/フリーラム.md
+- lane3 id=243 topics/マロゾロンド.md
+- lane3 id=245 entities/セルフ磔刑.md
+- lane3 id=261 works/サルタケと災駆龍の予知.md
+- lane3 id=274 works/情報回路ポテト.md
+- lane3 id=287 entities/銅色に輝く高層都市.md
+- lane3 id=289 topics/賢者の岩.md
+- lane3 id=297 topics/原始ハイミラ教団.md
+- lane3 id=300 entities/ダーカラー_スペクトラーム.md
+- lane4 id=304 works/レストロオセ四十四士カードゲーム.md
+- lane4 id=313 entities/魔道士ルクシオン.md
+- lane4 id=315 works/ゴルプスッドと神剣ロウォイラスの逸話.md
+- lane4 id=316 works/お団子.md
+- lane4 id=319 entities/エディ.md
+- lane4 id=335 entities/残酷な天使要素.md
+- lane4 id=341 entities/ウル.md
+- lane4 id=342 works/剣術魔法左右衛門くん.md
+- lane4 id=343 works/ビルカルテ.md
+- lane4 id=344 entities/春鼬.md
+- lane4 id=356 works/星頭鎚_ンデイマ.md
+- lane4 id=378 works/猫の国と宗教対立.md
+- lane4 id=380 works/山田.md
+- lane4 id=382 works/身体浄罪教.md
+- lane4 id=398 entities/ナーナーバブル.md
+- lane4 id=399 works/顔獲り.md
+- lane4 id=400 entities/第三次猫竜戦争.md
+- lane5 id=401 allusion_entities/イングロール.md
+- lane5 id=404 works/追放され_そしてまた追放する者_追放者.md
+- lane5 id=410 works/炎冠のヒュドラボルテージ.md
+- lane5 id=424 works/最終浄界_現実.md
+- lane5 id=425 allusion_entities/バイエルン.md
+- lane5 id=429 entities/クオカップス.md
+- lane5 id=436 entities/SMG2丁吊り.md
+- lane5 id=439 works/パンゲイアの人類.md
+- lane5 id=446 works/erehwon_第三視者エル.md
+- lane5 id=448 allusion_entities/ヤコーブ_グーテンベルク.md
+- lane5 id=453 entities/咲羅層.md
+- lane5 id=458 works/コドクの魔法使い.md
+- lane5 id=465 entities/紀元槍に選ばれし勇者.md
+- lane5 id=470 allusion_entities/伝奇モノ.md
+- lane5 id=471 works/悪魔喚起用印章の材料規定.md
+- lane5 id=475 entities/交神教の天軍.md
+- lane5 id=479 topics/騎士.md
+- lane5 id=487 works/大豆弾.md
+- lane5 id=490 works/ゲヘナの系譜.md
+- lane5 id=492 works/潮吹き.md

@@ -569,14 +569,14 @@
   "note": "3a 98/250 + 3b 69/249。大宗=同系N 連番葉（rename 台帳未 apply 分）。leafsubject 実害 19/499=3.8%、world 0。drift 累計 999 葉: major 337(33.7%)、改名解消可 85%。"
  },
  "leaf_drift": {
-  "ver": "ldrift8",
-  "date": "2026-12-16T20:00",
+  "ver": "ldrift9",
+  "date": "2026-12-17T09:54",
   "leaves_audited": 500,
-  "pages_audited": 2494,
-  "drift_pages": 1232,
-  "drift_page_ratio": 49.4,
-  "drift_leaves_ge30pct": 315,
-  "relocate_pages": 959
+  "pages_audited": 2306,
+  "drift_pages": 1095,
+  "drift_page_ratio": 47.5,
+  "drift_leaves_ge30pct": 319,
+  "relocate_pages": 817
  },
  "tick_20261212T2145": {
   "lanes": "full-SEQ gen_seq_rename 起動(pid21832, TODO69, tongkei93 はレーン統合で kill・マーカー焼付)。v27 lane2 50/100 進行(lane1 ok60/major3, lane3 ok76/major0 完)。chain_seq_cleanse_v91 起動(完走検知->union 5レーン->apply->gate x2->classify->SEQ/ASCII 0 検証->publish->linkfix x2->fm->build->site+work push)。chain_v27_inject 起動(lane2 完走で lanes12b DONE マーカー注入->chain_v27_post 集計発火)。",

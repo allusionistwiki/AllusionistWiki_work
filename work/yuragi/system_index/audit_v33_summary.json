@@ -1,0 +1,747 @@
+{
+ "ver": "v33",
+ "total": 500,
+ "verdicts": {
+  "ok": 382,
+  "judge_fail": 82,
+  "major": 36
+ },
+ "major_causes": {
+  "meta": 35,
+  "type": 1
+ },
+ "fix_targets": {
+  "META": 35,
+  "概念・思想/キュトス世界/罪の倉庫": 1
+ },
+ "per_lane": {
+  "1": {
+   "ok": 76,
+   "judge_fail": 18,
+   "major": 6
+  },
+  "2": {
+   "ok": 77,
+   "major": 11,
+   "judge_fail": 12
+  },
+  "3": {
+   "ok": 79,
+   "judge_fail": 15,
+   "major": 6
+  },
+  "4": {
+   "major": 6,
+   "ok": 77,
+   "judge_fail": 17
+  },
+  "5": {
+   "judge_fail": 20,
+   "ok": 73,
+   "major": 7
+  }
+ },
+ "majors": [
+  {
+   "id": "004",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/無題_第1回3番_2_4.md",
+   "_lane": 1
+  },
+  {
+   "id": "030",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/北方帝国檄文.md",
+   "_lane": 1
+  },
+  {
+   "id": "036",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/潰れて飛び散った犬.md",
+   "_lane": 1
+  },
+  {
+   "id": "039",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "allusion_entities/岐阜元光武.md",
+   "_lane": 1
+  },
+  {
+   "id": "074",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/消息不明者12名の失踪時期リスト.md",
+   "_lane": 1
+  },
+  {
+   "id": "098",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/監獄居酒屋.md",
+   "_lane": 1
+  },
+  {
+   "id": "103",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/軍の主計課のリスト.md",
+   "_lane": 2
+  },
+  {
+   "id": "104",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/言語魔術師と匿名魔女語.md",
+   "_lane": 2
+  },
+  {
+   "id": "121",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/フェルケフェーナス.md",
+   "_lane": 2
+  },
+  {
+   "id": "141",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/ユラキチ.md",
+   "_lane": 2
+  },
+  {
+   "id": "146",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/おっかさんに対する恨みと暗殺委託所の状況.md",
+   "_lane": 2
+  },
+  {
+   "id": "150",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/三つ子の過去現在未来.md",
+   "_lane": 2
+  },
+  {
+   "id": "168",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/慈愛少女アテナ_2.md",
+   "_lane": 2
+  },
+  {
+   "id": "178",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/小川伶.md",
+   "_lane": 2
+  },
+  {
+   "id": "184",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/神跡への旅(ゲームブック風導入).md",
+   "_lane": 2
+  },
+  {
+   "id": "195",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/キュトスシリーズ.md",
+   "_lane": 2
+  },
+  {
+   "id": "198",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/無題_第1回8番_α_書紀神レーヴァヤナ.md",
+   "_lane": 2
+  },
+  {
+   "id": "215",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/神話のまとめ計画.md",
+   "_lane": 3
+  },
+  {
+   "id": "222",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/アルセスの変装自白.md",
+   "_lane": 3
+  },
+  {
+   "id": "241",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/懐中電灯大移動.md",
+   "_lane": 3
+  },
+  {
+   "id": "258",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/竜神信教に関する記述を行うスレッドです.md",
+   "_lane": 3
+  },
+  {
+   "id": "269",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/額に傷のある商人.md",
+   "_lane": 3
+  },
+  {
+   "id": "281",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/カカザン.md",
+   "_lane": 3
+  },
+  {
+   "id": "301",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/苦痛は諦めてはいなかった.md",
+   "_lane": 4
+  },
+  {
+   "id": "323",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/クリスの死に装束.md",
+   "_lane": 4
+  },
+  {
+   "id": "334",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/私立ゆらぎ学園_登場人物紹介_2.md",
+   "_lane": 4
+  },
+  {
+   "id": "338",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/作_わたし.md",
+   "_lane": 4
+  },
+  {
+   "id": "354",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/めざまし豆腐.md",
+   "_lane": 4
+  },
+  {
+   "id": "394",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "entities/魔列車.md",
+   "_lane": 4
+  },
+  {
+   "id": "413",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/新大陸の地図記述.md",
+   "_lane": 5
+  },
+  {
+   "id": "435",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/グラム姉弟とコルセスカの設定.md",
+   "_lane": 5
+  },
+  {
+   "id": "438",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/ミサイル道の定義と精神.md",
+   "_lane": 5
+  },
+  {
+   "id": "440",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/セピアスライム.md",
+   "_lane": 5
+  },
+  {
+   "id": "460",
+   "verdict": "major",
+   "cause": "type",
+   "fix": "概念・思想/キュトス世界/罪の倉庫",
+   "page": "entities/無貌なる罪庫(ノーフェイス_ギルティボールト).md",
+   "_lane": 5
+  },
+  {
+   "id": "467",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/快楽と衆目.md",
+   "_lane": 5
+  },
+  {
+   "id": "491",
+   "verdict": "major",
+   "cause": "meta",
+   "fix": "META",
+   "page": "works/腹巻ジェン次郎の誕生.md",
+   "_lane": 5
+  }
+ ],
+ "judge_fail_ids": [
+  {
+   "id": "003",
+   "lane": 1,
+   "page": "works/聖機士コルセスカ_対比.md"
+  },
+  {
+   "id": "009",
+   "lane": 1,
+   "page": "entities/スプーキーエンデバー.md"
+  },
+  {
+   "id": "015",
+   "lane": 1,
+   "page": "topics/ポニー.md"
+  },
+  {
+   "id": "019",
+   "lane": 1,
+   "page": "entities/即身仏.md"
+  },
+  {
+   "id": "029",
+   "lane": 1,
+   "page": "works/クラブでの黒服仕事とVIPルーム.md"
+  },
+  {
+   "id": "044",
+   "lane": 1,
+   "page": "topics/紀元槍.md"
+  },
+  {
+   "id": "045",
+   "lane": 1,
+   "page": "entities/パラダイスロスト.md"
+  },
+  {
+   "id": "048",
+   "lane": 1,
+   "page": "works/架空人物の生没年表.md"
+  },
+  {
+   "id": "049",
+   "lane": 1,
+   "page": "works/プロキオン_アケルナルの設定.md"
+  },
+  {
+   "id": "052",
+   "lane": 1,
+   "page": "entities/ケミカルトマト_サンプル.md"
+  },
+  {
+   "id": "057",
+   "lane": 1,
+   "page": "entities/屯田兵器.md"
+  },
+  {
+   "id": "068",
+   "lane": 1,
+   "page": "works/ディシル.md"
+  },
+  {
+   "id": "072",
+   "lane": 1,
+   "page": "works/ブラッディ_リゾート_鮮血天国_2.md"
+  },
+  {
+   "id": "079",
+   "lane": 1,
+   "page": "works/ナナツボシ.md"
+  },
+  {
+   "id": "080",
+   "lane": 1,
+   "page": "topics/ウィータスティカ.md"
+  },
+  {
+   "id": "086",
+   "lane": 1,
+   "page": "works/シメキ_リー大戦.md"
+  },
+  {
+   "id": "087",
+   "lane": 1,
+   "page": "works/ドルネスタンルフとセルラ_テリスの設定.md"
+  },
+  {
+   "id": "091",
+   "lane": 1,
+   "page": "allusion_entities/毒牙"
+  },
+  {
+   "id": "105",
+   "lane": 2,
+   "page": "works/リリス_2.md"
+  },
+  {
+   "id": "120",
+   "lane": 2,
+   "page": "entities/スロウリィ.md"
+  },
+  {
+   "id": "124",
+   "lane": 2,
+   "page": "allusion_entities/ヤンマガ.md"
+  },
+  {
+   "id": "128",
+   "lane": 2,
+   "page": "works/ギョウ_ダラゥ_ブマズ(蔑称の解説).md"
+  },
+  {
+   "id": "134",
+   "lane": 2,
+   "page": "allusion_entities/旋風"
+  },
+  {
+   "id": "135",
+   "lane": 2,
+   "page": "works/真理グラス.md"
+  },
+  {
+   "id": "136",
+   "lane": 2,
+   "page": "allusion_entities/麻雀.md"
+  },
+  {
+   "id": "139",
+   "lane": 2,
+   "page": "works/eiti_h.md"
+  },
+  {
+   "id": "147",
+   "lane": 2,
+   "page": "works/ウェウーレベルンの語録.md"
+  },
+  {
+   "id": "148",
+   "lane": 2,
+   "page": "works/新しき神々と古き神々の区別に関する記述.md"
+  },
+  {
+   "id": "180",
+   "lane": 2,
+   "page": "works/聖尾人.md"
+  },
+  {
+   "id": "200",
+   "lane": 2,
+   "page": "topics/紀納豆.md"
+  },
+  {
+   "id": "207",
+   "lane": 3,
+   "page": "works/究極人類プロジェクト.md"
+  },
+  {
+   "id": "214",
+   "lane": 3,
+   "page": "entities/魔王様.md"
+  },
+  {
+   "id": "219",
+   "lane": 3,
+   "page": "entities/呪霊.md"
+  },
+  {
+   "id": "234",
+   "lane": 3,
+   "page": "works/リリス.md"
+  },
+  {
+   "id": "237",
+   "lane": 3,
+   "page": "works/沙羅双樹.md"
+  },
+  {
+   "id": "238",
+   "lane": 3,
+   "page": "entities/自爆モード.md"
+  },
+  {
+   "id": "240",
+   "lane": 3,
+   "page": "works/フリーラム.md"
+  },
+  {
+   "id": "243",
+   "lane": 3,
+   "page": "topics/マロゾロンド.md"
+  },
+  {
+   "id": "245",
+   "lane": 3,
+   "page": "entities/セルフ磔刑.md"
+  },
+  {
+   "id": "261",
+   "lane": 3,
+   "page": "works/サルタケと災駆龍の予知.md"
+  },
+  {
+   "id": "274",
+   "lane": 3,
+   "page": "works/情報回路ポテト.md"
+  },
+  {
+   "id": "287",
+   "lane": 3,
+   "page": "entities/銅色に輝く高層都市.md"
+  },
+  {
+   "id": "289",
+   "lane": 3,
+   "page": "topics/賢者の岩.md"
+  },
+  {
+   "id": "297",
+   "lane": 3,
+   "page": "topics/原始ハイミラ教団.md"
+  },
+  {
+   "id": "300",
+   "lane": 3,
+   "page": "entities/ダーカラー_スペクトラーム.md"
+  },
+  {
+   "id": "304",
+   "lane": 4,
+   "page": "works/レストロオセ四十四士カードゲーム.md"
+  },
+  {
+   "id": "313",
+   "lane": 4,
+   "page": "entities/魔道士ルクシオン.md"
+  },
+  {
+   "id": "315",
+   "lane": 4,
+   "page": "works/ゴルプスッドと神剣ロウォイラスの逸話.md"
+  },
+  {
+   "id": "316",
+   "lane": 4,
+   "page": "works/お団子.md"
+  },
+  {
+   "id": "319",
+   "lane": 4,
+   "page": "entities/エディ.md"
+  },
+  {
+   "id": "335",
+   "lane": 4,
+   "page": "entities/残酷な天使要素.md"
+  },
+  {
+   "id": "341",
+   "lane": 4,
+   "page": "entities/ウル.md"
+  },
+  {
+   "id": "342",
+   "lane": 4,
+   "page": "works/剣術魔法左右衛門くん.md"
+  },
+  {
+   "id": "343",
+   "lane": 4,
+   "page": "works/ビルカルテ.md"
+  },
+  {
+   "id": "344",
+   "lane": 4,
+   "page": "entities/春鼬.md"
+  },
+  {
+   "id": "356",
+   "lane": 4,
+   "page": "works/星頭鎚_ンデイマ.md"
+  },
+  {
+   "id": "378",
+   "lane": 4,
+   "page": "works/猫の国と宗教対立.md"
+  },
+  {
+   "id": "380",
+   "lane": 4,
+   "page": "works/山田.md"
+  },
+  {
+   "id": "382",
+   "lane": 4,
+   "page": "works/身体浄罪教.md"
+  },
+  {
+   "id": "398",
+   "lane": 4,
+   "page": "entities/ナーナーバブル.md"
+  },
+  {
+   "id": "399",
+   "lane": 4,
+   "page": "works/顔獲り.md"
+  },
+  {
+   "id": "400",
+   "lane": 4,
+   "page": "entities/第三次猫竜戦争.md"
+  },
+  {
+   "id": "401",
+   "lane": 5,
+   "page": "allusion_entities/イングロール.md"
+  },
+  {
+   "id": "404",
+   "lane": 5,
+   "page": "works/追放され_そしてまた追放する者_追放者.md"
+  },
+  {
+   "id": "410",
+   "lane": 5,
+   "page": "works/炎冠のヒュドラボルテージ.md"
+  },
+  {
+   "id": "424",
+   "lane": 5,
+   "page": "works/最終浄界_現実.md"
+  },
+  {
+   "id": "425",
+   "lane": 5,
+   "page": "allusion_entities/バイエルン.md"
+  },
+  {
+   "id": "429",
+   "lane": 5,
+   "page": "entities/クオカップス.md"
+  },
+  {
+   "id": "436",
+   "lane": 5,
+   "page": "entities/SMG2丁吊り.md"
+  },
+  {
+   "id": "439",
+   "lane": 5,
+   "page": "works/パンゲイアの人類.md"
+  },
+  {
+   "id": "446",
+   "lane": 5,
+   "page": "works/erehwon_第三視者エル.md"
+  },
+  {
+   "id": "448",
+   "lane": 5,
+   "page": "allusion_entities/ヤコーブ_グーテンベルク.md"
+  },
+  {
+   "id": "453",
+   "lane": 5,
+   "page": "entities/咲羅層.md"
+  },
+  {
+   "id": "458",
+   "lane": 5,
+   "page": "works/コドクの魔法使い.md"
+  },
+  {
+   "id": "465",
+   "lane": 5,
+   "page": "entities/紀元槍に選ばれし勇者.md"
+  },
+  {
+   "id": "470",
+   "lane": 5,
+   "page": "allusion_entities/伝奇モノ.md"
+  },
+  {
+   "id": "471",
+   "lane": 5,
+   "page": "works/悪魔喚起用印章の材料規定.md"
+  },
+  {
+   "id": "475",
+   "lane": 5,
+   "page": "entities/交神教の天軍.md"
+  },
+  {
+   "id": "479",
+   "lane": 5,
+   "page": "topics/騎士.md"
+  },
+  {
+   "id": "487",
+   "lane": 5,
+   "page": "works/大豆弾.md"
+  },
+  {
+   "id": "490",
+   "lane": 5,
+   "page": "works/ゲヘナの系譜.md"
+  },
+  {
+   "id": "492",
+   "lane": 5,
+   "page": "works/潮吹き.md"
+  }
+ ],
+ "notes": "major=配置是正対象（apply 側へ）, judge_fail=再判定レーン（Strata 直列）投入対象"
+}
